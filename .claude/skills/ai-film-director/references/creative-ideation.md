@@ -1,0 +1,87 @@
+# Creative ideation: the idea machine
+
+Use at step 2 of the workflow, before any shot list. Goal: 3 concepts that are *genuinely*
+different (different engine, different emotion), each one a thing nobody has posted yet.
+
+## 1. The originality test (run on every idea before you show it)
+
+An idea passes only if all five are "yes":
+
+1. **Can I say it in one sentence with a twist in it?** ("A Maccabee warrior lands in a modern
+   kitchen on Hanukkah night", not "a Hanukkah video").
+2. **Is the first frame strange, beautiful or funny on mute?**
+3. **Would the user's audience send it to a friend with a comment?** (what would the comment be?)
+4. **Does it use something only AI can do cheaply?** (impossible scale, time travel, objects
+   alive, physics broken, era collisions). If a phone could film it, it needs a stronger angle.
+5. **Is it not the first thing everyone would think of?** Write down the obvious version, then
+   throw it away. The user has said "לא יפה, לא מקורי, אין אפקטים" about a safe ASMR reel:
+   safe = rejected.
+
+## 2. Idea engines (pick a different engine for each of the 3 concepts)
+
+| Engine | How | Example from this user's world |
+|---|---|---|
+| **Era collision** | A figure from the past meets today (or the future meets the past) | Judah Maccabee lands in a living room and eats a sufganiya |
+| **Scale shift** | Make the small giant or the giant tiny | Sufganiot as a kaiju army ("מלחמת הריבה") |
+| **Objects alive** | The product/food/tool has a personality, voice, rivalry | Latke vs sufganiya; spinning tops as competitors |
+| **Genre swap** | Tell an everyday story in a big film genre (heist, war film, nature doc, sports broadcast, trailer) | A bakery night shift as a heist film |
+| **Impossible weather** | It rains / snows / falls something that should not | "Rain of spinning tops" over a plaza |
+| **POV swap** | The story from the object, the animal, the villain, the baby | Baby Noa's POV of dad coming home after 100 days |
+| **Escalation ladder** | Same action 4-5 times, each bigger, the last impossible | A door jumps out of a plane (FREEFALL, 23rd place) |
+| **Reveal / reverse** | Show the result first, explain the trick, or rewind | "It was a page, and it became a film" (BTS reel) |
+| **Emotional truth** | A real, specific feeling (miss, pride, homecoming) with one funny line to break it | Reservist meets his daughter after 100 days |
+| **Local pride** | Israeli places, accents, food, humour, holidays; specific beats generic | Moroccan grandma, Jerusalem walls |
+| **Format hijack** | Borrow a known format: news flash, unboxing, tutorial, interview, "rating X", ad parody | "Product review" of a latke by a Greek soldier |
+| **Series engine** | An episode that ends on a question, a world with recurring characters | The jam war, episode 1 of 3 |
+
+## 3. Generators (when stuck, run these drills)
+
+- **"What if…" x 10:** write ten "what if" lines in 3 minutes, no judging; keep the two that make
+  you smile or say "wow".
+- **Two random nouns:** the brand's object + a random big world (space, ancient Rome, the
+  ocean floor, a nature documentary, a wedding, the Olympics). Find the story where they meet.
+- **Exaggerate the truth:** what does the product really do? Push it 100x. (A strong coffee →
+  the barista's cup wakes up the whole street; the statues start dancing.)
+- **Reverse the expectation:** the hero fails, the villain is cute, the tiny one wins, the
+  grandma is the action hero.
+- **Steal the mechanic, not the content:** from a trend, keep the structure (the reveal, the
+  sound cue, the transition) and replace everything else with the user's world.
+- **The holiday/calendar angle:** what is happening this week in Israel (holiday, season,
+  match, school, weather)? Tie the idea to it for timing.
+
+## 4. Choosing between ideas: the score
+
+Score each concept 1-5 and show the table to the user:
+
+| | Hook power | Shareability | Originality | AI feasibility | Cost (credits) | Fit to goal |
+|---|---|---|---|---|---|---|
+
+- **AI feasibility** is honest: hands, fast fights, readable text, many characters touching,
+  Hebrew speech in Seedance (must be dubbed), children's voices (blocked) all lower it.
+- Recommend one, explain in one line why, and say what the backup would be.
+
+## 5. How to present concepts to the user
+
+For each concept, 6 lines:
+
+```
+שם הקונספט
+לוגליין: משפט אחד עם הטוויסט
+הוק (2 שניות ראשונות): מה רואים / שומעים / כתוב
+למה ישתפו: התגובה שהצופה יכתוב לחבר
+סיום / פאנץ': הטוויסט או הלופ
+סיכון ועלות: מה ה-AI מתקשה בו · הערכת קרדיטים
+```
+
+Show a quick still (one image, cheap) for the recommended idea when the visual is the point.
+
+## 6. Lessons from this user (taste memory)
+
+- Wants **cinematic, high-end**, not "cute AI". Reference bar: the HereForGood Masada reel.
+- Wants **special effects and a "wow" moment**; a plain product shot is not enough.
+- Wants **story logic to close**: if something appears (sugar on Judah's face), show how it got
+  there. Viewers must not fill gaps.
+- Likes **drama in the opening**: a battle, a fall, a portal; then humour.
+- Likes **Israeli flavour**: grandmas with accents, local places, holiday traditions.
+- Rejects sounds that feel cheap (beeps, whooshes, plastic clicks); prefers soft, musical cues
+  (a small bell).

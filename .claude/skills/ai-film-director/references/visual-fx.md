@@ -1,0 +1,68 @@
+# Visual effects, wow moments and creative transitions
+
+Use when the idea needs a "wow" (the user asks for effects) and in the edit. Every film should
+have at least ONE moment the viewer wants to rewatch.
+
+## 1. The wow-moment menu
+
+| Effect | How to make it (AI + edit) | Fits |
+|---|---|---|
+| **Raining objects** | Generate the objects as cut-outs (or a few hero shots); composite many copies with gravity, spin, bounce and motion blur in code (numpy/cv2) over a real or stock plate; add impact SFX | Products, holidays (spinning-top rain) |
+| **Portal / time rift** | Seedance: glowing ring opens in the scene, wind, debris pulled in; add light flicker on faces in edit | Time travel, entrances (Maccabee) |
+| **Giant scale** | Prompt the object building-sized in a real city, low angle, people looking up; atmospheric haze for scale | Food, products, kaiju comedy |
+| **Tiny world** | Macro lens, shallow focus, tilt-shift; tiny characters on a big product | Food, toys, craft |
+| **Object comes alive** | Image-to-video from the product photo: eyes, a blink, a jump; keep the product shape locked | Brand mascots |
+| **Freeze + camera move** | "Time freezes, the camera orbits around the frozen moment" (bullet time) | Action, sport, splash |
+| **Speed ramp** | Edit: normal → 20% slow at the impact → fast; add a whoosh-free "thump" | Action beats, falls, pours |
+| **Morph/transformation** | First/last frame generation: the sheet becomes the scene, the dough becomes the cake | BTS, before/after, products |
+| **Kaleidoscope / hypno** | Mirror and rotate in code, colour cycling, on-beat | Abstract product reels (tops) |
+| **Particle magic** | Sparks, sugar dust, embers, confetti in the prompt + overlay in edit | Holidays, reveals |
+| **Light switch / blackout** | Cut to black on a click, the room changes in the dark | Scene changes, gags |
+| **Screen break** | The character pushes/breaks the frame or the UI (caption, border) | Social-native surprise |
+| **Split screen / before-after wipe** | A gold line wipes the "before" away to reveal the "after" | BTS, renovations, products |
+
+## 2. Prompting effects in video models
+
+- Name the physics: "heavy", "bounces twice", "dust explodes on impact", "slow motion 120fps".
+- Name the camera relative to the effect: "low angle, the camera tilts up as it falls".
+- One big effect per shot. Two effects fight; the model does both badly.
+- Keep characters out of the effect when possible (faces warp in chaos); composite them later.
+- For many objects, generate a few great hero clips and multiply them in the edit, instead of
+  asking the model for 100 objects.
+- Use first/last frame mode for exact transformations (start image → end image).
+
+## 3. Creative transitions (better than a cut when they mean something)
+
+| Transition | How |
+|---|---|
+| **Match cut** | Same shape/motion in both shots (a round sufganiya → a round full moon) |
+| **Whip pan** | Fast pan blur out of shot A, into shot B in the same direction |
+| **Object wipe** | Something crosses the lens (a cape, a door, a hand) and the next shot starts behind it |
+| **Push-in through** | Zoom into an eye, a window, a screen, a portal → land in the next scene |
+| **Light flash** | White/gold flash on a cut (portal, camera flash, explosion) |
+| **Morph** | First/last-frame clip between two images |
+| **Graphic wipe** | A brand-colour line or shape reveals the next shot (BTS gold wipe) |
+| **Sound bridge** | The next scene's sound starts 0.5 s before the picture |
+
+Sound on transitions: prefer soft and musical (a small bell "gling", a low thump, a reverse
+cymbal) over generic whooshes/beeps; this user rejected beeps, whooshes and plastic mouse clicks.
+
+## 4. Doing effects in code (cheap and controllable)
+
+When the effect is graphic (raining objects, wipes, kaleidoscope, particles, split screens),
+build it in Python (cv2 + numpy frames piped to ffmpeg) or HyperFrames (HTML + GSAP), not in the
+video model:
+- Rain/particles: per-object position, velocity, gravity, rotation, scale, motion blur (average
+  2-3 sub-frames), shadow on the ground, bounce on impact.
+- Wipes/reveals: compose "before" and "after" frames, move a mask edge with an eased curve
+  (smoothstep), draw the brand-colour line on the edge.
+- Kaleidoscope: polar mirror of a source clip, rotation on the beat, hue cycling.
+- Always sync the effect to the narration word or the music beat (use word timestamps from
+  scribe and the beat grid).
+
+## 5. Effect QC
+
+- Pull frames at the effect peak: faces intact? Hands? Product shape and logo correct?
+- Is the effect readable on a phone at full speed (not too fast, not too busy)?
+- Does it serve the story (the payoff) or is it decoration? Cut decoration.
+- Does every effect have a sound? (impact, shimmer, swell). Silent effects feel fake.

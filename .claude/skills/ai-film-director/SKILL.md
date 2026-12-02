@@ -25,6 +25,11 @@ Read the reference that fits the step you are on:
 | Camera, lens, angle, lighting, colour, composition vocabulary | `references/cinematography.md` |
 | Writing image and video prompts per model, consistency, Hebrew | `references/prompting.md` |
 | Edit, transitions, colour grade, SFX, music, mix, delivery | `references/edit-sound.md` |
+| The user's cinematic quality bar (framing, light, lens, edit grammar, finish) | `references/cinematic-standard.md` |
+| Idea machine: originality test, idea engines, drills, scoring, the user's taste | `references/creative-ideation.md` |
+| Hook library, story structures, humour, Hebrew dialogue, story-logic continuity | `references/hooks-storytelling.md` |
+| Client work: brief, insight, ad structure, slogans, brand rules, pitching | `references/creative-business.md` |
+| Wow moments, effects (AI + code), creative transitions, effect QC | `references/visual-fx.md` |
 
 ## The workflow (always in this order)
 
@@ -35,6 +40,9 @@ Read the reference that fits the step you are on:
    one-line logline, the hook of the first 2 seconds, why it will be shared, and the cliffhanger or
    payoff. If the user wants trends, research them live (see ideas-hooks.md) and cite what you found.
    Recommend one.
+   Run the originality test and the score table (creative-ideation.md) before showing them; every
+   concept needs at least one wow moment (visual-fx.md). For a client, find the insight first
+   (creative-business.md).
 3. **Script and shot list.** A table: time, shot, what we see, dialogue/VO/on-screen text, sound.
    Every second earns its place. Write the hook first, the ending second, the middle last.
 4. **Look bible.** One short paragraph that every prompt inherits: era, palette (3 colours max),
@@ -43,6 +51,12 @@ Read the reference that fits the step you are on:
    neutral character sheets (front + 3/4, plain background), location plates, product cut-outs.
    Lock them (Visual DNA / reference images). Fix wrong details now (jewellery, clothing, age) -
    they are expensive to fix later.
+   **Standing rule (user's chosen workflow, every AI video):** build one Visual DNA per character
+   AND one per location. Character = turnaround sheet (front, 3/4, side, back + expressions).
+   Location = 3-4 photos of the same EMPTY place from different angles, no people; one DNA per
+   lighting state (day and night are separate DNAs). Then video prompts place the characters
+   inside the location by tag (e.g. "@uri and @shmulik at @camp_day"). Never generate a shot
+   before its characters and location have DNAs.
 6. **Prompts.** One prompt per shot, built with the template in prompting.md. Show the prompts and
    the credit cost before spending. Generate cheap first (draft/480p), finalize the keepers.
 7. **Review every generation.** Pull frames (contact sheet) and check faces, hands, props, text,
