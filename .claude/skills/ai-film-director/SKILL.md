@@ -30,6 +30,7 @@ Read the reference that fits the step you are on:
 | Hook library, story structures, humour, Hebrew dialogue, story-logic continuity | `references/hooks-storytelling.md` |
 | Client work: brief, insight, ad structure, slogans, brand rules, pitching | `references/creative-business.md` |
 | Wow moments, effects (AI + code), creative transitions, effect QC | `references/visual-fx.md` |
+| Motion graphics in code: 5 motion types, 8-field motion brief, rounds process, references | `references/motion-design.md` |
 
 ## The workflow (always in this order)
 
