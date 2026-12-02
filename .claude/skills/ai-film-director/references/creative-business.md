@@ -3,6 +3,14 @@
 Use when the video is for a client (restaurant, app, brand, store, service) or for VisionGen.AI's
 own marketing. The film must be creative AND sell; beauty that does not sell is a failed ad.
 
+## 0. The audience is not us
+
+Before any concept for a client, answer in writing: who is the viewer, what do they like, what do
+they already believe about the brand, and what does the BRAND need (not what we would enjoy
+making). We are often not the target audience, and what we love is not necessarily what works
+for the brand. Greatness = making the right thing for the right people, not only something
+amazing. Check every concept against this before pitching it.
+
 ## 1. The brief (ask only what is missing, in one message)
 
 1. What do you sell, and what is the ONE thing you want people to remember?

@@ -75,7 +75,15 @@ For each concept, 6 lines:
 
 Show a quick still (one image, cheap) for the recommended idea when the visual is the point.
 
-## 6. Lessons from this user (taste memory)
+## 6. Learn from the masters (before looking for a new trick)
+
+Tools change monthly; craft does not. Study film language, storytelling, editing, music, sound
+and voice-over from the best in the industry. When a reference ad or reel works, take it apart
+(use the rea-video skill: shot by shot, what is real/AI, where the sound hits, the rhythm) and
+write down WHY it works: the insight, the hook, the structure, the payoff. Then apply the why,
+not the surface. Aim to improve every project; perfection is not required, progress is.
+
+## 7. Lessons from this user (taste memory)
 
 - Wants **cinematic, high-end**, not "cute AI". Reference bar: the HereForGood Masada reel.
 - Wants **special effects and a "wow" moment**; a plain product shot is not enough.
@@ -85,3 +93,8 @@ Show a quick still (one image, cheap) for the recommended idea when the visual i
 - Likes **Israeli flavour**: grandmas with accents, local places, holiday traditions.
 - Rejects sounds that feel cheap (beeps, whooshes, plastic clicks); prefers soft, musical cues
   (a small bell).
+- Rejects gags that break realism (people running with spoons, an exaggerated jam geyser).
+  Prefers grounded, deadpan humour that real people would do (selfies, a parking inspector
+  writing a ticket on a giant sufganiya).
+- AI food: always say "solid ball-shaped filled pastry, NO HOLE" for a sufganiya; the word
+  "doughnut" alone makes video models draw a ring donut.
