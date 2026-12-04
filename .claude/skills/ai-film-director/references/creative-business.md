@@ -9,7 +9,8 @@ Before any concept for a client, answer in writing: who is the viewer, what do t
 they already believe about the brand, and what does the BRAND need (not what we would enjoy
 making). We are often not the target audience, and what we love is not necessarily what works
 for the brand. Greatness = making the right thing for the right people, not only something
-amazing. Check every concept against this before pitching it.
+amazing. Check every concept against this before pitching it. For a foreign market (e.g. a US brief), use
+the localisation guide in ad-case-studies.md: names, places, scams and humour of THAT audience.
 
 ## 1. The brief (ask only what is missing, in one message)
 
