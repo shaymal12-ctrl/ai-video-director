@@ -1,0 +1,98 @@
+# AdArena winners: what the judges reward
+
+Use when entering a brand creator challenge (AdArena or similar), writing a concept for a brand
+brief, or judging our own entry before submitting. Built from a frame-by-frame study (contact
+sheets, shot counts, transcripts, creators' own idea notes) of the top places in three finished
+AdArena contests, Dec 2026: Deel (global HR/payroll, SaaS), Kolbo.AI (AI creative platform),
+Snips (short-form series app). 7 winners studied: Deel #2, #3; Kolbo #1, #2, #3; Snips #1, #3.
+Creator notes were also read for Deel #1, #4, Kolbo #4, Snips #2, #4.
+
+## The 12 patterns that repeat across winners
+
+1. **One big, simple, visual metaphor for the product's promise.** Not a feature list.
+   - Snips #1: every series you abandoned haunts you as a character ("FINISH ME!").
+   - Snips #2: a whole relationship lived in one elevator ride = a full story in minutes.
+   - Kolbo #4: a pilot lost among too many buttons = too many AI tools.
+   - Deel #2: a reporter thrown through impossible workplaces = Deel works everywhere.
+   Test: can you say the metaphor in one sentence and draw it as one frame?
+2. **Show the pain first, in a relatable human moment, before the brand appears.**
+   Snips #3 (man falls asleep 10 min into his show), Kolbo #1/#3 (jumping between AI apps).
+   The brand enters at 25-40 % of the runtime, as the turn of the story.
+3. **The product is the turning point, not the ending.** The story has a before/after hinge and
+   the app (or its screen) is the hinge. After it: the payoff and a reprise of the opening.
+4. **Hook = a question or an absurd image in the first 1-2 s, with captions on screen.**
+   - Deel #2 and #3: a mic-in-face street/podcast interview: "How do you manage a global team?"
+     The question is the hook and the brand name is the answer ("Deel.").
+   - Kolbo #2: a therapist session: "You said it was urgent. Tell me what happened."
+   - Snips #1: a woman in bed whispering "I'll finish it someday…" then a detective in her closet.
+5. **Formats borrowed from social media beat "commercial" formats.** Street interview, podcast
+   clip, duet/remix (Deel #4 turned the brand's own video into a beat), therapist confession,
+   Broadway number. The ad should feel like content people already watch.
+6. **Humour or spectacle, ideally both.** Every winner had either a laugh (cat scares a tiger by
+   turning into a lion; a fish that "just wants to grant wishes") or a scale/wow moment
+   (Deel #2: battlefield → avalanche → underwater base in one continuous move).
+7. **Rule of three.** Three victims, three worlds, three characters, three quick use cases
+   (Snips #3: coffee break, bus, queue). Build, build, pay off.
+8. **Pace: average shot 1.5-2 s** for montage/explainers (Kolbo #2 1.7 s, Kolbo #3 1.5 s,
+   Snips #3 1.6 s, Deel #3 1.9 s). Story-led films can hold 3-5 s shots when the camera moves
+   continuously (Deel #2 uses whip-pan/fall-through transitions so it feels faster than it is).
+9. **Real product UI, shown big and simple.** Winners used the brand's actual screens (Kolbo's
+   prompt bar with a Hebrew prompt typed live; Snips catalogue; Deel payroll dashboard rebuilt as
+   clean motion graphics with 2-3 words per screen: "Manage." "Pay." "Global teams.").
+   Show the app doing the exact thing the story needed (Kolbo #2: upload tiger photo → "turn it
+   into a cub"). Never invent fake UI when the brand supplies screens.
+10. **Burned-in captions all the way through**, large, centred low-middle, often typed on
+    word-by-word. Many viewers watch muted; judges watch on phones.
+11. **A narrator/brand line that states the benefit in plain words** right after the turn, then a
+    3-word tagline and the logo. Deel: "Same day. Different countries. That's Deel." Snips: "Full
+    story, half the time." Kolbo: "Everything in one place." Reuse the brand's own slogan if it has
+    one (Snips #1 and #3 both ended on the official line).
+12. **Callback ending.** Return to the opening image or character with the problem solved
+    (Snips #1 ends with the woman triumphant and the characters' stories finished; Kolbo #2 ends
+    back on the cat: "If not for Kolbo, I wouldn't be here today").
+
+## Craft notes
+
+- **Casting and characters:** consistent, expressive faces in tight close-ups; character-led
+  stories (one hero) beat ensemble montages. Animals and absurd characters (cat, goldfish,
+  musical ghosts) are memorable mascots and can carry the brand (Kolbo cat with a "K" collar).
+- **Camera:** wide-angle selfie/handheld for interview formats (24-28 mm, close to the face, the
+  mic in frame); slow push-ins on faces for emotion; low-angle hero shots for the payoff; top-down
+  or phone-POV inserts for app moments; continuous "fall through" transitions to change worlds.
+- **Light and colour:** night blue + warm practicals for the problem; bright, saturated, brand
+  colour for the solution. The colour shift itself tells the before/after.
+- **Sound:** the hook line is spoken, not just written. Music changes at the turn (tense →
+  upbeat). One signature SFX on the product moment (thud, ding, whoosh) and on the logo.
+- **Length:** winners used the brief's window but rarely the maximum: 20-45 s typical; 60 s only
+  for the musical with a strong song.
+- **End card:** logo + benefit line + CTA ("Watch for free", "Get started"), store badges if the
+  product is an app. 2-4 s.
+- **Language:** match the brief and the market. Hebrew winners for Israeli brands, English for US
+  briefs, natural spoken register (slang, interruptions), never "ad voice".
+
+## Pre-submit checklist (score our entry 1-5 on each; ship at 40+/50)
+
+| # | Question |
+|---|---|
+| 1 | Is there ONE visual metaphor that says the product promise without words? |
+| 2 | Does the first second show a face, a question or an absurd image, with captions? |
+| 3 | Is the pain relatable to the brief's exact audience (age, country, situation)? |
+| 4 | Is the product the turning point, using the brand's real screens/assets? |
+| 5 | Is there a laugh or a wow moment (ideally both)? |
+| 6 | Rule of three / escalation present? |
+| 7 | Average shot ≤ 2 s, or continuous camera if longer? |
+| 8 | Benefit stated in plain words + brand tagline + logo + CTA? |
+| 9 | Callback ending that closes the loop? |
+| 10 | Brand rules followed (logo, colours, fonts, approved UI only, approval process)? |
+
+## Applying it: lessons for our Guardio entries (Dec 2026)
+
+- Stranger Danger 2.0 already fits patterns 1, 3 and 12 (flipped classic lesson as metaphor).
+- "The Voice" concept upgrades from this study:
+  - Open on the question/absurd frame with captions: phone lights up "Jake ❤️" at 2 a.m.; first
+    line spoken by the cloned voice within 1 s.
+  - Keep the "Ma" vs "Mom" tell (rewatch value) and add rule of three: the voice, the urgency,
+    the link, each one a red flag on screen.
+  - Make the Guardio blocker screen the hinge at ~45 % of runtime, with a signature thud.
+  - Callback ending: the real Jake, sleepy, "Ma? It's 2 a.m.", then the plain benefit line and the
+    Guardio lockup.

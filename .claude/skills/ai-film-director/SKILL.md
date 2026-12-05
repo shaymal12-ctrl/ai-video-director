@@ -32,6 +32,7 @@ Read the reference that fits the step you are on:
 | Wow moments, effects (AI + code), creative transitions, effect QC | `references/visual-fx.md` |
 | Motion graphics in code: 5 motion types, 8-field motion brief, rounds process, references | `references/motion-design.md` |
 | Reference ad breakdowns, brand-challenge brief checklist, localising for the US market | `references/ad-case-studies.md` |
+| What AdArena judges reward: 12 winner patterns, craft notes, pre-submit score sheet | `references/adarena-winners.md` |
 
 ## The workflow (always in this order)
 
@@ -44,7 +45,8 @@ Read the reference that fits the step you are on:
    Recommend one.
    Run the originality test and the score table (creative-ideation.md) before showing them; every
    concept needs at least one wow moment (visual-fx.md). For a client, find the insight first
-   (creative-business.md).
+   (creative-business.md). For a brand challenge (AdArena etc.), build the concept on the winner
+   patterns and score it with the pre-submit checklist in adarena-winners.md before production.
 3. **Script and shot list.** A table: time, shot, what we see, dialogue/VO/on-screen text, sound.
    Every second earns its place. Write the hook first, the ending second, the middle last.
 4. **Look bible.** One short paragraph that every prompt inherits: era, palette (3 colours max),
