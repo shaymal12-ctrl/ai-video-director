@@ -80,5 +80,15 @@ Read the reference that fits the step you are on:
   food/products must be close to the real item; tell the user what differs.
 - **Ask before spending credits**; report the actual cost after.
 - **Show, then build:** 2-3 stills or a test clip for approval before a full render.
+- **Emotional voices, every time (user's standing rule).** No flat, neutral or "reading" voices.
+  Before generating any dialogue or VO, write a voice brief per character: age, the emotion it
+  carries in this scene, how that emotion changes across the film, and pace/breath (e.g.
+  "Kevin: proud, then cracking; swallows before 'no'"). Pick a voice that fits the character,
+  then perform it: ElevenLabs v3 with audio tags in the text ([sobbing], [whispers], [sighs],
+  [laughs nervously], [voice breaking], [angry]), low stability (about 0.3) and higher style
+  for expressive takes, punctuation and pauses ("…", em dash) for timing. Generate 2-3 takes
+  per key line and keep the most alive one. Listen before editing: a take that sounds flat,
+  rushed or like an announcer is a failed take - regenerate it. Each character gets a distinct
+  voice AND a distinct emotional colour, so the scene plays like cinema, not a text-to-speech demo.
 - **Respect the user's taste calls.** If they remove an effect (e.g. whooshes, a voice-over),
   it stays removed in later versions unless they ask again.

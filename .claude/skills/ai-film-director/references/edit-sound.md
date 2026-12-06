@@ -28,6 +28,9 @@
 - **SFX:** only on real actions (clink when glasses touch, pour, door). Generate several, pick the
   most natural, normalize, place to the frame. Fewer is better; ask before adding many.
 - **Ambience:** room tone / street / café murmur under scene changes, low (-25 to -30 dB).
+- **Acting, not reading:** every character line is performed with emotion (see the
+  emotional-voices rule in SKILL.md): voice brief per character, v3 audio tags, stability ~0.3,
+  2-3 takes per key line, keep the most alive take, reject flat or announcer-like takes.
 - **Voice-over:** ElevenLabs; word timings from the real take (silence detection), not the script.
 - **Mix:** voice on top, music ducked under voice (sidechain), final loudness -14 LUFS,
   true peak -1 to -1.5 dBTP. Fade music out on the end card.
