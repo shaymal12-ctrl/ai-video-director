@@ -13,21 +13,16 @@ everything else is a suggestion. Nothing new is scheduled by this file.
 | Thu 10.12 | 20:00 | REEL | TEACH | #16 Verbatim Question | BTS: "it's just a prompt, right?" 3 steps: character, world, life | QUEUED |
 | Fri 11.12 | - | stories only | OFFER | - | Offer sequence (below) | suggestion |
 | Sat 12.12 | 19:30 | REEL (trial) | STORY | - | Potty & friends full Hanukkah version (non-followers only) | QUEUED |
-| Sun 13.12 | 20:00 | REEL | OPINION | #22 Contrarian Flip | SUGGESTED SWAP: move the villa reel to next week and post an opinion reel instead (see note) | suggestion |
+| Sun 13.12 | 20:00 | REEL | PROOF | #13 Before And After | Villa timelapse: from foundations to the lit pool in 15 seconds | QUEUED |
 
 Mix check: no two of the same type back to back. Proof 1, Teach 1, Story 3,
-Opinion 0 (1 if the Sunday swap is taken), Offer via stories.
+Opinion 0, Offer via stories. (User kept the villa reel on Sunday.)
 
 ### Note on volume
-Six feed posts are already queued, above the 4 to 5 the plan aims for, and
-three of them are stories. The week is missing an Opinion post. Suggested fix:
-move the villa reel (Sun 13.12) to the week of 14.12 and use Sunday for:
-
-- OPINION reel, hook #22 Contrarian Flip:
-  "אומרים שתמונה שווה אלף מילים. בשיווק היום, סיפור שווה אלף תמונות."
-  Angle: static renders and stock clips no longer stop the scroll; story does
-  (voice.md position 4). Cut from existing footage: Landwer, villa, Potty.
-  Cost: editing only, no new generation.
+Six feed posts are queued, above the 4 to 5 target. The user chose to keep
+them all. Carry the missing OPINION reel to the week of 14.12:
+hook #22 Contrarian Flip, "אומרים שתמונה שווה אלף מילים. בשיווק היום, סיפור
+שווה אלף תמונות." Cut from existing footage, no new generation.
 
 ### Note on timing
 The audience is business owners, so an early-morning test (07:30) is worth one
