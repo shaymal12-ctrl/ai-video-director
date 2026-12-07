@@ -81,6 +81,15 @@ then the content breaks out of the screen. 9:16, 14 s, no dialogue, music + SFX.
 - No story or twist: add a small joke (the character reacts to the catcher, or the bottle is
   thrown back).
 
+**The frozen-ad rule (learned the hard way)**
+The ad must open as a FROZEN, ordinary billboard: the model is fully INSIDE the screen in a
+classic still model pose, nothing crosses the frame, only the real street moves (cars, people,
+palm leaves) for 1-2 s. Then the model "wakes up" (blink, head turn), and only then breaks the
+frame. The start image must therefore show the character completely inside the screen; a start
+frame where legs already hang over the facade kills the surprise. Prompt it explicitly: "0-1.5 s
+the person on the billboard is completely frozen like a printed photo, not even blinking; at 1.5 s
+they come to life...". Never trim this frozen beat in the edit.
+
 **Reusable formula: "break the billboard"**
 Real-looking street + anamorphic billboard (2 s) → character/product breaks the frame edge →
 product (or character) crosses into the real street → real hand/person receives it, close to lens
