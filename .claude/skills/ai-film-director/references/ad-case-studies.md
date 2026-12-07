@@ -50,6 +50,60 @@ Villain intro (hook) → victim 1 + believable scam → product blocks mid-sente
 → victim 2, blocked again → villain breakdown → short product proof (≤6 s) → villain defeated
 one-liner → tagline from the idea + brand CTA.
 
+## Case 2: FOOH 3D-billboard product ad (perfume, @hadas_zlot, Dec 2026)
+
+FOOH = "fake out-of-home": a CGI billboard on a real building that looks like a real street ad,
+then the content breaks out of the screen. 9:16, 14 s, no dialogue, music + SFX.
+
+| Time | Beat | Function |
+|---|---|---|
+| 0-2.5 s | Low angle on a giant curved (anamorphic, corner-wrapped) LED billboard on a Manhattan building, yellow cabs and pedestrians below. Model in a pink dress sits inside the screen, perfume bottle floats beside her | Hook: "is this real?" A believable city shot |
+| 2.5-4 | Her legs swing OUT past the bottom edge of the frame and hang over the street | The rule breaks: screen becomes 3D |
+| 4-6 | She reaches across the screen, takes the bottle, holds it toward the lens | The product becomes the action |
+| 6-7.5 | She tosses / pushes the bottle out of the billboard toward camera | Object crosses from screen to real world |
+| 7.5-9.5 | A real hand in the foreground catches the bottle in the street; the billboard behind stays in focus-ish | Payoff: the viewer "receives" the product |
+| 10-14 | Darkened frame + Instagram logo and handle | Creator signature / CTA |
+
+**Why it works**
+- Trust first, then the break: the first 2 s look like ordinary phone footage of a real ad, so the
+  break-out feels like magic, not CGI.
+- One escalation ladder: inside the screen → body part breaks the frame → object leaves the
+  screen → real hand catches it. Each step crosses one more boundary.
+- The product is the bridge between the two worlds, so it is on screen in every beat.
+- Real-world anchors sell the scale: yellow cabs, scaffolding, pedestrians, overcast daylight,
+  handheld micro-shake.
+- Short (under 10 s of content) and loopable; no language needed, works worldwide.
+
+**What is weak (where to beat it)**
+- The end card is 4 s of a dark static logo: dead air. Use ≤1.5 s or end on the catch.
+- Bottle shape and label drift between the billboard and the hand shot: lock the product with a
+  product DNA / real product photo.
+- No story or twist: add a small joke (the character reacts to the catcher, or the bottle is
+  thrown back).
+
+**Reusable formula: "break the billboard"**
+Real-looking street + anamorphic billboard (2 s) → character/product breaks the frame edge →
+product (or character) crosses into the real street → real hand/person receives it, close to lens
+→ ≤1.5 s brand/handle card.
+
+**How to make it (Kolbo)**
+- Plates: a real or generated photoreal street at a corner building (Times Square, Dizengoff,
+  Azrieli, Rothschild); shoot/generate at a low angle, 20-28 mm, slight handheld.
+- Billboard: describe "giant curved corner LED billboard wrapping around the building corner,
+  anamorphic 3D illusion, visible pixel-grid sheen and screen edge frame".
+- DNAs: the character + the product (real packshot) + the street location.
+- Prompt the break explicitly and in order: "first ... sits inside the screen; then her legs
+  extend past the bottom edge of the screen, casting real shadows on the facade; then she throws
+  the bottle out of the screen toward the camera; a real hand enters bottom-right and catches it".
+- Seedance 2.5 multi-shot, 8-10 s, or two shots joined on the throw (match cut on the bottle).
+- SFX: city ambience, a whoosh as the object leaves the screen, a soft glass "clink" on the
+  catch; music hit on the catch.
+- QC: the screen frame edge must stay fixed while things cross it; product label consistent;
+  the hand has five fingers and a correct grip.
+- Use for: product launches (perfume, drinks, sneakers, phones), app promos (an app screen
+  leaving the billboard into a phone), character teasers (Rachel from "The Test" leaves a
+  billboard on Ayalon).
+
 ## Brand-challenge checklist (learned from the Guardio x AdArena brief)
 
 1. **Who is the viewer?** Read the market, language and age line first (Guardio: English (US),

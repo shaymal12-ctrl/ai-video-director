@@ -31,7 +31,7 @@ Read the reference that fits the step you are on:
 | Client work: brief, insight, ad structure, slogans, brand rules, pitching | `references/creative-business.md` |
 | Wow moments, effects (AI + code), creative transitions, effect QC | `references/visual-fx.md` |
 | Motion graphics in code: 5 motion types, 8-field motion brief, rounds process, references | `references/motion-design.md` |
-| Reference ad breakdowns, brand-challenge brief checklist, localising for the US market | `references/ad-case-studies.md` |
+| Reference ad breakdowns (incl. FOOH 3D-billboard "break the billboard" product ads), brand-challenge brief checklist, localising for the US market | `references/ad-case-studies.md` |
 | What AdArena judges reward: 12 winner patterns, craft notes, pre-submit score sheet | `references/adarena-winners.md` |
 
 ## The workflow (always in this order)

@@ -19,6 +19,7 @@ have at least ONE moment the viewer wants to rewatch.
 | **Particle magic** | Sparks, sugar dust, embers, confetti in the prompt + overlay in edit | Holidays, reveals |
 | **Light switch / blackout** | Cut to black on a click, the room changes in the dark | Scene changes, gags |
 | **Screen break** | The character pushes/breaks the frame or the UI (caption, border) | Social-native surprise |
+| **FOOH billboard break-out** | Real-looking street + giant curved corner LED billboard; the character's legs/hands cross the screen edge, the product is thrown out and a real hand catches it near the lens (full recipe: ad-case-studies.md, Case 2) | Product launches, app promos, character teasers |
 | **Split screen / before-after wipe** | A gold line wipes the "before" away to reveal the "after" | BTS, renovations, products |
 
 ## 2. Prompting effects in video models
