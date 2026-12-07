@@ -96,3 +96,25 @@ If the "Visible?" column says no, add a shot or change the story. Viewers do not
 - **Question to the audience:** "איזה צוות אתם, סופגניות או לביבות?" (comments).
 - **Credit card:** VisionGen.AI + handle, 1-1.5 s, after the story ends; a QR or the site for
   business pieces.
+
+## 8. Four craft principles (user's standing rule, from a frame-by-frame study of a 4:35 action-comedy short)
+
+Learn the technique, never copy the source film's plot, characters or gags.
+
+1. **Plant and payoff.** Put the payoff object or fact in the opening shots without pointing at
+   it (in frame, not in close-up, not in dialogue). Pay it off in the last shot. The audience
+   feels the ending was "earned" without having been told. Example from our work: Gary's phone
+   buzzing pays off as "he is a scammer too". On the shot list, mark each plant with the shot
+   number of its payoff; a plant with no payoff, or a payoff with no plant, is a script bug.
+2. **Every frame size has one job.** Close-up = what the character realises (the face reading
+   the moment). Wide = where they are and how small they are against it (stakes, geography).
+   Locked, still frame = the beat before the punchline; hold it about half a beat longer than
+   feels comfortable, then hit the gag. Write the frame size into each shot-list row with its
+   job, not as decoration.
+3. **Change the tempo to land the joke.** After a fast stretch (chase, rapid cuts, rising
+   music) drop into a slow, warm, sincere beat before accelerating again. The contrast is what
+   makes the absurd moment play: characters treat the ridiculous situation completely
+   seriously. Plan at least one slow beat in any film over 30 s.
+4. **Sound builds the pressure.** Engine, skids, sirens and impacts carry the tension in action
+   beats; the score softens (romantic or warm) in the calm beat; near-silence before the punch.
+   Sound design is half the storytelling: write a sound column in the shot list for every row.

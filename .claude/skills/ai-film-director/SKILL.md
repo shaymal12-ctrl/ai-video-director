@@ -49,6 +49,8 @@ Read the reference that fits the step you are on:
    patterns and score it with the pre-submit checklist in adarena-winners.md before production.
 3. **Script and shot list.** A table: time, shot, what we see, dialogue/VO/on-screen text, sound.
    Every second earns its place. Write the hook first, the ending second, the middle last.
+   Apply the four craft principles in hooks-storytelling.md section 8 on every shot list: plant
+   and payoff, one job per frame size, a tempo change before the punch, and a sound column.
 4. **Look bible.** One short paragraph that every prompt inherits: era, palette (3 colours max),
    light quality, lens family, grain, aspect ratio. Consistency beats beauty.
 5. **References first.** Characters, locations and products get reference images before any video:
