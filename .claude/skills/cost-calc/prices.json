@@ -24,7 +24,10 @@
   },
   "flat": {
     "elevenlabs-sfx": 7,
-    "elevenlabs-sfx-v3": 0.43,
+    "elevenlabs-sfx-v3": 3,
+    "elevenlabs-sfx-v3-1s": 1,
+    "elevenlabs-music-v2.5": 40,
+    "suno-v6": 15,
     "mirelo-sfx-2": 3.2,
     "tts-eleven-v4": 5,
     "tts-google": 3

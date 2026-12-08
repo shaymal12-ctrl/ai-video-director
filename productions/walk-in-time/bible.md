@@ -3,8 +3,8 @@
 - **Slug:** walk-in-time
 - **Kolbo project:** 6b180d2ac9c7e4b2963a1b7e ("הליכה בזמן – VisionGen")
 - **Started:** 2026-12-08
-- **Status:** review (draft v3 23.7 s delivered, no music yet)
-- **Final file:** draft only (exports/walk_in_time/Walk_In_Time_draft_v3_916_20261208.mp4)
+- **Status:** review (v4 23 s with beat-synced music delivered)
+- **Final file:** draft only (exports/walk_in_time/Walk_In_Time_v4_916_20261208.mp4)
 
 ## Logline
 
@@ -66,6 +66,9 @@ Key-frame prompts: [image_prompts.txt](image_prompts.txt). Frames received 2026-
 
 ## Edit timeline
 
+**v4 (current):** cut to the music grid, 104 BPM, every era = 2 bars = 4.615 s: 1909 0-4.615 (clip 0.385-5.0), 1930s -9.23 (0-4.615), 1980s -13.85 (0-4.615), today -18.46 (0.305-4.92), 2077 -23.04 (0-4.58). The music's big impact landed at 18.46 (start of the 2077 section, not mid-section as planned) = on the reveal of the future; kept. Sound: music (ElevenLabs Music v2.5, Kolbo-licensed) + one SFX bed per era normalised to -25 LUFS (Seedance audio dropped) + soft whoosh 0.45 s before each cut. deliver → -14.4 LUFS, -2.6 dBTP, QC PASS.
+
+v3 (superseded): 
 Draft v3: each clip ends on its full-frame occluder; that last frame slides out to the right over 0.25 s on top of the next clip (completes the wipe). Upscale lanczos 1080x1920. Seedance audio is thin and uneven (-21.6 to -34.3 LUFS per clip) → rebuild the sound bed; continuous footstep track; era ambience
 crossfades under the wipe; SFX CC0 / Kolbo-licensed only; -14 LUFS.
 
@@ -74,6 +77,7 @@ crossfades under the wipe; SFX CC0 / Kolbo-licensed only; -14 LUFS.
 | Date | What | User's words |
 |---|---|---|
 | 2026-12-08 | 5 clips, 575 credits | "כן" |
+| 2026-12-08 | Music option B (era beat) + SFX, ~43 quoted | "מוזיקה ב" → "מוזיקה על הביט" |
 | 2026-12-08 | Write the 5 image prompts | "כן" |
 
 ## Cost log
@@ -81,8 +85,10 @@ crossfades under the wipe; SFX CC0 / Kolbo-licensed only; -14 LUFS.
 | Date | What | Model | Credits |
 |---|---|---|---|
 | 2026-12-08 | 5 × 5 s image-to-video | Seedance 2.5 draft 480p | 575 |
+| 2026-12-08 | era-switch beat, composition plan 5 × 4615 ms (id 6b1810c310afd69bf4b4247e) | ElevenLabs Music v2.5 | 40 |
+| 2026-12-08 | 5 era SFX beds (3 each, not 0.43 as listed) + whoosh (1) | ElevenLabs SFX v3 | 16 |
 
-**Total:** 575
+**Total:** 631
 
 ## QC log
 
@@ -92,7 +98,5 @@ crossfades under the wipe; SFX CC0 / Kolbo-licensed only; -14 LUFS.
 
 ## Open items
 
-- User feedback on draft v3.
-- Music direction (A: piano + strings building to the 2077 look; B: era-shifting beat) → Kolbo music, quote first.
-- SFX bed: continuous footsteps per surface + era ambience + soft air whoosh on each wipe (ElevenLabs, 7 cr each).
+- User feedback on v4 (music + sound).
 - Finals: draft_quote for the 5 takes. VisionGen logo end card.
