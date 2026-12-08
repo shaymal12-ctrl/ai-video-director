@@ -3,7 +3,7 @@
 - **Slug:** walk-in-time
 - **Kolbo project:** 6b180d2ac9c7e4b2963a1b7e ("הליכה בזמן – VisionGen")
 - **Started:** 2026-12-08
-- **Status:** rework (v4 rejected)
+- **Status:** stopped by the user ("תעצור חבל על הקרדיטים"), v4 rejected, 631 credits spent
 - **Final file:** draft only (exports/walk_in_time/Walk_In_Time_v4_916_20261208.mp4)
 
 ## Logline
@@ -100,5 +100,5 @@ crossfades under the wipe; SFX CC0 / Kolbo-licensed only; -14 LUFS.
 
 ## Open items
 
-- Rework plan v5 (see chat 2026-12-08): test one transition first.
+- Stopped. If revived: v5 plan = varied shots + camera moves + performance + match cuts, 720p, one-transition test first (~392 cr).
 - Finals: draft_quote for the 5 takes. VisionGen logo end card.
