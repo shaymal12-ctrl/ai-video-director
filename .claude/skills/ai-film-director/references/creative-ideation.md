@@ -106,3 +106,6 @@ not the surface. Aim to improve every project; perfection is not required, progr
 - **Frozen first, magic second:** a billboard/ad must open as a believable still before the
   break (he spotted the missing frozen beat at once).
 - He likes ads starring **himself and his own things** (his character, his Tesla, his city).
+- **Topical gags are not enough (tentative, 2026-12-08):** storm/flood humour (Noah on Ayalon),
+  landmarks dressed up (Azrieli scarves) and a soft reservist tearjerker were all "לא מעניין".
+  Lean to concepts where he or his brand stars, with a cinematic wow, over news-of-the-week jokes.
