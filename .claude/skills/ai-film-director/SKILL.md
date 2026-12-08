@@ -31,11 +31,15 @@ Read the reference that fits the step you are on:
 | Client work: brief, insight, ad structure, slogans, brand rules, pitching | `references/creative-business.md` |
 | Wow moments, effects (AI + code), creative transitions, effect QC | `references/visual-fx.md` |
 | Motion graphics in code: 5 motion types, 8-field motion brief, rounds process, references | `references/motion-design.md` |
+| Project memory: open or update the project's bible (DNAs, continuity rules, keepers, costs) | `production-bible` skill (`productions/<slug>/bible.md`) |
+| Automatic QC of a draft or final: cuts, contact sheets, safe zones, loudness, black/freeze/silence | `video-qc` skill (`qc.py`) |
 | Reference ad breakdowns (incl. FOOH 3D-billboard "break the billboard" product ads), brand-challenge brief checklist, localising for the US market | `references/ad-case-studies.md` |
 | What AdArena judges reward: 12 winner patterns, craft notes, pre-submit score sheet | `references/adarena-winners.md` |
 
 ## The workflow (always in this order)
 
+0. **Bible first.** New project: create its bible (production-bible). Returning project: read
+   `productions/INDEX.md` and the bible before answering; apply its continuity rules to every prompt.
 1. **Brief in one breath.** Platform (Reels/TikTok 9:16, YouTube 16:9), length, audience, goal
    (views, followers, sales), brand or story, language, budget in credits, deadline. Ask only for
    what is missing; propose defaults for the rest.
@@ -65,11 +69,11 @@ Read the reference that fits the step you are on:
    before its characters and location have DNAs.
 6. **Prompts.** One prompt per shot, built with the template in prompting.md. Show the prompts and
    the credit cost before spending. Generate cheap first (draft/480p), finalize the keepers.
-7. **Review every generation.** Pull frames (contact sheet) and check faces, hands, props, text,
+7. **Review every generation.** Run video-qc on it, then read the sheets and check faces, hands, props, text,
    continuity, logos and anything the model invented. Regenerate only what fails; say why.
 8. **Edit.** Assemble on the music grid, colour-match all shots, add text, transitions and sound
    design (edit-sound.md). Normalize loudness. Respect the platform safe zones.
-9. **QC and deliver.** 2 fps contact sheet of the whole film, audio check, file name, size, a
+9. **QC and deliver.** Run video-qc on the render (fix every FAIL), look at all three sheets, audio check, file name, size, a
    short delivery note: what changed, what it cost, what the client must approve.
 
 ## Non-negotiables
