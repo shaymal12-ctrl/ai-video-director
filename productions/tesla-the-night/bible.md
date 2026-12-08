@@ -93,5 +93,5 @@ Shot 1 (6.8 s) → shot 2 (4 s) = 10.8 s. Upscale lanczos 1080x1920, loudnorm -1
 
 - User feedback on the draft.
 - VisionGen logo file from the user for the ending (≤1.5 s card).
-- Optional upscale (~24 credits) after approval.
+- Finals: get a `draft_quote` for the two Seedance takes (re-render at 720p/1080p, same motion) instead of a plain upscale; ask with the quoted cost.
 - Music + SFX pass (CC0 / Kolbo-licensed only).

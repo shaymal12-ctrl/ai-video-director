@@ -210,9 +210,9 @@ def main():
         ew, eh = map(int, a.expect.lower().split("x"))
         add("Resolution", "PASS" if (W, H) == (ew, eh) else "FAIL", f"{W}x{H} (expected {ew}x{eh})")
     else:
-        vert = abs(ratio - 9 / 16) < 0.01
-        st = "PASS" if (vert and H >= 1920) or (abs(ratio - 16 / 9) < 0.01 and W >= 1920) else "WARN"
-        add("Resolution", st, f"{W}x{H}" + ("" if st == "PASS" else " - deliver 1080x1920 (9:16) or 1920x1080"))
+        ok = (W, H) in {(1080, 1920), (1920, 1080), (1080, 1350), (1080, 1080), (2160, 3840), (3840, 2160)}
+        add("Resolution", "PASS" if ok else "WARN",
+            f"{W}x{H}" + ("" if ok else " - deliver 1080x1920 (9:16), 1080x1350 (4:5), 1080x1080 or 1920x1080"))
     add("Frame rate", "PASS" if 23.9 <= fps <= 60.1 else "WARN", f"{fps:.2f} fps")
     add("Video codec", "PASS" if v["codec_name"] == "h264" else "WARN", v["codec_name"] + (" / " + v.get("pix_fmt", "")))
     if a.min or a.max:

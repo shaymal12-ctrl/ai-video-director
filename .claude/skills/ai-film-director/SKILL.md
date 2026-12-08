@@ -32,6 +32,13 @@ Read the reference that fits the step you are on:
 | Wow moments, effects (AI + code), creative transitions, effect QC | `references/visual-fx.md` |
 | Motion graphics in code: 5 motion types, 8-field motion brief, rounds process, references | `references/motion-design.md` |
 | Project memory: open or update the project's bible (DNAs, continuity rules, keepers, costs) | `production-bible` skill (`productions/<slug>/bible.md`) |
+| Captions in Hebrew/English (clean, pop word highlight, box), timed from Kolbo transcription | `captions` skill |
+| Break down a reference video into shots, beats, pacing and a formula | `ref-breakdown` skill |
+| Credit estimate for a shot plan before asking for approval | `cost-calc` skill |
+| Final files: loudness, 9:16/4:5/1:1/16:9 exports, covers, QC | `deliver` skill |
+| Voices: brief, Hebrew routes, V4 tags, takes, lip-sync | `voice-direction` skill |
+| Series / micro-drama / multi-episode projects | `micro-drama` skill |
+| Kolbo's own model rules (Seedance 2.5 Locked Intro, Draft → finals, Hebrew routes) | `references/prompting.md` §6 + `kolbo://skill/` |
 | Automatic QC of a draft or final: cuts, contact sheets, safe zones, loudness, black/freeze/silence | `video-qc` skill (`qc.py`) |
 | Reference ad breakdowns (incl. FOOH 3D-billboard "break the billboard" product ads), brand-challenge brief checklist, localising for the US market | `references/ad-case-studies.md` |
 | What AdArena judges reward: 12 winner patterns, craft notes, pre-submit score sheet | `references/adarena-winners.md` |
@@ -67,8 +74,8 @@ Read the reference that fits the step you are on:
    lighting state (day and night are separate DNAs). Then video prompts place the characters
    inside the location by tag (e.g. "@uri and @shmulik at @camp_day"). Never generate a shot
    before its characters and location have DNAs.
-6. **Prompts.** One prompt per shot, built with the template in prompting.md. Show the prompts and
-   the credit cost before spending. Generate cheap first (draft/480p), finalize the keepers.
+6. **Prompts.** One prompt per shot, built with the template in prompting.md (§6 for Seedance 2.5
+   and Kolbo rules). Show the prompts and the credit cost (cost-calc) before spending. Generate cheap first (draft/480p), finalize the keepers.
 7. **Review every generation.** Run video-qc on it, then read the sheets and check faces, hands, props, text,
    continuity, logos and anything the model invented. Regenerate only what fails; say why.
 8. **Edit.** Assemble on the music grid, colour-match all shots, add text, transitions and sound

@@ -66,3 +66,57 @@ shots in one call.
   still fail, record the user saying them and convert with speech-to-speech into the narrator's
   voice, then splice.
 - Fonts for overlays: Heebo / Frank Ruhl Libre / Assistant / Rubik (fontsource), RTL with RAQM.
+
+## 6. Kolbo official rules (imported from the Kolbo skill v0.9.42, 2026-12-08)
+
+The Kolbo MCP ships its own skill at `kolbo://skill/SKILL.md` with a routing index of
+`kolbo://skill/references/...` files. Read the matching file (ReadMcpResourceTool, server
+`kolbo_Ai`) before prompting a model we have not used recently. The rules that change our output:
+
+**Seedance 2.5 prompt contract (Elements / text-to-video / multi-shot)**
+- First two lines: `N connected cinematic shots, Xs total, 9:16, Multishot ON` and
+  `Total: Xs / N shots / 9:16`. Last line repeats the Total line + short positive locks.
+  UGC: "N connected phone shots" and "9:16 vertical phone frame" in every shot, never "cinematic".
+- Locked Intro blocks, in order: `[GLOBAL LOOK – LOCKED]`, `[CAST – IDENTICAL IN EVERY SHOT]`,
+  `[LOCATION]`, `[LOCATION MAP]`, `[CONTINUITY – LOCKED ACROSS EVERY CUT]`, `[PHYSICS]`, then
+  `SHOT 1 — 0:00–0:03 — frame size / camera position` ... Timecodes must sum to X and equal the
+  `duration` parameter; N must equal the number of SHOT lines.
+- Write at full depth: a 25-30 s scene under ~6,000 characters is too thin (winning films
+  6k-11k; cap 30,000). Every shot: rig, lens, move, action beat by beat, performance for the
+  speaker AND the listeners, prop and hand state, light, atmosphere, sound.
+- 3-9 cuts in 25-30 s beat many 1-2 s fragments; a "long hold" is ≥3 s.
+- `No music. No musical score.` in every prompt unless music is wanted (keep SFX, ambience,
+  dialogue).
+- No celebrity, artist, director, franchise, campaign or studio names; describe the traits.
+- Every `@Name` in a shot is declared in CAST / LOCATION; every attached file is tagged
+  `@ImageN` / `@VideoN` / `@AudioN` with one role line ("@Image1 defines X's appearance. Do not
+  use the image background.").
+- Frames / first-last-frame mode: plain motion and camera prose grounded in the supplied frames,
+  no Locked Intro blocks; the start frame is `@Image1`, the end frame `@Image2`.
+- Live action default: handheld with operator breathing and micro-shake, one motivated move per
+  shot, atmosphere in depth, something alive from frame one; never "static/locked-off" unless
+  asked; no extreme macro of skin or eyes.
+- Known drifts and their counter-lines: dialogue delivered into the lens → `[EYELINES]` "looks
+  at X, frame-right of the lens, never into the lens"; state resets between calls →
+  `[START STATE]` block; prop design drift → one identical descriptor per prop or a prop DNA;
+  mirrors behind a lead → clones (avoid); crowds speaking real words → "wordless crowd roar".
+- `enhance_prompt` stays OFF.
+
+**Draft and finals**
+- Draft = `draft: true` on `seedance-2-5` (forced 480p Draft, ~23 credits/s). One take per
+  prompt: if it fails, diagnose and rewrite before the next take; never re-roll an unchanged
+  prompt.
+- Finalize a picked Draft with `video_tools` `operation: "draft_quote"` (exact credits) then,
+  after the user's yes, `"draft_enhance"` at the quoted resolution. This re-renders the same take
+  at full quality; it is not an upscale and not a new generation.
+
+**Hebrew**
+- Seedance does not speak Hebrew: never Hebrew script in its prompt; Latin transliteration in
+  quotes only when a word must be heard. Hebrew talking person → audio first, then Wan 3.0
+  Elements with `@Audio1`. Full routes: voice-direction skill.
+- Hebrew TTS: Cartesia Sonic (`he-IL`) default, ElevenLabs V4 for directed reads; not DeepDub,
+  not eleven_multilingual_v2.
+
+**Review**
+- After a finished cut, offer Kolbo Review (`create_review_asset`: timestamped notes, versions);
+  after a batch of takes or images, a Review album (`create_review_album`: Good/Bad + stars).
