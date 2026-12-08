@@ -96,3 +96,24 @@ Creator notes were also read for Deel #1, #4, Kolbo #4, Snips #2, #4.
   - Make the Guardio blocker screen the hinge at ~45 % of runtime, with a signature thud.
   - Callback ending: the real Jake, sleepy, "Ma? It's 2 a.m.", then the plain benefit line and the
     Guardio lockup.
+
+## Out of Order – wavers (1st place, PilotRush Micro Drama, Nov 2026, $1,200)
+
+Source: adarena.app/win/fc54edcd-2ccd-4058-84e0-87b99c6baaeb and the creator spotlight (as of
+2026-12-06; 10 winning ads, 2 first places, 7 competitions). Brief: original 50-80 s vertical
+micro-drama pilot that makes you want the next episode. Ends on "To be continued". The video
+itself was not available to download; ask the user for a screen recording to break it down.
+
+What we know about the method (his words, translated):
+- It started as a **full film script** he wrote; for the contest "he cut. Film moments went out.
+  Retention came in." → write the story first, then cut it down to the hook-and-cliffhanger.
+- Process: **Study → Script → Music → Sound → Pen and paper → Generate → Edit**. Music and sound
+  are planned BEFORE generating; shots are drawn on paper, so "by the time he opens Seedance, the
+  prompt already knows what he wants". Generation is the 6th step, not the first.
+- He uses Claude only on his own ideas, not to invent the script.
+- On losing: "Once I see the winners, I know that this is what the brand wants... I just move on."
+- Judging order for this arena: hook (first 3 s), concept, storytelling and pacing, brief fit,
+  editing, visual quality, captions. Red flags: wrong aspect, AI watermarks, no captions.
+
+Lesson for us (after Walk in Time was rejected): plan story, music, sound and every shot on paper
+before spending a credit; test the riskiest moment first.
