@@ -109,3 +109,10 @@ not the surface. Aim to improve every project; perfection is not required, progr
 - **Topical gags are not enough (tentative, 2026-12-08):** storm/flood humour (Noah on Ayalon),
   landmarks dressed up (Azrieli scarves) and a soft reservist tearjerker were all "לא מעניין".
   Lean to concepts where he or his brand stars, with a cinematic wow, over news-of-the-week jokes.
+- **Locked framing is not "one-shot", it is flat (2026-12-08, Walk in Time v4):** "גרוע... הקאטים
+  וההחלפות לא טובים, ההליכה מוזרה, אין הבעות פנים, זה לא קולנועי, אין תנועות מצלמה". Five
+  identical dolly-back clips + occluder wipes (a still frame slid off) read as cheap jump cuts.
+  Cinematic = shot variety (wide, side tracking, low angle, close-up), real camera moves (orbit,
+  crane, push-in), a performance (he reacts, looks around, smiles), and transitions that are
+  match cuts on action or in-camera moves, not pasted wipes. Never build a whole piece from one
+  repeated framing; test one transition before generating all of them.

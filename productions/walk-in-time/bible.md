@@ -3,7 +3,7 @@
 - **Slug:** walk-in-time
 - **Kolbo project:** 6b180d2ac9c7e4b2963a1b7e ("הליכה בזמן – VisionGen")
 - **Started:** 2026-12-08
-- **Status:** review (v4 23 s with beat-synced music delivered)
+- **Status:** rework (v4 rejected)
 - **Final file:** draft only (exports/walk_in_time/Walk_In_Time_v4_916_20261208.mp4)
 
 ## Logline
@@ -44,6 +44,8 @@ haze). No readable text anywhere.
 | Rothschild promenade × 5 eras | 1909 dunes + survey stakes; 1930s young trees + new Bauhaus; 1980s kiosk + boxy cars; today ficus + scooters; 2077 garden towers + drones | from the user's ChatGPT frames | golden hour |
 
 ## Continuity rules
+
+- **v4 rejected (user):** "גרוע הקאטים וההחלפות לא טובים ההליכה של הדמות מוזרה אין הבעות פנים זה לא קולנועי אין תנועות מצלמה". Fix: varied shots and real camera moves, a performance with expressions, match-cut / in-camera transitions; prove one transition first.
 
 - Camera height, distance, lens, angle and walking pace identical in every era.
 - Shay's clothes, pose and size never change; only the world changes.
@@ -98,5 +100,5 @@ crossfades under the wipe; SFX CC0 / Kolbo-licensed only; -14 LUFS.
 
 ## Open items
 
-- User feedback on v4 (music + sound).
+- Rework plan v5 (see chat 2026-12-08): test one transition first.
 - Finals: draft_quote for the 5 takes. VisionGen logo end card.
