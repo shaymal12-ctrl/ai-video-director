@@ -41,7 +41,7 @@ Read the reference that fits the step you are on:
 | Series / micro-drama / multi-episode projects | `micro-drama` skill |
 | Kolbo's own model rules (Seedance 2.5 Locked Intro, Draft → finals, Hebrew routes) | `references/prompting.md` §6 + `kolbo://skill/` |
 | Automatic QC of a draft or final: cuts, contact sheets, safe zones, loudness, black/freeze/silence | `video-qc` skill (`qc.py`) |
-| Reference ad breakdowns (incl. FOOH 3D-billboard "break the billboard" product ads), brand-challenge brief checklist, localising for the US market | `references/ad-case-studies.md` |
+| Reference ad breakdowns (incl. FOOH 3D-billboard "break the billboard" product ads), brand-challenge brief checklist, the micro-drama pilot winner "Out of Order" (plants, shot variety, rhythm curve, betrayal cliffhanger), localising for the US market | `references/ad-case-studies.md` |
 | What AdArena judges reward: 12 winner patterns, craft notes, pre-submit score sheet | `references/adarena-winners.md` |
 
 ## The workflow (always in this order)
@@ -63,6 +63,10 @@ Read the reference that fits the step you are on:
    Every second earns its place. Write the hook first, the ending second, the middle last.
    Apply the four craft principles in hooks-storytelling.md section 8 on every shot list: plant
    and payoff, one job per frame size, a tempo change before the punch, and a sound column.
+   Paper first (the "Out of Order" winner's method): story, music, sound and every shot are
+   decided before the first credit. Shot-list check: no two consecutive shots the same size, a
+   camera move or a strong angle on every shot, an emotion on every face, transitions that are
+   match cuts or in-camera moves. Test the riskiest shot or transition alone before batching.
 4. **Look bible.** One short paragraph that every prompt inherits: era, palette (3 colours max),
    light quality, lens family, grain, aspect ratio. Consistency beats beauty.
 5. **References first.** Characters, locations and products get reference images before any video:

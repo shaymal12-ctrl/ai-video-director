@@ -38,6 +38,32 @@ Rules: each episode answers one question and opens a bigger one; the protagonist
 concrete; a reveal every episode; the pilot hook works with no context; escalate stakes each
 episode; plant in one episode, pay off in a later one.
 
+## Winning pilot formula (from "Out of Order", AdArena PilotRush 1st place)
+
+Full breakdown: `ai-film-director/references/ad-case-studies.md` → "Out of Order". Use it as the
+default skeleton for a 60-80 s pilot, then make the world and twist ours:
+
+| Time | Beat | Rule |
+|---|---|---|
+| 0-3 s | Hook mid-action (intimacy or conflict), title over it | never open on scenery |
+| 3-10 s | Plant 2-3 details in close inserts (a ring, a watcher, an earpiece) | every plant is a question |
+| 10-20 s | Status/arrival montage, inserts 0.3-0.5 s | luxury/texture, glossy |
+| 20-35 s | First plant pays off as tension; slower | let faces act |
+| 35-58 s | Fastest third: action, 0.3-0.7 s cuts, close-ups between beats | readable geography |
+| ~58 s | Silence / breath | drop the score |
+| 60-75 s | Twist/betrayal revealed, held on a face, slow cuts | payoff of the earliest plant |
+| last 5 s | "To be continued" (or hard cut to black + title) | demand episode 2 |
+
+Craft rules it proves:
+- **Shot variety**: no two consecutive shots the same size; mix extreme close-ups (hands, eyes,
+  jewellery), inserts, mediums, wides, mirror/OTS POVs.
+- **Performance**: every shot has an emotion (a glance, a smirk, fear), never neutral walking.
+- **Rhythm curve**: change speed by section; the reveal is the slowest part.
+- **Sound plan before generation**: one strong score, hits on cuts, silence before the twist.
+- **Pen and paper first**: story, music, sound and every shot planned before the first credit;
+  write it as a film, then cut for retention.
+- Add captions (the brief scores them; the winner skipped them, we should not).
+
 ## Stage 2: episode script
 
 Time | shot | what we see | dialogue (with emotion) | sound. 45-90 s = about 6-12 shots. Write
