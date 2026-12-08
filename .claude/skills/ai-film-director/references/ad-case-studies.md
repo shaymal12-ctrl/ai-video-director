@@ -147,3 +147,46 @@ product (or character) crosses into the real street → real hand/person receive
 - **Voice**: American English VO (warm, natural, not "radio announcer"); English captions on
   every line (many watch muted).
 - Keep Hebrew/Israeli flavour for Israeli clients only; ask "who is the viewer?" every time.
+
+## Case: "Out of Order" – wavers (AdArena PilotRush micro-drama, 1st place, Nov 2026)
+
+Breakdown 2026-12-08 from the user's screen recording (84 s incl. 1.3 s player UI; story ~76 s +
+7 s "To be Continued" card). 54 shots, average 1.5 s, 6.4 cuts / 10 s; fastest in the action third
+(21 cuts in 42-63 s), slowest in the reveal (6 cuts in the last 21 s). Photoreal, night, gold +
+navy palette, no visible captions. Loud continuous score (≈ -11 LUFS short-term) with hard
+gunshot transients; a near-silence drop before the final gunshot beat.
+
+Beat map (approx.):
+| Time | Beat | Craft |
+|---|---|---|
+| 0-3 | Hook: a passionate kiss, title "OUT OF ORDER" over it | starts mid-action, intimacy = instant attention |
+| 3-6 | Insert: his hand on her back, **wedding ring** + gold watch | a planted detail = a question (whose ring?) |
+| 6-9 | Reveal: a driver watches them in the rear-view mirror | POV of a watcher = suspicion |
+| 9-17 | Arrival: tyre, shoes, door opening, ECU inserts | glossy "luxury trailer" inserts, 0.3-0.5 s |
+| 17-21 | He flashes a black card to a bouncer, tight on the bouncer's eyes | status + threat |
+| 21-29 | Walk-in, then her hand to her ear: **an earpiece** | second plant: she is wired |
+| 29-37 | Party, a loud boss laughing; he touches his own earpiece | both are wired = who works for whom? |
+| 37-58 | Action: gun drawn, bullet hits the wall by his face, dark corridor shoot-out, gold pistol | cuts 0.3-0.7 s, smoke, rim light, close-ups of his face between shots |
+| 58-62 | Silence drop, he reaches the hall | breath before the turn |
+| 62-73 | **Turn**: she aims a pistol at him; wide two-shot; his shirt with a blood flower | the planted earpiece pays off: she was the plant |
+| 73-77 | Hold on his bloodied face, eyes up | the open question |
+| 77-84 | "To be Continued" card | cliffhanger demands episode 2 |
+
+Why it won:
+- **Opens in the middle of something intimate**, not on scenery; title over action.
+- **Plants and payoffs**: the ring, the watcher, the earpieces; each detail is a question the
+  ending answers or deepens (rewatch value).
+- **Shot variety is the cinema**: extreme close-ups (hands, earring, eyes), inserts (tyre, door,
+  card), mediums, wide two-shots, mirror POV, over-the-shoulder; almost no two consecutive shots
+  share a size. Real performance: looks, glances, smirks, fear.
+- **Rhythm curve**: medium → glossy fast inserts → slow tension → very fast action → silence →
+  slow, held reveal. Speed changes, not constant speed.
+- **Sound carries the cut**: one strong score, gunshots as hard punctuation, a silence before the
+  twist.
+- Built as a film first, then cut for retention (his words).
+
+Reusable formula (micro-drama pilot, 60-80 s): kiss/conflict mid-action hook (0-3) → plant 2-3
+details in inserts → status/arrival montage → plant pays off halfway as tension → fast action
+third → silence → betrayal/reveal held on a face → "to be continued".
+Weak spots: no captions visible (the brief lists captions); the shoot-out geography is hard to
+follow; the title is small.
