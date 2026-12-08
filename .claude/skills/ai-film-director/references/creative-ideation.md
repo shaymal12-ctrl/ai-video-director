@@ -98,3 +98,11 @@ not the surface. Aim to improve every project; perfection is not required, progr
   writing a ticket on a giant sufganiya).
 - AI food: always say "solid ball-shaped filled pastry, NO HOLE" for a sufganiya; the word
   "doughnut" alone makes video models draw a ring donut.
+- **One clean moment beats a busy gag chain** in a product ad: the rotating billboard (many
+  products thrown, a catcher overloaded) was "לא פרסומת טובה"; the Tesla night ad (one product,
+  one magic moment, his own car) was chosen.
+- **Close to the reference, but original:** when he brings a reference he loves, keep its
+  mechanic and feel, change the world and the product; do not drift into a different format.
+- **Frozen first, magic second:** a billboard/ad must open as a believable still before the
+  break (he spotted the missing frozen beat at once).
+- He likes ads starring **himself and his own things** (his character, his Tesla, his city).

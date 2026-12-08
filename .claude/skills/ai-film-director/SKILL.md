@@ -32,6 +32,7 @@ Read the reference that fits the step you are on:
 | Wow moments, effects (AI + code), creative transitions, effect QC | `references/visual-fx.md` |
 | Motion graphics in code: 5 motion types, 8-field motion brief, rounds process, references | `references/motion-design.md` |
 | Project memory: open or update the project's bible (DNAs, continuity rules, keepers, costs) | `production-bible` skill (`productions/<slug>/bible.md`) |
+| Ideas / concepts / "תן לי רעיונות": full creative process with the idea bank (`productions/IDEAS.md`) | `creative` skill |
 | Captions in Hebrew/English (clean, pop word highlight, box), timed from Kolbo transcription | `captions` skill |
 | Break down a reference video into shots, beats, pacing and a formula | `ref-breakdown` skill |
 | Credit estimate for a shot plan before asking for approval | `cost-calc` skill |
@@ -50,7 +51,7 @@ Read the reference that fits the step you are on:
 1. **Brief in one breath.** Platform (Reels/TikTok 9:16, YouTube 16:9), length, audience, goal
    (views, followers, sales), brand or story, language, budget in credits, deadline. Ask only for
    what is missing; propose defaults for the rest.
-2. **Ideas before pixels.** Offer 3 distinct concepts (not 3 variations of one): each with a
+2. **Ideas before pixels.** Run the creative skill (it reads and updates `productions/IDEAS.md`). Offer 3 distinct concepts (not 3 variations of one): each with a
    one-line logline, the hook of the first 2 seconds, why it will be shared, and the cliffhanger or
    payoff. If the user wants trends, research them live (see ideas-hooks.md) and cite what you found.
    Recommend one.

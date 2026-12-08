@@ -1,0 +1,15 @@
+# Idea bank
+
+Every concept pitched to the user, with the verdict in their words. Read before pitching: never
+re-pitch a rejected idea or its twin. Status: pitched · chosen · maybe · rejected · delivered.
+
+| Date | Concept | Engine | Logline | Status | Why / user's words | Bible |
+|---|---|---|---|---|---|---|
+| 2026-11 | Gone Phishing (Guardio) | Genre swap: nature documentary | The Phisherman casts SMS bait from a rooftop; Guardio blocks the scam site | delivered | AdArena entry; obvious-pun territory (rivals used fish too) | — |
+| 2026-12 | Stranger Danger 2.0 (Guardio) | Format hijack: 1986 VHS school PSA | Officer Bob warns parents about the stranger in their phone; each block snaps VHS to 2026 | delivered | AdArena entry | — |
+| 2026-12 | The Voice (Guardio) | Emotional truth | 2 a.m. cloned-voice call from "Jake"; Guardio blocks the link; the real son says "Ma" | delivered | AdArena entry | — |
+| 2026-12 | Scammers Anonymous (Guardio) | POV swap: the villains | A support group of scammers whose scams all got blocked | delivered | AdArena entry | — |
+| 2026-12 | הטסט | Genre swap + reverse expectation | Grandma Rachel calmly passes her driving test inside a police chase | chosen | In production; draft delivered | [the-test](the-test/bible.md) |
+| 2026-12 | Me and Me (FOOH) | Objects alive / duplicate self | Toon Shay steals real Shay's iPhone from a billboard and films him | pitched | Not chosen; user asked for ideas closer to the perfume reference | — |
+| 2026-12 | The Rotating Billboard (FOOH) | Escalation ladder | Shay throws a product out of each flipping ad; a guy below catches everything | rejected | "לא פרסומת טובה" (after a test shot) | — |
+| 2026-12 | הלילה (FOOH Tesla) | Break the billboard | Night; the frozen Tesla ad comes alive and its headlights pour onto the real street | chosen | "אולי פרסומת לטסלה שלי" → "הלילה"; one clean moment, his own product | [tesla-the-night](tesla-the-night/bible.md) |
