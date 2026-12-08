@@ -116,3 +116,8 @@ not the surface. Aim to improve every project; perfection is not required, progr
   crane, push-in), a performance (he reacts, looks around, smiles), and transitions that are
   match cuts on action or in-camera moves, not pasted wipes. Never build a whole piece from one
   repeated framing; test one transition before generating all of them.
+- **Transitions are judged on their own (2026-12-08):** he repeated "וגם המעברים לא טובים".
+  An object that fills the lens and then a hard cut / a frozen frame slid off = rejected. A
+  transition must be either inside one generated move (the world changes during an orbit or a
+  push-in, in-camera) or a true match cut on action (same foot, same hand, same head turn, same
+  screen position and speed). Show a 3-5 s transition test before using any transition type.
