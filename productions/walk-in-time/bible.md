@@ -3,7 +3,7 @@
 - **Slug:** walk-in-time
 - **Kolbo project:** (none yet)
 - **Started:** 2026-12-08
-- **Status:** pre-production (waiting for the 5 ChatGPT key frames)
+- **Status:** pre-production (5 key frames approved by QC, waiting for credit approval)
 - **Final file:** (Kolbo media id + URL when delivered)
 
 ## Logline
@@ -55,14 +55,14 @@ haze). No readable text anywhere.
 
 | # | Time | What we see | Sound | Keeper | Trim | Status |
 |---|---|---|---|---|---|---|
-| 1 | 0-4 | 1909 dunes, stakes | wind, sand, distant camel bell | | | key frame pending |
-| 2 | 4-8 | 1930s | cart, bicycle bell, vendors | | | key frame pending |
-| 3 | 8-12 | 1980s | radio (original), car horn | | | key frame pending |
-| 4 | 12-16 | today | scooters, café | | | key frame pending |
-| 5 | 16-20 | 2077 | soft hum, clean air | | | key frame pending |
+| 1 | 0-4 | 1909 dunes, stakes | wind, sand, distant camel bell | | | key frame ✓ |
+| 2 | 4-8 | 1930s | cart, bicycle bell, vendors | | | key frame ✓ |
+| 3 | 8-12 | 1980s | radio (original), car horn | | | key frame ✓ |
+| 4 | 12-16 | today | scooters, café | | | key frame ✓ |
+| 5 | 16-20 | 2077 | soft hum, clean air | | | key frame ✓ |
 | 6 | 20-22 | look to camera, step back into 1909 (reuse shot 1 frame) | wind returns | | | |
 
-Key-frame prompts: [image_prompts.txt](image_prompts.txt) (frame A today first, then edits).
+Key-frame prompts: [image_prompts.txt](image_prompts.txt). Frames received 2026-12-08 (Walk_In_Time_01-05.zip, 941x1671, in exports/walk_in_time/frames, gitignored). QC: 50% overlay vs TODAY shows Shay pixel-identical in all 5 (size, pose, clothes); era details correct, no readable text.
 
 ## Edit timeline
 
@@ -89,5 +89,4 @@ crossfades under the wipe; SFX CC0 / Kolbo-licensed only; -14 LUFS.
 
 ## Open items
 
-- User generates the 5 frames in ChatGPT and sends them.
 - Then: cost-calc + approval → 5 × 5 s Seedance 2.5 Draft image-to-video.
