@@ -1,7 +1,12 @@
 /** @type {import('next').NextConfig} */
 
 // Domains whose home page should show the portfolio instead of the AI Video Director tool.
-const PORTFOLIO_HOSTS = ["visiongen.ai", "www.visiongen.ai"];
+const PORTFOLIO_HOSTS = [
+  "aivideodirector.it.com",
+  "www.aivideodirector.it.com",
+  "visiongen.ai",
+  "www.visiongen.ai",
+];
 
 const nextConfig = {
   async rewrites() {
