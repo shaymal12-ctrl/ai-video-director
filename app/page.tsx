@@ -53,6 +53,17 @@ const STYLE_LABELS: { value: StyleOption; label: string }[] = [
   { value: "realistic", label: "Realistic" },
 ];
 
+// Portfolio videos: add a new entry here (files live in /public/portfolio).
+const PORTFOLIO_ITEMS: { title: string; description: string; src: string; poster: string; tags: string[] }[] = [
+  {
+    title: "NYC Street Magic",
+    description: "A walk through Midtown Manhattan: a snap of the fingers sends the pigeons flying, then a push-in to a close-up to camera. Vertical 9:16, made with AI.",
+    src: "/portfolio/nyc-street-pigeons.mp4",
+    poster: "/portfolio/nyc-street-pigeons.jpg",
+    tags: ["AI video", "9:16", "Instagram Reels"],
+  },
+];
+
 const EXAMPLE_IDEAS = [
   "A cinematic fighter jet battle above the ocean at sunset",
   "A detective walking through neon Tokyo rain at night",
@@ -676,6 +687,17 @@ export default function HomePage() {
     examplesSection: { padding: "0 clamp(20px, 4vw, 32px)", marginBottom: 56 },
     examplesTitle: { fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.06em", color: "#94a3b8", marginBottom: 16, textTransform: "uppercase" as const },
     examplesGrid: { display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 260px), 1fr))", gap: 12 },
+    portfolioSection: { padding: "0 clamp(20px, 4vw, 32px)", marginBottom: 56, scrollMarginTop: 24 },
+    portfolioHeading: { fontSize: "clamp(1.5rem, 3vw, 2rem)", fontWeight: 700, color: "#f8fafc", margin: "0 0 8px", letterSpacing: "-0.03em" },
+    portfolioIntro: { fontSize: "1rem", color: "#94a3b8", margin: "0 0 28px", lineHeight: 1.6 },
+    portfolioGrid: { display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 280px), 1fr))", gap: 24 },
+    portfolioCard: { borderRadius: 22, border: "1px solid rgba(255,255,255,0.06)", background: "rgba(12, 14, 22, 0.92)", overflow: "hidden" as const, boxShadow: "0 20px 48px -16px rgba(0,0,0,0.45)" },
+    portfolioVideo: { width: "100%", aspectRatio: "9 / 16", objectFit: "cover" as const, display: "block" as const, background: "#000" },
+    portfolioBody: { padding: "20px 22px 22px" },
+    portfolioTitle: { fontSize: "1.125rem", fontWeight: 600, color: "#f8fafc", margin: "0 0 8px", letterSpacing: "-0.02em" },
+    portfolioDesc: { fontSize: "0.875rem", color: "#94a3b8", margin: "0 0 14px", lineHeight: 1.55 },
+    portfolioTags: { display: "flex", flexWrap: "wrap" as const, gap: 8 },
+    portfolioTag: { fontSize: "0.75rem", color: "#93c5fd", padding: "4px 10px", borderRadius: 999, border: "1px solid rgba(59,130,246,0.25)", background: "rgba(59,130,246,0.08)" },
     exampleCard: { display: "block" as const, width: "100%", padding: "16px 20px", borderRadius: 14, border: "1px solid rgba(255,255,255,0.06)", background: "rgba(22, 24, 32, 0.6)", color: "#e2e8f0", fontSize: "0.9375rem", lineHeight: 1.5, cursor: "pointer", textAlign: "left" as const, margin: 0, fontFamily: "inherit" },
   };
 
@@ -699,6 +721,7 @@ export default function HomePage() {
       <header style={s.nav}>
         <span style={s.navLogo}>AI Video Director</span>
         <nav style={s.navLinks}>
+          <a href="#portfolio" style={s.navLink}>Portfolio</a>
           <a href="#examples" style={s.navLink}>Examples</a>
           <a href="#" style={s.navLink}>Docs</a>
           <a href="#" style={s.navLink}>About</a>
@@ -852,6 +875,37 @@ export default function HomePage() {
 
           {error && <p className="error-text">{error}</p>}
         </form>
+      </section>
+
+      <section id="portfolio" style={s.portfolioSection}>
+        <h2 style={s.portfolioHeading}>Portfolio</h2>
+        <p style={s.portfolioIntro}>Selected AI video work.</p>
+        <div style={s.portfolioGrid}>
+          {PORTFOLIO_ITEMS.map((item) => (
+            <article key={item.src} style={s.portfolioCard}>
+              <video
+                src={item.src}
+                poster={item.poster}
+                controls
+                muted
+                loop
+                playsInline
+                preload="metadata"
+                style={s.portfolioVideo}
+                aria-label={item.title}
+              />
+              <div style={s.portfolioBody}>
+                <h3 style={s.portfolioTitle}>{item.title}</h3>
+                <p style={s.portfolioDesc}>{item.description}</p>
+                <div style={s.portfolioTags}>
+                  {item.tags.map((tag) => (
+                    <span key={tag} style={s.portfolioTag}>{tag}</span>
+                  ))}
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
       </section>
 
       <section id="examples" style={s.examplesSection}>
