@@ -154,6 +154,34 @@ dialog::backdrop{background:rgba(0,0,0,.9)}
 .x:disabled{opacity:.35;cursor:default}
 .back:focus-visible,.x:focus-visible,.end .btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
 @media(max-width:600px){dialog{width:100vw;height:100dvh;border-radius:0}dialog::backdrop{background:#000}.dbar h3{font-size:15px}}
+.feat .rh{margin-bottom:18px}
+.fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+.card.fc{flex:none;width:100%;gap:10px}
+.fc .shot{aspect-ratio:4/5;border-radius:20px}
+.fc .shot video{opacity:1}
+.fc .shot::after{content:"";position:absolute;inset:0 0 auto 0;height:35%;background:linear-gradient(rgba(0,0,0,.5),transparent);pointer-events:none}
+.fc .no{position:absolute;top:10px;left:14px;z-index:1;color:#fff;font:800 clamp(34px,4vw,52px)/1 Rubik,sans-serif;letter-spacing:-.02em;text-shadow:0 2px 12px rgba(0,0,0,.4)}
+.fc .pl,.fc .k{z-index:1}
+.fc h3{font-size:19px}
+.fc .go{color:var(--y);font-weight:700;font-size:14.5px}
+.ba .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(24px,5vw,72px);align-items:center}
+.ba .sub{color:var(--mute);margin:8px 0 22px}
+.path{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.path li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;border:1.5px solid var(--line);border-radius:16px;padding:16px 18px}
+.path h3{margin:0 0 4px;font-size:17px}
+.path p{margin:0;color:var(--mute);font-size:15px}
+.path blockquote{margin:8px 0 0;padding:10px 14px;border-inline-start:3px solid var(--y);background:var(--soft);border-radius:0 10px 10px 0;font-size:15px;line-height:1.5}
+.ba .btn{margin-top:18px}
+.bab{position:relative;width:min(80vw,340px);aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#000;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none;--p:50%}
+.bab img,.bab video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.bab .bf{clip-path:inset(0 0 0 var(--p))}
+.bab .tg{position:absolute;top:12px;z-index:2;background:rgba(0,0,0,.66);color:#fff;font:700 13px/1 Heebo,sans-serif;padding:7px 10px;border-radius:8px;pointer-events:none}
+.bab .tg.b{right:12px}.bab .tg.a{left:12px}
+.bab .hd{position:absolute;top:0;bottom:0;left:var(--p);width:3px;margin-left:-1.5px;background:#fff;z-index:2;pointer-events:none;box-shadow:0 0 12px rgba(0,0,0,.4)}
+.bab .hd::after{content:"‹ ›";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#fff;color:#111;display:grid;place-items:center;font:800 18px/1 Heebo,sans-serif;letter-spacing:2px;box-shadow:0 2px 14px rgba(0,0,0,.35)}
+.bab input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;pointer-events:none}
+.bab:has(input:focus-visible){outline:3px solid var(--y);outline-offset:3px}
+@media(max-width:860px){.fgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:none}.card.fc{flex:0 0 76%;scroll-snap-align:center}.ba .wrap{grid-template-columns:minmax(0,1fr)}.bab{justify-self:center}}
 @media(max-width:860px){.hero .wrap,.contact .wrap,.how .wrap{grid-template-columns:minmax(0,1fr)}.reelbox{width:min(78vw,310px)}.bts{max-width:260px}}
 @media(max-width:600px){.steps{grid-template-columns:minmax(0,1fr)}.card p{display:none}.arws{display:none}header{justify-content:center}nav a{padding:0 10px}}
 /* motion: hero entrance, live logo and reel ring, counters, scroll reveal, card and button feedback, player transitions */
@@ -235,7 +263,7 @@ dialog[open]::backdrop{animation:fade .3s ease}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="cam" viewBox="0 0 32 32"><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"><path d="M4 11.5a3 3 0 0 1 3-3h3.2l1.6-3h8.4l1.6 3H25a3 3 0 0 1 3 3V24a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z"/><circle cx="16" cy="17.5" r="6"/></g><path d="M14.3 14.6v5.8l4.9-2.9z" fill="#fff"/></symbol></svg>
 <header>
   <a class="logo" href="#top"><span class="disc"><svg viewBox="0 0 32 32"><use href="#cam"/></svg></span>VISIONGEN.AI</a>
-  <nav aria-label="ניווט ראשי"><a href="#work">עבודות</a><a href="#how">איך זה עובד</a><a href="#contact">צרו קשר</a><a class="ig" href="https://www.instagram.com/visiongen.ai/" target="_blank" rel="noopener">אינסטגרם</a></nav>
+  <nav aria-label="ניווט ראשי"><a href="#best">עבודות</a><a href="#how">איך זה עובד</a><a href="#contact">צרו קשר</a><a class="ig" href="https://www.instagram.com/visiongen.ai/" target="_blank" rel="noopener">אינסטגרם</a></nav>
 </header>
 
 <section class="hero band" id="top">
@@ -264,6 +292,13 @@ dialog[open]::backdrop{animation:fade .3s ease}
   </div>
 </section>
 
+<section class="feat band" id="best">
+  <div class="wrap">
+    <div class="rh"><div><h2>העבודות הנבחרות</h2><p>שלוש עבודות להתחיל מהן: פרסומת, סדרה ואנימציה.</p></div></div>
+    <div class="fgrid" id="fgrid"></div>
+  </div>
+</section>
+
 <section class="rows band" id="work">
   <div class="wrap" id="rows"></div>
 </section>
@@ -281,6 +316,28 @@ dialog[open]::backdrop{animation:fade .3s ease}
       </ol>
     </div>
     <div class="bts" id="bts"></div>
+  </div>
+</section>
+
+<section class="ba band" id="path">
+  <div class="wrap">
+    <div>
+      <h2>מאחורי הקלעים: שוט אחד מ-FREEFALL</h2>
+      <p class="sub">ככה נראה שוט אחד בדרך מהתסריט אל המסך. גררו את הקו על התמונה כדי להשוות.</p>
+      <ol class="path">
+        <li><span class="n">1</span><div><h3>תיאור השוט בתסריט</h3><blockquote>נפילה חופשית מעל העננים בשקיעה. הדיילת מחזיקה את הילדה צמוד אליה, תופסת את ידית המצנח ומושכת.</blockquote></div></li>
+        <li><span class="n">2</span><div><h3>פריים ראשון</h3><p>תמונת סטילס שנוצרה ב-AI וקובעת את הדמויות, התאורה והקומפוזיציה.</p></div></li>
+        <li><span class="n">3</span><div><h3>השוט בסרט</h3><p>אותו פריים מקבל תנועה, רוח ומצלמה, ונכנס לעריכה עם סאונד ומוזיקה.</p></div></li>
+      </ol>
+      <button class="btn" type="button" data-open="FREEFALL_S1E1_iPhone">לצפייה בפרק המלא</button>
+    </div>
+    <div class="bab" id="bab">
+      <video class="af" muted loop playsinline preload="none" poster="/portfolio/p/bts_after.jpg" data-src="/portfolio/v/bts_after.mp4" aria-hidden="true"></video>
+      <img class="bf" src="/portfolio/p/bts_before.jpg" alt="הפריים הראשון שנוצר ב-AI: יד הדיילת על ידית המצנח מעל העננים" loading="lazy">
+      <span class="tg b">פריים ראשון</span><span class="tg a">השוט בסרט</span>
+      <span class="hd" aria-hidden="true"></span>
+      <input type="range" min="0" max="100" value="50" dir="ltr" aria-label="השוואה בין הפריים הראשון לשוט בסרט">
+    </div>
   </div>
 </section>
 
@@ -354,6 +411,8 @@ const tot=W.reduce((a,w)=>a+w.s,0);
 document.getElementById('figs').innerHTML=[[W.length,'עבודות בתיק'],[Math.round(tot/60)+' דק\'','של וידאו מוגמר'],['9:16','מוכן לרשתות']].map(([a,b])=>`<li><strong>${esc(a)}</strong><span>${esc(b)}</span></li>`).join('');
 const card=w=>`<button class="card" type="button" data-f="${esc(w.f)}" aria-label="צפייה: ${esc(w.t)}"><div class="shot"><img src="/portfolio/p/${esc(w.f)}.jpg" alt="${esc(w.t)}" loading="lazy"><video muted loop playsinline preload="none" data-src="/portfolio/v/${esc(w.f)}.mp4"></video><span class="k">${esc(w.k)}</span><span class="dur">${mm(w.s)}</span><span class="pl"><svg viewBox="0 0 16 16"><path d="M3 1l12 7-12 7z" fill="#111"/></svg></span></div><h3>${esc(w.t)}</h3><p>${esc(w.d)}</p></button>`;
 document.getElementById('rows').innerHTML=R.map(([id,h,p])=>`<div class="row"><div class="rh"><div><h2>${esc(h)}</h2><p>${esc(p)}</p></div><div class="arws"><button class="arw" type="button" data-d="-1" aria-label="אחורה">›</button><button class="arw" type="button" data-d="1" aria-label="קדימה">‹</button></div></div><div class="track" tabindex="0" aria-label="${esc(h)}">${W.filter(w=>w.c===id).map(card).join('')}</div></div>`).join('');
+const FEAT=['Landwer_Raanana_v24','FREEFALL_S1E1_iPhone','David_and_Goliath_FINAL'],FP={Landwer_Raanana_v24:'feat_landwer',FREEFALL_S1E1_iPhone:'feat_freefall',David_and_Goliath_FINAL:'feat_david'};
+document.getElementById('fgrid').innerHTML=FEAT.map((f,i)=>{const w=W.find(x=>x.f===f);return `<button class="card fc" type="button" data-f="${esc(w.f)}" aria-label="צפייה: ${esc(w.t)}"><div class="shot"><img src="/portfolio/p/${FP[f]}.jpg" alt="${esc(w.t)}" loading="lazy"><video muted loop playsinline preload="none" poster="/portfolio/p/${FP[f]}.jpg" data-src="/portfolio/v/${FP[f]}.mp4" aria-hidden="true"></video><span class="k">${esc(w.k)}</span><span class="no" aria-hidden="true">0${i+1}</span><span class="pl"><svg viewBox="0 0 16 16"><path d="M3 1l12 7-12 7z" fill="#111"/></svg></span></div><h3>${esc(w.t)}</h3><p>${esc(w.d)}</p><span class="go">לצפייה בסרטון המלא · ${mm(w.s)}</span></button>`}).join('');
 document.getElementById('bts').innerHTML=W.filter(w=>w.c==='bts').map(card).join('');
 const upd=t=>{const r=t.closest('.row');if(!r)return;const [b,f]=r.querySelectorAll('.arw');const x=Math.abs(t.scrollLeft),mx=t.scrollWidth-t.clientWidth;b.disabled=x<4;f.disabled=x>mx-4;b.parentNode.style.visibility=mx>4?'':'hidden'};
 const tracks=[...document.querySelectorAll('.track')];
@@ -362,8 +421,8 @@ const ro=new ResizeObserver(()=>tracks.forEach(upd));tracks.forEach(t=>ro.observ
 document.getElementById('rows').addEventListener('click',e=>{const a=e.target.closest('.arw');if(!a)return;const t=a.closest('.row').querySelector('.track'),fwd=+a.dataset.d>0,tr=t.getBoundingClientRect(),cs=[...t.children];const vis=cs.filter(c=>{const r=c.getBoundingClientRect();return r.left>=tr.left-2&&r.right<=tr.right+2});let tg;if(fwd){const last=vis.length?cs.indexOf(vis[vis.length-1]):0;tg=cs[Math.min(cs.length-1,last+1)]}else{const first=vis.length?cs.indexOf(vis[0]):0;tg=cs[Math.max(0,first-Math.max(1,vis.length))]}if(tg)tg.scrollIntoView({inline:'start',block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
 const hover=matchMedia('(hover:hover)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches;
 if(hover){
- document.addEventListener('mouseover',e=>{const c=e.target.closest('.card');if(!c)return;const v=c.querySelector('video');if(!v.src)v.src=v.dataset.src;v.classList.add('on');v.play().catch(()=>{})});
- document.addEventListener('mouseout',e=>{const c=e.target.closest('.card');if(!c||c.contains(e.relatedTarget))return;const v=c.querySelector('video');v.pause();v.classList.remove('on')});
+ document.addEventListener('mouseover',e=>{const c=e.target.closest('.card');if(!c||c.classList.contains('fc'))return;const v=c.querySelector('video');if(!v.src)v.src=v.dataset.src;v.classList.add('on');v.play().catch(()=>{})});
+ document.addEventListener('mouseout',e=>{const c=e.target.closest('.card');if(!c||c.classList.contains('fc')||c.contains(e.relatedTarget))return;const v=c.querySelector('video');v.pause();v.classList.remove('on')});
 }
 document.querySelectorAll('[data-c]').forEach(b=>{if(!b.closest('.cl'))return;const t0=b.textContent;b.addEventListener('click',async()=>{const v=b.dataset.c;let ok=false;try{await navigator.clipboard.writeText(v);ok=true}catch(e){}if(!ok){const sp=b.parentNode.querySelector('span');const rg=document.createRange();rg.selectNodeContents(sp);const sl=getSelection();sl.removeAllRanges();sl.addRange(rg);try{ok=document.execCommand('copy')}catch(e){}}b.textContent=ok?'הועתק ✓':'סמנו והעתיקו';setTimeout(()=>b.textContent=t0,2000)})});
 const bgv=document.getElementById('bgv'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;if(still)bgv.removeAttribute('autoplay');
@@ -387,7 +446,7 @@ const finish=()=>{stopAuto();hint.classList.remove('on');dv.pause();dv.removeAtt
 const closeV=()=>{if(viaHash&&location.hash==='#watch'){viaHash=false;history.back();setTimeout(()=>{if(dlg.open)finish()},350)}else finish()};
 window.addEventListener('hashchange',()=>{if(location.hash!=='#watch'&&dlg.open){viaHash=false;finish()}});
 if(location.hash==='#watch')try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}
-document.addEventListener('click',e=>{const c=e.target.closest('.card');if(!c)return;opener=c;dv.muted=false;const w=W.find(x=>x.f===c.dataset.f);list=W.filter(x=>x.c===w.c);if(list.length<2)list=W;open(list.indexOf(w))});
+document.addEventListener('click',e=>{const c=e.target.closest('.card,[data-open]');if(!c)return;opener=c;dv.muted=false;const w=W.find(x=>x.f===(c.dataset.f||c.dataset.open));list=c.classList.contains('fc')?FEAT.map(f=>W.find(x=>x.f===f)):W.filter(x=>x.c===w.c);if(list.length<2)list=W;open(list.indexOf(w))});
 nx.addEventListener('click',()=>go(cur+1,'up'));
 pv.addEventListener('click',()=>go(cur-1,'down'));
 document.getElementById('close').addEventListener('click',closeV);
@@ -405,6 +464,17 @@ dlg.addEventListener('touchend',e=>{if(ty===null)return;const t=e.changedTouches
 dlg.addEventListener('keydown',e=>{if(e.target.closest('video'))return;if(e.key==='ArrowLeft'||e.key==='ArrowDown'){e.preventDefault();go(cur+1,'up')}if(e.key==='ArrowRight'||e.key==='ArrowUp'){e.preventDefault();go(cur-1,'down')}});
 document.getElementById('share').addEventListener('click',async()=>{const w=list[cur],u=location.origin+location.pathname+'?video='+encodeURIComponent(w.f);if(navigator.share){try{await navigator.share({title:w.t+' · VisionGen',text:'סרטון של VisionGen: '+w.t,url:u});return}catch(e){if(e&&e.name==='AbortError')return}}let ok=false;try{await navigator.clipboard.writeText(u);ok=true}catch(e){}if(ok)say('הקישור לסרטון הועתק');else window.prompt('העתיקו את הקישור לסרטון',u)});
 try{const q=new URLSearchParams(location.search).get('video'),w=q&&W.find(x=>x.f===q);if(w){history.replaceState(null,'',location.pathname+location.hash);list=W.filter(x=>x.c===w.c);if(list.length<2)list=W;open(list.indexOf(w),true)}}catch(e){}
+const fvs=[...document.querySelectorAll('.fc video')],bab=document.getElementById('bab'),bav=bab.querySelector('video'),bin=bab.querySelector('input'),vis=new Set();
+const fpv=v=>{if(still||dlg.open)return;if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})};
+if('IntersectionObserver' in window){const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){vis.add(v);fpv(v)}else{vis.delete(v);v.pause()}}),{threshold:.35});fvs.concat(bav).forEach(v=>vio.observe(v))}
+dlg.addEventListener('close',()=>vis.forEach(fpv));
+const setP=x=>{x=Math.max(0,Math.min(100,x));bab.style.setProperty('--p',x+'%');bin.value=Math.round(x)};
+bin.addEventListener('input',()=>setP(+bin.value));
+let bd=false;const px=e=>{const r=bab.getBoundingClientRect();setP((e.clientX-r.left)/r.width*100)};
+bab.addEventListener('pointerdown',e=>{bd=true;bab.classList.add('drag');px(e);try{bab.setPointerCapture(e.pointerId)}catch(_){}});
+bab.addEventListener('pointermove',e=>{if(bd)px(e)});
+['pointerup','pointercancel'].forEach(t=>bab.addEventListener(t,()=>{bd=false}));
+if(!still&&'IntersectionObserver' in window){const hio=new IntersectionObserver(es=>{if(!es.some(e=>e.isIntersecting))return;hio.disconnect();const t0=performance.now(),k=[50,30,70,50];const st=n=>{if(bd)return;const q=(n-t0)/700,i=Math.floor(q);if(i>=3){setP(50);return}const f=q-i,ee=f<.5?2*f*f:1-Math.pow(-2*f+2,2)/2;setP(k[i]+(k[i+1]-k[i])*ee);requestAnimationFrame(st)};setTimeout(()=>requestAnimationFrame(st),500)},{threshold:.4});hio.observe(bab)}
 const fab=document.getElementById('fab'),hc=document.querySelector('.hero .ctas'),ct=document.getElementById('contact');let ft=0;
 const onF=()=>{ft=0;const on=hc.getBoundingClientRect().bottom<0&&ct.getBoundingClientRect().top>innerHeight*.85;fab.classList.toggle('on',on);fab.tabIndex=on?0:-1};
 addEventListener('scroll',()=>{if(!ft){ft=1;requestAnimationFrame(onF)}},{passive:true});addEventListener('resize',onF);onF();
@@ -420,7 +490,7 @@ addEventListener('scroll',()=>{if(!tk){tk=1;requestAnimationFrame(onS)}},{passiv
 if(!rm){
 document.querySelectorAll('.figs strong').forEach((el,i)=>{const m=el.textContent.match(/^(\d+)(.*)$/);if(!m||m[2].charAt(0)===':')return;const n=+m[1],rest=m[2],t0=performance.now()+550+i*140,d=1400;el.textContent='0'+rest;const f=t=>{const p=Math.min(1,Math.max(0,(t-t0)/d)),e=1-Math.pow(1-p,3);el.textContent=Math.round(n*e)+rest;if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
 if('IntersectionObserver' in window){
-const els=[...document.querySelectorAll('.rh,#work .card,.how h2,.how .sub,.steps li,.bts,.contact .wrap>*,footer .flogo')].filter(el=>el.getBoundingClientRect().top>innerHeight*.92);
+const els=[...document.querySelectorAll('.rh,.fc,#work .card,.ba h2,.ba .sub,.path li,.bab,.how h2,.how .sub,.steps li,.bts,.contact .wrap>*,footer .flogo')].filter(el=>el.getBoundingClientRect().top>innerHeight*.92);
 const rio=new IntersectionObserver(es=>{es.filter(e=>e.isIntersecting).forEach((e,i)=>{const el=e.target,dl=Math.min(i,6)*80;rio.unobserve(el);el.style.setProperty('--d',dl+'ms');el.classList.add('in');setTimeout(()=>{el.classList.remove('rv','in');el.style.removeProperty('--d')},800+dl)})},{rootMargin:'0px 0px -6% 0px',threshold:.12});
 els.forEach(el=>{el.classList.add('rv');rio.observe(el)});
 }
