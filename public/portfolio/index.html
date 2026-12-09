@@ -39,9 +39,10 @@ nav a{text-decoration:none;padding:0 14px;min-height:44px;display:inline-flex;al
 nav a:hover{background:#222}
 nav a.ig{background:var(--y);color:var(--yk);font-weight:700}
 .hero{--ink:#fff;--mute:rgba(255,255,255,.8);position:relative;overflow:hidden;isolation:isolate;background:#0b0b0b;color:#fff}
-.bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;background:#0b0b0b}
-.shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(270deg,rgba(5,5,5,.84) 0,rgba(5,5,5,.62) 45%,rgba(5,5,5,.35) 100%)}
-@media(max-width:860px){.shade{background:linear-gradient(180deg,rgba(5,5,5,.62),rgba(5,5,5,.74))}}
+.bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;background:#0b0b0b;filter:brightness(1.15) saturate(1.1)}
+.shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(270deg,rgba(5,5,5,.6) 0,rgba(5,5,5,.38) 45%,rgba(5,5,5,.12) 100%)}
+.hero h1,.hero p,.hero .tag{text-shadow:0 2px 14px rgba(0,0,0,.6)}
+@media(max-width:860px){.shade{background:linear-gradient(180deg,rgba(5,5,5,.2),rgba(5,5,5,.42))}.bgv{object-position:100% 50%}}
 .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,5vw,72px);align-items:center}
 .ttag{display:inline-block;background:var(--y);color:var(--yk);font:800 clamp(18px,2vw,24px)/1 Rubik,Heebo,sans-serif;padding:8px 14px;border-radius:10px;margin-bottom:14px}
 h1{font:800 clamp(42px,6vw,76px)/1.02 Rubik,Heebo,sans-serif;margin:0 0 18px;letter-spacing:-.02em;text-wrap:balance}
