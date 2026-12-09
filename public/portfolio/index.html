@@ -434,6 +434,7 @@ const W=[
  {f:'Gone_Phishing',c:'ads',k:'Guardio',t:'Guardio: Gone Phishing',d:'סרט טבע מזויף: הדייג מטיל פיתיון SMS מהגג, ו-Guardio חוסמת את אתר ההונאה.',s:46},
  {f:'Shviro_RealEstate',c:'ads',k:'נדל"ן',t:'ים או כרמל?',d:'פרסומת לפרויקט מגורים: משפחה מטיילת בין הים לכרמל ועד הבניין החדש.',s:27},
  {f:'R4_Villa_RealEstate',c:'ads',k:'נדל"ן',t:'וילה: מאתר בנייה לבית גמור',d:'מעבר רציף משלד בטון לווילה מוארת, באותה זווית.',s:17},
+ {f:'Sea_Dragon_Fjord',c:'drama',k:'קולנועי',t:'דרקון הים בפיורד',d:'סירת עץ קטנה בפיורד נורווגי עם שחר, ודרקון ים עולה מהמים ונלחם בענק אבן שנתלש מהצוק.',s:45},
  {f:'FREEFALL_S1E1_iPhone',c:'drama',k:'סדרה',t:'FREEFALL: פרק 1',d:'דיילת נלחמת בחוטפים, קופצת מהמטוס ונוחתת על יאכטה. ואז הטוויסט.',s:80},
  {f:'RANSOM_LIVE_S1E1_iPhone',c:'drama',k:'סדרה',t:'RANSOM: LIVE, פרק 1',d:'משפיענית קשורה בשידור חי: מיליון עוקבים והיא משוחררת.',s:65},
  {f:'R5_Cafe_Sketch_30s',c:'drama',k:'קומדיה',t:'בדיוק כמו שאני אוהב',d:'בריסטה מול לקוח עם הזמנה בלתי אפשרית.',s:36},
@@ -444,14 +445,14 @@ const W=[
  {f:'David_and_Goliath_FINAL',c:'anim',k:'תנ"ך',t:'דוד וגוליית',d:'סרט קצר קולנועי, מהעמק ועד האבן מהקלע.',s:62},
  {f:'R2_BTS_Image_to_Video',c:'bts',k:'מאחורי הקלעים',t:'מתמונה אחת לסרטון שמדבר',d:'איך תמונת סטילס אחת הופכת לסצנה עם קול.',s:19}
 ];
-const R=[['ads','פרסומות לעסקים','אוכל, מותגים, נדל"ן ואבטחת סייבר'],['drama','סדרות ודרמות','מיקרו-דרמות עם קליפהאנגר וסקיצות קומיות'],['anim','אנימציה ודמויות','דמויות תלת-ממדיות שמדברות עברית']];
+const R=[['ads','פרסומות לעסקים','אוכל, מותגים, נדל"ן ואבטחת סייבר'],['drama','סדרות ודרמות','מיקרו-דרמות, סרטים קצרים קולנועיים וסקיצות קומיות'],['anim','אנימציה ודמויות','דמויות תלת-ממדיות שמדברות עברית']];
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 const mm=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
 const tot=W.reduce((a,w)=>a+w.s,0);
 document.getElementById('figs').innerHTML=[[W.length,'עבודות בתיק'],[Math.round(tot/60)+' דק\'','של וידאו מוגמר'],['9:16','מוכן לרשתות']].map(([a,b])=>`<li><strong>${esc(a)}</strong><span>${esc(b)}</span></li>`).join('');
 const card=w=>`<button class="card" type="button" data-f="${esc(w.f)}" aria-label="צפייה: ${esc(w.t)}"><div class="shot"><img src="/portfolio/p/${esc(w.f)}.jpg" alt="${esc(w.t)}" loading="lazy"><video muted loop playsinline preload="none" data-src="/portfolio/v/${esc(w.f)}.mp4"></video><span class="k">${esc(w.k)}</span><span class="dur">${mm(w.s)}</span><span class="pl"><svg viewBox="0 0 16 16"><path d="M3 1l12 7-12 7z" fill="#111"/></svg></span></div><h3>${esc(w.t)}</h3><p>${esc(w.d)}</p></button>`;
-const G={Landwer_Raanana_v24:'food',R5_Cafe_Sketch_30s:'food',Shviro_RealEstate:'re',R4_Villa_RealEstate:'re',The_Voice_final_ig:'cy','Stranger_Danger_2.0_SHORT_v5_1080p':'cy',Scammers_Anonymous_final_ig:'cy',Gone_Phishing:'cy',NYC_Personal_Brand:'pb',FREEFALL_S1E1_iPhone:'ser',RANSOM_LIVE_S1E1_iPhone:'ser',HH_final_1080:'an',Trilogy_Promo:'an',Jonah_FINAL_with_card:'an',Noah_FINAL:'an',David_and_Goliath_FINAL:'an'};
-const GN=[['','הכול'],['food','מסעדות ואוכל'],['re','נדל"ן'],['cy','הייטק וסייבר'],['pb','מיתוג אישי'],['ser','סדרות'],['an','אנימציה']];
+const G={Landwer_Raanana_v24:'food',R5_Cafe_Sketch_30s:'food',Shviro_RealEstate:'re',R4_Villa_RealEstate:'re',The_Voice_final_ig:'cy','Stranger_Danger_2.0_SHORT_v5_1080p':'cy',Scammers_Anonymous_final_ig:'cy',Gone_Phishing:'cy',NYC_Personal_Brand:'pb',Sea_Dragon_Fjord:'ser',FREEFALL_S1E1_iPhone:'ser',RANSOM_LIVE_S1E1_iPhone:'ser',HH_final_1080:'an',Trilogy_Promo:'an',Jonah_FINAL_with_card:'an',Noah_FINAL:'an',David_and_Goliath_FINAL:'an'};
+const GN=[['','הכול'],['food','מסעדות ואוכל'],['re','נדל"ן'],['cy','הייטק וסייבר'],['pb','מיתוג אישי'],['ser','סדרות וקולנוע'],['an','אנימציה']];
 let flt='';
 document.getElementById('rows').innerHTML=R.map(([id,h,p])=>`<div class="row"><div class="rh"><div><h2>${esc(h)}</h2><p>${esc(p)}</p></div><div class="arws"><button class="arw" type="button" data-d="-1" aria-label="אחורה">›</button><button class="arw" type="button" data-d="1" aria-label="קדימה">‹</button></div></div><div class="track" tabindex="0" aria-label="${esc(h)}">${W.filter(w=>w.c===id).map(card).join('')}</div></div>`).join('');
 const FEAT=['Landwer_Raanana_v24','FREEFALL_S1E1_iPhone','David_and_Goliath_FINAL'],FP={Landwer_Raanana_v24:'feat_landwer',FREEFALL_S1E1_iPhone:'feat_freefall',David_and_Goliath_FINAL:'feat_david'};
