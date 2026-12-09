@@ -699,6 +699,7 @@ export default function HomePage() {
       <header style={s.nav}>
         <span style={s.navLogo}>AI Video Director</span>
         <nav style={s.navLinks}>
+          <a href="/portfolio" style={s.navLink}>Portfolio</a>
           <a href="#examples" style={s.navLink}>Examples</a>
           <a href="#" style={s.navLink}>Docs</a>
           <a href="#" style={s.navLink}>About</a>
