@@ -119,7 +119,7 @@ h2{font:800 clamp(28px,3.4vw,40px)/1.08 Rubik,Heebo,sans-serif;margin:0;letter-s
 .bts{display:grid;gap:8px}
 .bts .card{flex:none;width:100%}
 .contact{background:#0b0b0b;color:#fff}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:start}
 .contact h2{margin-bottom:10px}
 .contact p{color:#c9c9c9;font-size:18px;margin:0}
 .cl{list-style:none;margin:0;padding:0;display:grid;gap:12px}
@@ -182,6 +182,36 @@ dialog::backdrop{background:rgba(0,0,0,.9)}
 .bab input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;pointer-events:none}
 .bab:has(input:focus-visible){outline:3px solid var(--y);outline-offset:3px}
 @media(max-width:860px){.fgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:none}.card.fc{flex:0 0 76%;scroll-snap-align:center}.ba .wrap{grid-template-columns:minmax(0,1fr)}.bab{justify-self:center}}
+.card[hidden],.row[hidden]{display:none}
+.flt{display:flex;align-items:center;gap:8px;margin:0 0 clamp(22px,3vw,34px);overflow-x:auto;scrollbar-width:none;padding:2px}
+.flt b{font-size:15px;color:var(--mute);font-weight:500;flex:none;margin-inline-end:4px}
+.chip{flex:none;min-height:42px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Heebo,sans-serif;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.chip small{font-size:12.5px;color:var(--mute);margin-inline-start:4px}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.chip[aria-pressed=true] small{color:inherit;opacity:.7}
+.chip:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.qf{margin-top:24px;display:grid;gap:18px;background:#161616;border:1px solid #2a2a2a;border-radius:20px;padding:clamp(18px,2.4vw,26px)}
+.qf h3{margin:0;font:700 20px Rubik,Heebo,sans-serif}
+.qf fieldset{border:0;margin:0;padding:0;min-width:0}
+.qf legend{padding:0;margin-bottom:10px;font-weight:700;font-size:16px}
+.qf legend small,.qf label small{color:#9a9a9a;font-weight:400}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative}
+.opts input{position:absolute;opacity:0;width:1px;height:1px}
+.opts span{display:inline-flex;align-items:center;min-height:42px;padding:0 15px;border-radius:999px;border:1.5px solid #3a3a3a;color:#e6e6e6;font-size:15px;cursor:pointer;transition:background .2s,border-color .2s}
+.opts span:hover{border-color:#8a8a8a}
+.opts input:checked+span{background:var(--y);border-color:var(--y);color:#fff}
+.opts input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}
+.qf .tx{display:grid;gap:8px;font-weight:700;font-size:16px}
+.qf input[type=text]{min-height:46px;border-radius:12px;border:1.5px solid #3a3a3a;background:#0b0b0b;color:#fff;padding:0 14px;font:400 16px Heebo,sans-serif}
+.qf input[type=text]:focus{outline:none;border-color:var(--y)}
+.qf .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.qf .send{justify-self:start;min-width:220px;background:#25d366;color:#0b0b0b}
+.qf .err{margin:-6px 0 0;color:#ff8a8a;font-size:15px;min-height:1em}
+.qf .note{margin:-8px 0 0;color:#9a9a9a;font-size:14px}
+.contact .or{margin:0 0 12px;color:#9a9a9a;font-size:15px}
+@media(max-width:600px){.qf .two{grid-template-columns:1fr}.qf .send{justify-self:stretch}}
 @media(max-width:860px){.hero .wrap,.contact .wrap,.how .wrap{grid-template-columns:minmax(0,1fr)}.reelbox{width:min(78vw,310px)}.bts{max-width:260px}}
 @media(max-width:600px){.steps{grid-template-columns:minmax(0,1fr)}.card p{display:none}.arws{display:none}header{justify-content:center}nav a{padding:0 10px}}
 /* motion: hero entrance, live logo and reel ring, counters, scroll reveal, card and button feedback, player transitions */
@@ -300,7 +330,7 @@ dialog[open]::backdrop{animation:fade .3s ease}
 </section>
 
 <section class="rows band" id="work">
-  <div class="wrap" id="rows"></div>
+  <div class="wrap"><div class="flt" id="flt" role="group" aria-label="סינון עבודות לפי תחום"></div><div id="rows"></div></div>
 </section>
 
 <section class="how band" id="how">
@@ -346,13 +376,23 @@ dialog[open]::backdrop{animation:fade .3s ease}
     <div>
       <h2>רוצים סרטון כזה לעסק שלכם?</h2>
       <p>ספרו לי מה אתם מוכרים ולמי, ואחזור אליכם עם רעיון לסרטון והצעת מחיר.</p>
+      <form class="qf" id="qf" novalidate>
+        <h3>בקשת הצעה מהירה</h3>
+        <fieldset><legend>מה התחום שלכם?</legend><div class="opts"><label><input type="radio" name="biz" value="מסעדה או אוכל"><span>מסעדה או אוכל</span></label><label><input type="radio" name="biz" value="נדל&quot;ן"><span>נדל"ן</span></label><label><input type="radio" name="biz" value="הייטק וסייבר"><span>הייטק וסייבר</span></label><label><input type="radio" name="biz" value="מותג אישי"><span>מותג אישי</span></label><label><input type="radio" name="biz" value="חנות או מוצר"><span>חנות או מוצר</span></label><label><input type="radio" name="biz" value="אחר"><span>אחר</span></label></div></fieldset>
+        <fieldset><legend>מה הסרטון צריך לעשות?</legend><div class="opts"><label><input type="radio" name="goal" value="להביא לקוחות חדשים"><span>להביא לקוחות חדשים</span></label><label><input type="radio" name="goal" value="להשיק מוצר או מבצע"><span>להשיק מוצר או מבצע</span></label><label><input type="radio" name="goal" value="לחזק את המותג"><span>לחזק את המותג</span></label><label><input type="radio" name="goal" value="סדרה או תוכן קבוע לרשתות"><span>סדרה או תוכן קבוע לרשתות</span></label></div></fieldset>
+        <fieldset><legend>תקציב משוער <small>(לא חובה)</small></legend><div class="opts"><label><input type="radio" name="bud" value="עד 2,000 ₪"><span>עד 2,000 ₪</span></label><label><input type="radio" name="bud" value="2,000 עד 5,000 ₪"><span>2,000 עד 5,000 ₪</span></label><label><input type="radio" name="bud" value="5,000 עד 10,000 ₪"><span>5,000 עד 10,000 ₪</span></label><label><input type="radio" name="bud" value="מעל 10,000 ₪"><span>מעל 10,000 ₪</span></label><label><input type="radio" name="bud" value="עוד לא יודע/ת"><span>עוד לא יודע/ת</span></label></div></fieldset>
+        <div class="two"><label class="tx"><span>שם <small>(לא חובה)</small></span><input type="text" name="nm" autocomplete="name" maxlength="60"></label><label class="tx"><span>שם העסק <small>(לא חובה)</small></span><input type="text" name="bn" autocomplete="organization" maxlength="80"></label></div>
+        <p class="err" id="qerr" role="alert"></p>
+        <button class="btn send" type="submit">שליחה בוואטסאפ</button>
+        <p class="note">ההודעה נפתחת אצלכם בוואטסאפ, מוכנה לשליחה. שום דבר לא נשמר באתר.</p>
+      </form>
     </div>
-    <ul class="cl">
+    <div><p class="or">או פנו ישירות:</p><ul class="cl">
       <li><a class="btn" href="https://wa.me/972547756671?text=%D7%94%D7%99%D7%99%2C%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%AA%D7%99%D7%A7%20%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%95%D7%AA%20%D7%A9%D7%9C%20VisionGen%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%A1%D7%A8%D7%98%D7%95%D7%9F%20%D7%9C%D7%A2%D7%A1%D7%A7%20%D7%A9%D7%9C%D7%99" target="_blank" rel="noopener">וואטסאפ</a><span dir="ltr">054-775-6671</span></li>
       <li><a class="btn ln" href="https://www.instagram.com/visiongen.ai/" target="_blank" rel="noopener">אינסטגרם</a><span dir="ltr">@visiongen.ai</span></li>
       <li><a class="btn ln" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Shaymal12@gmail.com" target="_blank" rel="noopener">מייל</a><span dir="ltr">Shaymal12@gmail.com</span><button class="cp" type="button" data-c="Shaymal12@gmail.com">העתקה</button></li>
       <li><button class="btn ln cpb" type="button" data-c="054-775-6671">העתקת מספר</button><span dir="ltr">054-775-6671</span></li>
-    </ul>
+    </ul></div>
   </div>
 </section>
 
@@ -410,6 +450,9 @@ const mm=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
 const tot=W.reduce((a,w)=>a+w.s,0);
 document.getElementById('figs').innerHTML=[[W.length,'עבודות בתיק'],[Math.round(tot/60)+' דק\'','של וידאו מוגמר'],['9:16','מוכן לרשתות']].map(([a,b])=>`<li><strong>${esc(a)}</strong><span>${esc(b)}</span></li>`).join('');
 const card=w=>`<button class="card" type="button" data-f="${esc(w.f)}" aria-label="צפייה: ${esc(w.t)}"><div class="shot"><img src="/portfolio/p/${esc(w.f)}.jpg" alt="${esc(w.t)}" loading="lazy"><video muted loop playsinline preload="none" data-src="/portfolio/v/${esc(w.f)}.mp4"></video><span class="k">${esc(w.k)}</span><span class="dur">${mm(w.s)}</span><span class="pl"><svg viewBox="0 0 16 16"><path d="M3 1l12 7-12 7z" fill="#111"/></svg></span></div><h3>${esc(w.t)}</h3><p>${esc(w.d)}</p></button>`;
+const G={Landwer_Raanana_v24:'food',R5_Cafe_Sketch_30s:'food',Shviro_RealEstate:'re',R4_Villa_RealEstate:'re',The_Voice_final_ig:'cy','Stranger_Danger_2.0_SHORT_v5_1080p':'cy',Scammers_Anonymous_final_ig:'cy',Gone_Phishing:'cy',NYC_Personal_Brand:'pb',FREEFALL_S1E1_iPhone:'ser',RANSOM_LIVE_S1E1_iPhone:'ser',HH_final_1080:'an',Trilogy_Promo:'an',Jonah_FINAL_with_card:'an',Noah_FINAL:'an',David_and_Goliath_FINAL:'an'};
+const GN=[['','הכול'],['food','מסעדות ואוכל'],['re','נדל"ן'],['cy','הייטק וסייבר'],['pb','מיתוג אישי'],['ser','סדרות'],['an','אנימציה']];
+let flt='';
 document.getElementById('rows').innerHTML=R.map(([id,h,p])=>`<div class="row"><div class="rh"><div><h2>${esc(h)}</h2><p>${esc(p)}</p></div><div class="arws"><button class="arw" type="button" data-d="-1" aria-label="אחורה">›</button><button class="arw" type="button" data-d="1" aria-label="קדימה">‹</button></div></div><div class="track" tabindex="0" aria-label="${esc(h)}">${W.filter(w=>w.c===id).map(card).join('')}</div></div>`).join('');
 const FEAT=['Landwer_Raanana_v24','FREEFALL_S1E1_iPhone','David_and_Goliath_FINAL'],FP={Landwer_Raanana_v24:'feat_landwer',FREEFALL_S1E1_iPhone:'feat_freefall',David_and_Goliath_FINAL:'feat_david'};
 document.getElementById('fgrid').innerHTML=FEAT.map((f,i)=>{const w=W.find(x=>x.f===f);return `<button class="card fc" type="button" data-f="${esc(w.f)}" aria-label="צפייה: ${esc(w.t)}"><div class="shot"><img src="/portfolio/p/${FP[f]}.jpg" alt="${esc(w.t)}" loading="lazy"><video muted loop playsinline preload="none" poster="/portfolio/p/${FP[f]}.jpg" data-src="/portfolio/v/${FP[f]}.mp4" aria-hidden="true"></video><span class="k">${esc(w.k)}</span><span class="no" aria-hidden="true">0${i+1}</span><span class="pl"><svg viewBox="0 0 16 16"><path d="M3 1l12 7-12 7z" fill="#111"/></svg></span></div><h3>${esc(w.t)}</h3><p>${esc(w.d)}</p><span class="go">לצפייה בסרטון המלא · ${mm(w.s)}</span></button>`}).join('');
@@ -417,6 +460,11 @@ document.getElementById('bts').innerHTML=W.filter(w=>w.c==='bts').map(card).join
 const upd=t=>{const r=t.closest('.row');if(!r)return;const [b,f]=r.querySelectorAll('.arw');const x=Math.abs(t.scrollLeft),mx=t.scrollWidth-t.clientWidth;b.disabled=x<4;f.disabled=x>mx-4;b.parentNode.style.visibility=mx>4?'':'hidden'};
 const tracks=[...document.querySelectorAll('.track')];
 tracks.forEach(t=>{upd(t);t.addEventListener('scroll',()=>upd(t),{passive:true})});
+const fl=document.getElementById('flt');
+fl.innerHTML='<b>התחום שלכם:</b>'+GN.map(([g,n])=>`<button class="chip" type="button" data-g="${g}" aria-pressed="${g===''}">${esc(n)}<small>${g?Object.values(G).filter(x=>x===g).length:Object.keys(G).length}</small></button>`).join('');
+fl.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;flt=b.dataset.g;fl.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));
+ document.querySelectorAll('#rows .row').forEach(r=>{let n=0;r.querySelectorAll('.card').forEach(c=>{const on=!flt||G[c.dataset.f]===flt;c.hidden=!on;if(on)n++});r.hidden=!n;const t=r.querySelector('.track');t.scrollLeft=0;upd(t)});
+ const wk=document.getElementById('work');if(wk.getBoundingClientRect().top<0)wk.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
 const ro=new ResizeObserver(()=>tracks.forEach(upd));tracks.forEach(t=>ro.observe(t));
 document.getElementById('rows').addEventListener('click',e=>{const a=e.target.closest('.arw');if(!a)return;const t=a.closest('.row').querySelector('.track'),fwd=+a.dataset.d>0,tr=t.getBoundingClientRect(),cs=[...t.children];const vis=cs.filter(c=>{const r=c.getBoundingClientRect();return r.left>=tr.left-2&&r.right<=tr.right+2});let tg;if(fwd){const last=vis.length?cs.indexOf(vis[vis.length-1]):0;tg=cs[Math.min(cs.length-1,last+1)]}else{const first=vis.length?cs.indexOf(vis[0]):0;tg=cs[Math.max(0,first-Math.max(1,vis.length))]}if(tg)tg.scrollIntoView({inline:'start',block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
 const hover=matchMedia('(hover:hover)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -446,7 +494,7 @@ const finish=()=>{stopAuto();hint.classList.remove('on');dv.pause();dv.removeAtt
 const closeV=()=>{if(viaHash&&location.hash==='#watch'){viaHash=false;history.back();setTimeout(()=>{if(dlg.open)finish()},350)}else finish()};
 window.addEventListener('hashchange',()=>{if(location.hash!=='#watch'&&dlg.open){viaHash=false;finish()}});
 if(location.hash==='#watch')try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}
-document.addEventListener('click',e=>{const c=e.target.closest('.card,[data-open]');if(!c)return;opener=c;dv.muted=false;const w=W.find(x=>x.f===(c.dataset.f||c.dataset.open));list=c.classList.contains('fc')?FEAT.map(f=>W.find(x=>x.f===f)):W.filter(x=>x.c===w.c);if(list.length<2)list=W;open(list.indexOf(w))});
+document.addEventListener('click',e=>{const c=e.target.closest('.card,[data-open]');if(!c)return;opener=c;dv.muted=false;const w=W.find(x=>x.f===(c.dataset.f||c.dataset.open));list=c.classList.contains('fc')?FEAT.map(f=>W.find(x=>x.f===f)):W.filter(x=>x.c===w.c&&(!flt||!c.closest('#rows')||G[x.f]===flt));if(list.length<2)list=W;open(list.indexOf(w))});
 nx.addEventListener('click',()=>go(cur+1,'up'));
 pv.addEventListener('click',()=>go(cur-1,'down'));
 document.getElementById('close').addEventListener('click',closeV);
@@ -475,6 +523,12 @@ bab.addEventListener('pointerdown',e=>{bd=true;bab.classList.add('drag');px(e);t
 bab.addEventListener('pointermove',e=>{if(bd)px(e)});
 ['pointerup','pointercancel'].forEach(t=>bab.addEventListener(t,()=>{bd=false}));
 if(!still&&'IntersectionObserver' in window){const hio=new IntersectionObserver(es=>{if(!es.some(e=>e.isIntersecting))return;hio.disconnect();const t0=performance.now(),k=[50,30,70,50];const st=n=>{if(bd)return;const q=(n-t0)/700,i=Math.floor(q);if(i>=3){setP(50);return}const f=q-i,ee=f<.5?2*f*f:1-Math.pow(-2*f+2,2)/2;setP(k[i]+(k[i+1]-k[i])*ee);requestAnimationFrame(st)};setTimeout(()=>requestAnimationFrame(st),500)},{threshold:.4});hio.observe(bab)}
+const qf=document.getElementById('qf'),qerr=document.getElementById('qerr');
+qf.addEventListener('change',()=>{qerr.textContent=''});
+qf.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(qf),v=k=>(d.get(k)||'').toString().trim();
+ if(!v('biz')||!v('goal')){qerr.textContent=!v('biz')?'בחרו תחום כדי שאדע איזה סרטון להציע.':'בחרו מה הסרטון צריך לעשות.';(qf.querySelector(`input[name=${!v('biz')?'biz':'goal'}]`)).focus();return}
+ const L=['היי, אשמח להצעת מחיר לסרטון.','תחום: '+v('biz'),v('bn')&&'שם העסק: '+v('bn'),'מטרה: '+v('goal'),v('bud')&&'תקציב משוער: '+v('bud'),v('nm')&&'שם: '+v('nm')].filter(Boolean);
+ window.open('https://wa.me/972547756671?text='+encodeURIComponent(L.join('\n')),'_blank','noopener')});
 const fab=document.getElementById('fab'),hc=document.querySelector('.hero .ctas'),ct=document.getElementById('contact');let ft=0;
 const onF=()=>{ft=0;const on=hc.getBoundingClientRect().bottom<0&&ct.getBoundingClientRect().top>innerHeight*.85;fab.classList.toggle('on',on);fab.tabIndex=on?0:-1};
 addEventListener('scroll',()=>{if(!ft){ft=1;requestAnimationFrame(onF)}},{passive:true});addEventListener('resize',onF);onF();
@@ -490,7 +544,7 @@ addEventListener('scroll',()=>{if(!tk){tk=1;requestAnimationFrame(onS)}},{passiv
 if(!rm){
 document.querySelectorAll('.figs strong').forEach((el,i)=>{const m=el.textContent.match(/^(\d+)(.*)$/);if(!m||m[2].charAt(0)===':')return;const n=+m[1],rest=m[2],t0=performance.now()+550+i*140,d=1400;el.textContent='0'+rest;const f=t=>{const p=Math.min(1,Math.max(0,(t-t0)/d)),e=1-Math.pow(1-p,3);el.textContent=Math.round(n*e)+rest;if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
 if('IntersectionObserver' in window){
-const els=[...document.querySelectorAll('.rh,.fc,#work .card,.ba h2,.ba .sub,.path li,.bab,.how h2,.how .sub,.steps li,.bts,.contact .wrap>*,footer .flogo')].filter(el=>el.getBoundingClientRect().top>innerHeight*.92);
+const els=[...document.querySelectorAll('.rh,.fc,#work .card,.ba h2,.ba .sub,.path li,.bab,.how h2,.how .sub,.steps li,.bts,.contact .wrap>*,.flt,footer .flogo')].filter(el=>el.getBoundingClientRect().top>innerHeight*.92);
 const rio=new IntersectionObserver(es=>{es.filter(e=>e.isIntersecting).forEach((e,i)=>{const el=e.target,dl=Math.min(i,6)*80;rio.unobserve(el);el.style.setProperty('--d',dl+'ms');el.classList.add('in');setTimeout(()=>{el.classList.remove('rv','in');el.style.removeProperty('--d')},800+dl)})},{rootMargin:'0px 0px -6% 0px',threshold:.12});
 els.forEach(el=>{el.classList.add('rv');rio.observe(el)});
 }
