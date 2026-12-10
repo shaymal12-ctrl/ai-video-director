@@ -28,24 +28,32 @@
     border: 4px solid rgba(255, 255, 255, .78); border-radius: 22px;
     background: rgba(255, 255, 255, .26);
     backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
-    display: flex; align-items: center; justify-content: center;
+    overflow: hidden;
   }
-  .swipe-hint__frame svg { width: 20%; height: auto; margin-right: 16%; }
+  /* two identical play icons stacked: the feed scrolls up one slot on each swipe */
+  .swipe-hint__track { position: absolute; inset: 0; animation: feed 2.6s ease-in-out infinite; }
+  .swipe-hint__slot { height: 100%; display: flex; align-items: center; justify-content: center; }
+  .swipe-hint__slot svg { width: 20%; height: auto; margin-right: 14%; }
+  @keyframes feed {
+    0%, 23%  { transform: translateY(0); }
+    37%, 99% { transform: translateY(-100%); }
+    100%     { transform: translateY(0); }
+  }
 
   /* solid white pointing hand: presses at the bottom, slides up, lifts off, repeats */
   .swipe-hint__hand {
-    position: absolute; width: 40%; left: 50%; top: 10%;
+    position: absolute; width: 34%; left: 57%; top: -6%;
+    transform-origin: 62% 80%;            /* pivot at the wrist */
     filter: drop-shadow(0 6px 12px rgba(0, 0, 0, .35));
-    animation: swipe-up 1.9s cubic-bezier(.45, .05, .25, 1) infinite;
+    animation: swipe-up 2.6s cubic-bezier(.4, 0, .2, 1) infinite;
   }
   .swipe-hint.is-visible .swipe-hint__hand { animation-play-state: running; }
 
   @keyframes swipe-up {
-    0%   { transform: translateY(38%) scale(1.04); opacity: 0; }
-    12%  { transform: translateY(38%) scale(.96);  opacity: 1; }
-    62%  { transform: translateY(-18%) scale(.96); opacity: 1; }
-    80%  { transform: translateY(-26%) scale(1.04); opacity: 0; }
-    100% { transform: translateY(-26%) scale(1.04); opacity: 0; }
+    0%, 23%  { transform: rotate(-112deg) translate(0, 0); }      /* finger rests, pointing at the play */
+    37%      { transform: rotate(-12deg) translate(0, -10%); }   /* flick up */
+    77%      { transform: rotate(-4deg) translate(0, -12%); }    /* hold up */
+    100%     { transform: rotate(-112deg) translate(0, 0); }     /* back down */
   }
 
   .swipe-hint__text {
@@ -64,21 +72,22 @@
   <div class="swipe-hint" id="swipeHint" role="button" aria-label="החלק למעלה לסרטון הבא">
     <div class="swipe-hint__stage">
       <div class="swipe-hint__frame">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M7 4.2c0-1 1.1-1.6 2-1.1l11 7.1c.8.5.8 1.7 0 2.2L9 19.6c-.9.6-2-.1-2-1.1z" fill="#fff"/>
-        </svg>
+        <div class="swipe-hint__track">
+          <div class="swipe-hint__slot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.2c0-1 1.1-1.6 2-1.1l11 7.1c.8.5.8 1.7 0 2.2L9 19.6c-.9.6-2-.1-2-1.1z" fill="#fff"/></svg></div>
+          <div class="swipe-hint__slot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.2c0-1 1.1-1.6 2-1.1l11 7.1c.8.5.8 1.7 0 2.2L9 19.6c-.9.6-2-.1-2-1.1z" fill="#fff"/></svg></div>
+        </div>
       </div>
       <!-- pointing hand (original drawing): index up, thumb out, three folded fingers -->
       <svg class="swipe-hint__hand" viewBox="0 0 124 160" aria-hidden="true">
         <path fill="#fff" d="
-          M34 22 A15 15 0 0 1 64 22 L64 62
-          C64 52 86 52 86 64 L86 68
+          M38 22 A12 12 0 0 1 62 22 L62 62
+          C62 52 86 52 86 64 L86 68
           C86 58 106 59 106 71 L106 78
           C106 70 120 72 120 84 L120 112
           C120 136 104 154 80 154 L60 154
           C46 154 38 147 32 137 L10 104
-          C4 95 14 84 24 91 L34 100 Z"/>
-        <path d="M64 68 V80 M86 72 V82 M106 82 V90" stroke="#d6d6d6" stroke-width="2" stroke-linecap="round" fill="none"/>
+          C4 95 14 84 24 91 L38 102 Z"/>
+        <path d="M62 68 V80 M86 72 V82 M106 82 V90" stroke="#d6d6d6" stroke-width="2" stroke-linecap="round" fill="none"/>
       </svg>
     </div>
     <div class="swipe-hint__text">החלק/החליקי למעלה לסרטון הבא</div>
