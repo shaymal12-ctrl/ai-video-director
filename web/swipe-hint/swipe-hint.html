@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swipe hint</title>
+<style>
+  /* ===== Demo page only (your video goes here) ===== */
+  html, body { margin: 0; height: 100%; background: #000; font-family: "Heebo", "Assistant", Arial, sans-serif; }
+  .video-wrap { position: relative; width: 100%; height: 100%; overflow: hidden; background: #111; }
+  .video-wrap video, .video-wrap .demo-bg { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .demo-bg { background: linear-gradient(160deg, #3b2f25, #1a1512 60%, #0b0a09); }
+
+  /* ===== Swipe hint (copy from here) ===== */
+  .swipe-hint {
+    position: absolute; inset: 0; z-index: 50;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px;
+    background: rgba(0, 0, 0, .38);
+    transition: opacity .35s ease;
+    -webkit-user-select: none; user-select: none; touch-action: none;
+  }
+  .swipe-hint.is-hidden { opacity: 0; pointer-events: none; }
+
+  .swipe-hint__stage { position: relative; width: min(46vw, 190px); aspect-ratio: 1.15 / 1; }
+
+  /* rounded frame with the play triangle */
+  .swipe-hint__frame {
+    position: absolute; left: 0; right: 0; top: 18%; height: 58%;
+    border: 3px solid rgba(255, 255, 255, .55); border-radius: 18px;
+    background: rgba(255, 255, 255, .12);
+    backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .swipe-hint__frame svg { width: 30%; height: auto; margin-inline-start: 4%; }
+
+  /* the hand: swipes from bottom to top, then fades and repeats */
+  .swipe-hint__hand {
+    position: absolute; width: 60%; left: 48%; top: 34%;
+    transform-origin: 30% 20%;
+    animation: swipe-up 1.8s cubic-bezier(.45, .05, .25, 1) infinite;
+    filter: drop-shadow(0 4px 10px rgba(0, 0, 0, .35));
+  }
+  /* a soft trail under the fingertip */
+  .swipe-hint__trail {
+    position: absolute; left: 60%; top: 14%; width: 12px; height: 66%;
+    border-radius: 10px;
+    background: linear-gradient(to top, rgba(255,255,255,0), rgba(255,255,255,.55));
+    transform-origin: bottom center;
+    animation: trail 1.8s cubic-bezier(.45, .05, .25, 1) infinite;
+  }
+
+  @keyframes swipe-up {
+    0%   { transform: translateY(45%) scale(1);   opacity: 0; }
+    12%  { transform: translateY(45%) scale(.94); opacity: 1; }   /* finger presses */
+    62%  { transform: translateY(-48%) scale(.94); opacity: 1; }  /* drags up */
+    78%  { transform: translateY(-58%) scale(1);  opacity: 0; }   /* lifts off */
+    100% { transform: translateY(-58%) scale(1);  opacity: 0; }
+  }
+  @keyframes trail {
+    0%, 12% { transform: scaleY(0); opacity: 0; }
+    20%     { opacity: 1; }
+    62%     { transform: scaleY(1); opacity: .9; }
+    80%,100%{ transform: scaleY(1); opacity: 0; }
+  }
+
+  .swipe-hint__text {
+    color: #fff; font-weight: 700; font-size: clamp(18px, 5.2vw, 30px); text-align: center;
+    padding: 0 16px; text-shadow: 0 2px 10px rgba(0, 0, 0, .6);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .swipe-hint__hand, .swipe-hint__trail { animation-duration: 3.6s; }
+  }
+</style>
+</head>
+<body>
+
+<div class="video-wrap" id="player">
+  <!-- Replace with your <video src="..." autoplay muted playsinline loop></video> -->
+  <div class="demo-bg"></div>
+
+  <!-- ===== Swipe hint markup (copy) ===== -->
+  <div class="swipe-hint" id="swipeHint" role="button" aria-label="החלק למעלה לסרטון הבא">
+    <div class="swipe-hint__stage">
+      <div class="swipe-hint__frame">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17l15-8.5z" fill="#fff"/></svg>
+      </div>
+      <div class="swipe-hint__trail"></div>
+      <!-- hand pointer (original drawing) -->
+      <svg class="swipe-hint__hand" viewBox="0 0 100 130" aria-hidden="true">
+        <path fill="#fff" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" d="
+          M30 12 C30 4 44 4 44 12 L44 58
+          C44 52 57 51 57 59 L57 64
+          C57 57 70 57 70 65 L70 70
+          C70 63 83 64 83 72 L83 96
+          C83 114 72 126 54 126 L46 126
+          C34 126 27 120 21 110 L9 88
+          C5 81 14 74 21 80 L30 90 Z"/>
+        <path d="M44 64 V80 M57 66 V80 M70 71 V80" stroke="#1d1d1d" stroke-width="2.5" stroke-linecap="round" opacity=".55"/>
+      </svg>
+    </div>
+    <div class="swipe-hint__text">החלק/החליקי למעלה לסרטון הבא</div>
+  </div>
+</div>
+
+<script>
+/* ===== Swipe hint behaviour (copy) =====
+   - Hides on a real swipe up (or tap) and calls onSwipeUp().
+   - Shows only once per visitor (remove the localStorage lines to show it every time). */
+(function () {
+  var hint = document.getElementById('swipeHint');
+  var player = document.getElementById('player');
+  var KEY = 'swipeHintSeen';
+
+  function onSwipeUp() {
+    // TODO: go to your next video here, e.g. window.location.href = '/video/next';
+  }
+
+  try { if (localStorage.getItem(KEY)) hint.classList.add('is-hidden'); } catch (e) {}
+
+  function dismiss() {
+    hint.classList.add('is-hidden');
+    try { localStorage.setItem(KEY, '1'); } catch (e) {}
+  }
+
+  var startY = null;
+  player.addEventListener('touchstart', function (e) { startY = e.touches[0].clientY; }, { passive: true });
+  player.addEventListener('touchend', function (e) {
+    if (startY === null) return;
+    var dy = startY - e.changedTouches[0].clientY;
+    startY = null;
+    if (dy > 60) { dismiss(); onSwipeUp(); }
+  });
+  player.addEventListener('wheel', function (e) { if (e.deltaY > 30) { dismiss(); onSwipeUp(); } }, { passive: true });
+  hint.addEventListener('click', dismiss);
+})();
+</script>
+</body>
+</html>
