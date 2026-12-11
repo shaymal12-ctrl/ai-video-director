@@ -120,6 +120,11 @@ before spending a credit; test the riskiest moment first.
 
 ## "What do you want to be?" – Omri Yona (1st place, Reichman University challenge, Dec 2026, $1,500)
 
+Brief (public page, adarena.app/challenges/runi): "Why study for an undergraduate degree at
+Reichman University?" — a Hebrew AI film about undergraduate study at Reichman. 8 Nov–3 Dec 2026,
+$7,000 total, 35 prize places. The full brief (audience, length, must-haves) is behind the login;
+ask the user for a screenshot if we need it. Note how the winner answered the "why" question
+without a single fact about the university.
 176 entries. Full shot-by-shot breakdown: ad-case-studies.md, "What do you want to be when you
 grow up?". The short version for institution / brand-purpose challenges:
 - The winner did not list features. It took **one question everyone knows** whose answer is the
