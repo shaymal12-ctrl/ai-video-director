@@ -136,3 +136,18 @@ grow up?". The short version for institution / brand-purpose challenges:
 - Product proof is hidden inside the jokes: each payoff has a faculty tag, so the ad is also the
   programme list.
 - CTA = one concrete action from the brief (open day), on a clean brand-colour card.
+
+## "How much rent do you pay?" – NEWSKOOL (1st place, Le Général "Above the city", Dec 2026, $1,000)
+
+Brand: Le Général, a 41-floor tower in Bat Yam (presale). 25 winners. Full breakdown:
+ad-case-studies.md. Lessons for real-estate / place challenges (and Le Général 2027, opening
+13 Dec 2026, $15,000, 30 winners):
+- **Hijack a trend the audience already watches** (street interviews). The first second must look
+  like content, not like an ad.
+- **POV walk-and-talk tour:** the viewer asks, the presenter answers; every question unlocks one
+  brief feature. Say the numbers out loud (41 floors).
+- **Switch registers at the end:** a minute of phone realism, then 6-8 s of polished cinema with
+  the logo and the offer. The judges got both "native social" and "premium brand".
+- CTA = the brand's real business goal (presale now).
+- Beat it with: a faster hook, a stronger personality/comedy than the winner's body-focused
+  framing, a set-up for the ending, and in-camera door transitions.

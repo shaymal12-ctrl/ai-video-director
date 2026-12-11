@@ -258,3 +258,71 @@ insurance, career platforms, cities/municipalities, any brand whose product is "
 - Write the four kid lines first and test them on a person: each must be funny/true in under 2 s.
 - Captions: 2 lines, the punch word in the brand colour; the field tag in a fixed corner.
 - Pacing: hold kids 2-2.5 s (the laugh), adults 1.5-2 s, speed up before the twist, end card ≤3 s.
+
+## Case: "כמה את משלמת שכירות?" – NEWSKOOL (AdArena, Le Général "Above the city", 1st place, Dec 2026)
+
+Source: adarena.app/challenges/legeneral (25 winners; 1st place $1,000 + 500 XP). Studied from the
+user's screen recording (exports/refs/legeneral_winner/). Brand: Le Général, a 41-floor tower
+in Bat Yam (apartments + office floors + boutique hotel + residents' club + rooftop pool),
+selling presale. The ad is about 62 s; it loops back at about 64 s.
+
+Format: a **hijacked street-interview trend** that turns into a **POV walking tour**. The camera is
+the off-screen interviewer (the viewer). Very few hard cuts: long, handheld, phone-style takes
+(15-27 s) with whip/walk-through transitions between spaces, then a fast, cinematic brand ending.
+Photoreal UGC look, one presenter (young woman in gym wear), Hebrew dialogue with plain white captions.
+
+| # | Time | What we see | Beat | Function | Camera | Dialogue / text |
+|---|---|---|---|---|---|---|
+| 1 | 0-5 | Promenade in Bat Yam, towers and palms; a woman walks towards the phone | Street-interview open | Hook: a trend everyone recognises | Handheld phone, eye level | Off-screen: "סליחה… כמה את משלמת שכירות בבת ים?" |
+| 2 | 5-12 | She stops, smiles, answers to the lens | The turn | Swaps rent for buying | MCU, handheld | "אז האמת שבדיוק קניתי פה דירה, בפרויקט החדש לה ז'נרל" |
+| 3 | 12-15 | — | The ask | Turns the ad into a tour | Same take | "יש מצב את עושה לי סיור בפרויקט?" "יאללה בוא!" |
+| 4 | 15-23 | She opens a glass door: lobby with a piano, people in suits | Lobby | Proof 1: scale and status | Follow-cam through the door, then walking backwards | "יפה פה" · "אז זה בניין של ארבעים ואחת קומות" · "יש פה משרדים, קומות מסחר" · "נראה לי שאפילו יש כאן מלון בוטיק" |
+| 5 | 23-29 | Bright apartment, kitchen island, balcony to the sea | The apartment | Proof 2: the product | Walk-and-talk, she points | "שם המרפסת" · "תגידי, יש פה חדר כושר?" · "עדיין לא הבנת איפה אתה נמצא, אה?" |
+| 6 | 29-37 | Residents' club, gym | Amenities | Proof 3 + banter | Follow from behind, turn | "תקשיב, יש פה קלאב לדיירים בלבד עם חדר כושר" · "בריכה…" "כן, בוא נרד לראות" |
+| 7 | 37-43 | Lounge; the viewer's hand clinks a red drink with hers | The lifestyle beat | Puts the viewer inside | POV hand in frame, CU | "וואי, מטורף פה" · "יאללה" |
+| 8 | 43-52 | Rooftop infinity pool over the sea and the city | Pool + price | Proof 4 + the offer | Walk out through glass, MCU | "וואי, לא צריך לצאת מפה, אה?" · "תגידי, מה המחירים פה?" · "אז האמת שיש פה פריסייל עכשיו, והמחירים ממש שווים" · "יאללה, אני במים" |
+| 9 | 52-58 | A man in a suit walks along the pool; a hand signs a gold "Le Général" contract book; he jumps in, with a gold light streak | The cinematic button | The viewer "buys" and jumps in | Sudden switch to a polished commercial look | (music) |
+| 10 | 58-64 | The gold line draws up the tower; logo "Le Général – Beyond the sea. Above the city"; "עכשיו במחירי PRESALE" | Brand + CTA | Offer | 3D tower, a drawn line | Super |
+
+### Why it won
+- **Format hijack of a real social trend.** "How much rent do you pay?" street interviews are
+  everywhere on Israeli TikTok/Instagram. The first second reads as content, not as an ad, so
+  people keep watching. The answer flips the trend: "I actually just bought here".
+- **The viewer is the camera.** POV walk-and-talk with an off-screen voice ("tell me, is there a
+  gym?") lets the presenter list every selling point as a natural answer to a question, not as a
+  feature list. Each question = one feature from the brief (41 floors, offices, hotel, club, gym,
+  pool, sea view, presale).
+- **Banter instead of claims.** "You still don't get where you are, huh?" and "You don't need to
+  leave this place" sell the lifestyle in the speaker's own words.
+- **Long unbroken takes feel real**; the walk through doors carries each transition (in-camera, the
+  way our taste notes ask).
+- **Two-register ending.** After a minute of "real" phone footage, it switches to a polished
+  commercial button (signing in gold, the jump, the gold line up the tower). The contrast makes the
+  brand moment feel premium, and the jump is the payoff of "I'm in the water".
+- **The CTA is the brief's business goal:** presale, now.
+
+### What is weak (where to beat it)
+- Attention leans on a revealing outfit and body-focused framing; many shots crop on the chest.
+  It works on a feed but is not our taste and can turn off a premium brand. Win with personality,
+  comedy and the place.
+- Very long takes (27 s) make the middle sag; the hook only lands at 5-8 s.
+- Little sense of who lives there; one presenter, no families, no story arc beyond the tour.
+- The commercial ending is not set up (who is the man in the suit?).
+
+### Reusable formula
+Real social trend as the first 2 s (street interview / "rate my…" / "a day in my…") → the answer
+flips it to the brand → "show me?" → POV walk-and-talk where each viewer question unlocks one
+feature, answered with banter → the lifestyle beat with the viewer's own hand in frame → the price
+question → offer → switch to a polished cinematic brand button → CTA.
+Works for: real estate, hotels, gyms, restaurants, campuses, malls, any place you can walk through.
+
+### How to make it (Kolbo)
+- One presenter Visual DNA; locations as separate stills (promenade, lobby, apartment, club, pool),
+  all at the same golden-hour light.
+- Seedance 2.5 handheld "smartphone POV, walking backwards in front of her" clips of 8-15 s, with
+  Hebrew lip-sync; each clip ends going through a door/glass so the next clip starts inside the
+  next space (in-camera transition). Test one door transition first.
+- The off-screen interviewer voice is TTS or the user's own voice (voice-direction), slightly louder
+  and closer than the presenter, like a phone mic.
+- Captions: plain white, one line, like the trend itself (not branded) until the ending.
+- Ending: 6-8 s polished shots in a different grade + the brand line + the offer super.
