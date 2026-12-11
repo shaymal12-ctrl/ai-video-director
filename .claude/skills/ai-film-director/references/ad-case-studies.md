@@ -190,3 +190,71 @@ details in inserts → status/arrival montage → plant pays off halfway as tens
 third → silence → betrayal/reveal held on a face → "to be continued".
 Weak spots: no captions visible (the brief lists captions); the shoot-out geography is hard to
 follow; the title is small.
+
+## Case: "What do you want to be when you grow up?" – Omri Yona (AdArena, Reichman University challenge, 1st place, Dec 2026)
+
+Source: adarena.app/watch/e480bbae-… (challenge slug `runi`, 176 entries, 1st place, $1,500 + 500 XP).
+Studied from the user's screen recording (exports/refs/runi_winner/). The ad is about 28 s; the
+recording loops back to shot 1 at 27.9 s. Creator's caption: "Kids in a classroom answer honestly
+and with humour, then a cut to the same people as Reichman graduates".
+
+Stats: 14 shots · average 2.0 s · first cut 1.4 s · the end card holds 3.7 s · fastest section
+13-22 s (shots of 0.9-1.4 s). Vertical, photoreal, warm window light, shallow depth of field.
+Hebrew dialogue with lip-sync and burned-in two-line captions (white line + key words in the brand blue).
+
+| # | Time | What we see | Beat | Function | Camera | Sound / text |
+|---|---|---|---|---|---|---|
+| 1 | 0:00-1.4 | Teacher in a sunny classroom, medium close-up | The question | Hook: a question that everyone has been asked | MCU, slight push-in, 50 mm feel | "מה תרצו להיות כשתהיו גדולים?" |
+| 2 | 1.4-3.5 | Curly-haired boy in a striped shirt, grinning | Kid answer 1 | Comedy setup | CU, eye level | "אני רוצה לדבר כל היום…" |
+| 3 | 3.5-6.0 | Same man as an adult: radio host, ON AIR sign | Payoff 1 | Answer → career | MS profile, slow move | Field-of-study tag top right: "תקשורת" |
+| 4 | 6.0-8.8 | Girl, pink shirt, arms crossed, sassy | Kid answer 2 | Character comedy | CU | "אני רוצה להיות זאת שתמיד צודקת. גם מול אמא" |
+| 5 | 8.8-11.1 | Adult lawyer with case files, sly look up | Payoff 2 | — | MS, look to camera at the end | "משפטים" |
+| 6 | 11.1-13.2 | Red-haired boy, close to the lens | Kid answer 3 | Escalation (bigger joke) | Close-up, wide lens, slight low | "אני רוצה להיות הבוס של הבוס!" |
+| 7-8 | 13.2-15.7 | Adult red-haired man sketching on glass, then his app on a laptop | Payoff 3 (2 quick shots) | Speeds up | OTS, then insert | "יזמות" |
+| 9 | 15.7-18.2 | Girl with braids, soft and sincere | Kid answer 4 | Heart beat (after 3 jokes) | CU | "אני רוצה שכולם יפסיקו לריב בהפסקה." |
+| 10 | 18.2-20.1 | Adult woman walking past national flags | Payoff 4 | Emotional peak | Walking towards the camera, tracking back | "ממשל ודיפלומטיה" |
+| 11 | 20.1-21.4 | Boy in a grey hoodie, shrugs | The twist | Breaks the pattern: no answer | CU | "לא יודע…" |
+| 12 | 21.4-22.3 | Teacher smiles warmly | Reaction | Gives permission | MS | (no line) |
+| 13 | 22.3-24.3 | Students relaxing on the campus lawn | Reframe | The brand promise as a punchline | Wide, static | Super: "עוד לא יודעים? מעולה." |
+| 14 | 24.3-28.0 | Brand-blue end card | CTA | Logo + action | Graphic | "בואו לגלות." + logo + "מחכים לכם ביום הפתוח" |
+
+### Why it won
+- **One universal question as the whole concept.** "What do you want to be?" — everyone has been asked
+  it, and the brand (a university) is literally the answer. The brief fit is perfect without a single feature
+  claim.
+- **A repeatable joke engine: kid's honest answer → cut → the same face as an adult professional.** The
+  match on face and character (the same red hair, the same smile) does the storytelling, so no narration
+  is needed. Each payoff = a real faculty name as a small tag, so the ad is also a programme list.
+- **Rule of three plus a turn.** Three funny answers (talk all day / always right / boss of the boss),
+  then one sincere one (stop the fights → diplomacy), then the pattern breaks: "I don't know…". The
+  brand turns the weakness into the hook for its real target audience: "Still don't know? Great."
+- **The audience is the kid who doesn't know.** The ending speaks directly to undecided 18-24 year olds,
+  which is the actual open-day audience. The CTA is concrete: open day.
+- **Casting with clear types and diversity**, warm, nostalgic classroom light vs crisp adult worlds;
+  every kid is a recognisable "type" in one line.
+- **Brand system kept simple:** brand blue only on keywords and the end card, white heavy Hebrew captions,
+  a field tag in the same spot every time.
+
+### What is weak (where to beat it)
+- The adult payoffs are mostly static "job" pictures (some are near-stills) — little performance, and
+  only shot 5 has a look to camera. Give each adult one tiny callback gesture to the kid line (the lawyer
+  crosses her arms just like the girl did).
+- The first 1.3 s is the teacher asking the question: a safe hook. A bolder open would start on the
+  funniest kid answer and then cut to the question.
+- The emotional peak (diplomacy) gets only 1.9 s; the end card holds 3.7 s.
+
+### Reusable formula
+Universal question → honest kid answer → match cut to the same person grown up (tag = the product/
+service) ×3 funny → 1 sincere → pattern break ("I don't know") → brand turns it into the benefit →
+concrete CTA.
+Works for: universities, colleges, courses, banks/savings ("what will you do with your money?"),
+insurance, career platforms, cities/municipalities, any brand whose product is "the future you".
+
+### How to make it (Kolbo)
+- One Visual DNA per kid AND their adult version: make the adult from the kid's sheet ("same person,
+  age 28, keep hair colour, freckles, eye shape") so the match cut reads instantly.
+- Kids: Seedance 2.5 with Hebrew lip-sync (see voice-direction: Hebrew child voices, one take per line,
+  natural pauses); adults: no dialogue, 2-3 s with one camera move each.
+- Write the four kid lines first and test them on a person: each must be funny/true in under 2 s.
+- Captions: 2 lines, the punch word in the brand colour; the field tag in a fixed corner.
+- Pacing: hold kids 2-2.5 s (the laugh), adults 1.5-2 s, speed up before the twist, end card ≤3 s.

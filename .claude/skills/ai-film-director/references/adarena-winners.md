@@ -117,3 +117,17 @@ What we know about the method (his words, translated):
 
 Lesson for us (after Walk in Time was rejected): plan story, music, sound and every shot on paper
 before spending a credit; test the riskiest moment first.
+
+## "What do you want to be?" – Omri Yona (1st place, Reichman University challenge, Dec 2026, $1,500)
+
+176 entries. Full shot-by-shot breakdown: ad-case-studies.md, "What do you want to be when you
+grow up?". The short version for institution / brand-purpose challenges:
+- The winner did not list features. It took **one question everyone knows** whose answer is the
+  brand, and told it through people (kids → the same faces as adults), not through the campus.
+- **The real target is named in the twist:** "I don't know…" → "Still don't know? Great." The
+  insecure undecided viewer is turned into the hero. Find the viewer's worry and make the brand say
+  "that's fine, that's why we exist".
+- Comedy from honest kid lines, then one sincere beat, then the twist: the rule of three + a turn.
+- Product proof is hidden inside the jokes: each payoff has a faculty tag, so the ad is also the
+  programme list.
+- CTA = one concrete action from the brief (open day), on a clean brand-colour card.
