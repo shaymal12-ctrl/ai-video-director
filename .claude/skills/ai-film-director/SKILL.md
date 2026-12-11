@@ -42,6 +42,7 @@ Read the reference that fits the step you are on:
 | Kolbo's own model rules (Seedance 2.5 Locked Intro, Draft → finals, Hebrew routes) | `references/prompting.md` §6 + `kolbo://skill/` |
 | Automatic QC of a draft or final: cuts, contact sheets, safe zones, loudness, black/freeze/silence | `video-qc` skill (`qc.py`) |
 | Reference ad breakdowns (incl. FOOH 3D-billboard "break the billboard" product ads), brand-challenge brief checklist, the micro-drama pilot winner "Out of Order" (plants, shot variety, rhythm curve, betrayal cliffhanger), the Le Général real-estate winner "How much rent do you pay?" (street-interview trend → POV walk-and-talk tour → cinematic brand button), the Reichman University winner "What do you want to be?" (kid answer → same face grown up, rule of three + "I don't know" twist; for universities, institutions and "future you" brands), localising for the US market | `references/ad-case-studies.md` |
+| Visual recipes of AdArena winners: camera moves, composition, light, measured colour palettes, captions and prompt words (warm documentary interview, phone-real walk-and-talk, golden-hour luxury montage) and how to combine them | `references/winner-looks.md` |
 | What AdArena judges reward: 12 winner patterns, craft notes, pre-submit score sheet | `references/adarena-winners.md` |
 
 ## The workflow (always in this order)
