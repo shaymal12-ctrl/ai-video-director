@@ -151,3 +151,24 @@ ad-case-studies.md. Lessons for real-estate / place challenges (and Le Général
 - CTA = the brand's real business goal (presale now).
 - Beat it with: a faster hook, a stronger personality/comedy than the winner's body-focused
   framing, a set-up for the ending, and in-camera door transitions.
+
+### Second Le Général entry studied – yuvalbenisti (placement not confirmed)
+Recorded from his Instagram reel (exports/refs/legeneral_yuval/). The opposite approach to the
+winner: a **polished luxury montage**. 36.6 s · 31 shots · average 1.2 s · cuts on the music beat,
+flash cuts of 0.3 s in the last third. No dialogue; kinetic gold/white captions carry the brochure
+copy line by line: "מעבר לים ומעל העיר" → "הכירו את חוויית המגורים של Le Général" → "המציב סטנדרט
+חדש למגורים" → "שילוב מושלם של דירות יוקרה, משרדים ומלון – הכל במקום אחד" → "סקיי לובי לדיירים" →
+"בריכת אינפיניטי" → "ונוף שאין לו סוף" → "יצירה אדריכלית בלב רובע פארק הים" → "במרחק הליכה
+מהטיילת והחוף" → "זו לא רק דירה, זו הגשמת חלום" → "עכשיו בפריסייל – הזמן שלכם להיות הראשונים" →
+logo card "Beyond the Sea. Above the City."
+Shots: the tower at sunset → piano, doorman waving → apartment interiors with sea view →
+bartender + cocktail pour → sky lobby → couple kissing in the infinity pool, then underwater (the
+one wow shot) → fire pit → sneakers on the promenade → a model's face → beach matkot → gym →
+couple on the balcony → logo.
+Strong: every brief feature is named on screen; fast beat-cut rhythm; premium grade; the CTA.
+Weak: it is a brochure with music, with no story, no character and no hook in the first 2 s (it
+opens on the tower); generic stock-model faces; captions do all the work.
+**Lesson from the pair:** the 1st place went to the entry that felt like native social content with
+a human voice (street interview → tour), not to the slick montage. Both name the same features and
+end on presale; the difference is the format and the person. For Le Général 2027: keep the
+feature list and the presale CTA, but carry them inside a story or a character.
