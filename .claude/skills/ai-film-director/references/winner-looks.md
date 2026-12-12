@@ -141,6 +141,24 @@ rich contrast, teal and gold color grade, 35mm, shallow depth of field`
 
 ---
 
+## Look D: "Character + product UI explainer" (Guardio rival entry, reposted by AdArena)
+
+- **Mood:** reassuring tech, from stress to calm.
+- **Camera:** handheld-feeling medium close-ups and close-ups of one character (soft daylight at
+  home, overcast street); over-the-shoulder phone inserts (an incoming call, a block screen);
+  a slow push-in on the face for the emotion turn.
+- **Graphics:** the brand's own white UI screens with a tilted 3D phone; a dark navy grid with
+  floating icons (password field, eye icon); glass AR panels around the character.
+- **Colour:** natural, slightly cool skin and sage/grey wardrobe at home; the protection moment
+  in saturated electric blue; product screens pure white with the brand accent; red only for
+  threats ("Suspected spam").
+- **Type:** big bold sans headlines on the white screens ("The personal security app", "Built by
+  cybersecurity", "Clear steps to fix each one"); small VO captions on the live action.
+- **End:** the CTA as a real app button (blue pill), then the logo.
+- **Prompt words:** `natural window light, medium close-up, woman in her 40s, sage sweater, worried
+  expression, smartphone in hand, realistic skin, glowing blue holographic shield, floating glass UI
+  panels, cinematic depth of field`
+
 ## How to combine them (what the judges rewarded)
 
 - **Body in Look A or Look B.** People, voice and a story give it native social energy.

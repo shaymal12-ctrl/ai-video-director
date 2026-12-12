@@ -129,6 +129,14 @@ product (or character) crosses into the real street → real hand/person receive
 6. **Suggested angles** in the brief are starting points; the brief also says "surprise us":
    pick an angle, then find the unexpected way in (avoid the angle every entrant will use).
 7. Before delivering, check the draft against every line of the brief, in a table.
+8. **Show the real product, not just the logo** (from the Guardio rival entry the arena reposted):
+   2-3 genuine app features in the brand's own UI screens (from the kit, unchanged), placed at
+   the story's turning points, and the brand's official CTA as an on-screen button at the end
+   (e.g. "Run a free scan – No account needed to start"). The story carries the emotion; the UI
+   is the proof.
+9. **One emotion arc that maps to the product:** stress (the problem, shown around the
+   character: pop-up texts, unknown callers) → the product switches on (a visible wow, e.g. a
+   shield) → calm (the same face, relaxed). Same actor, same wardrobe, at home and on the street.
 
 ## Localising for the US market (ages 35-55)
 

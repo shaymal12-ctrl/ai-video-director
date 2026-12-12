@@ -21,6 +21,8 @@ have at least ONE moment the viewer wants to rewatch.
 | **Screen break** | The character pushes/breaks the frame or the UI (caption, border) | Social-native surprise |
 | **FOOH billboard break-out** | Real-looking street + giant curved corner LED billboard; the character's legs/hands cross the screen edge, the product is thrown out and a real hand catches it near the lens (full recipe: ad-case-studies.md, Case 2) | Product launches, app promos, character teasers |
 | **Split screen / before-after wipe** | A gold line wipes the "before" away to reveal the "after" | BTS, renovations, products |
+| **Protection shield wrap** | The character closes her eyes; a translucent blue holographic dome of lock/shield icons builds around her from the floor up (Seedance: "glowing holographic security shield forms around her, floating lock icons, soft blue light on her face"); add a soft glow and a low swell, no beeps (from the Guardio rival entry) | Security, insurance, health, finance: the moment the product starts protecting |
+| **AR threat panels** | Glass UI cards float around the character in a real street (Scam text, Suspicious email, Fake store…), each with an icon and a warning badge; make the panels in code/HTML and composite with a slight parallax and a red flash as each is blocked | Apps and services with several features: show them in the world, not on a phone |
 
 ## 2. Prompting effects in video models
 
