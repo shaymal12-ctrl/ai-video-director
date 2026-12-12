@@ -1,0 +1,336 @@
+# Ad case studies and brand-challenge playbook
+
+Use when making an ad for a brand, especially a creator challenge with a brief (AdArena, brand
+creator programmes), and when studying a reference ad. Each case: what it is, the beat structure,
+why it works, what is weak, and the reusable formula.
+
+## Case 1: "He's a goldfish. The scam is real." (Guardio, taleandtonic.studio, Dec 2026)
+
+A rival entry in the Guardio x AdArena challenge (US audience 35-55, English, 9:16, 37 s).
+Posted as an Instagram Reel with the brand and the challenge as collaborators.
+
+| Time | Beat | Function |
+|---|---|---|
+| 0-1 s | Extreme close-up of a fish eye, pull back | Hook: a strange image, no context |
+| 1-3.5 | A goldfish "genie" on a cloud throne (headset, gold chain); a fishing hook descends. "Your wish is my command." | The villain introduces himself |
+| 3.5-7 | Victim 1 "Dave" at a backyard grill, floating "-70%" sticker. "Dave, your dream grill is 70% off… Tell me your dre—" | Believable everyday scam (shopping) |
+| 7-9.5 | The supplied Guardio blocker screen "Hold up. This site is a scam." + thud. "He didn't even let me finish!" | Product interrupts the villain mid-word |
+| 9.5-13.5 | Victim 2 "Linda", glam birthday, "Limited exclusive, only today!" → blocked again. "She has it TOO?!" | Repeat = rule of three building |
+| 13.5-17 | Fish breaks down: "Why won't anyone believe in magic anymore?!" | Comic emotional low |
+| 17-28 | Hand + phone on brand-blue, app walkthrough (the kit's 18 s footage), second calm narrator lists features | Product explanation |
+| 28-32.7 | "Great. Now I'm just a fish." | Punchline: the villain is defeated |
+| 32.7-37 | Kinetic type "Don't take the bait." with a stroke-drawn fishing line + logo + "Run a security scan" + ding | Pun tagline + required CTA |
+
+Production: AI video characters (glossy Pixar-real style), real kit screens composited onto
+phones, kit walkthrough footage, code/motion-graphics end card, burned-in English captions,
+two TTS voices (character + brand narrator), whimsical music → upbeat product music, a "thud"
+SFX on every block.
+
+**Why it works**
+- Villain point of view: the audience enjoys the scammer failing; the product is the punchline.
+- One pun carries everything (phishing → fish → bait → "Don't take the bait"): the tagline is
+  born from the idea, not glued on.
+- Product interrupts mid-sentence ("Tell me your dre—"): timing gag that shows "blocks before
+  the page loads" without explaining it.
+- Victims are the target audience: suburban dad at a grill, mom with a birthday and handbags,
+  typical US 35-55 names (Dave, Linda) and typical scams (deal of the day, limited offer).
+- Repeated SFX on every block builds a pattern the viewer anticipates.
+- Uses the supplied app screens and walkthrough exactly as the brief demands.
+
+**What is weak (where to beat it)**
+- The product section is 11 s of static walkthrough + VO: energy drops mid-ad. Keep a product
+  block to 4-6 s, or put the product moment inside the story.
+- Generic saturated "AI stock" look, little cinematography.
+- Victims are props: no arc, no emotion. The brief asks "make us laugh, make us cry".
+- Fish/phishing puns are the obvious territory: other entrants (including ours, "Gone
+  Phishing") went there too. In a challenge, the obvious pun is crowded.
+
+**Reusable formula: "the villain narrates"**
+Villain intro (hook) → victim 1 + believable scam → product blocks mid-sentence + signature SFX
+→ victim 2, blocked again → villain breakdown → short product proof (≤6 s) → villain defeated
+one-liner → tagline from the idea + brand CTA.
+
+## Case 2: FOOH 3D-billboard product ad (perfume, @hadas_zlot, Dec 2026)
+
+FOOH = "fake out-of-home": a CGI billboard on a real building that looks like a real street ad,
+then the content breaks out of the screen. 9:16, 14 s, no dialogue, music + SFX.
+
+| Time | Beat | Function |
+|---|---|---|
+| 0-2.5 s | Low angle on a giant curved (anamorphic, corner-wrapped) LED billboard on a Manhattan building, yellow cabs and pedestrians below. Model in a pink dress sits inside the screen, perfume bottle floats beside her | Hook: "is this real?" A believable city shot |
+| 2.5-4 | Her legs swing OUT past the bottom edge of the frame and hang over the street | The rule breaks: screen becomes 3D |
+| 4-6 | She reaches across the screen, takes the bottle, holds it toward the lens | The product becomes the action |
+| 6-7.5 | She tosses / pushes the bottle out of the billboard toward camera | Object crosses from screen to real world |
+| 7.5-9.5 | A real hand in the foreground catches the bottle in the street; the billboard behind stays in focus-ish | Payoff: the viewer "receives" the product |
+| 10-14 | Darkened frame + Instagram logo and handle | Creator signature / CTA |
+
+**Why it works**
+- Trust first, then the break: the first 2 s look like ordinary phone footage of a real ad, so the
+  break-out feels like magic, not CGI.
+- One escalation ladder: inside the screen → body part breaks the frame → object leaves the
+  screen → real hand catches it. Each step crosses one more boundary.
+- The product is the bridge between the two worlds, so it is on screen in every beat.
+- Real-world anchors sell the scale: yellow cabs, scaffolding, pedestrians, overcast daylight,
+  handheld micro-shake.
+- Short (under 10 s of content) and loopable; no language needed, works worldwide.
+
+**What is weak (where to beat it)**
+- The end card is 4 s of a dark static logo: dead air. Use ≤1.5 s or end on the catch.
+- Bottle shape and label drift between the billboard and the hand shot: lock the product with a
+  product DNA / real product photo.
+- No story or twist: add a small joke (the character reacts to the catcher, or the bottle is
+  thrown back).
+
+**The frozen-ad rule (learned the hard way)**
+The ad must open as a FROZEN, ordinary billboard: the model is fully INSIDE the screen in a
+classic still model pose, nothing crosses the frame, only the real street moves (cars, people,
+palm leaves) for 1-2 s. Then the model "wakes up" (blink, head turn), and only then breaks the
+frame. The start image must therefore show the character completely inside the screen; a start
+frame where legs already hang over the facade kills the surprise. Prompt it explicitly: "0-1.5 s
+the person on the billboard is completely frozen like a printed photo, not even blinking; at 1.5 s
+they come to life...". Never trim this frozen beat in the edit.
+
+**Reusable formula: "break the billboard"**
+Real-looking street + anamorphic billboard (2 s) → character/product breaks the frame edge →
+product (or character) crosses into the real street → real hand/person receives it, close to lens
+→ ≤1.5 s brand/handle card.
+
+**How to make it (Kolbo)**
+- Plates: a real or generated photoreal street at a corner building (Times Square, Dizengoff,
+  Azrieli, Rothschild); shoot/generate at a low angle, 20-28 mm, slight handheld.
+- Billboard: describe "giant curved corner LED billboard wrapping around the building corner,
+  anamorphic 3D illusion, visible pixel-grid sheen and screen edge frame".
+- DNAs: the character + the product (real packshot) + the street location.
+- Prompt the break explicitly and in order: "first ... sits inside the screen; then her legs
+  extend past the bottom edge of the screen, casting real shadows on the facade; then she throws
+  the bottle out of the screen toward the camera; a real hand enters bottom-right and catches it".
+- Seedance 2.5 multi-shot, 8-10 s, or two shots joined on the throw (match cut on the bottle).
+- SFX: city ambience, a whoosh as the object leaves the screen, a soft glass "clink" on the
+  catch; music hit on the catch.
+- QC: the screen frame edge must stay fixed while things cross it; product label consistent;
+  the hand has five fingers and a correct grip.
+- Use for: product launches (perfume, drinks, sneakers, phones), app promos (an app screen
+  leaving the billboard into a phone), character teasers (Rachel from "The Test" leaves a
+  billboard on Ayalon).
+
+## Brand-challenge checklist (learned from the Guardio x AdArena brief)
+
+1. **Who is the viewer?** Read the market, language and age line first (Guardio: English (US),
+   US ages 35-55). Everything (names, places, scams, humour, voice accent) follows from it.
+2. **Format**: aspect, length window (Guardio 25-55 s), file type, where to post, collab tags
+   (@guardiosecurity + @adarena.app), max entries, deadline with time zone.
+3. **The one product moment** the brand wants (Guardio: the block happens BEFORE the page
+   loads, never after a sign-in or payment) and the required CTA wording ("Run a security scan").
+4. **Approved wording vs forbidden claims**: no guarantees ("100% safe", "never again", "#1"),
+   no prices/plans/discounts/"free trial", no unsupported features, no telling the viewer their
+   data leaked ("your info may be exposed" only), no invented testimonials or app screens.
+5. **Kit as supplied**: real app screens and walkthrough unchanged, logo rules (min size, clear
+   space, no effects), brand fonts and colours, gradient never behind text.
+6. **Suggested angles** in the brief are starting points; the brief also says "surprise us":
+   pick an angle, then find the unexpected way in (avoid the angle every entrant will use).
+7. Before delivering, check the draft against every line of the brief, in a table.
+8. **Show the real product, not just the logo** (from the Guardio rival entry the arena reposted):
+   2-3 genuine app features in the brand's own UI screens (from the kit, unchanged), placed at
+   the story's turning points, and the brand's official CTA as an on-screen button at the end
+   (e.g. "Run a free scan – No account needed to start"). The story carries the emotion; the UI
+   is the proof.
+9. **One emotion arc that maps to the product:** stress (the problem, shown around the
+   character: pop-up texts, unknown callers) → the product switches on (a visible wow, e.g. a
+   shield) → calm (the same face, relaxed). Same actor, same wardrobe, at home and on the street.
+
+## Localising for the US market (ages 35-55)
+
+- **Names**: Dave, Linda, Mike, Karen, Jen, Steve, Barb, Greg. Avoid Israeli names and places.
+- **Settings**: suburban backyard and grill, cul-de-sac, kitchen island, minivan school pickup,
+  Costco/Target-style big-box store (no real logos), home office, Little League bleachers,
+  Thanksgiving table, retirement-age parents on a porch.
+- **Scams they know**: "USPS/UPS: your package is on hold" texts, unpaid toll (E-ZPass-style)
+  texts, IRS refund, bank "fraud alert", fake Amazon-style order confirmation, Facebook
+  Marketplace overpayment, look-alike store "closing-down sale", grandparent scam, Medicare,
+  AI voice-clone of a family member.
+- **Emotional levers for 35-55**: protecting ageing parents, kids' first phones, family money,
+  the embarrassment of "I should have known".
+- **Humour formats they get instantly**: infomercial, nature documentary, true-crime docuseries,
+  sitcom/mockumentary, cooking show, sports commentary, game show, movie-trailer voice.
+- **Voice**: American English VO (warm, natural, not "radio announcer"); English captions on
+  every line (many watch muted).
+- Keep Hebrew/Israeli flavour for Israeli clients only; ask "who is the viewer?" every time.
+
+## Case: "Out of Order" – wavers (AdArena PilotRush micro-drama, 1st place, Nov 2026)
+
+Breakdown 2026-12-08 from the user's screen recording (84 s incl. 1.3 s player UI; story ~76 s +
+7 s "To be Continued" card). 54 shots, average 1.5 s, 6.4 cuts / 10 s; fastest in the action third
+(21 cuts in 42-63 s), slowest in the reveal (6 cuts in the last 21 s). Photoreal, night, gold +
+navy palette, no visible captions. Loud continuous score (≈ -11 LUFS short-term) with hard
+gunshot transients; a near-silence drop before the final gunshot beat.
+
+Beat map (approx.):
+| Time | Beat | Craft |
+|---|---|---|
+| 0-3 | Hook: a passionate kiss, title "OUT OF ORDER" over it | starts mid-action, intimacy = instant attention |
+| 3-6 | Insert: his hand on her back, **wedding ring** + gold watch | a planted detail = a question (whose ring?) |
+| 6-9 | Reveal: a driver watches them in the rear-view mirror | POV of a watcher = suspicion |
+| 9-17 | Arrival: tyre, shoes, door opening, ECU inserts | glossy "luxury trailer" inserts, 0.3-0.5 s |
+| 17-21 | He flashes a black card to a bouncer, tight on the bouncer's eyes | status + threat |
+| 21-29 | Walk-in, then her hand to her ear: **an earpiece** | second plant: she is wired |
+| 29-37 | Party, a loud boss laughing; he touches his own earpiece | both are wired = who works for whom? |
+| 37-58 | Action: gun drawn, bullet hits the wall by his face, dark corridor shoot-out, gold pistol | cuts 0.3-0.7 s, smoke, rim light, close-ups of his face between shots |
+| 58-62 | Silence drop, he reaches the hall | breath before the turn |
+| 62-73 | **Turn**: she aims a pistol at him; wide two-shot; his shirt with a blood flower | the planted earpiece pays off: she was the plant |
+| 73-77 | Hold on his bloodied face, eyes up | the open question |
+| 77-84 | "To be Continued" card | cliffhanger demands episode 2 |
+
+Why it won:
+- **Opens in the middle of something intimate**, not on scenery; title over action.
+- **Plants and payoffs**: the ring, the watcher, the earpieces; each detail is a question the
+  ending answers or deepens (rewatch value).
+- **Shot variety is the cinema**: extreme close-ups (hands, earring, eyes), inserts (tyre, door,
+  card), mediums, wide two-shots, mirror POV, over-the-shoulder; almost no two consecutive shots
+  share a size. Real performance: looks, glances, smirks, fear.
+- **Rhythm curve**: medium → glossy fast inserts → slow tension → very fast action → silence →
+  slow, held reveal. Speed changes, not constant speed.
+- **Sound carries the cut**: one strong score, gunshots as hard punctuation, a silence before the
+  twist.
+- Built as a film first, then cut for retention (his words).
+
+Reusable formula (micro-drama pilot, 60-80 s): kiss/conflict mid-action hook (0-3) → plant 2-3
+details in inserts → status/arrival montage → plant pays off halfway as tension → fast action
+third → silence → betrayal/reveal held on a face → "to be continued".
+Weak spots: no captions visible (the brief lists captions); the shoot-out geography is hard to
+follow; the title is small.
+
+## Case: "What do you want to be when you grow up?" – Omri Yona (AdArena, Reichman University challenge, 1st place, Dec 2026)
+
+Source: adarena.app/watch/e480bbae-… (challenge slug `runi`, 176 entries, 1st place, $1,500 + 500 XP).
+Studied from the user's screen recording (exports/refs/runi_winner/). The ad is about 28 s; the
+recording loops back to shot 1 at 27.9 s. Creator's caption: "Kids in a classroom answer honestly
+and with humour, then a cut to the same people as Reichman graduates".
+
+Stats: 14 shots · average 2.0 s · first cut 1.4 s · the end card holds 3.7 s · fastest section
+13-22 s (shots of 0.9-1.4 s). Vertical, photoreal, warm window light, shallow depth of field.
+Hebrew dialogue with lip-sync and burned-in two-line captions (white line + key words in the brand blue).
+
+| # | Time | What we see | Beat | Function | Camera | Sound / text |
+|---|---|---|---|---|---|---|
+| 1 | 0:00-1.4 | Teacher in a sunny classroom, medium close-up | The question | Hook: a question that everyone has been asked | MCU, slight push-in, 50 mm feel | "מה תרצו להיות כשתהיו גדולים?" |
+| 2 | 1.4-3.5 | Curly-haired boy in a striped shirt, grinning | Kid answer 1 | Comedy setup | CU, eye level | "אני רוצה לדבר כל היום…" |
+| 3 | 3.5-6.0 | Same man as an adult: radio host, ON AIR sign | Payoff 1 | Answer → career | MS profile, slow move | Field-of-study tag top right: "תקשורת" |
+| 4 | 6.0-8.8 | Girl, pink shirt, arms crossed, sassy | Kid answer 2 | Character comedy | CU | "אני רוצה להיות זאת שתמיד צודקת. גם מול אמא" |
+| 5 | 8.8-11.1 | Adult lawyer with case files, sly look up | Payoff 2 | — | MS, look to camera at the end | "משפטים" |
+| 6 | 11.1-13.2 | Red-haired boy, close to the lens | Kid answer 3 | Escalation (bigger joke) | Close-up, wide lens, slight low | "אני רוצה להיות הבוס של הבוס!" |
+| 7-8 | 13.2-15.7 | Adult red-haired man sketching on glass, then his app on a laptop | Payoff 3 (2 quick shots) | Speeds up | OTS, then insert | "יזמות" |
+| 9 | 15.7-18.2 | Girl with braids, soft and sincere | Kid answer 4 | Heart beat (after 3 jokes) | CU | "אני רוצה שכולם יפסיקו לריב בהפסקה." |
+| 10 | 18.2-20.1 | Adult woman walking past national flags | Payoff 4 | Emotional peak | Walking towards the camera, tracking back | "ממשל ודיפלומטיה" |
+| 11 | 20.1-21.4 | Boy in a grey hoodie, shrugs | The twist | Breaks the pattern: no answer | CU | "לא יודע…" |
+| 12 | 21.4-22.3 | Teacher smiles warmly | Reaction | Gives permission | MS | (no line) |
+| 13 | 22.3-24.3 | Students relaxing on the campus lawn | Reframe | The brand promise as a punchline | Wide, static | Super: "עוד לא יודעים? מעולה." |
+| 14 | 24.3-28.0 | Brand-blue end card | CTA | Logo + action | Graphic | "בואו לגלות." + logo + "מחכים לכם ביום הפתוח" |
+
+### Why it won
+- **One universal question as the whole concept.** "What do you want to be?" — everyone has been asked
+  it, and the brand (a university) is literally the answer. The brief fit is perfect without a single feature
+  claim.
+- **A repeatable joke engine: kid's honest answer → cut → the same face as an adult professional.** The
+  match on face and character (the same red hair, the same smile) does the storytelling, so no narration
+  is needed. Each payoff = a real faculty name as a small tag, so the ad is also a programme list.
+- **Rule of three plus a turn.** Three funny answers (talk all day / always right / boss of the boss),
+  then one sincere one (stop the fights → diplomacy), then the pattern breaks: "I don't know…". The
+  brand turns the weakness into the hook for its real target audience: "Still don't know? Great."
+- **The audience is the kid who doesn't know.** The ending speaks directly to undecided 18-24 year olds,
+  which is the actual open-day audience. The CTA is concrete: open day.
+- **Casting with clear types and diversity**, warm, nostalgic classroom light vs crisp adult worlds;
+  every kid is a recognisable "type" in one line.
+- **Brand system kept simple:** brand blue only on keywords and the end card, white heavy Hebrew captions,
+  a field tag in the same spot every time.
+
+### What is weak (where to beat it)
+- The adult payoffs are mostly static "job" pictures (some are near-stills) — little performance, and
+  only shot 5 has a look to camera. Give each adult one tiny callback gesture to the kid line (the lawyer
+  crosses her arms just like the girl did).
+- The first 1.3 s is the teacher asking the question: a safe hook. A bolder open would start on the
+  funniest kid answer and then cut to the question.
+- The emotional peak (diplomacy) gets only 1.9 s; the end card holds 3.7 s.
+
+### Reusable formula
+Universal question → honest kid answer → match cut to the same person grown up (tag = the product/
+service) ×3 funny → 1 sincere → pattern break ("I don't know") → brand turns it into the benefit →
+concrete CTA.
+Works for: universities, colleges, courses, banks/savings ("what will you do with your money?"),
+insurance, career platforms, cities/municipalities, any brand whose product is "the future you".
+
+### How to make it (Kolbo)
+- One Visual DNA per kid AND their adult version: make the adult from the kid's sheet ("same person,
+  age 28, keep hair colour, freckles, eye shape") so the match cut reads instantly.
+- Kids: Seedance 2.5 with Hebrew lip-sync (see voice-direction: Hebrew child voices, one take per line,
+  natural pauses); adults: no dialogue, 2-3 s with one camera move each.
+- Write the four kid lines first and test them on a person: each must be funny/true in under 2 s.
+- Captions: 2 lines, the punch word in the brand colour; the field tag in a fixed corner.
+- Pacing: hold kids 2-2.5 s (the laugh), adults 1.5-2 s, speed up before the twist, end card ≤3 s.
+
+## Case: "כמה את משלמת שכירות?" – NEWSKOOL (AdArena, Le Général "Above the city", 1st place, Dec 2026)
+
+Source: adarena.app/challenges/legeneral (25 winners; 1st place $1,000 + 500 XP). Studied from the
+user's screen recording (exports/refs/legeneral_winner/). Brand: Le Général, a 41-floor tower
+in Bat Yam (apartments + office floors + boutique hotel + residents' club + rooftop pool),
+selling presale. The ad is about 62 s; it loops back at about 64 s.
+
+Format: a **hijacked street-interview trend** that turns into a **POV walking tour**. The camera is
+the off-screen interviewer (the viewer). Very few hard cuts: long, handheld, phone-style takes
+(15-27 s) with whip/walk-through transitions between spaces, then a fast, cinematic brand ending.
+Photoreal UGC look, one presenter (young woman in gym wear), Hebrew dialogue with plain white captions.
+
+| # | Time | What we see | Beat | Function | Camera | Dialogue / text |
+|---|---|---|---|---|---|---|
+| 1 | 0-5 | Promenade in Bat Yam, towers and palms; a woman walks towards the phone | Street-interview open | Hook: a trend everyone recognises | Handheld phone, eye level | Off-screen: "סליחה… כמה את משלמת שכירות בבת ים?" |
+| 2 | 5-12 | She stops, smiles, answers to the lens | The turn | Swaps rent for buying | MCU, handheld | "אז האמת שבדיוק קניתי פה דירה, בפרויקט החדש לה ז'נרל" |
+| 3 | 12-15 | — | The ask | Turns the ad into a tour | Same take | "יש מצב את עושה לי סיור בפרויקט?" "יאללה בוא!" |
+| 4 | 15-23 | She opens a glass door: lobby with a piano, people in suits | Lobby | Proof 1: scale and status | Follow-cam through the door, then walking backwards | "יפה פה" · "אז זה בניין של ארבעים ואחת קומות" · "יש פה משרדים, קומות מסחר" · "נראה לי שאפילו יש כאן מלון בוטיק" |
+| 5 | 23-29 | Bright apartment, kitchen island, balcony to the sea | The apartment | Proof 2: the product | Walk-and-talk, she points | "שם המרפסת" · "תגידי, יש פה חדר כושר?" · "עדיין לא הבנת איפה אתה נמצא, אה?" |
+| 6 | 29-37 | Residents' club, gym | Amenities | Proof 3 + banter | Follow from behind, turn | "תקשיב, יש פה קלאב לדיירים בלבד עם חדר כושר" · "בריכה…" "כן, בוא נרד לראות" |
+| 7 | 37-43 | Lounge; the viewer's hand clinks a red drink with hers | The lifestyle beat | Puts the viewer inside | POV hand in frame, CU | "וואי, מטורף פה" · "יאללה" |
+| 8 | 43-52 | Rooftop infinity pool over the sea and the city | Pool + price | Proof 4 + the offer | Walk out through glass, MCU | "וואי, לא צריך לצאת מפה, אה?" · "תגידי, מה המחירים פה?" · "אז האמת שיש פה פריסייל עכשיו, והמחירים ממש שווים" · "יאללה, אני במים" |
+| 9 | 52-58 | A man in a suit walks along the pool; a hand signs a gold "Le Général" contract book; he jumps in, with a gold light streak | The cinematic button | The viewer "buys" and jumps in | Sudden switch to a polished commercial look | (music) |
+| 10 | 58-64 | The gold line draws up the tower; logo "Le Général – Beyond the sea. Above the city"; "עכשיו במחירי PRESALE" | Brand + CTA | Offer | 3D tower, a drawn line | Super |
+
+### Why it won
+- **Format hijack of a real social trend.** "How much rent do you pay?" street interviews are
+  everywhere on Israeli TikTok/Instagram. The first second reads as content, not as an ad, so
+  people keep watching. The answer flips the trend: "I actually just bought here".
+- **The viewer is the camera.** POV walk-and-talk with an off-screen voice ("tell me, is there a
+  gym?") lets the presenter list every selling point as a natural answer to a question, not as a
+  feature list. Each question = one feature from the brief (41 floors, offices, hotel, club, gym,
+  pool, sea view, presale).
+- **Banter instead of claims.** "You still don't get where you are, huh?" and "You don't need to
+  leave this place" sell the lifestyle in the speaker's own words.
+- **Long unbroken takes feel real**; the walk through doors carries each transition (in-camera, the
+  way our taste notes ask).
+- **Two-register ending.** After a minute of "real" phone footage, it switches to a polished
+  commercial button (signing in gold, the jump, the gold line up the tower). The contrast makes the
+  brand moment feel premium, and the jump is the payoff of "I'm in the water".
+- **The CTA is the brief's business goal:** presale, now.
+
+### What is weak (where to beat it)
+- Attention leans on a revealing outfit and body-focused framing; many shots crop on the chest.
+  It works on a feed but is not our taste and can turn off a premium brand. Win with personality,
+  comedy and the place.
+- Very long takes (27 s) make the middle sag; the hook only lands at 5-8 s.
+- Little sense of who lives there; one presenter, no families, no story arc beyond the tour.
+- The commercial ending is not set up (who is the man in the suit?).
+
+### Reusable formula
+Real social trend as the first 2 s (street interview / "rate my…" / "a day in my…") → the answer
+flips it to the brand → "show me?" → POV walk-and-talk where each viewer question unlocks one
+feature, answered with banter → the lifestyle beat with the viewer's own hand in frame → the price
+question → offer → switch to a polished cinematic brand button → CTA.
+Works for: real estate, hotels, gyms, restaurants, campuses, malls, any place you can walk through.
+
+### How to make it (Kolbo)
+- One presenter Visual DNA; locations as separate stills (promenade, lobby, apartment, club, pool),
+  all at the same golden-hour light.
+- Seedance 2.5 handheld "smartphone POV, walking backwards in front of her" clips of 8-15 s, with
+  Hebrew lip-sync; each clip ends going through a door/glass so the next clip starts inside the
+  next space (in-camera transition). Test one door transition first.
+- The off-screen interviewer voice is TTS or the user's own voice (voice-direction), slightly louder
+  and closer than the presenter, like a phone mic.
+- Captions: plain white, one line, like the trend itself (not branded) until the ending.
+- Ending: 6-8 s polished shots in a different grade + the brand line + the offer super.
