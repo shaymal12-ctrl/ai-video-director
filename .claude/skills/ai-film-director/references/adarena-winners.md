@@ -172,3 +172,27 @@ opens on the tower); generic stock-model faces; captions do all the work.
 a human voice (street interview → tour), not to the slick montage. Both name the same features and
 end on presale; the difference is the format and the person. For Le Général 2027: keep the
 feature list and the presale CTA, but carry them inside a story or a character.
+
+## Guardio rival entry – jonndgamer (Instagram collab post with adarena.app, seen 2026-12-12; placement unknown, results due 21 Dec)
+
+Recording: exports/refs/rec_1212/. 48 s · 22 shots · average 2.2 s. The **explainer-hybrid** style:
+one relatable AI character (a woman in her 40s, sage sweater, at home and on the street) +
+Guardio's own product UI and motion graphics, almost like the brand's own ad.
+Beats: brand intro wipe → "How it feels" photo collage on a dark grid → frustrated face →
+password / eye-icon motion graphics → a scam SMS pops beside her, then an "Unknown caller" →
+VO "always receiving scam texts and calls from numbers you don't even know… makes you a little
+frustrated and insecure" → she closes her eyes → **wow: a blue holographic shield of lock icons
+wraps around her** ("well now something's watching out for you") → white product screens "The
+personal security app", app dashboard, "Built by cybersecurity", Family plan → "Hold up. This site is
+a scam" on her phone ("it blocks dangerous links before the page even loads") → AR panels float
+around her on the street (Scam text, Suspicious emails, Fake stores, Fake logins) → "Suspected Spam"
+call → calm smile → "Shows where your info may be exposed / Clear steps to fix each one" → "…people
+already use it" with a phone over a grid of people → CTA button "Run a free scan – No account needed
+to start" → logo.
+Strong: every product feature shown in real UI; one clear emotion arc (stress → calm); the shield
+and AR panels are the wow; the CTA is the brand's own "free scan".
+Weak: little story or surprise, generic VO in small captions, it looks like the brand's own
+brochure; the first 2 s are a white wipe (weak hook).
+Lesson: AdArena reposts entries that mix a character with **real product UI and the brand's own
+CTA**. In our Guardio pieces the product appears only as a block screen; next time show 2-3 real
+app features and the official CTA, inside our stronger story.
