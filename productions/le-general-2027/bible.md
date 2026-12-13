@@ -202,9 +202,17 @@ The balance on 13.12.2026 was **674 credits**. That covers stage 1 (DNAs, plates
 | 2026-12-13 | 10 start frames plus 1 collar fix | nano-banana-3 edit 2K | 146 |
 | 2026-12-13 | Shot 6 video test, 4 s draft (gen 6b1ef1b44d648708a00fc495) | seedance-2-5 480p-draft | 92 |
 
-**Total:** 319
+| 2026-12-13 | 13 draft shots (11 x 4 s, 1 x 5 s, 1 x 6 s) | seedance-2-5 480p-draft | 1,265 |
+
+**Total:** 1,584
 
 ## QC log
+
+- 2026-12-13 drafts t1 for shots 1-5, 7-14 (session 6b1ef1b15a79027389142ee9). Gen ids: s01 6b1efac675b70ba1b8ad6440, s02 6b1efac6c05615dad23759b7, s03 6b1efac6036eda0f0e0aa3e7, s04 6b1efac8036eda0f0e0aa3ee, s05 6b1efac6f2e3cb6ffcf39ae2, s07 6b1efae34d648708a0103ddf, s08 6b1efac8f2e3cb6ffcf39aec, s09 6b1efac74d648708a0103d83, s10 6b1efac6c05615dad23759be, s11 6b1efaea4d648708a0103e6f, s12 6b1efadb4d648708a0103db5, s13 6b1efadb036eda0f0e0aa411, s14 6b1efadb75b70ba1b8ad6488.
+  - Pass: 2, 3, 5, 7, 8, 9, 10, 11, 12, 13, 14. Faces hold, wardrobe holds, view matches the drone photos (sea behind coastal towers).
+  - s01: knocks are good for 2 s, then a second hand with the bag enters; cut at 2.05 s.
+  - s04: the shoes barely move; the wipe does not read. Retake candidate.
+- Animatic v1: exports/le_general_2027/edit/animatic_v1.mp4, 720x1280, 52.2 s, -14.0 LUFS, peak -2.7 dBFS. Temp SFX from the Seedance audio on non-dialogue shots.
 
 - 2026-12-13 shot 6 draft t1 (6b1ef1b44d648708a00fc495): 480x854, 24 fps, 4.04 s, audio -37.6 dB mean (room tone only, no music). Face identity holds across all frames, shirt and room match the start frame, slow blink and wet eyes read well, gaze stays off frame-right, no artifacts. Status: approved as a draft; finalize with draft_enhance later.
 
