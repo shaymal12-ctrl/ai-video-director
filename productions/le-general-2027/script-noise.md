@@ -95,7 +95,7 @@ Look: ARRI Alexa 35 look, Cooke S4-style primes, 35 mm film grain, 9:16, palette
 
 | # | Generation id | Credits | QC |
 |---|---|---|---|
-| 1 | 6b1f0578cc427d03f020faf5 | 12 | OK. Phone at her ear, earbud in; the call ends in the video |
+| 1 | 6b1f0b5fac00386ead35be47 (fix of 6b1f0578cc427d03f020faf5) | 12 + 11.5 | Fixed 13.12: the first take had the phone at her ear AND an earbud in. Now she talks on the earbud, phone low in her hand, thumb ends the call |
 | 2 | 6b1f05abcc427d03f020fb8a | 12 | OK. Official lobby, symmetrical, no extra people |
 | 3 | 6b1f05d8cc427d03f020fc41 | 11.5 | Note: the sleeve is cream knit, not the camel blazer cuff |
 | 4 | 6b1f0607a3a7629698fc8cf7 | 12 | OK |
@@ -107,4 +107,4 @@ Look: ARRI Alexa 35 look, Cooke S4-style primes, 35 mm film grain, 9:16, palette
 | 10 | 6b1f095ef9b74edfc60f9896 | 12 | OK. Face matches the sheet |
 | 11 | render 07 (as is) | 0 | - |
 
-Total: 94.5 credits. Files: exports/le_general_2027/frames/noise/, sheet: exports/le_general_2027/qc/noise_frames_sheet.jpg.
+Total: 106 credits (94.5 + 11.5 for the shot 1 fix). Files: exports/le_general_2027/frames/noise/, sheet: exports/le_general_2027/qc/noise_frames_sheet.jpg.
