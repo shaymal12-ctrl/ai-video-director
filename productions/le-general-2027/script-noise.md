@@ -108,3 +108,11 @@ Look: ARRI Alexa 35 look, Cooke S4-style primes, 35 mm film grain, 9:16, palette
 | 11 | render 07 (as is) | 0 | - |
 
 Total: 106 credits (94.5 + 11.5 for the shot 1 fix). Files: exports/le_general_2027/frames/noise/, sheet: exports/le_general_2027/qc/noise_frames_sheet.jpg.
+
+## Sound + stills animatic v1 (13.12)
+- SFX: 13 layers x 2 takes from ElevenLabs Sound Effects (user's plan, no Kolbo credits): exports/le_general_2027/sfx_noise/. The mix uses t1 of each.
+- Music: ElevenLabs Music, 17 s, 2 options: A = felt piano + soft strings, B = felt piano + warm pad + cello. Starts at 0:32.
+- Animatic: exports/le_general_2027/edit_noise/animatic_noise_v1_musicA.mp4 and _musicB.mp4, 46 s, 720x1280, about -15 LUFS (the final mix goes to -14).
+- Timeline: 1 0:00, 2 0:03, 3 0:06 (fade to black), 4 0:09, 5 0:13, 6 0:17, 7 0:21, 8 0:26, wipe to 9 at 0:29.5, 10 0:37.5, 11 0:40 (caption with a dark gradient so it reads on the tower), end card 0:42.5-0:46.
+- Sound arc: city full until the door seals at 5.5 s -> lobby hum -> lock click and the exhale -> room tone -> heels, bare feet, clip -> the 0.6 s city swell at the balcony door that cuts off -> wind and far sea -> piano at 0:32.
+- Waiting for the user's approval before any video credits.
