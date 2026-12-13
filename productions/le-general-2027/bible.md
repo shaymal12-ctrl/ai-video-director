@@ -27,6 +27,8 @@ A retired Bat Yam fisherman visits his daughter's new apartment for the first ti
 
 Every Israeli knows the moment a parent sees "what you've become". Usually it is a graduation. Here it is a window. The sea is the same sea; the height changes everything.
 
+Rule (user, 13.12): every location comes from the official kit materials, never invented.
+
 Brief match: one place (Noa's apartment, type E), one emotion (a father's quiet pride), a human action in the first 0–2 s, tactile sound, and silence as luxury.
 
 ## Look bible (every prompt inherits this)
@@ -53,8 +55,8 @@ Both are fictional characters, with no real-person likeness.
 
 | Name | Description | Visual DNA | Light state |
 |---|---|---|---|
-| **noa_apt_E** | Apartment E (2 rooms, 55 sqm), from the kit renders `Apartment E - living room and kitchen`, `Apartment E - sitting area` and `Apartment B - living room and kitchen`. Oak floor, cream walls, linen curtains, a cream sofa, an olive tree in a pot, a dark wood kitchen with a stone counter. A floor-to-ceiling west window | build from the renders, empty (no people): 4 angles (door to window, window to kitchen, window close, kitchen counter) | **golden** (late sun, about 16:45), one DNA only |
-| **window_view_31W** | The **real** view west from about floor 31: drone photos `Upper floors (about 31) - 01 West, the sea` and `- 09 ... (vertical)`. Sea on the horizon behind existing coastal towers | composite into the window plates with Nano Banana, regraded to golden hour | golden |
+| **noa_apt_E** | **The official kit renders, used as they are. We do not invent or re-generate the apartment.** `Apartment E - living room and kitchen.jpg` (kitchen at left, sofa, sea window) and `Apartment E - sitting area.jpg` (the window and the view, front on). The layout (door, kitchen, window) follows `3 Apartment 3D models/Apartment E.jpg`. These renders are already approved by the brand for materials, light, colour and the view in the window | Location DNA made from the 2 renders (empty rooms, as given) | The renders' own daylight; the warmth of late afternoon comes in the grade only |
+| **window_view_31W** | The window view is the one already in the approved Apartment E render. The drone photos (`Upper floors (about 31) - 01 West, the sea`) are for checking it only and for the OTS shot 9 if more depth is needed. **No compositing and no invented view** | no DNA, reference only | as in the render |
 | **door_corridor** | The residents' corridor and the apartment door. Warm stone, quiet | from the kit's residents' lobby materials (`03 Residents lobby`) | late-afternoon interior |
 | **tower_ext** | The tower from the sea at golden hour: kit render `07 From the sea (west), golden hour.jpg`, shape checked against grey stills 01 and 08 | **not AI-generated.** The real render is used as a still with a slow push in the edit, so the tower is guaranteed 1:1 | golden |
 
@@ -120,10 +122,7 @@ Mix: dialogue on top, music ducked under the lines, -14 LUFS, true peak -1 dBTP.
 ## Production route (to keep faces, the view and the tower exact)
 
 1. **Character DNAs.** Turnaround plus expression sheets for Noa and Abba (Nano Banana), then Kolbo Visual DNA.
-2. **Location plates.**
-   - Empty apartment E at golden hour, 4 angles, made with Nano Banana edits of the kit renders.
-   - The real floor-31 drone view composited into the window and regraded to gold.
-   - Then a location DNA.
+2. **Location.** The official Apartment E renders are used **as they are** (user's rule, 13.12: stay true to the project's materials). There is no generated apartment. Start frames are made by placing the characters into the renders with an image edit ("keep the room, furniture, window and view exactly as in the image"). The DNA is built from the renders.
 3. **Start frames.** One still per shot (characters in the location), approved before any video.
 4. **Video.**
    - Silent shots: Seedance 2.5 Draft (480p) with the frames and DNAs, "No music".
@@ -149,7 +148,7 @@ Mix: dialogue on top, music ducked under the lines, -14 LUFS, true peak -1 dBTP.
 | Item | Qty | Credits (approx.) |
 |---|---|---|
 | Character sheets plus expression sheets (Nano Banana) | 2 characters × 2–3 images | 60 |
-| Location plates plus view composite | about 8 images | 80 |
+| Location: official renders, used as they are | 0 | 0 |
 | Start frames, one per AI shot, including 1 retry each on average | about 20 images | 200 |
 | Seedance 2.5 **Draft** 480p, about 40 s, plus about 30 % retakes | about 52 s × 23 | 1,200 |
 | Hebrew voice takes (ElevenLabs V4) | 6 lines × 3 takes | 40 |
