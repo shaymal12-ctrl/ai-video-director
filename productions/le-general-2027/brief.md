@@ -124,3 +124,72 @@ Read from `legeneral2027-creator-brief-he.pdf` (sent by the user on 13.12.2026).
 - **End card:** official logo, legeneral.co.il and the legal line, readable for at least 2 seconds.
   - Hebrew: "כל ההדמיות להמחשה בלבד. ההתקשרות כפופה לחוזה חתום."
   - English: "All images are for illustration only. Agreements are subject to signed contracts."
+
+---
+
+## Creator kit — 00 Start here + 01 Fact sheet (read via Drive, 13.12.2026)
+
+Kit folders:
+- 00 Start here
+- 01 Fact sheet
+- 02 Logo and font: SVG/PNG logo in gold and white for dark grounds, teal for light grounds, plus the lines mark, the slogan and Ping Hebrew
+- 03 Renders: vertical; sea, city, north, south, street level, air, golden hour and blue hour; apartments, penthouses, shared spaces, life in the tower, the hotel
+- 04 Grey reference: the architect's model from every side, with two 360° orbits. Use it for the building's shape only, not as a camera path.
+- 05 The view from the tower: real drone photos at three heights (low floors, about floor 31, just above the roof). Each file name gives the height, the direction and what is in view.
+
+**One sentence:** a 41-storey tower in the heart of Bat Yam's new business district, with sea-view apartments, a hotel, offices and retail, and a sky lobby on floors 17–18 open to the sea.
+
+**Slogan:** Beyond the Sea. Above the City. / מעבר לים. מעל העיר.
+
+**Floors:**
+
+| Floors | Use |
+|---|---|
+| 0–2 | Entrance lobby, retail on 1–2 |
+| 3–6 | Offices |
+| 7–14 | Hotel: 20 rooms per floor, 16.5–42.6 sqm, 6 types, most with a balcony |
+| 15–16 | Offices: shared workspaces, premium offices, meeting rooms |
+| 17–18 | Sky lobby, residents' shared floors facing the coast: long pool on the floor-18 terrace, restaurant and bar with an open kitchen, lounge, gym, spa and sauna, meeting rooms |
+| 19–38 | 2-, 3- and 4-room apartments |
+| 39–40 | 5 penthouses with 5 rooms |
+
+There are 125 units: 120 apartments and 5 penthouses.
+
+**Apartments:**
+
+| Rooms | Types | Size | Balcony |
+|---|---|---|---|
+| 2 | B, E | 55 sqm | 7 sqm |
+| 3 | A, C | 77–78 sqm | 10–15 sqm |
+| 4 | F | 90 sqm | 11 sqm |
+| 4 | D | 100 sqm | 10 sqm |
+| Penthouse | G–K | 131–156 sqm | 28–134 sqm |
+
+**THE CLUB:** hotel-style management for owners. Services: concierge, cleaning, laundry, mail, car care, dog walking, room service. Spaces: business lounge, workspaces, podcast room, treatment rooms, sauna and jacuzzi. Activities: residents' events, networking, workshops, talks.
+
+**Location:** in Bat Yam's new City district, about 770 dunams, north of Park HaYam. Distances, as given by the developer:
+- metro M3: 270 m (planned)
+- light rail: 370 m
+- promenade and beach: 750 m
+- large park: 250 m
+
+**Developers:** Baladi Holdings (Erez Dahabani) and D.E.S (Adv. Erez Podemski Shaked). Do not use these names as endorsements.
+
+**Tower look:**
+- A wide lower block with a slim upper block on top.
+- Floors 17–18 jut sideways as a dark glass band with planting. This is the signature and the logo's offset lines.
+- A long pool on the lower block's roof, on the sea side, at floor 18.
+- A stepped penthouse top: no dome, antenna or spire.
+- **Don't use old web images of a white tower without the green band.** That is the old design.
+
+**Font:** Ping Hebrew is the only font. Use ExtraLight or Light for headlines, Regular for text and captions, and Medium for emphasis.
+
+**Logo:** the logo is a drawing. Never retype it.
+
+**Brand colours:**
+- night teal #1C4750
+- cream #F3EBD6
+- gold #A89260
+- aqua #B4D6D8
+
+**Story fit:** a 2-room apartment is 55 sqm with a 7 sqm balcony, so Noa (about 30) could live in a 2- or 3-room apartment on floors 19–38. The father's moment can take place on her balcony; use a drone photo from about floor 31 for the true view.
