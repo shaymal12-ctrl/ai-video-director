@@ -48,8 +48,8 @@ Both are fictional characters, with no real-person likeness.
 
 | Name | Description | Visual DNA | Voice |
 |---|---|---|---|
-| **Noa** (נועה) | 30, Israeli, warm olive skin, dark brown hair in a loose low bun with a few strands free, natural makeup, small gold hoop earrings (one per ear). Cream knit sweater with sleeves pushed up, light jeans, barefoot at home. Confident, quick smile, eyes that watch her father | to build: turnaround plus expressions (smile, eyes welling, laugh) | ElevenLabs V4, warm Israeli female, late 20s or early 30s. Colour: light teasing that turns into tenderness |
-| **Abba / Shlomo** (אבא) | 66, a retired Bat Yam fisherman. Sun-weathered tanned skin, deep crow's-feet, short grey hair, short grey stubble, thick strong hands with a faded old scar on the left thumb. Night-teal button-up shirt ironed "for the occasion", sleeves rolled once, grey trousers, worn brown leather shoes, an old steel wristwatch. Carries a white plastic bag with two fish wrapped in newspaper | to build: turnaround plus expressions (gruff smile, stunned stillness, eyes glassy, small nod) | ElevenLabs V4, gravelly Israeli male in his 60s, few words. Colour: gruff, then struck silent, then a cracked whisper |
+| **Noa** (נועה) | 30, Israeli, warm olive skin, dark brown hair in a loose low bun with a few strands free, natural makeup, small gold hoop earrings (one per ear). Cream knit sweater with sleeves pushed up, light jeans, barefoot at home. Confident, quick smile, eyes that watch her father | sheets approved: `01_Noa_Character.png`, `02_Noa_Expressions.png`; DNA to build | ElevenLabs V4, warm Israeli female, late 20s or early 30s. Colour: light teasing that turns into tenderness |
+| **Abba / Shlomo** (אבא) | 66, a retired Bat Yam fisherman. Sun-weathered tanned skin, deep crow's-feet, short grey hair, short grey stubble, thick strong hands with a faded old scar on the left thumb. Night-teal button-up shirt ironed "for the occasion", sleeves rolled once, grey trousers, worn brown leather shoes, an old steel wristwatch. Carries a white plastic bag with two fish wrapped in newspaper | sheets approved: `03_Shlomo_Character_FINAL.png`, `04_Shlomo_Expressions.png`; DNA to build | ElevenLabs V4, gravelly Israeli male in his 60s, few words. Colour: gruff, then struck silent, then a cracked whisper |
 
 ## Locations
 
@@ -68,6 +68,10 @@ Both are fictional characters, with no real-person likeness.
 - Abba's top shirt button is done up at the door; Noa undoes it for him in shot 13 (a plant and payoff: "you're home").
 - Noa's earrings: one small gold hoop per ear in every shot.
 - Abba's watch is on his left wrist and the thumb scar is on his left hand.
+- **Locked from the approved sheets (13.12, ChatGPT by the user; files in `exports/le_general_2027/cast/` and the zip `Noa_Shlomo_01-05`):**
+  - **Noa:** curly dark-brown hair in a loose messy low bun with curly strands. Light freckles, one small gold hoop in each ear. The cream chunky rib-knit crew sweater has its sleeves **down to the wrists, slightly bunched** (not pushed up). Light-wash straight jeans, **barefoot**.
+  - **Shlomo:** short grey hair, grey stubble, deep wrinkles. Dark-teal shirt with one chest pocket on his left, top collar button done up, sleeves rolled once. Steel watch on his **left** wrist. Charcoal-grey trousers, worn brown leather work shoes. The white plain plastic bag with newspaper-wrapped fish is in his **right** hand.
+  - **Use these sheets:** `03_Shlomo_Character_FINAL.png`, not 05 (Original).
 - No other people, no TV on, no brand logos (fridge, phone, bag), no readable text on the newspaper.
 - Eyelines: actors look at each other or at the sea, never into the lens.
 
