@@ -196,3 +196,12 @@ brochure; the first 2 s are a white wipe (weak hook).
 Lesson: AdArena reposts entries that mix a character with **real product UI and the brand's own
 CTA**. In our Guardio pieces the product appears only as a block screen; next time show 2-3 real
 app features and the official CTA, inside our stronger story.
+
+### Le Général 2027 brief (opened 13 Dec 2026) changed the rules — read before reusing the 2026 winners
+The new brief (productions/le-general-2027/brief.md) says "Not another tour. A story you feel",
+"one place and one emotion", restraint, natural light, tactile sound, a human action in 0-2 s, no
+logo-first opening, NO prices/offers/presale/calls to buy, the tower and floors exactly as the
+architect model (pool on floor 18, Sky Lobby 17-18), and an end frame with the official logo,
+legeneral.co.il and the legal line for 2+ s. Lesson: a brand's next brief often reacts against
+last round's winners (the 2026 winners were a tour and a feature montage ending on presale).
+Always read the new brief before applying old winners.
