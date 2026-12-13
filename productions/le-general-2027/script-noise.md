@@ -116,3 +116,10 @@ Total: 106 credits (94.5 + 11.5 for the shot 1 fix). Files: exports/le_general_2
 - Timeline: 1 0:00, 2 0:03, 3 0:06 (fade to black), 4 0:09, 5 0:13, 6 0:17, 7 0:21, 8 0:26, wipe to 9 at 0:29.5, 10 0:37.5, 11 0:40 (caption with a dark gradient so it reads on the tower), end card 0:42.5-0:46.
 - Sound arc: city full until the door seals at 5.5 s -> lobby hum -> lock click and the exhale -> room tone -> heels, bare feet, clip -> the 0.6 s city swell at the balcony door that cuts off -> wind and far sea -> piano at 0:32.
 - Waiting for the user's approval before any video credits.
+
+## Animatic v2 (13.12): shot 3 notifications
+- The user did not understand what she gets on the phone. Shot 3 now shows 3 readable Hebrew notifications that stack, one per buzz: "צוות פרויקט (23)" / "מישהו ראה את הקובץ?", "מנהל" / "יש לך רגע? רק שאלה קטנה", "תזכורת" / "שיחה מחר 07:30". Then "מצב שקט" and the screen goes dark (match to black).
+- Made in the edit (tools/s03_notif.py, Ping Hebrew, generic app icons, no brands), not by the image model. The shot is reframed closer (zoom 1.6) so the text reads on a phone.
+- In the final film: the Seedance take of shot 3 gets the same notifications composited on the screen in post.
+- Sound: 3 buzzes at 6.1 / 6.9 / 7.7 s and the silent-switch click at 8.4 s.
+- Files: exports/le_general_2027/edit_noise/animatic_noise_v2_musicA.mp4 / _musicB.mp4.
