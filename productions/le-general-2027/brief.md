@@ -94,3 +94,33 @@ Product truth, rights, privacy and legal obligations remain requirements.
 All images are for illustration only. Agreements are subject to signed contracts.
 
 ```
+
+---
+
+## Hebrew creator brief (PDF, 11 slides) — what it adds
+
+Read from `legeneral2027-creator-brief-he.pdf` (sent by the user on 13.12.2026). The content matches the English brief. These points are new or worded more precisely:
+
+- **Campaign title:** "חיים, ברמה אחרת." The subtitle is "רגע אחד שחיים. חלל אחד שזוכרים. פתיחה שלא מצפים לה."
+- **Official tagline:** "מעבר לים. מעל העיר." (slide 2). Use it only as written.
+- **Goal (Hebrew):** "לגרום לצופה לדמיין את החיים שלו כאן." Choose one place and one emotion. "האדריכלות היא הבמה — לא הסיפור כולו."
+- **Hebrew names of the starting points (avoid, others will use them):**
+  - הרעש נשאר בחוץ
+  - התוכניות השתנו ("נישאר עוד קצת")
+  - אותה מעלית, קצב אחר: change of pace, no travel-time promise, no floor map
+  - "בשישי, בואו אלינו": a Friday family dinner. Our "אבא בא לבקר" sits close to this one, so keep it a quiet one-on-one moment and never a dinner table.
+  - רק עוד דקה ("מוכנים?" in front of the sea view)
+- **Characters:** fictional characters are allowed with institutional rights. No endorsement by a real person without permission.
+- **Cinematic language:** "פחות להצהיר. יותר להרגיש."
+  - A specific human action in the first 2 seconds. Do not open on the logo or a facilities tour.
+  - Natural light and tactile sound: keys, footsteps, a glass, breath. Silence can be premium.
+  - One official space carries the story.
+  - Dialogue is optional. If there is speech, use one language with matching captions.
+- **Font:** Ping Hebrew is licensed for this challenge's videos only.
+- **Logo:** use the supplied logo. Do not trace or redraw it.
+- **AI disclosure:** clear rights for footage, music and characters, and name the AI tools. The disclosure must appear in the video's language.
+- **Facts:** project facts may appear only as they are written in the fact sheet (01 Fact sheet.pdf in the creator kit).
+- **Judging:** the brand and AdArena judge every creator by the same standard. A deviation counts against craft, effectiveness and brand fit, and may lower the score or cause disqualification. "אמת המוצר, זכויות, פרטיות וחובות חוקיות נשארות חובה."
+- **End card:** official logo, legeneral.co.il and the legal line, readable for at least 2 seconds.
+  - Hebrew: "כל ההדמיות להמחשה בלבד. ההתקשרות כפופה לחוזה חתום."
+  - English: "All images are for illustration only. Agreements are subject to signed contracts."
