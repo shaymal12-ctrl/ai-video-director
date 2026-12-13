@@ -1,0 +1,189 @@
+# Le Général 2027 – אבא בא לבקר
+
+- **Slug:** le-general-2027
+- **Kolbo project:** none yet; create it at the first generation.
+- **Started:** 2026-12-13
+- **Status:** pre-production (plan written, waiting for the user's approval)
+- **Final file:** Kolbo media id and URL go here at delivery.
+- **Brief and kit:** [brief.md](brief.md). The kit is local at `exports/le_general_2027/kit/`.
+
+## Logline
+
+A retired Bat Yam fisherman visits his daughter's new apartment for the first time. At her window he stops talking. He has looked at this sea all his life, but never like this.
+
+## Brief
+
+| Field | Value |
+|---|---|
+| Platform / aspect | AdArena "Le Général 2027" challenge. Instagram Reel with collab invites to @adarena.app and @legeneral.batyam. 9:16, 1080×1920 or larger |
+| Length | 48 s (brief allows 30–60) |
+| Audience / language | Israelis looking for urban quality of life by the sea. **Hebrew** dialogue with matching Hebrew captions in Ping Hebrew |
+| Goal | **1st place** ($3,500). The viewer should picture their own life (and their parents) here |
+| Brand rules | See brief.md. One official space. Tower 1:1. No prices, no "buy", no tour. The view must be the real view. The end card shows the logo, legeneral.co.il and the Hebrew legal line for at least 2.5 s. Disclose the AI tools |
+| Deadline | 8 Jan 2027, 22:00 IST. Our target is to submit by 1 Jan |
+| Credit budget | About 4,300 credits for the full production (see Cost plan). Balance on 13.12 was 674, so a top-up is needed |
+
+## The idea in one line (the insight)
+
+Every Israeli knows the moment a parent sees "what you've become". Usually it is a graduation. Here it is a window. The sea is the same sea; the height changes everything.
+
+Brief match: one place (Noa's apartment, type E), one emotion (a father's quiet pride), a human action in the first 0–2 s, tactile sound, and silence as luxury.
+
+## Look bible (every prompt inherits this)
+
+Photoreal live-action, contemporary Israel, winter afternoon into golden hour.
+- **Palette:** brand cream #F3EBD6 (walls, linen, light), gold #A89260 (sun, skin highlights, wood), night teal #1C4750 (shadows, sea, his shirt). Grade: warm, slightly desaturated mids, rich but not crushed shadows, gentle contrast.
+- **Light:** only motivated natural light from the big west window. Low warm sun from frame-left or right as a three-quarter key; the room falls off into soft shade. Dust motes in the sun beams. No front light on faces, no artificial fill look.
+- **Lens family:** full-frame cinema camera, 35 mm for spaces, 50 mm for two-shots, 85 mm at f/1.8–2 for faces. Creamy bokeh.
+- **Camera:** handheld with breathing micro-shake, or a slow dolly. One motivated move per shot.
+- **Texture:** fine 35 mm grain in the finish.
+- **Format:** 9:16.
+- **Sound:** real room tone of a quiet high apartment (faint wind on the glass, a distant city hum).
+
+## Characters
+
+Both are fictional characters, with no real-person likeness.
+
+| Name | Description | Visual DNA | Voice |
+|---|---|---|---|
+| **Noa** (נועה) | 30, Israeli, warm olive skin, dark brown hair in a loose low bun with a few strands free, natural makeup, small gold hoop earrings (one per ear). Cream knit sweater with sleeves pushed up, light jeans, barefoot at home. Confident, quick smile, eyes that watch her father | to build: turnaround plus expressions (smile, eyes welling, laugh) | ElevenLabs V4, warm Israeli female, late 20s or early 30s. Colour: light teasing that turns into tenderness |
+| **Abba / Shlomo** (אבא) | 66, a retired Bat Yam fisherman. Sun-weathered tanned skin, deep crow's-feet, short grey hair, short grey stubble, thick strong hands with a faded old scar on the left thumb. Night-teal button-up shirt ironed "for the occasion", sleeves rolled once, grey trousers, worn brown leather shoes, an old steel wristwatch. Carries a white plastic bag with two fish wrapped in newspaper | to build: turnaround plus expressions (gruff smile, stunned stillness, eyes glassy, small nod) | ElevenLabs V4, gravelly Israeli male in his 60s, few words. Colour: gruff, then struck silent, then a cracked whisper |
+
+## Locations
+
+| Name | Description | Visual DNA | Light state |
+|---|---|---|---|
+| **noa_apt_E** | Apartment E (2 rooms, 55 sqm), from the kit renders `Apartment E - living room and kitchen`, `Apartment E - sitting area` and `Apartment B - living room and kitchen`. Oak floor, cream walls, linen curtains, a cream sofa, an olive tree in a pot, a dark wood kitchen with a stone counter. A floor-to-ceiling west window | build from the renders, empty (no people): 4 angles (door to window, window to kitchen, window close, kitchen counter) | **golden** (late sun, about 16:45), one DNA only |
+| **window_view_31W** | The **real** view west from about floor 31: drone photos `Upper floors (about 31) - 01 West, the sea` and `- 09 ... (vertical)`. Sea on the horizon behind existing coastal towers | composite into the window plates with Nano Banana, regraded to golden hour | golden |
+| **door_corridor** | The residents' corridor and the apartment door. Warm stone, quiet | from the kit's residents' lobby materials (`03 Residents lobby`) | late-afternoon interior |
+| **tower_ext** | The tower from the sea at golden hour: kit render `07 From the sea (west), golden hour.jpg`, shape checked against grey stills 01 and 08 | **not AI-generated.** The real render is used as a still with a slow push in the edit, so the tower is guaranteed 1:1 | golden |
+
+## Continuity rules
+
+- The view through the window is always the real west view from floor 31: sea on the horizon behind coastal towers, a low city below. Never open empty sea, and never move the sea.
+- Time runs forward. The sun is lower in each scene (about 16:40 at the door, about 17:05 at the dinner). The light warms from white-gold to deep amber.
+- **The fish bag:** white plastic bag, two fish wrapped in newspaper. Abba holds it at the door, puts it on the counter in shot 5, and it is in the pan in shot 14.
+- Abba's top shirt button is done up at the door; Noa undoes it for him in shot 13 (a plant and payoff: "you're home").
+- Noa's earrings: one small gold hoop per ear in every shot.
+- Abba's watch is on his left wrist and the thumb scar is on his left hand.
+- No other people, no TV on, no brand logos (fridge, phone, bag), no readable text on the newspaper.
+- Eyelines: actors look at each other or at the sea, never into the lens.
+
+## Shot list (paper version, for approval)
+
+Total about 48 s: 14 AI shots (about 40 s), 1 real render (about 3.5 s), 1 end card (about 3.5 s). Music enters only at the window (see Music map).
+
+| # | Time | Shot / lens / move | What we see (action + expression) | Dialogue (HE) / captions | Sound |
+|---|---|---|---|---|---|
+| 1 | 0:00–0:02.5 | **ECU, 85 mm, handheld**, low on the door handle side of the corridor | Abba's weathered left hand (scar, steel watch) knocks twice on the door. In the same hand hangs the white bag with the fish. **Human action in frame 1.** | — | Two firm knocks (hero SFX), corridor room tone |
+| 2 | 0:02.5–0:05.5 | **MCU, 50 mm**, inside the apartment looking at the door, slow push | The door opens toward the camera. Abba stands in the corridor, collar buttoned, a gruff half-smile. He lifts the bag a little. | **Abba:** "הבאתי לך משהו." | Door latch, a plastic rustle |
+| 3 | 0:05.5–0:08 | **CU, 85 mm**, reverse on Noa, handheld | Noa, laughing with her eyes: "Abba, fish? Again?" A warm hug half out of frame. | **Noa:** "אבא… דגים? שוב?" | A small laugh, the hug's cloth rustle |
+| 4 | 0:08–0:11 | **Insert, low angle at floor level, 35 mm**, static then a tilt | Abba wipes his shoes hard on the doormat, three times, like on a boat deck. Noa's bare feet are beside him. | **Noa (off):** "אבא, זה לא אונייה." | The doormat scrape (tactile) |
+| 5 | 0:11–0:15 | **MS walk, 35 mm, handheld follow** behind Abba's shoulder | He walks in, talking ("so the parking here…"), and puts the bag on the stone counter. Mid-sentence he stops. His head turns toward something off-frame-right. Light hits his face. | **Abba:** "תגידי, החניה פה זה…" (cut off) | Footsteps on oak, the bag on stone, the city hum fades |
+| 6 | 0:15–0:18 | **CU, 85 mm, very slow push-in**, three-quarter angle | **The reveal is on his face, not on the view.** Golden light washes across it. The eyes widen slightly, the jaw loosens, a slow blink. Stillness. | — | **Sound drops to near silence.** Only faint wind on the glass. **Music: first piano note** |
+| 7 | 0:18–0:23 | **Wide, 35 mm, slow dolly forward**, from the kitchen toward the window, his back to camera | Abba walks slowly to the floor-to-ceiling window. Through it: the real view, the sea at the horizon behind the coastal towers, the sun low and gold. He is a small silhouette against the light. | — | Piano phrase 1, slow footsteps |
+| 8 | 0:23–0:26 | **Insert, 85 mm**, side angle | His rough fingertips touch the cold glass lightly, as if the sea were right there. A faint fingerprint fog. | — | The glass touch (tiny tick) |
+| 9 | 0:26–0:29.5 | **OTS, 50 mm, locked with a slow drift**, over his shoulder | The view in focus. He raises his hand and points at a spot on the coastline far below. | **Abba (soft):** "שם… שם עמדתי כל בוקר." | Piano holds, a distant gull |
+| 10 | 0:29.5–0:32 | **CU, 85 mm**, Noa at the kitchen side, rack focus from her to him | Noa watches him. Her smile fades into emotion and her eyes fill a little. She doesn't speak. | — | Silence plus a soft string pad entering |
+| 11 | 0:32–0:38 | **The long beat. Profile two-shot, 50 mm, very slow push**, both silhouetted against the window | Noa comes and stands beside him. A long pause. He says the line to the sea, not to her, his voice cracking. Then a small breath-laugh. | **Abba:** "ראיתי את הים הזה כל החיים. … ככה עוד לא." | Music drops to just a sustained note under the line, then swells gently |
+| 12 | 0:38–0:40 | **CU, 85 mm**, Noa in profile | She rests her head on his shoulder. A tear, and a smile. | — | Strings warm up |
+| 13 | 0:40–0:42 | **Insert, 85 mm** | Noa reaches up and undoes his top shirt button. His shoulders drop and relax (payoff: he is home). | — | The button, a soft exhale |
+| 14 | 0:42–0:44.5 | **MS, 35 mm, handheld, golden-hour flare** | Later: the two fish sizzle in a pan, Abba at the stove, teaching her to flip them; she laughs. In soft focus behind them, the window is deep amber. | — | Sizzle, laughter, piano and strings at full warmth |
+| 15 | 0:44.5–0:48 | **Real render `07 From the sea, golden hour`**, slow 6% push in the edit | The tower at golden hour, as it is: 1:1, untouched. | **Caption:** "מעבר לים. מעל העיר." (slogan, Ping Hebrew Light) | Music resolves |
+| 16 | 0:48–0:51.5 | **End card.** Cream #F3EBD6 ground, teal logo (official file) | Teal logo, legeneral.co.il, and the legal line "כל ההדמיות להמחשה בלבד. ההתקשרות כפופה לחוזה חתום.", readable for 3 s or more | — | The last piano note rings out |
+
+*(Exact length about 51 s, inside the 30–60 s limit.)*
+
+**Craft checks:**
+- No two consecutive shots share a frame size.
+- Plants and payoffs: fish → pan; buttoned collar → undone; "parking…" cut off → silence.
+- A tempo change before the punch: fast domestic cuts (shots 1–5) give way to slow long takes (6–11).
+- The emotion lands on faces (6, 10, 12), not on the view.
+- One long uncut beat (11, about 6 s).
+
+## Music map (synced to picture)
+
+ElevenLabs Music with a composition plan. Original and licensed through Kolbo. Solo felt piano plus a soft string ensemble, 66 BPM, D major (warm, not sad).
+
+| Time | Section | Picture |
+|---|---|---|
+| 0:00–0:15 | **No music.** Room tone, knocks, rustles, steps (luxury is silence) | arrival |
+| 0:15 | **First felt-piano note, hit exactly on the cut to shot 6** | the face reveal |
+| 0:15–0:29 | Sparse piano phrase, one note per 2 beats | walk to the window, the hand on the glass, the point |
+| 0:29–0:32 | A string pad enters very softly | Noa's eyes |
+| 0:32–0:38 | Pulls back to a single sustained note under the line | the long beat, so the line is clear |
+| 0:38–0:44 | Full warm swell, piano plus strings | head on shoulder, the button, the pan |
+| 0:44–0:51 | Resolve to the tonic, a final note rings and decays over the end card | tower, end card |
+
+Mix: dialogue on top, music ducked under the lines, -14 LUFS, true peak -1 dBTP.
+
+## Production route (to keep faces, the view and the tower exact)
+
+1. **Character DNAs.** Turnaround plus expression sheets for Noa and Abba (Nano Banana), then Kolbo Visual DNA.
+2. **Location plates.**
+   - Empty apartment E at golden hour, 4 angles, made with Nano Banana edits of the kit renders.
+   - The real floor-31 drone view composited into the window and regraded to gold.
+   - Then a location DNA.
+3. **Start frames.** One still per shot (characters in the location), approved before any video.
+4. **Video.**
+   - Silent shots: Seedance 2.5 Draft (480p) with the frames and DNAs, "No music".
+   - **Hebrew lines:** these are shots 2, 3, 5 and 9 on camera, plus 11 and the shot-4 line off camera.
+     - Audio first, with ElevenLabs V4 (2–3 performed takes per line, voice-direction skill).
+     - Shots 2, 3 and 5 then go through Wan 3.0 with `@Audio1` for lip-sync.
+     - Shots 9 and 11 are framed from behind or in silhouette profile, so the line is dubbed, with no lip-sync risk.
+5. **Pick the drafts, then finals.** draft_enhance to 720p or 1080p on the keepers only, then upscale to 1080×1920.
+6. **Edit.**
+   - Cut on the music grid.
+   - Ping Hebrew captions (Regular, cream with a soft shadow, lower third, inside the safe zone).
+   - Real logo files and the legal line.
+   - Grade to the brand palette, with 35 mm grain.
+7. **QC.**
+   - video-qc.
+   - Check the tower against the grey reference.
+   - Check the view against the drone photo.
+   - Run the brief checklist.
+8. **AI disclosure** in the post caption, in Hebrew. Tools: Kolbo (Nano Banana, Seedance 2.5, Wan 3.0), ElevenLabs.
+
+## Cost plan (estimate, to confirm before spending)
+
+| Item | Qty | Credits (approx.) |
+|---|---|---|
+| Character sheets plus expression sheets (Nano Banana) | 2 characters × 2–3 images | 60 |
+| Location plates plus view composite | about 8 images | 80 |
+| Start frames, one per AI shot, including 1 retry each on average | about 20 images | 200 |
+| Seedance 2.5 **Draft** 480p, about 40 s, plus about 30 % retakes | about 52 s × 23 | 1,200 |
+| Hebrew voice takes (ElevenLabs V4) | 6 lines × 3 takes | 40 |
+| Lip-sync (Wan 3.0) for shots 2, 3 and 5 | about 9 s | 250 |
+| Finals, draft_enhance of the keepers (exact via draft_quote) | about 40 s × about 49 (720p) | 2,000 |
+| Upscale to 1080p | 40 s | 100 |
+| Music, 3 options (ElevenLabs Music) | 3 × 40 | 120 |
+| SFX (knock, latch, doormat, sizzle, glass tick) | about 8 | 60 |
+| **Total** | | **about 4,100–4,300** |
+
+The balance on 13.12.2026 was **674 credits**. That covers stage 1 (DNAs, plates and start frames, about 340) and leaves a margin. A top-up of about 3,700 or more is needed before the video stage.
+
+## Approvals
+
+| Date | What | User's words |
+|---|---|---|
+| 2026-12-13 | Lead character | "דיירת בת 30" |
+| 2026-12-13 | Concept "אבא בא לבקר", full cinematic production | "אני רוצה הפקה קולנועית… אני רוצה לזכות במקום ה 1" |
+
+## Cost log
+
+| Date | What | Model | Credits |
+|---|---|---|---|
+
+**Total:** 0
+
+## QC log
+
+| Date | File | Result | Fixed |
+|---|---|---|---|
+
+## Open items
+
+- The user approves the shot list, the dialogue and the budget.
+- Top up credits before the video stage.
+- Stage 1 (about 340 credits): character sheets and location plates, then show them for approval.
+- Pre-submit: run the score sheet in adarena-winners.md and the brief's "Don't" list.
