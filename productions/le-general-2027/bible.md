@@ -181,8 +181,9 @@ The balance on 13.12.2026 was **674 credits**. That covers stage 1 (DNAs, plates
 | Date | What | Model | Credits |
 |---|---|---|---|
 | 2026-12-13 | 6 start frames (4 plus 2 retakes) | nano-banana-3 edit 2K | 81 |
+| 2026-12-13 | 10 start frames plus 1 collar fix | nano-banana-3 edit 2K | 146 |
 
-**Total:** 81
+**Total:** 227
 
 ## QC log
 
