@@ -90,3 +90,21 @@ Look: ARRI Alexa 35 look, Cooke S4-style primes, 35 mm film grain, 9:16, palette
 - 3 -> 4: match to black (the phone screen goes dark, the apartment opens from black).
 - 7 -> 8 -> 9: an in-camera wipe; the sliding glass carries us out to the balcony.
 - No whooshes. Every transition is motivated.
+
+## Start frames (13.12, nano-banana-3 edit, 9:16 2K, image session 6b1f05775a79027389143780)
+
+| # | Generation id | Credits | QC |
+|---|---|---|---|
+| 1 | 6b1f0578cc427d03f020faf5 | 12 | OK. Phone at her ear, earbud in; the call ends in the video |
+| 2 | 6b1f05abcc427d03f020fb8a | 12 | OK. Official lobby, symmetrical, no extra people |
+| 3 | 6b1f05d8cc427d03f020fc41 | 11.5 | Note: the sleeve is cream knit, not the camel blazer cuff |
+| 4 | 6b1f0607a3a7629698fc8cf7 | 12 | OK |
+| 5 | 6b1f066ccc427d03f020fe37 | 11.5 | OK. Apartment D oak floor and the real view |
+| 6 | 6b1f0699f9b74edfc60f8e1d | 12 | OK. The blazer is off; cream knit from here on |
+| 7 | render aptD_living (as is) | 0 | Noa is added in the video take |
+| 8 | 6b1f091fa3a7629698fc983a | 11.5 | OK. The knit sleeve matches shots 6 and 10 |
+| 9 | render aptD_balcony (as is) | 0 | Noa is added in the video take |
+| 10 | 6b1f095ef9b74edfc60f9896 | 12 | OK. Face matches the sheet |
+| 11 | render 07 (as is) | 0 | - |
+
+Total: 94.5 credits. Files: exports/le_general_2027/frames/noise/, sheet: exports/le_general_2027/qc/noise_frames_sheet.jpg.
