@@ -213,7 +213,16 @@ The kit is at `exports/le_general_2027/kit/` (gitignored). It holds:
 - **04 Grey reference:**
   - 17 stills at 1080×1920.
   - Two 360° orbits: Orbit high.mp4 and Orbit mid height.mp4.
-- **05 (view from the tower):** not received yet.
+- **05 The view from the tower:** 23 real drone photos.
+  - Lower floors (about 18): 7 photos.
+  - Upper floors (about 31): 11 photos.
+  - Top floors (about 40): 3 photos.
+  - Sunset from the air: 2 photos.
+  - Most are 4800×3584, plus vertical ones at 3072×5504.
+  - **What the true west view shows:** the sea seen past a cluster of existing coastal towers, not open sea. The foreground is a low industrial and commercial area plus a park; in a few years this will be the new City district. Do not invent an unobstructed sea.
+  - **Picks for Noa's window:** `Upper floors (about 31) - 01 West, the sea.jpg` and `- 09 West-north-west ... (vertical).jpg`.
+  - **Golden-hour plate:** `From the air - 02 Sunset over the sea and the park (vertical).jpg`.
+  - **Framing:** from inside the apartment, frame the window high so the sea, the horizon and the sky carry the shot.
 
 **Picks for "אבא בא לבקר" (Noa, about 30, 2-room apartment):**
 - **The space:** `Apartment E - living room and kitchen.jpg` or `Apartment E - sitting area.jpg`. This is a 2-room apartment, 55 sqm, with a sea window.
