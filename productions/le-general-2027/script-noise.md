@@ -52,3 +52,41 @@ Noa (same face sheet as before: 30, curly dark-brown hair, freckles, gold hoops)
 2. Full sound design + music (ElevenLabs, no Kolbo credits).
 3. **Stills animatic with the final sound -> user approval.**
 4. Seedance 2.5 drafts as continuous takes -> animatic v2 -> finals 720p -> grade, captions, end card -> QC.
+
+## Camera design (added 2026-12-13)
+
+### The rule: the camera does what the sound does
+The film has one arc, noise -> quiet. Every camera choice follows it:
+
+| | Act 1, the noise (shots 1-3) | Act 2, peeling off (4-6) | Act 3, the quiet (7-10) |
+|---|---|---|---|
+| Camera | Handheld, nervous micro-shake | Locked off, still | Slow, smooth dolly / push |
+| Lens | 85-100 mm, compressed, crowded | 50 mm, neutral | 35 mm, then 24 mm on the balcony wide |
+| Framing | Tight, cramped, no headroom, frame edges busy | Clean CU/inserts, one object per frame | Open, centred, big negative space (sky, sea) |
+| Depth | Shallow, foreground blur (people, cars passing) | Shallow, one plane | Deeper, the view stays readable |
+| Light / colour | Flat afternoon, cool grey-steel, some city glare | Interior daylight, neutral to warm | Golden hour backlight, warm amber, teal sea as the only cool note |
+| Cut rhythm | Short, 2.5-3 s, cut on action | 3-4 s | Long, the balcony holds 8 s uncut |
+
+Look: ARRI Alexa 35 look, Cooke S4-style primes, 35 mm film grain, 9:16, palette from the brand (night teal #1C4750, cream #F3EBD6, gold #A89260).
+
+### Per shot
+
+| # | Size / angle | Lens, aperture | Move | Composition | Light | Cut out |
+|---|---|---|---|---|---|---|
+| 1 | ECU profile, eye level, her ear + thumb + phone | 100 mm, f/2 | Handheld, she walks, the camera struggles to keep her | Face on the right third, city blur crowding the left; a bus passes in the foreground | Flat late-afternoon daylight, cool, glare off glass | Cut on her step forward |
+| 2 | MS from inside the lobby, low-ish (chest height), facing the door | 35 mm, f/2.8 | Static; she walks INTO the lens | Symmetrical door frame, street bright behind her; the door swinging shut is the cut point | Lobby warm, street overexposed outside | **Hard cut on the door seal (sound cut on the same frame)** |
+| 3 | Insert top-down on her palm | 50 mm macro, f/2.8 | Locked | Phone centred, her fingers framing it | Soft lobby light | Cut on the screen going dark (match to black) |
+| 4 | MCU frontal, eye level, Apartment D entry | 50 mm, f/2 | Locked, 3% push-in | Centred, her head against the door, flat wall either side (stillness) | Soft daylight from the living room, side key on her face | Cut on her exhale |
+| 5 | Floor level, low angle, side-on | 35 mm, f/2.8 | Locked | Heels in the left third, bare feet land in the right third; oak boards lead the eye to the window light | Raking golden light across the floor | Cut on the second heel touching the floor |
+| 6 | CU three-quarter from behind her shoulder | 85 mm, f/1.8 | Locked, hair moves | The clip and curls fill the upper frame; window bokeh behind | Warm rim light on the hair from the window (backlight) | Cut on the earbud case closing |
+| 7 | Wide from behind, one-point perspective down the living room to the glass wall | 35 mm, f/4 | Slow dolly forward behind her, 1 m over the shot | She is centred and small; the sea on the horizon line exactly on the upper third | Golden backlight from the glass, she is half silhouette | Cut on her hand reaching the handle |
+| 8 | Insert, side-on, on the handle and the sliding glass | 50 mm, f/2 | Locked; the door slides through frame | The glass edge wipes across the frame (in-camera wipe) | Backlight flare as the glass clears | The wipe becomes the transition into shot 9 |
+| 9 | Wide from behind and slightly high, then slow push to MS | 24 mm -> 35 mm look, f/5.6 | Very slow push-in, 5% over 8 s, gimbal-smooth | She stands at the rail on the lower third; the real sea view fills 2/3 of the frame; lots of sky = the "quiet" | Golden hour, sun low frame-left, soft flare, wind in her hair and the curtain | Cut on her breath out |
+| 10 | ECU frontal, slightly low | 85 mm, f/1.8 | Locked, 2% push | Eyes on the upper third, the sea in soft bokeh behind | Warm three-quarter key from the sunset, rim on the curls | Fade into the tower render |
+| 11 | Render 07, as is | - | 6% push in the edit | Tower vertical hero, caption lower third | As rendered | Dissolve to the end card |
+
+### Transitions
+- 1 -> 2: sound-led hard cut; the roar dies on the exact frame the door seals.
+- 3 -> 4: match to black (the phone screen goes dark, the apartment opens from black).
+- 7 -> 8 -> 9: an in-camera wipe; the sliding glass carries us out to the balcony.
+- No whooshes. Every transition is motivated.
