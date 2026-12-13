@@ -187,6 +187,13 @@ The balance on 13.12.2026 was **674 credits**. That covers stage 1 (DNAs, plates
 - 2026-12-13: library voice "Lulu Lolipop" removed (public, can be re-added; did not free a slot). User chose to delete the designed voice "HH Dough" to free the slot.
 - Cost: ElevenLabs characters only (about 1,500), no Kolbo credits.
 
+## Music (ElevenLabs Music direct, music_v1, composition plan)
+
+- Three 36.5 s options (A: piano and string quartet; B: piano with a cello lead; C: piano, string pad, celesta on the resolve). Each starts on the cut to shot 6 (0:15). Sections: reveal 11 s, memory 6 s, the line 6 s, swell 6 s, resolve 7.5 s.
+- Files: exports/le_general_2027/music/music_A|B|C.mp3, plus PREVIEW_dialogue+music_*.mp3 (dialogue keepers on the timeline, music ducked under speech, -14 LUFS).
+- Note: the model did not drop to a near-silent bed under the shot 11 line, so the duck is done in the mix. All three fade out around 0:47-0:49; hold or extend for the end card.
+- Choice: pending.
+
 ## Cost log
 
 | Date | What | Model | Credits |
