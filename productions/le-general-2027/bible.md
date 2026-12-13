@@ -182,10 +182,13 @@ The balance on 13.12.2026 was **674 credits**. That covers stage 1 (DNAs, plates
 |---|---|---|---|
 | 2026-12-13 | 6 start frames (4 plus 2 retakes) | nano-banana-3 edit 2K | 81 |
 | 2026-12-13 | 10 start frames plus 1 collar fix | nano-banana-3 edit 2K | 146 |
+| 2026-12-13 | Shot 6 video test, 4 s draft (gen 6b1ef1b44d648708a00fc495) | seedance-2-5 480p-draft | 92 |
 
-**Total:** 227
+**Total:** 319
 
 ## QC log
+
+- 2026-12-13 shot 6 draft t1 (6b1ef1b44d648708a00fc495): 480x854, 24 fps, 4.04 s, audio -37.6 dB mean (room tone only, no music). Face identity holds across all frames, shirt and room match the start frame, slow blink and wet eyes read well, gaze stays off frame-right, no artifacts. Status: approved as a draft; finalize with draft_enhance later.
 
 | Date | File | Result | Fixed |
 |---|---|---|---|
