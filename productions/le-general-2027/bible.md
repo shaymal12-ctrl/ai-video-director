@@ -204,14 +204,21 @@ The balance on 13.12.2026 was **674 credits**. That covers stage 1 (DNAs, plates
 
 | 2026-12-13 | 13 draft shots (11 x 4 s, 1 x 5 s, 1 x 6 s) | seedance-2-5 480p-draft | 1,265 |
 
-**Total:** 1,584
+| 2026-12-13 | Shot 4 retake t2 (failed: feet barely move) | seedance-2-5 480p-draft | 92 |
+| 2026-12-13 | Shot 4 new start frame (right boot mid-wipe) 6b1efde49e0ab6c72a9d3b50 | nano-banana-3 edit 2K | 11 |
+| 2026-12-13 | Shot 4 t3 from the new frame 6b1efe84f9b74edfc60f5e2b | seedance-2-5 480p-draft | 92 |
+| 2026-12-13 | Lip-sync test, shot 2 draft 6b1efe209e0ab6c72a9d3c28 | sync-lipsync/v3 | 118 |
+
+**Total:** 1,897
 
 ## QC log
 
 - 2026-12-13 drafts t1 for shots 1-5, 7-14 (session 6b1ef1b15a79027389142ee9). Gen ids: s01 6b1efac675b70ba1b8ad6440, s02 6b1efac6c05615dad23759b7, s03 6b1efac6036eda0f0e0aa3e7, s04 6b1efac8036eda0f0e0aa3ee, s05 6b1efac6f2e3cb6ffcf39ae2, s07 6b1efae34d648708a0103ddf, s08 6b1efac8f2e3cb6ffcf39aec, s09 6b1efac74d648708a0103d83, s10 6b1efac6c05615dad23759be, s11 6b1efaea4d648708a0103e6f, s12 6b1efadb4d648708a0103db5, s13 6b1efadb036eda0f0e0aa411, s14 6b1efadb75b70ba1b8ad6488.
   - Pass: 2, 3, 5, 7, 8, 9, 10, 11, 12, 13, 14. Faces hold, wardrobe holds, view matches the drone photos (sea behind coastal towers).
   - s01: knocks are good for 2 s, then a second hand with the bag enters; cut at 2.05 s.
-  - s04: the shoes barely move; the wipe does not read. Retake candidate.
+  - s04: t1 and t2 read as stamping, not wiping. Fixed with a new start frame (right boot heel up, toe in the mat) and t3: repeated scrubbing moves. Keeper t3.
+  - Lip-sync: the Seedance drafts only move the mouth roughly. Sync-3 test on the shot 2 draft (audio padded to 4.06 s, line at 0.9 s). Order for the finals: finalize to 720p first, then Sync-3 on shots 2, 3, 5, 12.
+- Animatic v2: edit/animatic_v2.mp4 (new shot 4, lip-synced shot 2), -14.0 LUFS, peak -1.5 dBFS.
 - Animatic v1: exports/le_general_2027/edit/animatic_v1.mp4, 720x1280, 52.2 s, -14.0 LUFS, peak -2.7 dBFS. Temp SFX from the Seedance audio on non-dialogue shots.
 
 - 2026-12-13 shot 6 draft t1 (6b1ef1b44d648708a00fc495): 480x854, 24 fps, 4.04 s, audio -37.6 dB mean (room tone only, no music). Face identity holds across all frames, shirt and room match the start frame, slow blink and wet eyes read well, gaze stays off frame-right, no artifacts. Status: approved as a draft; finalize with draft_enhance later.
