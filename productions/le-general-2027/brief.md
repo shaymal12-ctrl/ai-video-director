@@ -193,3 +193,30 @@ There are 125 units: 120 apartments and 5 penthouses.
 - aqua #B4D6D8
 
 **Story fit:** a 2-room apartment is 55 sqm with a 7 sqm balcony, so Noa (about 30) could live in a 2- or 3-room apartment on floors 19–38. The father's moment can take place on her balcony; use a drone photo from about floor 31 for the true view.
+
+---
+
+## Creator kit: local copy (13.12.2026)
+
+The kit is at `exports/le_general_2027/kit/` (gitignored). It holds:
+- **00 and 01:** the two PDFs.
+- **02 Logo and font:**
+  - Full logo, wordmark, lines mark and EN slogan, each in gold, white and teal, as SVG and PNG.
+  - Ping Hebrew OTF in Thin, ExtraLight, Light, Regular, Medium and Bold.
+- **03 Renders (vertical, 3060×5440):**
+  - 18 exterior shots.
+  - 49 apartment and penthouse renders.
+  - 11 3D apartment models.
+  - 15 shared-space renders.
+  - 8 "life in the tower" renders.
+  - 4 hotel renders.
+- **04 Grey reference:**
+  - 17 stills at 1080×1920.
+  - Two 360° orbits: Orbit high.mp4 and Orbit mid height.mp4.
+- **05 (view from the tower):** not received yet.
+
+**Picks for "אבא בא לבקר" (Noa, about 30, 2-room apartment):**
+- **The space:** `Apartment E - living room and kitchen.jpg` or `Apartment E - sitting area.jpg`. This is a 2-room apartment, 55 sqm, with a sea window.
+- **Balcony option:** `Apartment C - balcony.jpg`, which looks toward the sea and the city.
+- **Look and feel:** `Coffee on the balcony.jpg` and `Evening on the balcony.jpg`, which show the warm late-light palette. "Coffee on the balcony" already shows an older man on a balcony, so frame and act differently from it.
+- **Tower in the end card or the last shot:** `07 From the sea (west), golden hour.jpg` or `14 From the south-west, sea side, golden hour.jpg`. Check the shape against grey stills 01, 08 and 14.
