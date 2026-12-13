@@ -36,3 +36,4 @@ re-pitch a rejected idea or its twin. Status: pitched · chosen · maybe · reje
 | 2026-12-13 | ההודעה שלא נשלחה (Le Général 2027) | Relatable micro-drama | Noa types a furious message to her boss at the terrace; the sunset light reaches the screen; she deletes it, puts the phone face down, breathes | pitched | Social-native hook (typing bubble), quiet payoff | [le-general-2027](le-general-2027/brief.md) |
 | 13.12.2026 | Le Général | "הרעש נשאר בחוץ" (Noa, the noise of the city ends at the door) | Entry 1, back in production 13.12 (briefly shelved the same evening) |
 | 13.12.2026 | Le Général | "הכיסא הנוסף" (Friday dinner, one more chair, the intercom rings again) | The user's own concept. On hold, possible entry 2. See script-chair.md |
+| 13.12.2026 | Le Général | "המפתח" (a widower turns a new key; the old beach photo against the same sea) | The user's own concept. Entry 2, shot list draft. See script-key.md |
