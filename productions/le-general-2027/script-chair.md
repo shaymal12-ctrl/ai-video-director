@@ -1,3 +1,5 @@
+> ON HOLD 13.12.2026: the user chose to continue with "הרעש נשאר בחוץ". This concept is kept as a possible entry 2.
+
 # Le Général 2027, entry 1 (v3): "הכיסא הנוסף" (The extra chair)
 
 Status: concept from the user, 13.12.2026. Replaces "הרעש נשאר בחוץ" (shelved; its frames stay in exports/le_general_2027/frames/noise/).
