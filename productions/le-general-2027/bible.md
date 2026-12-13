@@ -176,6 +176,17 @@ The balance on 13.12.2026 was **674 credits**. That covers stage 1 (DNAs, plates
 | 2026-12-13 | Lead character | "דיירת בת 30" |
 | 2026-12-13 | Concept "אבא בא לבקר", full cinematic production | "אני רוצה הפקה קולנועית… אני רוצה לזכות במקום ה 1" |
 
+## Voices (ElevenLabs direct, user's Creator plan, model eleven_v4)
+
+| Character | Voice | voice_id | Notes |
+|---|---|---|---|
+| Shlomo (Abba) | legeneral_shlomo (Voice Design, preview 3 of 3) | 9gwUR3iJWxpnLvYqBEwK | Write לָךְ with nikud (feminine); without it he says "lecha" |
+| Noa | VG Danit | s0T0DT6EAPeX57MQpn3I | Always write אַבָּא with nikud |
+
+- Takes: exports/le_general_2027/vo/abba (s02, s05, s09, s11 x3) and vo/noa (s03, s04 x3). Keepers not chosen yet.
+- 2026-12-13: library voice "Lulu Lolipop" removed (public, can be re-added; did not free a slot). User chose to delete the designed voice "HH Dough" to free the slot.
+- Cost: ElevenLabs characters only (about 1,500), no Kolbo credits.
+
 ## Cost log
 
 | Date | What | Model | Credits |
