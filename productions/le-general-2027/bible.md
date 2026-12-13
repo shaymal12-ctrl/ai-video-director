@@ -1,7 +1,11 @@
 # Le Général 2027 – אבא בא לבקר
 
 - **Slug:** le-general-2027
-- **Kolbo project:** none yet; create it at the first generation.
+- **Kolbo project:** 6b1eedde63d31b18f49ed0d3 (image session 6b1eee565a79027389142d80)
+- **Visual DNA:**
+  - `@noa_lg` 6b1eee1e036eda0f0e0a27e7
+  - `@shlomo` 6b1eee2de0689d4605d991f7
+  - `@noa_apt_e` (environment) 6b1eee3b036eda0f0e0a2805
 - **Started:** 2026-12-13
 - **Status:** pre-production (plan written, waiting for the user's approval)
 - **Final file:** Kolbo media id and URL go here at delivery.
@@ -176,8 +180,9 @@ The balance on 13.12.2026 was **674 credits**. That covers stage 1 (DNAs, plates
 
 | Date | What | Model | Credits |
 |---|---|---|---|
+| 2026-12-13 | 6 start frames (4 plus 2 retakes) | nano-banana-3 edit 2K | 81 |
 
-**Total:** 0
+**Total:** 81
 
 ## QC log
 
