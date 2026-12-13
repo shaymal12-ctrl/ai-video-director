@@ -1,3 +1,5 @@
+> SHELVED 13.12.2026 by the user. Replaced by script-chair.md.
+
 # Le Général 2027, entry 1: "הרעש נשאר בחוץ" (The noise stays outside)
 
 Status: script draft for approval, 2026-12-13. Replaces "אבא בא לבקר" as entry 1 (the user did not like the dialogue, the cuts, the emotional logic or the lip-sync). "אבא בא לבקר" is shelved, not deleted (bible.md); the brief allows 2 entries per creator.
