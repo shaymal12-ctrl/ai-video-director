@@ -95,7 +95,7 @@ Total about 48 s: 14 AI shots (about 40 s), 1 real render (about 3.5 s), 1 end c
 | 8 | 0:23–0:26 | **Insert, 85 mm**, side angle | His rough fingertips touch the cold glass lightly, as if the sea were right there. A faint fingerprint fog. | — | The glass touch (tiny tick) |
 | 9 | 0:26–0:29.5 | **OTS, 50 mm, locked with a slow drift**, over his shoulder | The view in focus. He raises his hand and points at a spot on the coastline far below. | **Abba (soft):** "שם… שם עמדתי כל בוקר." | Piano holds, a distant gull |
 | 10 | 0:29.5–0:32 | **CU, 85 mm**, Noa at the kitchen side, rack focus from her to him | Noa watches him. Her smile fades into emotion and her eyes fill a little. She doesn't speak. | — | Silence plus a soft string pad entering |
-| 11 | 0:32–0:38 | **The long beat. Profile two-shot, 50 mm, very slow push**, both silhouetted against the window | Noa comes and stands beside him. A long pause. He says the line to the sea, not to her, his voice cracking. Then a small breath-laugh. | **Abba:** "ראיתי את הים הזה כל החיים. … ככה עוד לא." | Music drops to just a sustained note under the line, then swells gently |
+| 11 | 0:32–0:38 | **The long beat. Profile two-shot, 50 mm, very slow push**, both silhouetted against the window | Noa comes and stands beside him. A long pause. He says the line to the sea, not to her, his voice cracking. Then a small breath-laugh. | **Abba:** "ראיתי את הים הזה כל החיים… אבל ככה עוד לא." | Music drops to just a sustained note under the line, then swells gently |
 | 12 | 0:38–0:40 | **CU, 85 mm**, Noa in profile | She rests her head on his shoulder. A tear, and a smile. | — | Strings warm up |
 | 13 | 0:40–0:42 | **Insert, 85 mm** | Noa reaches up and undoes his top shirt button. His shoulders drop and relax (payoff: he is home). | — | The button, a soft exhale |
 | 14 | 0:42–0:44.5 | **MS, 35 mm, handheld, golden-hour flare** | Later: the two fish sizzle in a pan, Abba at the stove, teaching her to flip them; she laughs. In soft focus behind them, the window is deep amber. | — | Sizzle, laughter, piano and strings at full warmth |
@@ -183,7 +183,7 @@ The balance on 13.12.2026 was **674 credits**. That covers stage 1 (DNAs, plates
 | Shlomo (Abba) | legeneral_shlomo (Voice Design, preview 3 of 3) | 9gwUR3iJWxpnLvYqBEwK | Write לָךְ with nikud (feminine); without it he says "lecha" |
 | Noa | VG Danit | s0T0DT6EAPeX57MQpn3I | Always write אַבָּא with nikud |
 
-- Takes: exports/le_general_2027/vo/abba (s02, s05, s09, s11 x3) and vo/noa (s03, s04 x3). Keepers not chosen yet.
+- Takes: exports/le_general_2027/vo/abba (s02, s05, s09 x3; s11 t4-t6 with "אבל") and vo/noa (s03, s04 x3). Keepers not chosen yet.
 - 2026-12-13: library voice "Lulu Lolipop" removed (public, can be re-added; did not free a slot). User chose to delete the designed voice "HH Dough" to free the slot.
 - Cost: ElevenLabs characters only (about 1,500), no Kolbo credits.
 
