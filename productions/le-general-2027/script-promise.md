@@ -121,4 +121,13 @@ The account has 30/30 voice slots, so the audition uses voices already in it.
 - Ima, line "המטבח הזה יותר גדול מכל הדירה שלי!": 1 macc_rachel (7eytD8WrMM4OskY4MSUy), 2 macc_rachel_moroccan (T2Ey8SSIjoa2VjTrLegP), 3 Yael (d4eLZ8u5dfBCsjp4YPyz).
 - The daughter, line "זה לא Airbnb, אמא... זה הבית שלך.": 1 VG Ronit (MaM4vxmqWxP0xmLoyjXl), 2 VG Dalit (MEuFCMd6dNJqQaLoEa8r), 3 Tamar (p7J75VowGmxi3K0it9lN).
 - The girl: ElevenLabs Voice Design blocks child voices (safety rule), and Kolbo has no Hebrew child voice. Route: a young voice directed as a child, pitched up x1.2 in ffmpeg (formants move too, so it sounds younger). 1 VG Zina, 2 VG Ronit, 3 Tamar. Fallback: the user records the line with a real child (with a parent's consent) and we keep it as is.
-- Files: exports/le_general_2027/vo_promise/audition/AUDITION_*.mp3. Waiting for the user's pick.
+- Files: exports/le_general_2027/vo_promise/audition*/.
+- Rounds 2-5 (user notes): Tamar out (smeared, bad intonation); the girl without a giggle, sincere and tender, new line "אמא... שאהיה גדולה, אקנה לך בית עם נוף לים."; "תארזי" vocalised as תַּאַרְזִי; full nikud on every line; "Airbnb" written in Latin letters (the user picked the English stress).
+
+### Locked voices (14.12)
+| Character | Voice | voice_id | Notes |
+|---|---|---|---|
+| Ima 62 | macc_rachel | 7eytD8WrMM4OskY4MSUy | |
+| The daughter 37 | VG Ronit | MaM4vxmqWxP0xmLoyjXl | Write "Airbnb" in Latin letters; full nikud |
+| The girl 7 | VG Ronit, pitched up | MaM4vxmqWxP0xmLoyjXl | ffmpeg asetrate=44100*1.22, aresample, atempo=0.88. Same voice as the daughter: the same person 30 years apart |
+Model eleven_v4, he, stability 0.5, similarity 0.8. Takes: exports/le_general_2027/vo_promise/takes/ (3 per line; TAKES_*.mp3 for listening). Waiting for the user's keepers.
