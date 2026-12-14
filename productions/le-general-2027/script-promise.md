@@ -115,3 +115,10 @@ Files: exports/le_general_2027/frames/promise/, sheet: exports/le_general_2027/q
 | 3 | 6b1fdeac273e32f6f4108581 | 12 | The old one looked like the new flat (a small drawing in the corner, bright clean light). Now it uses shot 2's exact framing: the aged drawing in the same spot, the grey wall, AC units and laundry right behind the glass, a worn and dim kitchen, the old hand straightening it. OK |
 | 12 | 6b1fdee1a3baac2ec3935004 | 12 | The old one had a beach right below and an open sea. Now the city blocks and coastal towers are below, and the sea lies past them on the horizon, as in the kit. OK. The real horizon sits a little above the crayon sea; the video take lifts the drawing to line them up |
 The old files are kept as s03_old.png and s12_old.png. Total with the fixes: 241.5 + 24 = 265.5 credits.
+
+## Voices: audition (14.12, ElevenLabs direct, eleven_v4, he; no Kolbo credits)
+The account has 30/30 voice slots, so the audition uses voices already in it.
+- Ima, line "המטבח הזה יותר גדול מכל הדירה שלי!": 1 macc_rachel (7eytD8WrMM4OskY4MSUy), 2 macc_rachel_moroccan (T2Ey8SSIjoa2VjTrLegP), 3 Yael (d4eLZ8u5dfBCsjp4YPyz).
+- The daughter, line "זה לא Airbnb, אמא... זה הבית שלך.": 1 VG Ronit (MaM4vxmqWxP0xmLoyjXl), 2 VG Dalit (MEuFCMd6dNJqQaLoEa8r), 3 Tamar (p7J75VowGmxi3K0it9lN).
+- The girl: ElevenLabs Voice Design blocks child voices (safety rule), and Kolbo has no Hebrew child voice. Route: a young voice directed as a child, pitched up x1.2 in ffmpeg (formants move too, so it sounds younger). 1 VG Zina, 2 VG Ronit, 3 Tamar. Fallback: the user records the line with a real child (with a parent's consent) and we keep it as is.
+- Files: exports/le_general_2027/vo_promise/audition/AUDITION_*.mp3. Waiting for the user's pick.
