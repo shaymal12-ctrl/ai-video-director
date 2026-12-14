@@ -155,3 +155,10 @@ Model eleven_v4, he, stability 0.5, similarity 0.8. Takes: exports/le_general_20
 - Shot 14: the yellowed drawing, its tower aligned on the real tower in render 07 (the green band sits on the sky garden), dissolves (fade, 1.5 s) into the render. The user chose the dissolve over the bottom-up wipe.
 - The tagline "מעבר לים. מעל העיר." stays (the user's call, though "הרעש" uses it too).
 - File: exports/le_general_2027/edit_promise/animatic_promise_v2.mp4 (57 s). Credits so far: 265.5 + 11.5 = 277.
+
+## Video: sequence 4 "the reveal" (14.12)
+- Plan approved: 4 long sequences (10 + 11 + 17 + 15 s) instead of 13 short shots; the user asked for 15-20 s sequences without hard cuts (lesson from the previous film).
+- Seq 4 draft t1: seedance-2-5, 480p-draft, 15 s, generate_elements with 8 refs (s10, s11, s12, s13, Ima62 sheet, daughter sheet, old drawing, aptC kitchen). Generation 6b1ff6beb51f5feae855f78e, video session 6b1ff6be5a790273891492ac, **345 credits**. Balance after: about 1,251.
+- QC: faces and acting strong (real tears, hands on mouth), the drawing and the kit view hold. But the model made 3 hard cuts (3.5, 7.0, 12.2 s) despite "one continuous take": with one reference image per beat it treats each image as a shot. The crayon sea does not visibly come alive. At 12.3 s the hand touches the window frame more than the drawing's corner. Seedance audio is quiet ambience only (-32 LUFS), no speech.
+- Files: exports/le_general_2027/video_promise/seq4_draft_t1.mp4, seq4_soft_preview.mp4 (the 3 cuts turned into 0.5 s dissolves in the edit), seq4_draft_t1_preview.mp4 (with the daughter's line and music B).
+- Lesson: for a true oner give Seedance only the first frame + character sheets + one location ref, and describe one camera path; beat-by-beat reference stills invite cuts.
