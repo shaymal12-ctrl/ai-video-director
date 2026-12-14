@@ -1,0 +1,79 @@
+# Le Général 2027, entry: "ההבטחה" (The promise), working title
+
+Status: shot list draft, 14.12.2026. The user merged two pitched ideas into one film: "לילה אחד ב-Airbnb" + "הציור על המקרר".
+Entries: this film + "הרעש נשאר בחוץ" = the 2 allowed entries. "הכיסא הנוסף" and "המפתח" are on hold.
+
+## Logline
+At 7, a girl in a small flat whose only window faces a wall tapes a crayon drawing to the glass: "Mom, when I grow up I'll buy you a house with the sea." 30 years later the drawing is still there, yellow. The daughter tells her mother she booked them "one night in the nicest Airbnb in Bat Yam". It is not an Airbnb.
+
+## Why it works (from the research and the user's notes)
+- The gap is shown, not told: the old window faces a wall; the new window faces the sea. The viewer sees the before in the first 3 seconds (the user's note on the Airbnb pitch).
+- The promise in second 1 is the hook: the viewer waits to see if it comes true.
+- The surprise reveal ("it's not an Airbnb") is a proven viral mechanic in our own world and story.
+- One object carries the film: the drawing. Same window gesture at the start and the end (callback ending).
+- Format: the present day is filmed as the daughter's phone video (social format). At the reveal she lowers the phone and the film becomes cinema.
+
+## Characters (fictional, new sheets)
+- **Ima (אמא)**: 62 now, 32 in the flashback (same face, younger). Warm, a little worn, short practical hair with grey (dark in 1997), reading glasses on a cord, a house cardigan. Israeli, modest.
+- **The daughter**: 37 now, 7 in the flashback (same eyes). Now: dark hair in a low ponytail, a denim jacket, a canvas tote bag. In 1997: two braids, a school T-shirt.
+- **The drawing**: crayon on A4 paper: a tall tower by a blue sea, a big yellow sun, a stick-figure mother and girl on top, a child's Hebrew title "הבית של אמא". In 2027: yellowed, sun-faded, tape marks at the corners.
+
+## Locations
+- **The old flat (not the tower, so it is ours to create):** a small 1960s Bat Yam block flat: a narrow kitchen, peeling paint, laundry hung inside, one window 2 m from the grey wall of the next block. The old stairwell, no elevator.
+- **The tower (official kit only, renders as they are):** `03 Residents lobby`; Apartment C: `Apartment C - living room.jpg`, `Apartment C - kitchen and dining.jpg` (the kitchen window to the sea), `Apartment C - balcony.jpg`; layout from `3 Apartment 3D models/Apartment C.jpg`. No elevator interior (no render): we cut from the lobby to the apartment door.
+- **Exterior:** `07 From the sea (west), golden hour` (or 14), checked against the grey stills.
+- Different apartment from "הרעש" (Apartment D), so the two entries look different.
+- The true view: the sea past the coastal towers. No prices, no floor number.
+
+## Hebrew lines and the lip-sync rule
+No line is spoken to camera with the mouth visible (the lesson from "אבא בא לבקר"). ElevenLabs V4 with real emotion. Burned-in Hebrew captions all the way (winners' pattern; many watch muted).
+
+| Who | Line | How we hide the mouth |
+|---|---|---|
+| The girl, 7 | "אמא, כשאהיה גדולה, אני אקנה לך בית עם ים." | From behind her, while she tapes the drawing |
+| The daughter, 37 | "אמא, תארזי תיק. הזמנתי לנו לילה ב-Airbnb הכי יפה בבת ים." | She is behind the phone (V.O.) |
+| Ima | "Airbnb? השתגעת?" | Back to camera at the sink, then she turns, laughing, after the line |
+| Ima | "המטבח הזה יותר גדול מכל הדירה שלי." | Her head is inside an open cabinet |
+| Ima | "כמה זה עולה ללילה?" | Back to camera at the balcony rail |
+| The daughter | "זה לא Airbnb, אמא. זה הבית שלך." | Over her shoulder, from behind; we see Ima's face, silent |
+
+## Shot list (about 51 s + 3 s end card)
+
+| # | Time | Shot | Action | Sound |
+|---|---|---|---|---|
+| 1 | 0:00-0:03 | 1997. ECU top-down, 50 mm, warm film grain | **Human action in frame 1:** a child's hand colours a crayon sea under a tall tower | Crayon scratch, an old TV far off. The girl's line starts (V.O.) |
+| 2 | 0:03-0:06 | MS from behind the girl, 35 mm | She tapes the drawing on the window. Through the glass: a grey wall 2 m away, laundry lines. The young mother behind her laughs and kisses her head | The line ends; a small laugh |
+| 3 | 0:06-0:08 | Match cut, same window, same framing, slow push | 2027. The same drawing, yellow and faded. Ima's older hand straightens a curling corner | Time jump: a kitchen radio, a dripping tap |
+| 4 | 0:08-0:12 | Phone POV, handheld, vertical | Ima at the narrow sink. "אמא, תארזי תיק…" She waves it off: "Airbnb? השתגעת?", turns, laughs | Dishes, the radio |
+| 5 | 0:12-0:15 | Phone POV, behind her, the old stairwell | Ima climbs worn stairs with a small bag, a hand on the rail, out of breath | Steps, her breath |
+| 6 | 0:15-0:18 | Phone POV, residents lobby (render 03) | She stops, looks up, holds the bag to her chest | The lobby hush |
+| 7 | 0:18-0:22 | Phone POV, the apartment door opens | Light floods the frame; Apartment C living room and the sea. She steps in slowly, silent | Door, then a soft room tone |
+| 8 | 0:22-0:27 | Phone POV, Apartment C kitchen | She opens a tall cabinet, puts her head in, laughs: "המטבח הזה יותר גדול מכל הדירה שלי." | Her laugh, the daughter's laugh |
+| 9 | 0:27-0:31 | Phone POV, Apartment C balcony, her back to us | Hands on the rail, the sea at golden hour: "כמה זה עולה ללילה?" | Wind, the far sea |
+| 10 | 0:31-0:35 | **The phone lowers: the film becomes cinema.** OTS from behind the daughter, 50 mm, gimbal | For the first time we see the daughter. She holds out a key with a paper tag: "זה לא Airbnb, אמא. זה הבית שלך." | Silence under the line |
+| 11 | 0:35-0:39 | CU Ima, 85 mm, slow push, golden backlight | She turns, both hands to her mouth, the eyes fill. No words | **First piano note at 0:35** |
+| 12 | 0:39-0:44 | Insert, 50 mm, against the kitchen window | The daughter takes the yellow drawing from her tote and holds it up to the glass. **Wow:** the crayon sea lines up with the real sea and comes alive (the crayon blue turns to real water inside the drawing) | Piano + soft strings |
+| 13 | 0:44-0:47 | Insert, same framing as shot 2/3 | The drawing is taped on the new kitchen window; behind it the real sea. Ima's hand straightens the same corner (the same gesture as shot 3) | Music swells |
+| 14 | 0:47-0:51 | Exterior render 07, 6% push in the edit | A crayon outline traces the tower and dissolves into the real tower. Caption: "מעבר לים. מעל העיר." | Music resolves |
+| 15 | 0:51-0:54 | End card | Logo, legeneral.co.il, legal line (2 s or more) | - |
+
+## Camera and look
+- 1997 (shots 1-2): warm tungsten, soft 16 mm grain, a slight halation, 4:3-feel framing inside 9:16, cramped.
+- 2027 old flat and journey (3-9): the daughter's phone: handheld, 26 mm look, natural light, a little shake; real, not "commercial".
+- The reveal and after (10-14): cinema: gimbal, 50/85 mm, shallow depth, golden-hour backlight, ARRI Alexa 35 look, 35 mm grain. The format change IS the emotional turn.
+- Palette: the old flat grey-green and dim; the tower cream, oak and gold; the sea teal.
+
+## Sound and music
+- No music until the reveal; the phone part lives on real sound (radio, stairs, her breath, laughs).
+- Piano at 0:35 on Ima's face, strings at the drawing, resolve on the tower.
+- ElevenLabs: voices (V4, Hebrew, nikud), SFX, music. No Kolbo credits.
+
+## Production route
+1. Character sheets: Ima (62 + 32), the daughter (37 + 7); the drawing (old and new versions).
+2. Start frames per shot (nano-banana-3 edit with the sheets and the official renders).
+3. Voices, SFX, music -> stills animatic -> the user approves.
+4. Seedance drafts -> finals -> grade, captions, end card -> QC.
+
+## Budget (estimate, before approval)
+- Sheets 2 + the drawing 2: about 50 credits. Start frames about 13: about 160. Total about 210 Kolbo credits for the animatic stage.
+- Video drafts (Seedance 2.5, 480p, about 13 shots x 4-5 s): about 1,400 credits. Finals extra. The balance now is about 1,860, so a top-up will be needed before the finals.
