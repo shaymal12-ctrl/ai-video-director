@@ -131,3 +131,14 @@ The account has 30/30 voice slots, so the audition uses voices already in it.
 | The daughter 37 | VG Ronit | MaM4vxmqWxP0xmLoyjXl | Write "Airbnb" in Latin letters; full nikud |
 | The girl 7 | VG Ronit, pitched up | MaM4vxmqWxP0xmLoyjXl | ffmpeg asetrate=44100*1.22, aresample, atempo=0.88. Same voice as the daughter: the same person 30 years apart |
 Model eleven_v4, he, stability 0.5, similarity 0.8. Takes: exports/le_general_2027/vo_promise/takes/ (3 per line; TAKES_*.mp3 for listening). Waiting for the user's keepers.
+
+### Voice keepers (14.12, exports/le_general_2027/vo_promise/keepers/)
+- s01 girl = takes/s01_girl_t2 (pitched; trimmed at 4.75 s).
+- s04 daughter = takes/s04_bat_q6: "תארזי" without nikud (the model then puts the stress at the end, as in speech), "הָכִי" with qamatz, "Airbnb" in Latin letters.
+- s10 daughter = takes/s10_bat_r2 (joyful, not sad).
+- s09 Ima = takes/s09_ima_r2 (normal voice, not a whisper).
+- s04 Ima and s08 Ima: waiting for the user's pick (takes t1-t3).
+
+## SFX and music (14.12, ElevenLabs direct)
+- SFX: exports/le_general_2027/sfx_promise/ (crayon, far TV, tape, radio and tap, dishes, stairs, lobby, door, cabinet, balcony wind and sea, key, paper, tape on glass).
+- Music: exports/le_general_2027/music_promise/music_A.mp3 (piano + strings, D major) and music_B.mp3 (piano, celesta, cello, C major), 21 s each, from 0:35 to the end. Waiting for the user's pick.
