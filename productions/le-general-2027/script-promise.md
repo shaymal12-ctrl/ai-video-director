@@ -108,3 +108,10 @@ Total so far: 67 credits. Files: exports/le_general_2027/cast_promise/.
 Shot 14 = render 07 + a crayon outline in the edit; shot 15 = end card.
 Total for the animatic stage: 67 (cast) + 22 (drawing) + 152.5 (frames) = 241.5 credits (the estimate was 210; the young-mother retries cost the difference).
 Files: exports/le_general_2027/frames/promise/, sheet: exports/le_general_2027/qc/promise_frames_sheet.jpg.
+
+### Fixes (14.12, approved by the user)
+| Shot | New generation id | Credits | Why / QC |
+|---|---|---|---|
+| 3 | 6b1fdeac273e32f6f4108581 | 12 | The old one looked like the new flat (a small drawing in the corner, bright clean light). Now it uses shot 2's exact framing: the aged drawing in the same spot, the grey wall, AC units and laundry right behind the glass, a worn and dim kitchen, the old hand straightening it. OK |
+| 12 | 6b1fdee1a3baac2ec3935004 | 12 | The old one had a beach right below and an open sea. Now the city blocks and coastal towers are below, and the sea lies past them on the horizon, as in the kit. OK. The real horizon sits a little above the crayon sea; the video take lifts the drawing to line them up |
+The old files are kept as s03_old.png and s12_old.png. Total with the fixes: 241.5 + 24 = 265.5 credits.
