@@ -165,3 +165,13 @@ Model eleven_v4, he, stability 0.5, similarity 0.8. Takes: exports/le_general_20
 - Option C (user's choice): new 8 s drawing take as a true oner. Refs only: s12 as the first frame, the Ima sheet (hand), the old drawing. Generation 6b1ffe50ed903ffb17a241b2, **184 credits**. QC: no cuts (scene detect finds none). The crayon sea turns into glowing moving water at 2.5-4.5 s and settles back: the wow works. Ima's ringed hand enters at 5 s and rests flat on the paper (she does not straighten the corner, but the touch is tender).
 - Combined: seq4 t1 0-7.3 s (key + Ima CU) -> 0.5 s dissolve -> t1 6.8-10.2 s (into the kitchen, the drawing lifted) -> 0.6 s dissolve -> the new take from 0.6 s. 17 s. Files: seq4b_draft_t1.mp4, seq4_combo_picture.mp4, seq4_combo_preview.mp4.
 - Credits on video so far: 529. Confirmed lesson: first frame + character refs + one camera path = no cuts.
+
+## Video – sequence 1 (draft t1)
+- Method: two Seedance 2.5 first/last-frame clips, 480p-draft, 5 s each, chained on a shared frame (s02):
+  - A: s01 → s02 (6b2002fb4e8052f5c555ffd6, 115 cr) – crayon ECU, camera rises, girl on chair tapes drawing, mother kisses her head.
+  - B: s02 → s03 (6b200305def58757cd7d110f, 115 cr) – locked-off 30-year time-lapse: mother & girl fade, wall peels, drawing yellows, older hand enters.
+- Scene detection: 0 cuts in both. Joined with 0.25 s dissolve on the shared frame → 9.86 s.
+- Preview: exports/le_general_2027/video_promise/seq1_preview.mp4 (girl VO at 0.4 s, crayon, far TV, tape 3.3 s, radio from 5.6 s, -14 LUFS).
+- Note: the older hand reaches toward the drawing but does not clearly straighten the corner – acceptable for draft.
+- Lesson: first/last-frame chaining = continuity with zero cuts, and the time-lapse fade works well in one locked shot.
+- Credits: 230 (video total 759).
