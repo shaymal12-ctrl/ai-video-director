@@ -149,3 +149,9 @@ Model eleven_v4, he, stability 0.5, similarity 0.8. Takes: exports/le_general_20
 - Picture: 15 shots, a dissolve on the 1997 -> 2027 jump, "1997" / "2027" supers, a REC frame on the phone-POV shots 4-9 (dropped at the reveal), Hebrew captions (Heebo) for every line, shot 14 = an edge-detected blue crayon outline of render 07 that dissolves into the render, then the tagline and the end card (4 s).
 - Music B enters under "זה הבית שלך!" and fades at the end.
 - QC: shot 13 still shows a beach and an open sea right below the window (same issue fixed in shot 12). Needs the same fix (about 12 credits) after the user's OK. True peak runs hot after AAC (-0.1 dBFS); the deliver pass fixes it.
+
+## Animatic v2 (14.12)
+- Shot 13 fixed: 6b1ff2883b92c2f0239e404e (11.5 credits). The view now matches shot 12 and the kit (city and coastal towers below, the sea on the horizon). Old file kept as s13_old.png.
+- Shot 14: the yellowed drawing, its tower aligned on the real tower in render 07 (the green band sits on the sky garden), dissolves (fade, 1.5 s) into the render. The user chose the dissolve over the bottom-up wipe.
+- The tagline "מעבר לים. מעל העיר." stays (the user's call, though "הרעש" uses it too).
+- File: exports/le_general_2027/edit_promise/animatic_promise_v2.mp4 (57 s). Credits so far: 265.5 + 11.5 = 277.
