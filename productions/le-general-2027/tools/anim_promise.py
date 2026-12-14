@@ -108,11 +108,14 @@ def build_segments():
         out = f'{SEG}/{n}.mp4'
         if n == '14':
             # sketch 1.4 s, dissolve 0.9 s into the render
-            run(['ffmpeg', '-y', '-loglevel', 'error', '-loop', '1', '-i', SEG + '/t07_sketch.png', '-loop', '1', '-i', SEG + '/t07.png',
+            # the yellowed drawing, its tower aligned on the real tower (green band = sky garden),
+            # holds 1.0 s, then turns into render 07 (T14 = fade | smoothup)
+            t14 = os.environ.get('T14', 'fade')
+            run(['ffmpeg', '-y', '-loglevel', 'error', '-loop', '1', '-i', SEG + '/t07_drawing.png', '-loop', '1', '-i', SEG + '/t07.png',
                  '-filter_complex', f"[0]scale={W}:{H},format=yuv420p,fps={FPS},trim=duration={dd}[a];[1]scale={W}:{H},format=yuv420p,fps={FPS},trim=duration={dd}[b];"
-                 f"[a][b]xfade=transition=fade:duration=0.9:offset=1.4,trim=duration={dd}[x];"
-                 f"[x]scale=1440:2560,zoompan=z='1+0.06*on/{fr}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS}[z];"
-                 f"movie='{TAG}',scale={W}:{H},format=rgba,loop=-1:1,fade=in:st=1.8:d=0.6:alpha=1[c];[z][c]overlay=shortest=1,format=yuv420p",
+                 f"[a][b]xfade=transition={t14}:duration=1.5:offset=1.0,trim=duration={dd}[x];"
+                 f"[x]scale=1440:2560,zoompan=z='1+0.05*on/{fr}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS}[z];"
+                 f"movie='{TAG}',scale={W}:{H},format=rgba,loop=-1:1,fade=in:st=2.6:d=0.6:alpha=1[c];[z][c]overlay=shortest=1,format=yuv420p",
                  '-frames:v', str(fr), '-c:v', 'libx264', '-crf', '18', out]); continue
         shake = "+5*sin(on/5)+3*sin(on/2.3)" if pov else ""
         shakey = "+4*sin(on/4.1)+2*sin(on/1.9)" if pov else ""
