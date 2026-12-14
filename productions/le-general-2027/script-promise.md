@@ -142,3 +142,10 @@ Model eleven_v4, he, stability 0.5, similarity 0.8. Takes: exports/le_general_20
 ## SFX and music (14.12, ElevenLabs direct)
 - SFX: exports/le_general_2027/sfx_promise/ (crayon, far TV, tape, radio and tap, dishes, stairs, lobby, door, cabinet, balcony wind and sea, key, paper, tape on glass).
 - Music: exports/le_general_2027/music_promise/music_A.mp3 (piano + strings, D major) and music_B.mp3 (piano, celesta, cello, C major), 21 s each, from 0:35 to the end. Waiting for the user's pick.
+
+## Animatic v1 (14.12)
+- Keepers: s04 Ima = takes/s04_ima_t3, s08 Ima = takes/s08_ima_t3. Music: **B** (the user's choice).
+- Built by tools/anim_promise.py -> exports/le_general_2027/edit_promise/animatic_promise_v1.mp4 (57 s, 720x1280, -14.1 LUFS).
+- Picture: 15 shots, a dissolve on the 1997 -> 2027 jump, "1997" / "2027" supers, a REC frame on the phone-POV shots 4-9 (dropped at the reveal), Hebrew captions (Heebo) for every line, shot 14 = an edge-detected blue crayon outline of render 07 that dissolves into the render, then the tagline and the end card (4 s).
+- Music B enters under "זה הבית שלך!" and fades at the end.
+- QC: shot 13 still shows a beach and an open sea right below the window (same issue fixed in shot 12). Needs the same fix (about 12 credits) after the user's OK. True peak runs hot after AAC (-0.1 dBFS); the deliver pass fixes it.
