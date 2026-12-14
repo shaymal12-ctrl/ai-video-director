@@ -77,3 +77,12 @@ No line is spoken to camera with the mouth visible (the lesson from "אבא בא
 ## Budget (estimate, before approval)
 - Sheets 2 + the drawing 2: about 50 credits. Start frames about 13: about 160. Total about 210 Kolbo credits for the animatic stage.
 - Video drafts (Seedance 2.5, 480p, about 13 shots x 4-5 s): about 1,400 credits. Finals extra. The balance now is about 1,860, so a top-up will be needed before the finals.
+
+## Cast sheets (14.12, nano-banana-3, image session 6b1fd2955a79027389147806)
+| Who | Generation id | Credits | Note |
+|---|---|---|---|
+| Ima 62 | 6b1fd296b9b9dbe5cf07176a | 11 | OK |
+| The daughter 37 | 6b1fd29658d14ab4228b9757 | 11 | OK |
+| The girl 7 | 6b1fd30058d14ab4228b9aa0 | 11 | OK, reads as the daughter |
+| Ima 1997 | 6b1fd2d858d14ab4228b99c6, 6b1fd37f58d14ab4228b9f1a, 6b1fd42ab9b9dbe5cf07232b (current) | 11 + 11.5 + 11.5 | All 3 tries still look about 40, not 30. Shot 2 hides most of her face (she kisses the girl's head from behind, soft focus, warm grain), so it can work; or try another model |
+Total so far: 67 credits. Files: exports/le_general_2027/cast_promise/.
