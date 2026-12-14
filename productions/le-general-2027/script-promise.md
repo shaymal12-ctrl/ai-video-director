@@ -86,3 +86,25 @@ No line is spoken to camera with the mouth visible (the lesson from "אבא בא
 | The girl 7 | 6b1fd30058d14ab4228b9aa0 | 11 | OK, reads as the daughter |
 | Ima 1997 | 6b1fd2d858d14ab4228b99c6, 6b1fd37f58d14ab4228b9f1a, 6b1fd42ab9b9dbe5cf07232b (current) | 11 + 11.5 + 11.5 | All 3 tries still look about 40, not 30. Shot 2 hides most of her face (she kisses the girl's head from behind, soft focus, warm grain), so it can work; or try another model |
 Total so far: 67 credits. Files: exports/le_general_2027/cast_promise/.
+
+## The drawing and start frames (14.12, same image session)
+| Item | Generation id | Credits | QC |
+|---|---|---|---|
+| Drawing, new | 6b1fd52dd43947160e25d781 | 11 | OK. Tall tower, green band, the sea, the sun, mother and girl on top. No text |
+| Drawing, 30 years old | 6b1fd59ed9573f64d7ba3a43 | 11 | OK |
+| 1 child colours the sea | 6b1fd5e058d14ab4228bb5fa | 11.5 | OK |
+| 2 tapes it on the window (wall outside) | 6b1fd60db9b9dbe5cf073563 | 12 | OK. The young mother's face is half turned |
+| 3 same window, 2027 | 6b1fd8f558d14ab4228bf4ea | 12 | OK. The arm reaches in a little long |
+| 4 old kitchen, phone POV | 6b1fd647b9b9dbe5cf073925 | 11 | OK |
+| 5 old stairwell | 6b1fd68320e93be2056d7d2b | 11 | OK |
+| 6 residents lobby | 6b1fd6afd43947160e25eb18 | 11.5 | OK |
+| 7 Apartment C living room | 6b1fd80bd4dce61fddbcb177 | 11.5 | OK |
+| 8 Apartment C kitchen, cabinet | 6b1fd85058d14ab4228be0ef | 11.5 | Her head is not inside the cabinet yet; the video take does the action |
+| 9 Apartment C balcony, back to us | 6b1fd87cd4dce61fddbcb6f2 | 11.5 | OK |
+| 10 the key, OTS | 6b1fd92fd9573f64d7ba6b19 | 12 | OK. A part of the daughter's cheek shows; her mouth is hidden |
+| 11 Ima CU, hands on her mouth | 6b1fd968d4dce61fddbcc1e0 | 11.5 | OK, strong |
+| 12 the drawing against the window | 6b1fdb2ed43947160e262964 | 12 | Check: the view below shows a beach close under the window; it must match the kit view (the sea past the coastal towers) |
+| 13 the drawing taped on the new window | 6b1fdb6f20e93be2056dc63c | 12 | OK. The callback to shot 3 |
+Shot 14 = render 07 + a crayon outline in the edit; shot 15 = end card.
+Total for the animatic stage: 67 (cast) + 22 (drawing) + 152.5 (frames) = 241.5 credits (the estimate was 210; the young-mother retries cost the difference).
+Files: exports/le_general_2027/frames/promise/, sheet: exports/le_general_2027/qc/promise_frames_sheet.jpg.
