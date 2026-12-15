@@ -139,3 +139,9 @@ About 8 s, one continuous take on the `Apartment C - balcony` render, plus one p
 - The note: the kitchen is integrated (wood panels, no visible fridge), so the note lies on the dining table next to the key, under the bowl of lemons that is already in the render. It is no longer on the fridge.
 - Ending: the same balcony and the left armchair, which has a blanket. The same basil pot is now completely wilted. The camera pans to it from the armchair.
 - How it is made: the start frames are image edits of the official renders (Amit added, the room unchanged), and the video animates only inside the render's frame. A small push-in or pan at most.
+
+### v7 (15.12): the note on the door (recommended)
+- The note is taped at eye level on the inside of the apartment's front door. He finds it when he turns to leave after "סיימתי בשלוש". It reads as if Noa knew he would try to run.
+- We have no render of the front door, so it is shot tight: his hand on the handle and the note, with the door filling the frame. No hallway, no invented space.
+- It feeds the next transition: he pulls this same door shut, then match cut to his hand at the concierge desk.
+- Rejected alternative: adding a fridge to the integrated kitchen of the Apartment A render. That would change the brand's interior.
