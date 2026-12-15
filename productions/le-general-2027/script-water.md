@@ -130,3 +130,12 @@ About 8 s, one continuous take on the `Apartment C - balcony` render, plus one p
 - Sound: the VO is close-mic, dry, intimate, almost conversational. Scene sound has the room's acoustics. The ambience ducks only a little under the VO and never disappears.
 - Delivery: deadpan and self-mocking, never announcer-like. ElevenLabs v4 with breaths and small pauses.
 - Captions: the VO in Ping Light and dialogue in Ping Regular, as a quiet distinction.
+
+### v6 (15.12): props and plants, one apartment
+- Kept as is: "סיימתי בשלוש" (user: the viewer understands he watered them carelessly, three plants instead of five).
+- Noa's apartment is now **Apartment A** (3 rooms), the only type with all three renders: `Apartment A - living room`, `Apartment A - kitchen and dining` and `Apartment A - balcony`. Mixing Apartment E with the balcony of Apartment C would break continuity.
+- Plants in the renders: a fiddle-leaf fig in the living room; on the balcony, an olive tree in a planter on the right and lavender pots on the left. All of them are on the floor; there are no plants on the railing.
+- Beat 2: he opens the balcony door and, in 3 seconds and carelessly, waters the lavender pots and one small basil pot. The basil pot is our only added prop, standing on the floor next to the left armchair. The brand's olive tree and lavender stay untouched.
+- The note: the kitchen is integrated (wood panels, no visible fridge), so the note lies on the dining table next to the key, under the bowl of lemons that is already in the render. It is no longer on the fridge.
+- Ending: the same balcony and the left armchair, which has a blanket. The same basil pot is now completely wilted. The camera pans to it from the armchair.
+- How it is made: the start frames are image edits of the official renders (Amit added, the room unchanged), and the video animates only inside the render's frame. A small push-in or pan at most.
