@@ -295,3 +295,6 @@ Local copies are in exports/le_general_2027/frames/water/refs/.
 - `video_water/preview_to_note_v1.mp4` (32.1 s): locked opening+balcony (0–19) → s3_note_t1 0–4.5 (19–23.5) → s4_note_insert 3 s (23.5–26.5) → s3_note_t1 4.5–10 (26.5–32).
 - vo3 at 19.2 s, caption c5 "ואז ראיתי את הפתק." 19.37–22.0. Clip audio 0.6, loudnorm -14.
 - Cuts detected at 5 / 9 / 19 / 23.5 / 26.5 only (all intended). Awaiting user approval.
+- v1 feedback: Seedance made him say "okay fine" in English at 8.3–9.2 s of s3_note_t1, and the note insert door looks drawn.
+- `preview_to_note_v2.mp4`: clip audio muted from 8.15 s; Hebrew "טוב. בסדר." (VG Itamar, stability 0.4, take B, gap tightened to 1.4 s) placed at 30.25 s. ElevenLabs only, 0 Kolbo credits.
+- Door insert: proposed a photoreal door close-up with a blank note (nano-banana-3, about 12 credits) plus the handwriting composited locally. Waiting for approval.
