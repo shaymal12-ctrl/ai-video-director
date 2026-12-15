@@ -312,3 +312,4 @@ Local copies are in exports/le_general_2027/frames/water/refs/.
   - lobby_otsC_v1.jpg: gen 6b218a70d9c9298d69d738fe. Over Amit's left shoulder, 50 mm; the concierge looks screen-left; parcel and cup on the counter.
   - lobby_otsA_v1.jpg: gen 6b218a9d8b5c77eba7b4f241. Reverse over the concierge's right shoulder, 50 mm; Amit looks screen-right, hand on his chest; background is the render's seating, olive tree and fireplace.
 - Continuity plan: in the otsC clip the concierge slides the cup toward Amit at the end of his question, so the cup sits on Amit's side in the reverse. In the reverse, the concierge's hand pushes the parcel across.
+- User note: no sniffing the coffee. In the reverse he answers, takes the cup and sips straight away.
