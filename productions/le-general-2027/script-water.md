@@ -298,3 +298,5 @@ Local copies are in exports/le_general_2027/frames/water/refs/.
 - v1 feedback: Seedance made him say "okay fine" in English at 8.3–9.2 s of s3_note_t1, and the note insert door looks drawn.
 - `preview_to_note_v2.mp4`: clip audio muted from 8.15 s; Hebrew "טוב. בסדר." (VG Itamar, stability 0.4, take B, gap tightened to 1.4 s) placed at 30.25 s. ElevenLabs only, 0 Kolbo credits.
 - Door insert: proposed a photoreal door close-up with a blank note (nano-banana-3, about 12 credits) plus the handwriting composited locally. Waiting for approval.
+- Door insert v2: nano-banana-3 edit 2K 9:16, gen `6b21521aa23ad483fed41808`, **11 credits**, photoreal door with a blank note (`frames/water/test/door_insert_blank_v1.jpg`). Handwriting (Playpen Sans Hebrew, ink #222C56, multiply, 0.6 px blur) composited locally → `door_insert_note_v1.jpg`. `s4_note_insert_v2.mp4`: 3 s cosine ease zoom (1→1.78) from the door and handle into the note.
+- `preview_to_note_v3.mp4`: v2 with the new insert. Awaiting approval.
