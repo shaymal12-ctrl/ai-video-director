@@ -100,6 +100,10 @@ Read the reference that fits the step you are on:
    so the reaction is earned. Check expressions in review (step 7) and regenerate flat faces.
    Lesson (Le Général "Water", 15.12): avoid macro hands operating small mechanisms (key in a
    lock, a lever) - the motion reads as AI; prefer body, face and camera movement.
+   Lesson (same film): Seedance ad-libs English lines ("okay, fine") on silent reaction shots.
+   In every non-dialogue shot, put "no dialogue, no speech, lips stay closed (sighs/breaths
+   only)" in the AUDIO block. If it still talks: mute it and dub Hebrew over small mouth
+   movement, or for visible speech use a lipsync pass (Kolbo generate_lipsync) with the real line.
 7. **Review every generation.** Run video-qc on it, then read the sheets and check faces, hands, props, text,
    continuity, logos and anything the model invented. Regenerate only what fails; say why.
 8. **Edit.** Assemble on the music grid, colour-match all shots, add text, transitions and sound
