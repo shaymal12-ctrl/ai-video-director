@@ -111,3 +111,5 @@ Camera moves stay inside what each render shows, so the model does not invent sp
 - Therapist line: "היא ביטלה... אבל אם כבר באת, התפנה מקום עכשיו."
 - Still open: the office line (proposed: "אצלי במשרד הים זה שומר מסך.") and the ending (proposed: Noa's voice message "...תשאיר את המפתח אצל הקונסיירז'." / Amit: "...איזה מפתח?").
 - Office VO approved: "אצלי במשרד הים זה שומר מסך." (replaces "אצלי במשרד הנוף זה המקרר של הקומה.")
+- Ending approved (option B): Noa's voice message: "אני חוזרת בראשון. מה עם העציצים?" The camera moves to a completely wilted plant. Amit: "...העציצים." Without getting up, he flicks water on it from his glass. The joke: the one thing he came to do, he forgot.
+- Continuity fix proposed: in beat 2 he does NOT water (he picks up the watering can, sees the note, puts the can down). VO: "בדיוק התכוונתי להתחיל. ואז ראיתי את הפתק." (replaces "סיימתי בשלוש"). The ending happens a few days later, so the plant has had time to wilt.
