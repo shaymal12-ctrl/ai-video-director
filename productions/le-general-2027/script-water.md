@@ -52,3 +52,30 @@ The note is shot blank. The handwriting is added in the edit, because AI makes H
   - C: beats 6–8
 - VO: ElevenLabs Hebrew, an original male voice, casting round first.
 - Music: light, rhythmic, gets wider at the pool.
+
+## v2 (15.12.2026): transitions, a clearer phone call, the sunbathing ending
+
+### Transitions
+Each move to a new space is a match cut on action: the same hand, the same gesture, the same place in the frame. Sound and narration carry across the cut. No wipes, no objects filling the lens, no elevator numbers.
+
+| From → to | Transition |
+|---|---|
+| Door → apartment | Inside one shot: the camera follows him in (sequence A) |
+| Apartment → concierge | He pulls the apartment door shut (hand on the handle, frame right) → match cut: the same hand takes the parcel across the concierge counter, same place in the frame. The concierge's line starts over the door shot (sound bridge) |
+| Concierge → office | He sips the coffee the concierge gave him, the cup covers half his face → match cut: the cup comes down and the background is now the open office facing the sea |
+| Office → spa | He pushes the office glass door with his palm → match cut: the same palm pushes the spa's frosted glass door. The gym passes behind the glass in the same shot |
+| Spa → pool | He wipes his face with the spa towel → match cut: he lowers the same towel at the edge of the pool at sunset. Logical too: the spa and the pool share floors 17–18 |
+| Pool → balcony (next day) | He leans back and floats, eyes closed → match cut on the same pose: lying on a lounger on the balcony in the sun |
+
+### Phone call (clearer)
+- Noa (on the phone screen): "נו, השקית את העציצים?"
+- Amit (seen from behind, holding the phone): "כן, כן. הכל בשליטה."
+- Someone jumps into the pool behind him. Splash. Noa narrows her eyes.
+- Noa: "...עמית. אתה בבריכה?"
+- Amit (a beat): "...העציצים בסדר."
+
+### Ending: sunbathing on the balcony
+- The next day, noon. Amit lies on a lounger on Noa's balcony in sunglasses, facing the sea. Without getting up, he tilts the watering can over the plant beside him.
+- A voice message from Noa plays: "אני חוזרת ביום ראשון."
+- VO, calm: "חמש דקות, אמרתי? ...מסתבר שעציצים צריכים השקיה כל יום."
+- Then the render of the tower from the sea, the slogan and the end card.
