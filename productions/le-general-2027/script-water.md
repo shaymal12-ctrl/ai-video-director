@@ -313,3 +313,11 @@ Local copies are in exports/le_general_2027/frames/water/refs/.
   - lobby_otsA_v1.jpg: gen 6b218a9d8b5c77eba7b4f241. Reverse over the concierge's right shoulder, 50 mm; Amit looks screen-right, hand on his chest; background is the render's seating, olive tree and fireplace.
 - Continuity plan: in the otsC clip the concierge slides the cup toward Amit at the end of his question, so the cup sits on Amit's side in the reverse. In the reverse, the concierge's hand pushes the parcel across.
 - User note: no sniffing the coffee. In the reverse he answers, takes the cup and sips straight away.
+
+### Lobby clips (15.12): seedance-2-5 i2v 480p-draft, 322 credits in total, 0 cuts each
+- s5_wide_t1.mp4 (gen 6b218d86a0375561e52b926a, 4 s, 92): the lobby is alive (suitcase woman walks out, couple, passer-by). Amit walks toward the desk but stops mid-floor. Using 0–3 s.
+- s5_otsC_t1.mp4 (gen 6b218d85c6910d32d18e0aab, 4 s, 92): the concierge is warm and asking; his mouth moves at the start, so lipsync is required. He did NOT slide the cup, only put his hand on it. Small continuity cheat into the reverse.
+- s5_otsA_t1.mp4 (gen 6b218d8f186b2d6f99700199, 6 s, 138): hand on chest, embarrassed smile, the concierge hands over the parcel, Amit holds it, picks up the cup and sips; the cup covers the lower face at the end. No sniff.
+- Rough cut s5_lobby_rough_v1.mp4 (12.4 s): wide 0–3, otsC 3–6.4 (concierge line at 3.1), otsA 6.4–12.4 (Amit line at 6.5, vo4 at 9.6). Dialogue captions in Ping Regular, VO captions in Ping Light.
+- preview_to_lobby_v1.mp4 (44.5 s) = note v4 + the lobby rough cut.
+- Lipsync to do: concierge on otsC 0–3.0 s and Amit on otsA 0–2.6 s, Sync-3, about 3 s each, about 86 + 86 credits.
