@@ -287,3 +287,4 @@ Local copies are in exports/le_general_2027/frames/water/refs/.
 - מדיניות חדשה (משתמש): קליפ ארוך אחד לסצנה (10–30ש') במקום 4–5ש'.
 - s2b_balcony_t1.mp4 (gen 6b21486ab3bbeccf527a9cc3, i2v 10ש', 230): 0 חיתוכים. משקה בזיליקום ← לבנדר, עיניים בטלפון, חיוך; מניח מזלף ליד הבזיליקום; יוצא ימינה; סיום על בזיליקום+מזלף מול העיר.
 - s2b_balcony_t2.mp4 (gen 6b2149d98cd89d93248ee82f, i2v 10ש', 230): אותה פעולה + בלוק ENVIRONMENT (רוח ים: זית, לבנדר, בזיליקום, שמיכה, חולצה, תלתלים) + סאונד רוח/עלים/גלים רחוקים. 0 חיתוכים. preview_open_balcony_v2.mp4 (19ש').
+- SFX גלים: sfx_water/waves_1.mp3 (ElevenLabs sound-generation, מנוי המשתמש, 12ש'). במיקס מ-8.5ש' (פרה-לאפ חצי שנייה לפני הקאט למרפסת), fade in 0.8 / out 1.0, volume 0.55. preview_open_balcony_v3.mp4.
