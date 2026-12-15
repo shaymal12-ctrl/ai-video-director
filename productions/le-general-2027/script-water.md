@@ -84,3 +84,24 @@ Each move to a new space is a match cut on action: the same hand, the same gestu
 - Item 5 is now: "לשאול על משקפי השמש שלי, שכחתי אותם באזור הבריכה" (was "לא לקפוץ לבריכה").
 - At the pool he finds them, puts them on and stays. Beat 6 VO changes to fit.
 - Ending: on the balcony lounger he wears Noa's sunglasses.
+
+### v4 (15.12): kit-coverage check — official renders only
+| Beat | Official render | Gap and fix |
+|---|---|---|
+| 1 door | none (no corridor or door render) | Open INSIDE the apartment: Apartment E living room, the door edge and his hand enter at frame edge. No corridor invented |
+| 2 apartment, fridge | `Apartment E - living room and kitchen` | Integrated kitchen; the note on a magnet is a prop only |
+| 3 concierge | `01 Hotel and office lobby` (reception desk at back right) | Use this one, not `03 Residents lobby`, which has no desk |
+| 4 office | `06 Open office facing the sea`, `04 Coworking cafe-kitchen` | OK |
+| 5 spa and gym | `12 Spa - treatment room`, `09 Gym - cardio` | No glass doors in the renders → drop the "palm on door" transition |
+| 6–7 pool | `16 The pool at sunset` (loungers, long pool) | OK |
+| 8 balcony | `Apartment C - balcony` (day), `Evening on the balcony` | The armchair in the render, feet up; no invented lounger |
+| 9 exterior | `07 From the sea (west), golden hour` | real render as is |
+
+Transitions revised to use only what is in the renders:
+- apartment → lobby: frame-locked match on the parcel/hand
+- lobby → office: the coffee-cup match
+- office → spa: match on gazing out of the floor-to-ceiling window (both renders have one); a whip pan as backup
+- spa → pool: the towel
+- pool → balcony: lying back
+
+Camera moves stay inside what each render shows, so the model does not invent space beyond the frame.
