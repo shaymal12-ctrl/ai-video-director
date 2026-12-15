@@ -195,3 +195,10 @@ Light and playful, about 100 BPM: pizzicato, muted guitar, soft brushes.
 - Gym and spa: treadmills, a spa water trickle, a towel.
 - Pool: lapping water, a jump splash.
 - Balcony: phone vibration, a generic notification, balcony wind, distant gulls, ice in a glass, water drops on leaves.
+
+### Shot list v1.1 (15.12): the balcony watering, approved
+Shot 2 is split, and the timing stays the same:
+- 2a, 2–5: `Apartment A - living room`, medium-wide 35 mm follow. He walks in, takes in the sea and slides the balcony door open.
+- 2b, 5–8: `Apartment A - balcony`, medium 50 mm, slow push-in. He waters the lavender and the basil while looking at his phone in the other hand. Half the water misses and splashes on the deck next to the basil pot. VO: "סיימתי בשלוש." The basil is clearly shown, so the viewer recognises it at the end.
+- 2c, 8–10: back in the living room, he walks toward camera and reaches for the door handle. The match cut on the hand leads into shot 3.
+- Brand plants (the olive tree and the lavender) stay as in the render; the basil pot is the only added prop.
