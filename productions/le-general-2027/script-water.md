@@ -224,3 +224,10 @@ Files are in exports/le_general_2027/vo_water/cast/.
 - Concierge voice LOCKED: VG Eilai 5ZuCTWWvxNUUVgzchR0n, saved as keepers/concierge.mp3.
 - Therapist voice: Tamar p7J75VowGmxi3K0it9lN. Pauses cut to a minimum (0.57 s to about 0.09 s, 0.29 s to about 0.14 s): cast2/therapist_tamar_tight.mp3. Pending the user's check.
 - Therapist LOCKED: keepers/therapist.mp3 (Tamar, tightened). All voices are now locked.
+
+### References from the user's ChatGPT (15.12): QC passed
+Uploaded to Kolbo project 6b1eedde63d31b18f49ed0d3:
+- Amit: .../uploaded-images/693fbbe6e20d59ec3984502b/6b1eedde63d31b18f49ed0d3/1797327508780-01_Amit.jpg (media 6b210a951e352cc1962a8ed3). Curly dark hair, light-blue linen shirt over a white tee, beige chinos, white sneakers, a black watch; the swim outfit with a towel; 3 expressions.
+- Noa: .../1797327511767-02_Noa.jpg (6b210a981e352cc1962a8ed5). Wavy dark bob, cream linen buttoned vest, gold hoops and necklace; 4 selfie expressions.
+- Props: .../1797327514512-03_Props.jpg (6b210a9a1e352cc1962a8ed7). Tortoiseshell cat-eye sunglasses; basil fresh and wilted in the same terracotta pot.
+Local copies are in exports/le_general_2027/frames/water/refs/.
