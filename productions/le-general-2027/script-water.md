@@ -12,7 +12,7 @@ Noa (about 30) is abroad. Her friend Amit (about 32, lives in a small rented fla
 2. לאסוף חבילה מהקונסיירז'
 3. להחזיר לדנה מהמשרד את המטען (קומה 16)
 4. לבטל את העיסוי של שלישי
-5. לא לקפוץ לבריכה!! 😄
+5. לשאול על משקפי השמש שלי, שכחתי אותם באזור הבריכה
 
 The note is shot blank. The handwriting is added in the edit, because AI makes Hebrew text badly.
 
@@ -79,3 +79,8 @@ Each move to a new space is a match cut on action: the same hand, the same gestu
 - A voice message from Noa plays: "אני חוזרת ביום ראשון."
 - VO, calm: "חמש דקות, אמרתי? ...מסתבר שעציצים צריכים השקיה כל יום."
 - Then the render of the tower from the sea, the slogan and the end card.
+
+### v3 (15.12): item 5 changed (user)
+- Item 5 is now: "לשאול על משקפי השמש שלי, שכחתי אותם באזור הבריכה" (was "לא לקפוץ לבריכה").
+- At the pool he finds them, puts them on and stays. Beat 6 VO changes to fit.
+- Ending: on the balcony lounger he wears Noa's sunglasses.
