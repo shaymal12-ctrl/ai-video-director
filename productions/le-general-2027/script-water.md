@@ -203,3 +203,8 @@ Shot 2 is split, and the timing stays the same:
 - 2c, 8–10: back in the living room, he walks toward camera and reaches for the door handle. The match cut on the hand leads into shot 3.
 - Brand plants (the olive tree and the lavender) stay as in the render; the basil pot is the only added prop.
 - Approved 15.12: the pool VO line "מצאתי אותם. לא מצאתי סיבה ללכת."; the looks of Amit (about 32, casual, open button-down shirt, a little rumpled and charming) and Noa (about 30, at a café abroad, seen only on the phone screen).
+
+### Voice casting for Amit, round 1 (15.12)
+Same line for every voice: "נועה ביקשה ממני רק דבר אחד. להשקות את העציצים... חמש דקות. ... סיימתי בשלוש." eleven_v4, stability 0.45, with tags.
+Voices tried: VG Itamar, VG Nimrod, VG Eilai, macc_amir, yom100_uri, shay f. (the user's own clone).
+Files are in exports/le_general_2027/vo_water/cast/.
