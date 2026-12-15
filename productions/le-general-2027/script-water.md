@@ -283,3 +283,4 @@ Local copies are in exports/le_general_2027/frames/water/refs/.
 - המשתמש ויתר על ה-POV. פתיחה נעולה = opening_preview_v4 (רחב 0–5 ← פרופיל 0–4, vo1 טייק F) → video_water/opening_LOCKED.mp4. ה-POV (t1, t2) לא בשימוש.
 - Render מרפסת הועלה: `uploaded-images/.../1797341943827-AptA_balcony.jpg`.
 - balcony_2b_v1.png (`Create-a-NEW-photorealist-6b214307b3bbeccf527a7a85-edit.png`, 12.5): עמית במרפסת, טלפון ביד שמאל, מזלף ירוק ביד ימין, חצי חיוך לטלפון, הזרם מפספס את הבזיליקום ונשפך לדק. הערות: עציץ לבנדר נוסף בפינה שמאלית-תחתונה (לא ברינדור), השולחן קצת הוזז.
+- balcony_2b_v2.jpg (`Edit-Image1.-Keep-everyth-6b2146f3a23ad483fed3decf-edit.jpeg`, 11.5): הלבנדר הנוסף הוסר; המשתמש: בלי שפיכה, הוא באמת משקה — המים לתוך עציץ הבזיליקום. פרומפט הקליפ מוכן (משקה בזיליקום ואז לבנדר, עיניים בטלפון, צחוק קטן, הנהון). הרצה נכשלה: יתרה 74.2 < 115, לא חויב.
