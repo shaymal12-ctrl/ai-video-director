@@ -327,3 +327,8 @@ Local copies are in exports/le_general_2027/frames/water/refs/.
   - Concierge: otsC 0–3.0 s, gen 6b21948c3d6f6c502f109efc, 87 credits.
   - Amit: otsA 0–2.625 s, gen 6b2194913d6f6c502f109f49, 76 credits.
   - Both spliced back; no seams detected (cuts only at 3.0 and 6.42) → `s5_lobby_v3.mp4` and `preview_to_lobby_v3.mp4` (44.5 s). Awaiting approval.
+
+### Office frames (15.12)
+- Base: 9:16 crop of `06 Open office facing the sea` (x356, 1688x3000) → `1797363403384-office_916.jpg`. The lobby's last frame → `1797363399912-lobby_last.jpg`.
+- `office_start_v1.png`: gen 6b2196db6a75fae6d3d5fd30, 12.5 credits. Match frame: cup over the mouth, parcel with the charger on top, office behind. Issues: Amit is about 20% larger than in the lobby frame, and the background is too sharp, so it reads as pasted.
+- `office_end_v1.jpg`: gen 6b219cc16c82428b3d49c45e, 12 credits. The render is untouched; Amit is seen from behind at the railing next to the woman with the mug; Dana (the render's woman) types at the left. Good.
