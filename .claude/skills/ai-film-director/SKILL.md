@@ -89,6 +89,17 @@ Read the reference that fits the step you are on:
    he explicitly says so.
 6. **Prompts.** One prompt per shot, built with the template in prompting.md (§6 for Seedance 2.5
    and Kolbo rules). Show the prompts and the credit cost (cost-calc) before spending. Generate cheap first (draft/480p), finalize the keepers.
+   **Standing rule (user, 15.12.2026): facial expressions are directed in every shot that shows a face.**
+   The user cares about expressions above almost everything; they are what makes a shot feel
+   cinematic. Every image and video prompt with a visible face gets a `FACIAL PERFORMANCE` block:
+   the emotion in plain words ("half amazement, half awe"), then a timed beat for the face (eyes,
+   brows, mouth, breath, blink, smile building, head micro-moves) that matches the action beats,
+   and what the face must NOT do (talking lips during VO, frozen or fake smile, cartoon faces).
+   Start frames already carry the first expression; the clip carries the change. Reaction shots
+   show what the character sees (eyeline toward the thing, the thing in frame or right before),
+   so the reaction is earned. Check expressions in review (step 7) and regenerate flat faces.
+   Lesson (Le Général "Water", 15.12): avoid macro hands operating small mechanisms (key in a
+   lock, a lever) - the motion reads as AI; prefer body, face and camera movement.
 7. **Review every generation.** Run video-qc on it, then read the sheets and check faces, hands, props, text,
    continuity, logos and anything the model invented. Regenerate only what fails; say why.
 8. **Edit.** Assemble on the music grid, colour-match all shots, add text, transitions and sound
