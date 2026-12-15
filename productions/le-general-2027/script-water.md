@@ -321,3 +321,5 @@ Local copies are in exports/le_general_2027/frames/water/refs/.
 - Rough cut s5_lobby_rough_v1.mp4 (12.4 s): wide 0–3, otsC 3–6.4 (concierge line at 3.1), otsA 6.4–12.4 (Amit line at 6.5, vo4 at 9.6). Dialogue captions in Ping Regular, VO captions in Ping Light.
 - preview_to_lobby_v1.mp4 (44.5 s) = note v4 + the lobby rough cut.
 - Lipsync to do: concierge on otsC 0–3.0 s and Amit on otsA 0–2.6 s, Sync-3, about 3 s each, about 86 + 86 credits.
+- User note: the lobby clip audio had a woman's voice in the background. All Seedance audio in the lobby is now muted and replaced with `sfx_water/lobby_air_1.mp3` (ElevenLabs SFX, 13 s, no voices, volume ×3) → `s5_lobby_rough_v2.mp4` and `preview_to_lobby_v2.mp4`.
+- Rule from now on: Seedance "murmur/crowd" audio can produce speech. In the edit, replace crowd scenes with clean room tone, and put "no voices, no murmur" in the AUDIO block.
