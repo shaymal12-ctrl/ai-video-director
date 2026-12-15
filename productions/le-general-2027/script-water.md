@@ -202,3 +202,4 @@ Shot 2 is split, and the timing stays the same:
 - 2b, 5–8: `Apartment A - balcony`, medium 50 mm, slow push-in. He waters the lavender and the basil while looking at his phone in the other hand. Half the water misses and splashes on the deck next to the basil pot. VO: "סיימתי בשלוש." The basil is clearly shown, so the viewer recognises it at the end.
 - 2c, 8–10: back in the living room, he walks toward camera and reaches for the door handle. The match cut on the hand leads into shot 3.
 - Brand plants (the olive tree and the lavender) stay as in the render; the basil pot is the only added prop.
+- Approved 15.12: the pool VO line "מצאתי אותם. לא מצאתי סיבה ללכת."; the looks of Amit (about 32, casual, open button-down shirt, a little rumpled and charming) and Noa (about 30, at a café abroad, seen only on the phone screen).
