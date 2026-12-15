@@ -122,3 +122,11 @@ About 8 s, one continuous take on the `Apartment C - balcony` render, plus one p
 4. On "העציצים?" the camera pans slowly and racks focus to a small potted plant beside the armchair, completely wilted. It is a prop we add; the render's own olive tree stays untouched.
 5. Back on Amit: he lowers the sunglasses a little and looks at it: "...העציצים." This is a single word, said behind the glass or in profile, so it needs almost no lip-sync. He flicks a few drops from the glass onto the plant with his fingers, pushes the sunglasses back up and leans back.
 6. A beat of silence and sea sound, then the tower render, the slogan and the end card.
+
+### Inner-voice VO: how it reads as Amit's thoughts (plan)
+- Lock it in the first 3 s: a CU of Amit, mouth closed, his voice says "נועה ביקשה ממני..." in the first person, and he does a small wry look on "חמש דקות". From then on the viewer knows the convention.
+- Same voice ID for the VO and for his on-screen lines ("כן, כן. הכל בשליטה", "...העציצים"), so the voice belongs to the face.
+- Every VO line lands on a reaction in the picture: a look, a sip, a shrug, the smile under the towel. The acting answers the line.
+- Sound: the VO is close-mic, dry, intimate, almost conversational. Scene sound has the room's acoustics. The ambience ducks only a little under the VO and never disappears.
+- Delivery: deadpan and self-mocking, never announcer-like. ElevenLabs v4 with breaths and small pauses.
+- Captions: the VO in Ping Light and dialogue in Ping Regular, as a quiet distinction.
