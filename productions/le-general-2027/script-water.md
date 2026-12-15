@@ -302,3 +302,7 @@ Local copies are in exports/le_general_2027/frames/water/refs/.
 - `preview_to_note_v3.mp4`: v2 with the new insert. Awaiting approval.
 - Lipsync: Sync-3 (`sync-lipsync/v3`, lips mode, temp 0.3), gen `6b215ead4967e0a22898e4f5`, **66 credits**. Segment s3_note_t1 7.8–10.05 with "טוב. בסדר." at +0.45 s. Spliced back as `s3_note_t1_ls_video.mp4`; no seam detected.
 - `preview_to_note_v4.mp4` = v3 + lipsync. Awaiting approval.
+
+### Lobby / concierge frame (15.12)
+- Base: a 9:16 crop of `01 Hotel and office lobby` (x1388 y700 1012x1800; desk, slat wall, windows), uploaded as `1797353700255-lobby_desk_916.jpg`.
+- `lobby_5_v1.jpg`: gen `6b2170f665b5428a4b304f4e`, nano-banana-3 edit 2K, **12.5 credits**. Refs: Amit, Concierge 05, Props 2. The woman and the receptionist are removed. Amit stands left at the desk; the concierge is behind it and slides the parcel; a coffee cup is on the counter. Both wear polite smiles. Awaiting approval.
