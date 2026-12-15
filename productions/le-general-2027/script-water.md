@@ -208,3 +208,5 @@ Shot 2 is split, and the timing stays the same:
 Same line for every voice: "נועה ביקשה ממני רק דבר אחד. להשקות את העציצים... חמש דקות. ... סיימתי בשלוש." eleven_v4, stability 0.45, with tags.
 Voices tried: VG Itamar, VG Nimrod, VG Eilai, macc_amir, yom100_uri, shay f. (the user's own clone).
 Files are in exports/le_general_2027/vo_water/cast/.
+- Amit voice LOCKED: VG Itamar l7Q9rbdCC6j3J5dNlOOg (user, 15.12).
+- Round 2: all 10 Amit lines (vo1-vo7, d1-d3) in two takes each (stability 0.4 / 0.55) in exports/le_general_2027/vo_water/takes/, plus the reel amit_itamar_all_lines.mp3.
