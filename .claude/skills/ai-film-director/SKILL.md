@@ -100,6 +100,11 @@ Read the reference that fits the step you are on:
    so the reaction is earned. Check expressions in review (step 7) and regenerate flat faces.
    Lesson (Le Général "Water", 15.12): avoid macro hands operating small mechanisms (key in a
    lock, a lever) - the motion reads as AI; prefer body, face and camera movement.
+   Dialogue coverage (two people talking): establish with a two-shot, then shot/reverse-shot
+   over-the-shoulder singles with the SAME lens and size for both; keep every camera on one side
+   of the 180° line, so A always looks screen-right and B screen-left; eyelines just off-lens toward
+   the other person (never into the lens), at matching heights; cut on the listener's reaction as
+   often as on the speaker; one frame and one clip per angle, then lipsync each speaker separately.
    Lesson (same film): Seedance ad-libs English lines ("okay, fine") on silent reaction shots.
    In every non-dialogue shot, put "no dialogue, no speech, lips stay closed (sighs/breaths
    only)" in the AUDIO block. If it still talks: mute it and dub Hebrew over small mouth
