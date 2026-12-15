@@ -210,3 +210,4 @@ Voices tried: VG Itamar, VG Nimrod, VG Eilai, macc_amir, yom100_uri, shay f. (th
 Files are in exports/le_general_2027/vo_water/cast/.
 - Amit voice LOCKED: VG Itamar l7Q9rbdCC6j3J5dNlOOg (user, 15.12).
 - Round 2: all 10 Amit lines (vo1-vo7, d1-d3) in two takes each (stability 0.4 / 0.55) in exports/le_general_2027/vo_water/takes/, plus the reel amit_itamar_all_lines.mp3.
+- Amit keepers: take A (stability 0.4) for all 10 lines, in exports/le_general_2027/vo_water/keepers/. vo4: the pause before "לפעמים" was cut from 0.40 s to about 0.13 s.
