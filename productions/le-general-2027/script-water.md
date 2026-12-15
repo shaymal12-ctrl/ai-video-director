@@ -221,3 +221,4 @@ Files are in exports/le_general_2027/vo_water/cast/.
 - Noa line 2 LOCKED: n2b, saved as keepers/noa2.mp3.
 - Noa voice message changed (user 15.12): "אני חוזרת בראשון. מה עם העציצים שלי?? הכל טוב איתם??" Takes n3c (dry) and n3d (light).
 - Noa voice message LOCKED: "אני חוזרת ביום ראשון. מה עם העציצים שלי?? הכל טוב איתם??" Take r4, saved as keepers/noa3.mp3. "בראשון" was mispronounced, so the line now says "ביום ראשון".
+- Concierge voice LOCKED: VG Eilai 5ZuCTWWvxNUUVgzchR0n, saved as keepers/concierge.mp3.
