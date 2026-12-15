@@ -306,3 +306,9 @@ Local copies are in exports/le_general_2027/frames/water/refs/.
 ### Lobby / concierge frame (15.12)
 - Base: a 9:16 crop of `01 Hotel and office lobby` (x1388 y700 1012x1800; desk, slat wall, windows), uploaded as `1797353700255-lobby_desk_916.jpg`.
 - `lobby_5_v1.jpg`: gen `6b2170f665b5428a4b304f4e`, nano-banana-3 edit 2K, **12.5 credits**. Refs: Amit, Concierge 05, Props 2. The woman and the receptionist are removed. Amit stands left at the desk; the concierge is behind it and slides the parcel; a coffee cup is on the counter. Both wear polite smiles. Awaiting approval.
+- Lobby dialogue decided by the user: option A. Concierge: "אתה החבר של נועה? היא אמרה שתבוא." Amit: "כן, זה אני." (take B, VG Itamar, keepers/d_lobby_amit.mp3, 2.4 s). The VO "אצלי בבניין יש דוור. לפעמים." stays over the sip.
+- Coverage frames (12 credits each, 36 in total):
+  - lobby_wide_v1.png: gen 6b218a18c6910d32d18df792. Render angle. Includes the render's own extras (camel-coat woman with suitcase, newspaper man) plus a couple on the sofa and a woman with a bag. Amit walks to the desk; the concierge stands behind it.
+  - lobby_otsC_v1.jpg: gen 6b218a70d9c9298d69d738fe. Over Amit's left shoulder, 50 mm; the concierge looks screen-left; parcel and cup on the counter.
+  - lobby_otsA_v1.jpg: gen 6b218a9d8b5c77eba7b4f241. Reverse over the concierge's right shoulder, 50 mm; Amit looks screen-right, hand on his chest; background is the render's seating, olive tree and fireplace.
+- Continuity plan: in the otsC clip the concierge slides the cup toward Amit at the end of his question, so the cup sits on Amit's side in the reverse. In the reverse, the concierge's hand pushes the parcel across.
