@@ -80,6 +80,13 @@ Read the reference that fits the step you are on:
    lighting state (day and night are separate DNAs). Then video prompts place the characters
    inside the location by tag (e.g. "@uri and @shmulik at @camp_day"). Never generate a shot
    before its characters and location have DNAs.
+   **Standing rule (user, 15.12.2026): the user makes the character sheets himself in ChatGPT.**
+   Whenever a character is needed, do NOT generate it on Kolbo. Give the user one ready-to-paste
+   image prompt per character (English, a 9:16 or 3:2 turnaround sheet: front, 3/4, side, back,
+   2-3 expressions, plain light-grey background, natural light, the exact outfit and props, age,
+   hair, build; no text, no real-person likeness). He generates them and sends the images back;
+   then upload them to Kolbo and build the DNA from them. Only generate characters on Kolbo if
+   he explicitly says so.
 6. **Prompts.** One prompt per shot, built with the template in prompting.md (§6 for Seedance 2.5
    and Kolbo rules). Show the prompts and the credit cost (cost-calc) before spending. Generate cheap first (draft/480p), finalize the keepers.
 7. **Review every generation.** Run video-qc on it, then read the sheets and check faces, hands, props, text,
