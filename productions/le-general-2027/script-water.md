@@ -268,3 +268,4 @@ Local copies are in exports/le_general_2027/frames/water/refs/.
 - open_B_closeup.jpg (`Create-a-NEW-photorealist-6b21244a4baee6ae96acd054-edit.jpeg`, 11.5), open_A_wide.jpg (`Place-the-man-from-Image2-6b212483b5c8f53ff5665bd4-edit.jpeg`, 11.5). הרינדור נשמר בשוט הרחב.
 - o1_closeup_t1.mp4 (gen 6b212580e71c729f67988471, i2v 4ש' 480p-draft, 92) + o2_wide_t1.mp4 (gen 6b2125904baee6ae96acd98c, i2v 5ש', 115): 0 חיתוכים, תנועה טבעית. הערה: בשוט הרחב החלון הימני "מתיישר" בסוף והמרפסת פחות נראית (סטייה קלה מהרינדור).
 - opening_preview_v1.mp4 (7.2ש'): תקריב 1.0–3.2 ← רחב 0–5; vo1 נכנס ב-1.6ש'; כתוביות Ping Light; ‎-14 LUFS.
+- הערת משתמש: בתקריב לא רואים שהוא רואה את הים → open_B2_profile.jpg (`Create-a-NEW-photorealist-6b213788a23ad483fed38f04-edit.jpeg`, 12 קרדיטים): פרופיל משמאל, חלון וים מימין. כתוביות הורדו מ-bottom 560px ל-330px (מתוך 1920).
