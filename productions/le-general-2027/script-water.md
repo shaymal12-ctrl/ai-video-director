@@ -289,3 +289,4 @@ Local copies are in exports/le_general_2027/frames/water/refs/.
 - s2b_balcony_t2.mp4 (gen 6b2149d98cd89d93248ee82f, i2v 10ש', 230): אותה פעולה + בלוק ENVIRONMENT (רוח ים: זית, לבנדר, בזיליקום, שמיכה, חולצה, תלתלים) + סאונד רוח/עלים/גלים רחוקים. 0 חיתוכים. preview_open_balcony_v2.mp4 (19ש').
 - SFX גלים: sfx_water/waves_1.mp3 (ElevenLabs sound-generation, מנוי המשתמש, 12ש'). במיקס מ-8.5ש' (פרה-לאפ חצי שנייה לפני הקאט למרפסת), fade in 0.8 / out 1.0, volume 0.55. preview_open_balcony_v3.mp4. v4: גלים הונמכו ל-0.18 (בערך ‎-10dB) לבקשת המשתמש.
 - המשתמש: להוריד את שכבת הגלים (לא מתאים). נעול: preview_open_balcony_v2 → preview_open_balcony_LOCKED.mp4 (רק סאונד הקליף המקורי + VO).
+- door_note_3_v1.jpg (`Create-a-NEW-photorealist-6b214beb99fe931d2a983a2b-edit.jpeg`, 11.5): מצלמה מהדלת אל הפנים של עמית; פתק צהוב ריק על הדלת משמאל (טקסט יוטמע בעריכה בשוט 4); רקע סלון A. הבעה: "רגע... מה?".
