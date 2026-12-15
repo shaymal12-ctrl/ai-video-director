@@ -215,3 +215,4 @@ Files are in exports/le_general_2027/vo_water/cast/.
   - Noa: VG Dalit, VG Zina, VG Danit
   - Concierge: VG Herzl, VG Nimrod, VG Eilai
   - Therapist: Noa narrator voice, Yael, VG Ronit
+- Noa voice LOCKED: VG Danit s0T0DT6EAPeX57MQpn3I. Fixing the stress of "השקית" (it must not fall on the last syllable). Variants in vo_water/cast2/noa_fix: v1 הִשְׁקִיתָ, v2 with meteg, v3 הישקיתה, v4 הִשְׁקִיתָה.
