@@ -113,3 +113,12 @@ Camera moves stay inside what each render shows, so the model does not invent sp
 - Office VO approved: "אצלי במשרד הים זה שומר מסך." (replaces "אצלי במשרד הנוף זה המקרר של הקומה.")
 - Ending approved (option B): Noa's voice message: "אני חוזרת בראשון. מה עם העציצים?" The camera moves to a completely wilted plant. Amit: "...העציצים." Without getting up, he flicks water on it from his glass. The joke: the one thing he came to do, he forgot.
 - Continuity fix proposed: in beat 2 he does NOT water (he picks up the watering can, sees the note, puts the can down). VO: "בדיוק התכוונתי להתחיל. ואז ראיתי את הפתק." (replaces "סיימתי בשלוש"). The ending happens a few days later, so the plant has had time to wilt.
+
+### Ending: how the voice message plays (plan, 15.12)
+About 8 s, one continuous take on the `Apartment C - balcony` render, plus one phone insert made in the edit.
+1. Medium shot. Amit sinks into the render's armchair, feet on the small table, Noa's sunglasses on, a glass of water in his hand, the sea behind. The phone on his chest buzzes with a soft generic notification (our own SFX, no app sound).
+2. Without moving his head he lifts the phone and taps it. Insert, over his shoulder: a voice-message bubble with a moving waveform. This is a neutral UI built in the edit, with no WhatsApp branding.
+3. Noa's voice comes from the phone speaker (EQ: band-pass about 300–3400 Hz, a little tinny): "אני חוזרת בראשון. מה עם העציצים?" No lip-sync: her face is never seen.
+4. On "העציצים?" the camera pans slowly and racks focus to a small potted plant beside the armchair, completely wilted. It is a prop we add; the render's own olive tree stays untouched.
+5. Back on Amit: he lowers the sunglasses a little and looks at it: "...העציצים." This is a single word, said behind the glass or in profile, so it needs almost no lip-sync. He flicks a few drops from the glass onto the plant with his fingers, pushes the sunglasses back up and leans back.
+6. A beat of silence and sea sound, then the tower render, the slogan and the end card.
