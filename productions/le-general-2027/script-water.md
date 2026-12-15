@@ -219,3 +219,4 @@ Files are in exports/le_general_2027/vo_water/cast/.
 - Noa line 1 changed (15.12): "נו, העציצים עוד בחיים?" (replaces "נו, השקית את העציצים?" — the TTS could not stress "השקית" right). Asked for a drier tone; takes v7b, v7c, v7d.
 - Noa line 1 LOCKED: "נו העציצים עוד בחיים?", take h3_B (the second "בחיים" kept), saved as keepers/noa1.mp3. Lines 2 and 3 in takes n2a, n2b, n3a, n3b.
 - Noa line 2 LOCKED: n2b, saved as keepers/noa2.mp3.
+- Noa voice message changed (user 15.12): "אני חוזרת בראשון. מה עם העציצים שלי?? הכל טוב איתם??" Takes n3c (dry) and n3d (light).
