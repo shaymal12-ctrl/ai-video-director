@@ -281,3 +281,5 @@ Local copies are in exports/le_general_2027/frames/water/refs/.
 - o0_pov_t2.mp4 (gen 6b213d24562508c26c6aaf65, FLF 4ש', 92): ישר לחלון השמאלי, 0 חיתוכים, הרינדור נשמר.
 - opening_preview_v6.mp4 (10.2ש'): רחב 0–3 ← POV 0.8–4 ← פרופיל 0–4. כל השוטים לאותו חלון.
 - המשתמש ויתר על ה-POV. פתיחה נעולה = opening_preview_v4 (רחב 0–5 ← פרופיל 0–4, vo1 טייק F) → video_water/opening_LOCKED.mp4. ה-POV (t1, t2) לא בשימוש.
+- Render מרפסת הועלה: `uploaded-images/.../1797341943827-AptA_balcony.jpg`.
+- balcony_2b_v1.png (`Create-a-NEW-photorealist-6b214307b3bbeccf527a7a85-edit.png`, 12.5): עמית במרפסת, טלפון ביד שמאל, מזלף ירוק ביד ימין, חצי חיוך לטלפון, הזרם מפספס את הבזיליקום ונשפך לדק. הערות: עציץ לבנדר נוסף בפינה שמאלית-תחתונה (לא ברינדור), השולחן קצת הוזז.
