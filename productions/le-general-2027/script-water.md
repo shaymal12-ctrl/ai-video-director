@@ -222,3 +222,4 @@ Files are in exports/le_general_2027/vo_water/cast/.
 - Noa voice message changed (user 15.12): "אני חוזרת בראשון. מה עם העציצים שלי?? הכל טוב איתם??" Takes n3c (dry) and n3d (light).
 - Noa voice message LOCKED: "אני חוזרת ביום ראשון. מה עם העציצים שלי?? הכל טוב איתם??" Take r4, saved as keepers/noa3.mp3. "בראשון" was mispronounced, so the line now says "ביום ראשון".
 - Concierge voice LOCKED: VG Eilai 5ZuCTWWvxNUUVgzchR0n, saved as keepers/concierge.mp3.
+- Therapist voice: Tamar p7J75VowGmxi3K0it9lN. Pauses cut to a minimum (0.57 s to about 0.09 s, 0.29 s to about 0.14 s): cast2/therapist_tamar_tight.mp3. Pending the user's check.
