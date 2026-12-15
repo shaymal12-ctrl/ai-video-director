@@ -300,3 +300,5 @@ Local copies are in exports/le_general_2027/frames/water/refs/.
 - Door insert: proposed a photoreal door close-up with a blank note (nano-banana-3, about 12 credits) plus the handwriting composited locally. Waiting for approval.
 - Door insert v2: nano-banana-3 edit 2K 9:16, gen `6b21521aa23ad483fed41808`, **11 credits**, photoreal door with a blank note (`frames/water/test/door_insert_blank_v1.jpg`). Handwriting (Playpen Sans Hebrew, ink #222C56, multiply, 0.6 px blur) composited locally → `door_insert_note_v1.jpg`. `s4_note_insert_v2.mp4`: 3 s cosine ease zoom (1→1.78) from the door and handle into the note.
 - `preview_to_note_v3.mp4`: v2 with the new insert. Awaiting approval.
+- Lipsync: Sync-3 (`sync-lipsync/v3`, lips mode, temp 0.3), gen `6b215ead4967e0a22898e4f5`, **66 credits**. Segment s3_note_t1 7.8–10.05 with "טוב. בסדר." at +0.45 s. Spliced back as `s3_note_t1_ls_video.mp4`; no seam detected.
+- `preview_to_note_v4.mp4` = v3 + lipsync. Awaiting approval.
