@@ -217,3 +217,4 @@ Files are in exports/le_general_2027/vo_water/cast/.
   - Therapist: Noa narrator voice, Yael, VG Ronit
 - Noa voice LOCKED: VG Danit s0T0DT6EAPeX57MQpn3I. Fixing the stress of "השקית" (it must not fall on the last syllable). Variants in vo_water/cast2/noa_fix: v1 הִשְׁקִיתָ, v2 with meteg, v3 הישקיתה, v4 הִשְׁקִיתָה.
 - Noa line 1 changed (15.12): "נו, העציצים עוד בחיים?" (replaces "נו, השקית את העציצים?" — the TTS could not stress "השקית" right). Asked for a drier tone; takes v7b, v7c, v7d.
+- Noa line 1 LOCKED: "נו העציצים עוד בחיים?", take h3_B (the second "בחיים" kept), saved as keepers/noa1.mp3. Lines 2 and 3 in takes n2a, n2b, n3a, n3b.
