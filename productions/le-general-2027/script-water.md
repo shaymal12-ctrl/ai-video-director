@@ -110,3 +110,4 @@ Camera moves stay inside what each render shows, so the model does not invent sp
 - Spa VO: "היה לא נעים לסרב." (was "לא רציתי להעליב."). Approved by the user.
 - Therapist line: "היא ביטלה... אבל אם כבר באת, התפנה מקום עכשיו."
 - Still open: the office line (proposed: "אצלי במשרד הים זה שומר מסך.") and the ending (proposed: Noa's voice message "...תשאיר את המפתח אצל הקונסיירז'." / Amit: "...איזה מפתח?").
+- Office VO approved: "אצלי במשרד הים זה שומר מסך." (replaces "אצלי במשרד הנוף זה המקרר של הקומה.")
