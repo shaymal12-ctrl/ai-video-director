@@ -152,3 +152,46 @@ About 8 s, one continuous take on the `Apartment C - balcony` render, plus one p
 - Text: "עמית!! לפני שאתה בורח" / items 1–5 / "תודה!! ♡ נ."
 - Mockup: exports/le_general_2027/note_mock_v1.png (font: Playpen Sans Hebrew, OFL).
 - In the film the note is blank in the generated shot, and the handwriting is composited and tracked in the edit.
+
+## SHOT LIST v1 (15.12.2026), about 56.5 s
+
+### Global look
+- Camera language: ARRI Alexa 35 look, spherical prime lenses (warm, soft Cooke-like rendering), 24 fps, 180° shutter, light grain.
+- Lenses: 24 mm (pool wide), 35 mm (the walking follows), 50 mm (medium, match cuts), 85 mm (close-ups, inserts).
+- Camera movement: Steadicam-style follows and slow push-ins; one move per shot; moves stay inside each render's frame.
+- Light: each render's own natural light. The day progresses: morning (apartment), midday (lobby, office), afternoon (gym, spa), sunset (pool), and days later at noon (balcony).
+- Grade: natural, warm whites, soft contrast. The palette leans on the brand colours (cream #F3EBD6, gold #A89260, aqua #B4D6D8, night teal #1C4750). The pool is golden.
+- Atmosphere: light, deadpan comedy, premium and calm. The humour is in his face, never slapstick.
+
+### Shots
+| # | Time | Space (render) | Shot | Action | Sound |
+|---|---|---|---|---|---|
+| 1 | 0–2 | Front door (tight, no render needed) | ECU 50 mm, inside the flat | The door opens; a hand with the key; morning light spills in | Key, latch. VO 1 starts |
+| 2 | 2–10 | `Apartment A - living room` (balcony seen through the glass) | Medium-wide 35 mm, slow follow, then a 1 s push to his face | He walks in, takes in the sea (a small "wow"), slides the balcony door; through the glass he carelessly waters the lavender and the basil, then walks back toward camera | Footsteps on wood, sliding door, three splashes. VO: "סיימתי בשלוש." |
+| 3 | 10–12 | Door (tight) | CU 85 mm | His hand on the handle, rack focus to the note | Paper flick. VO: "ואז ראיתי את הפתק." |
+| 4 | 12–15 | Insert | Full-frame note (the approved mockup), slight drift | Readable for 3 s | Music stops for one beat |
+| 5 | 15–19 | `01 Hotel and office lobby` | Medium 50 mm, match on the hand | His hand takes the parcel at the desk; the concierge is seen from behind and hands him a coffee | Lobby air. Concierge (off): "אתה החבר של נועה? היא אמרה שתבוא." VO: "אצלי בבניין יש דוור. לפעמים." |
+| 6 | 19–25 | `06 Open office facing the sea` | Medium-wide 35 mm, match on the cup coming down | He hands the charger to Dana (three-quarter back), glances at the sea | Office murmur, keys. VO: "אצלי במשרד הים זה שומר מסך." |
+| 7 | 25–27 | `09 Gym - cardio` | Side tracking 35 mm | He walks past the runners facing the sea and glances | Treadmills, muffled |
+| 8 | 27–31 | `12 Spa - treatment room` | Match on his gaze to the window, then top-down 50 mm | Therapist (off): "היא ביטלה... אבל אם כבר באת, התפנה מקום עכשיו." Cut: he lies under a towel, eyes closed, smiling | Water trickle, quiet. VO: "היה לא נעים לסרב." |
+| 9 | 31–35 | `16 The pool at sunset` | Match on the towel, then wide 24 mm low along the long pool | He finds Noa's sunglasses on a lounger and puts them on | Music opens wide. VO (pool line, to be approved) |
+| 10 | 35–41 | Pool | Over-the-shoulder 50 mm on the phone screen | He is in the water at the edge. The video call: Noa on the screen; someone jumps in behind him; the dialogue | Lapping water, the splash. Noa: "נו, השקית את העציצים?" / Amit: "כן, כן. הכל בשליטה." / Noa: "...עמית. אתה בבריכה?" / Amit: "...העציצים בסדר." |
+| 11 | 41–43 | Pool | Overhead 35 mm | He leans back and floats, eyes closed | Water, music holds |
+| 12 | 43–50 | `Apartment A - balcony`, noon, days later | Medium 50 mm, slow pan and rack focus to the basil | Armchair, Noa's sunglasses, a glass; phone buzz; voice message; the wilted basil; "...העציצים"; he flicks water | Wind, distant gulls, the phone voice: "אני חוזרת בראשון. מה עם העציצים?" Music button on the flick |
+| 13 | 50–53 | `07 From the sea (west), golden hour` (real render) | Slow 6% push in the edit | The tower 1:1 | Slogan: "מעבר לים. מעל העיר." |
+| 14 | 53–56.5 | End card | — | Logo, legeneral.co.il, legal line ≥2 s, AI disclosure | Music resolves |
+
+### Music (ElevenLabs, our own plan)
+Light and playful, about 100 BPM: pizzicato, muted guitar, soft brushes.
+- Stops for one beat on the note.
+- Comes back with a little more swagger through the errands.
+- Opens wide at the pool with warm strings and a pad.
+- Drops out under the phone call.
+- Returns small on the balcony, with a one-note button on the water flick, then resolves under the end card.
+
+### SFX list
+- Door and arrival: key, latch, footsteps on wood, the sliding balcony door, the watering splashes, a paper flick.
+- Lobby and office: lobby air, a cup on stone, parcel tape, office murmur and keyboards.
+- Gym and spa: treadmills, a spa water trickle, a towel.
+- Pool: lapping water, a jump splash.
+- Balcony: phone vibration, a generic notification, balcony wind, distant gulls, ice in a glass, water drops on leaves.
