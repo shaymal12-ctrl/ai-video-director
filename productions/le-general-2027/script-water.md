@@ -148,7 +148,7 @@ About 8 s, one continuous take on the `Apartment C - balcony` render, plus one p
 
 ### The note: look (mockup v1, 15.12)
 - A yellow sticky note (adhesive strip on the back at the top; the bottom curls slightly off the door), on the inside of the front door at eye level, above the handle.
-- Handwriting: Hebrew cursive, a little messy, uneven lines, blue ballpoint.
+- Handwriting: Hebrew cursive, messy (v2: black pen, uneven words, underline under "בורח").
 - Text: "עמית!! לפני שאתה בורח" / items 1–5 / "תודה!! ♡ נ."
 - Mockup: exports/le_general_2027/note_mock_v1.png (font: Playpen Sans Hebrew, OFL).
 - In the film the note is blank in the generated shot, and the handwriting is composited and tracked in the edit.
