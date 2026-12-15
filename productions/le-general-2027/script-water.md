@@ -323,3 +323,7 @@ Local copies are in exports/le_general_2027/frames/water/refs/.
 - Lipsync to do: concierge on otsC 0–3.0 s and Amit on otsA 0–2.6 s, Sync-3, about 3 s each, about 86 + 86 credits.
 - User note: the lobby clip audio had a woman's voice in the background. All Seedance audio in the lobby is now muted and replaced with `sfx_water/lobby_air_1.mp3` (ElevenLabs SFX, 13 s, no voices, volume ×3) → `s5_lobby_rough_v2.mp4` and `preview_to_lobby_v2.mp4`.
 - Rule from now on: Seedance "murmur/crowd" audio can produce speech. In the edit, replace crowd scenes with clean room tone, and put "no voices, no murmur" in the AUDIO block.
+- Lobby lipsync with Sync-3 (lips mode, auto speaker):
+  - Concierge: otsC 0–3.0 s, gen 6b21948c3d6f6c502f109efc, 87 credits.
+  - Amit: otsA 0–2.625 s, gen 6b2194913d6f6c502f109f49, 76 credits.
+  - Both spliced back; no seams detected (cuts only at 3.0 and 6.42) → `s5_lobby_v3.mp4` and `preview_to_lobby_v3.mp4` (44.5 s). Awaiting approval.
