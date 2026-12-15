@@ -231,3 +231,24 @@ Uploaded to Kolbo project 6b1eedde63d31b18f49ed0d3:
 - Noa: .../1797327511767-02_Noa.jpg (6b210a981e352cc1962a8ed5). Wavy dark bob, cream linen buttoned vest, gold hoops and necklace; 4 selfie expressions.
 - Props: .../1797327514512-03_Props.jpg (6b210a9a1e352cc1962a8ed7). Tortoiseshell cat-eye sunglasses; basil fresh and wilted in the same terracotta pot.
 Local copies are in exports/le_general_2027/frames/water/refs/.
+
+### References, round 2 (15.12): QC passed
+- Props sheet 2: .../1797327998538-04_Props_Sheet_2.jpg (6b210c7e1e352cc1962a8fd1). Sage-green watering can, white paper cup with a kraft sleeve, kraft parcel with a blank label, white charger, a glass of ice water, keys with a tan leather tag.
+  - Note: the charger has a US flat-pin plug. In shot 6 show only the coiled cable, or keep the plug out of frame.
+- Concierge: .../1797328001539-05_Concierge_Final.jpg (6b210c811e352cc1962a8fd5). About 45, salt-and-pepper hair, navy jacket, white open collar, gold lapel pin. Its over-the-shoulder panel at the counter matches shot 5.
+  - Alternate: .../1797328004309-06_Concierge_Alternate.jpg (6b210c841e352cc1962a8fd9), with a front handing pose.
+- Amit, Noa and Props 1 in the zip are identical to the round-1 files (byte-compared).
+
+### What appears in each shot and its reference
+| Shot | On screen | Reference | No reference needed because |
+|---|---|---|---|
+| 1 door | hand, keys, door | Amit, keys (sheet 2) | the door is a tight close-up |
+| 2a living room | Amit | Amit, `Apartment A - living room` | |
+| 2b balcony | Amit, watering can, phone, lavender, olive tree, fresh basil | Amit, sheet 2 (can), Props 1 (basil), `Apartment A - balcony` | the lavender and olive tree are in the render |
+| 3 door, note | hand, blank yellow note | Amit | the note text is composited in the edit |
+| 5 lobby | Amit, concierge from behind, parcel, coffee cup | Amit, Concierge 05, sheet 2, `01 Hotel and office lobby` | |
+| 6 office | Amit, cup, Dana from three-quarter back, charger cable | Amit, sheet 2, `06 Open office facing the sea` | Dana is described in the prompt only |
+| 7 gym | Amit, runners in the background | Amit, `09 Gym - cardio` | the runners are in the render |
+| 8 spa | Amit under the towel | Amit (swim outfit and towel), `12 Spa - treatment room` | the therapist is off-screen |
+| 9–11 pool | Amit in swim shorts, Noa's sunglasses, phone, Noa on the screen, a jumper in the background | Amit, Props 1 (sunglasses), Noa, `16 The pool at sunset` | the jumper is a background extra |
+| 12 balcony | Amit, the sunglasses, the glass of ice water, phone, wilted basil | Amit, Props 1, sheet 2, `Apartment A - balcony` | |
