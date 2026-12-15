@@ -12,25 +12,17 @@ body:before{content:"";position:absolute;inset:0;background:repeating-linear-gra
  clip-path:polygon(0 0,100% 0,100% 96%,98% 99.3%,60% 100%,3% 99.4%,0 97%)}
 .note:before{content:"";position:absolute;left:0;right:0;top:0;height:95px;background:linear-gradient(rgba(0,0,0,.035),transparent)}
 .note:after{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(transparent,rgba(120,90,0,.10))}
-.t{position:absolute;right:46px;left:30px;top:70px;color:#161616;font-size:41px;line-height:1.5;font-weight:400}
+.t{position:absolute;right:46px;left:30px;top:70px;color:#22305a;font-size:41px;line-height:1.5;font-weight:400}
 .t div{white-space:nowrap}
 .h{font-size:48px;margin-bottom:8px}
 </style></head><body>
 <div class="rose"></div><div class="handle"></div>
 <div class="note"><div class="t">
 <div class="h" style="transform:rotate(-1.5deg)">עמית!! לפני שאתה בורח!</div>
-<div style="transform:rotate(2.5deg) translateX(-14px)">1. להשקות את העציצים</div>
-<div style="transform:rotate(-2.8deg) translateX(14px)">2. לאסוף חבילה מהקונסיירז'</div>
-<div style="transform:rotate(1.8deg) translateX(-22px)">3. להחזיר לדנה מהמשרד<br>&nbsp;&nbsp;&nbsp;&nbsp;את המטען</div>
-<div style="transform:rotate(-2deg) translateX(10px)">4. לבטל את העיסוי של שלישי</div>
-<div style="transform:rotate(3deg) translateX(-16px)">5. לשאול על משקפי השמש שלי,<br>&nbsp;&nbsp;&nbsp;&nbsp;שכחתי אותם באזור הבריכה</div>
+<div style="transform:rotate(1deg) translateX(-4px)">1. להשקות את העציצים</div>
+<div style="transform:rotate(-1.2deg) translateX(6px)">2. לאסוף חבילה מהקונסיירז'</div>
+<div style="transform:rotate(.8deg) translateX(-10px)">3. להחזיר לדנה מהמשרד<br>&nbsp;&nbsp;&nbsp;&nbsp;את המטען</div>
+<div style="transform:rotate(-.6deg) translateX(3px)">4. לבטל את העיסוי של שלישי</div>
+<div style="transform:rotate(1.4deg) translateX(-6px)">5. לשאול על משקפי השמש שלי,<br>&nbsp;&nbsp;&nbsp;&nbsp;שכחתי אותם באזור הבריכה</div>
 <div style="transform:rotate(-2deg);margin-top:6px;font-size:38px">תודה!! <svg width="44" height="40" viewBox="0 0 44 40" style="vertical-align:-6px"><path d="M22 36 C6 24 2 16 6 9 C10 2 19 4 22 12 C25 4 34 2 38 9 C42 17 36 25 22 36" fill="none" stroke="#1f2a44" stroke-width="3" stroke-linecap="round"/></svg> נ.</div>
-</div></div><script>
-let seed=7;const r=()=>{seed=(seed*16807)%2147483647;return seed/2147483647-0.5};
-document.querySelectorAll('.t > div').forEach(line=>{
- line.innerHTML=line.innerHTML.split(/(<br>|&nbsp;|<svg[\s\S]*?<\/svg>)/).map(part=>{
-  if(part.startsWith('<')||part.startsWith('&'))return part;
-  return part.split(' ').map(w=>w?`<span style="display:inline-block;transform:rotate(${r()*14}deg) translateY(${r()*18}px) scale(${1+r()*0.3});font-weight:${r()>0?300:400};margin:0 ${1+r()*12}px">${w}</span>`:'').join(' ')}).join('');
-});
-const h=document.querySelector('.h');h.insertAdjacentHTML('beforeend','<svg width="190" height="20" style="position:absolute;left:60px;top:56px"><path d="M2 12 C50 4 100 18 188 6" stroke="#161616" stroke-width="3" fill="none" stroke-linecap="round"/></svg>');h.style.position='relative';
-</script></body></html>
+</div></div></body></html>
