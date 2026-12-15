@@ -252,3 +252,6 @@ Local copies are in exports/le_general_2027/frames/water/refs/.
 | 8 spa | Amit under the towel | Amit (swim outfit and towel), `12 Spa - treatment room` | the therapist is off-screen |
 | 9–11 pool | Amit in swim shorts, Noa's sunglasses, phone, Noa on the screen, a jumper in the background | Amit, Props 1 (sunglasses), Noa, `16 The pool at sunset` | the jumper is a background extra |
 | 12 balcony | Amit, the sunglasses, the glass of ice water, phone, wilted basil | Amit, Props 1, sheet 2, `Apartment A - balcony` | |
+
+### 15.12 — פריים פתיחה מפתח (תיקון)
+- key_start_v2.jpg (`Edit-the-FIRST-image-into-6b2117283df0e2496ced90ce-edit.jpeg`, nano-banana-3 edit, 11.5 קרדיטים): חור מנעול אנכי, להב המפתח מיושר אליו, שיניים כלפי מעלה, מחזיק עור חום, שעון שחור, שרוול פשתן תכלת. ממתין לאישור לפני קליפ 5 שניות (~115 קרדיטים).
