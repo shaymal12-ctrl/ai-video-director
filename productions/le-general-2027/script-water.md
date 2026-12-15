@@ -145,3 +145,10 @@ About 8 s, one continuous take on the `Apartment C - balcony` render, plus one p
 - We have no render of the front door, so it is shot tight: his hand on the handle and the note, with the door filling the frame. No hallway, no invented space.
 - It feeds the next transition: he pulls this same door shut, then match cut to his hand at the concierge desk.
 - Rejected alternative: adding a fridge to the integrated kitchen of the Apartment A render. That would change the brand's interior.
+
+### The note: look (mockup v1, 15.12)
+- A yellow sticky note (adhesive strip on the back at the top; the bottom curls slightly off the door), on the inside of the front door at eye level, above the handle.
+- Handwriting: Hebrew cursive, a little messy, uneven lines, blue ballpoint.
+- Text: "עמית!! לפני שאתה בורח" / items 1–5 / "תודה!! ♡ נ."
+- Mockup: exports/le_general_2027/note_mock_v1.png (font: Playpen Sans Hebrew, OFL).
+- In the film the note is blank in the generated shot, and the handwriting is composited and tracked in the edit.
