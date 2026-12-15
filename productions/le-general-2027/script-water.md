@@ -280,3 +280,4 @@ Local copies are in exports/le_general_2027/frames/water/refs/.
 - הערת משתמש: ה-POV בכיוון אחר מהשוט הרחב. תיקון: first/last frame שני הפריימים חתוכים מהרינדור עצמו (פתיחה: כיוון הפיקוס/חלון שמאלי `1797340433836-AptA_living_end2.jpg`; סיום: החלון השמאלי עם הים `1797340436503-AptA_window_end.jpg`), 0 קרדיטים לפריימים.
 - o0_pov_t2.mp4 (gen 6b213d24562508c26c6aaf65, FLF 4ש', 92): ישר לחלון השמאלי, 0 חיתוכים, הרינדור נשמר.
 - opening_preview_v6.mp4 (10.2ש'): רחב 0–3 ← POV 0.8–4 ← פרופיל 0–4. כל השוטים לאותו חלון.
+- המשתמש ויתר על ה-POV. פתיחה נעולה = opening_preview_v4 (רחב 0–5 ← פרופיל 0–4, vo1 טייק F) → video_water/opening_LOCKED.mp4. ה-POV (t1, t2) לא בשימוש.
