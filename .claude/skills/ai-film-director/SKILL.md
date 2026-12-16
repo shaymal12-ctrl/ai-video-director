@@ -63,7 +63,8 @@ Source: `.claude/skills/kolbo` (v0.9.53). Read `references/filmmaking/directing-
    - FORBIDDEN for this scene.
    - POSITIVE LOCKS and the FINAL IMAGE.
 4. **Hebrew dialogue:** record it first (ElevenLabs keepers), then attach the recordings as `@Audio1..N`, one per speaker. Do not write the lines in the prompt; say who owns each recording. On Happy Wan this replaces Sync-3 on spliced segments.
-5. **One take per prompt.** After each take:
+5. **Worked example:** `references/case-not-again.md`, the Kolbo showcase film. It has the rejected 2k prompt shape next to the 10k shape that reached the film.
+6. **One take per prompt.** After each take:
    - QC it: cuts, a contact sheet, a head count, and a listen for music.
    - If it fails, diagnose it and change one thing.
 
