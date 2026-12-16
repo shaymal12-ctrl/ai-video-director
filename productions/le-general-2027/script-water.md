@@ -351,3 +351,17 @@ Local copies are in exports/le_general_2027/frames/water/refs/.
 - Office pilot APPROVED by the user (16.12, "יצא מעולה").
 - Office edit: VO "אצלי במשרד, הים זה שומר מסך." VG Itamar stability 0.4 → keepers/vo5_office.mp3 (2.9 s), at 6.2 s over the walk to the windows; Ping Light caption 6.2–9.3; Happy Wan audio muted, replaced with sfx_water/office_air_1.mp3 (ElevenLabs SFX, no voices, ×3). Clip trimmed to 12.0 s → `s6_office_v1.mp4`.
 - `preview_to_office_v1.mp4` = lobby v3 + office v1, 56.6 s, −15.2 LUFS. Awaiting approval.
+
+### Short cut (16.12): preview_short_v1.mp4, 38.2 s (was 56.6), 0 credits
+Budget: everything after the office must fit in about 21.5 s (spa 4, pool 8, balcony 4, tower 2.5, end card 3; the gym only passes behind the spa glass, as in the original script).
+| Part | Source | Was | Now |
+|---|---|---|---|
+| Opening wide | o2_wide_t1 0–3.5 | 5.0 | 3.5 |
+| Profile | o1_profile_t2 1.0–3.5 | 4.0 | 2.5 (vo1 runs 0.26 s into the balcony) |
+| Balcony | s2b_balcony_t2 2.5–7.5, vo2 at 9.0 | 10.0 | 5.0 |
+| Note "ואז ראיתי את הפתק" | s3_note_t1 0–3.4 | 4.5 | 3.4 |
+| Note insert | s4_note_insert_v2 1.0–3.0 (enters mid-zoom) | 3.0 | 2.0 |
+| Reaction + "טוב. בסדר." | s3_note_t1_ls_video 5.75–10.05 | 5.55 | 4.3 |
+| Lobby | s5_lobby_v3 2.0–12.4 (1 s of the wide) | 12.4 | 10.4 |
+| Office | hw_t1 0.75–2.75 / 3.0–5.25 / 8.75–11.5 (walk dropped), VO at 3.75 | 12.0 | 7.0 |
+Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting approval.
