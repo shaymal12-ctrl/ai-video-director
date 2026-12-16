@@ -45,6 +45,28 @@ Read the reference that fits the step you are on:
 | Visual recipes of AdArena winners: camera moves, composition, light, measured colour palettes, captions and prompt words (warm documentary interview, phone-real walk-and-talk, golden-hour luxury montage) and how to combine them | `references/winner-looks.md` |
 | What AdArena judges reward: 12 winner patterns, craft notes, pre-submit score sheet | `references/adarena-winners.md` |
 
+## Realistic film with characters: the Kolbo method (supersedes "a frame per shot", 16.12.2026)
+
+Source: `.claude/skills/kolbo` (v0.9.53). Read `references/filmmaking/directing-document.md`, `acting-direction.md`, `blocking-continuity.md` and `models/happy-wan.md` there before writing any scene prompt.
+
+1. **Assets, not frames.** Make a Visual DNA for every character, from the sheet the user makes in ChatGPT, and a location DNA for every location (for a brand, the official render itself). Do not make a scene still per shot. Start or end frames only when the user supplied them, or for an insert or packshot that must be locked.
+2. **One master per scene:** 10–30 s, 3–9 hard cuts, on `generate_elements`.
+   - Use **`happy-wan-elements`** for people, dialogue and vertical social video: 480p at 8 cr/s, up to 45 s, the strongest acting.
+   - Use **Seedance 2.5** Draft for action, or for one exact staging instruction.
+3. **Write the prompt as a directing document, 6–11k characters for 15–30 s.** It contains these blocks:
+   - FILM STYLE: the same text in every call.
+   - REFERENCES: each with its role.
+   - SCENE.
+   - START STATE.
+   - BLOCKING: "only these N people", each with a place and a task of their own.
+   - SHOTs: each with an ACTING TASK and an EYELINE.
+   - FORBIDDEN for this scene.
+   - POSITIVE LOCKS and the FINAL IMAGE.
+4. **Hebrew dialogue:** record it first (ElevenLabs keepers), then attach the recordings as `@Audio1..N`, one per speaker. Do not write the lines in the prompt; say who owns each recording. On Happy Wan this replaces Sync-3 on spliced segments.
+5. **One take per prompt.** After each take:
+   - QC it: cuts, a contact sheet, a head count, and a listen for music.
+   - If it fails, diagnose it and change one thing.
+
 ## The workflow (always in this order)
 
 0. **Bible first.** New project: create its bible (production-bible). Returning project: read
