@@ -344,3 +344,7 @@ Local copies are in exports/le_general_2027/frames/water/refs/.
   - `office_06` 6b22d50fcfe8bf94545a7fbb: the full official render.
 - Take: gen 6b22d549cfe8bf94545a8116, happy-wan-elements, 480p, 12 s, 4 shots, 9:16, video session 6b22d549a94192a0c4168f54.
 - The prompt is the directing document in recovery-water.md, with ACTING TASK instead of emotion labels (7.4k characters).
+- Result s6_office_hw_t1.mp4: **96 credits**, 12.04 s, cuts at 2.75 / 5.875 / 8.75 (4 shots as written).
+  - Pass: Amit's face matches the sheet in every shot; beige chinos; cup + parcel + coiled charger; he turns LEFT to Dana; the charger is set on her desk; the walk from behind; ends at the railing beside the woman with the mug, sip, the sea.
+  - No duplicated Dana.
+  - Notes: the background has more office extras than the 4 written (distant, none duplicated, the room reads alive); in shot 2 his eyes go to Dana, not to the window; the railing shot is an open balcony, close to but not identical with the render's window bay.
