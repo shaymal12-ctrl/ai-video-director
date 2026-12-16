@@ -72,17 +72,30 @@ Frame one: Amit stands at the near end of the sisal runner, in the aisle between
 4. THE WOMAN AT THE WINDOW — the woman of the location reference standing at the white railing in the centre, beige sweater, dark trousers, a mug in both hands, looking at the sea.
 Nobody else, no extra chairs filled, no one walking in the background. No mirrors, no reflections of people in the glass. Each person appears once.
 
+[ACTING TASK]
+@amit_w —
+WANT: drop off the charger fast and get back to Noa's plants; he is on an errand, not on a visit.
+OBSTACLE: the room keeps offering him the sea, and nobody here is in a hurry.
+TACTIC: be efficient. Find the right desk, set the charger down, go. Then, without deciding to, he lets the window win.
+Truth: he came to run an errand and is being quietly recruited by the view.
+Moment to moment: the eyes search the desks to find which one is hers → check that she noticed the charger → slide past her monitor to the window before his body follows → measure the distance to the railing → stay on the horizon. The change happens in the breath at the railing: the errand plan drops out of his shoulders; he is in no hurry anymore.
+DANA — WANT: finish the paragraph she is typing. TACTIC: acknowledge him without stopping. Listener task: a quick look to check what was put down, then back to her screen.
+THE MAN ON THE PHONE and THE WOMAN AT THE WINDOW — each keeps doing their own task (the call; looking at the sea and sipping); neither reacts to Amit.
+
+[EYELINES]
+① Amit looks across the room at the left row of desks, never into the lens. ② Amit looks at the desk where he puts the charger, then past the monitor at the window; Dana looks at the charger, then at her screen. ③ (from behind) Amit looks at the windows. ④ Amit looks at the horizon, never at the woman, never into the lens.
+
 SHOT 1 — 0:00–0:03 — Waist-up, camera on the runner facing Amit, the office behind him
-Amit lowers the paper cup from his lips (the match from the previous scene), swallows, and his eyes travel left to find Dana's desk. A small nod to himself: that one. He steps forward and turns his body LEFT toward her row, the parcel coming up in his left hand. Dana types in the soft background left; the man on the phone right, his back to us.
+Amit lowers the paper cup from his lips (the match from the previous scene) and swallows; his eyes go hunting across the left row for her desk and find it. He steps forward and turns his body LEFT toward her row, the parcel coming up in his left hand. Dana types in the soft background left; the man on the phone right, his back to us.
 
 SHOT 2 — 0:03–0:06 — Over Dana's right shoulder (three-quarter back, her face barely seen), Amit approaching from screen-right
-Amit stops beside her desk, lifts the coiled white charger off the parcel and sets it on the desk next to her keyboard. Dana does not stop typing; she glances at the charger, a small side nod, a polite closed-mouth smile, back to the screen. Amit's eyes are already drifting past her monitor to the window. Lips closed. He looks at Dana's desk, then past it to the sea, never into the lens.
+Amit stops beside her desk, lifts the coiled white charger off the parcel and sets it on the desk next to her keyboard. Dana does not stop typing; one quick look at what he put down, a small nod, back to her screen. Amit's eyes have already left the desk and are on the window behind her monitor. Lips closed.
 
 SHOT 3 — 0:06–0:09 — Medium from behind Amit, walking down the sisal runner toward the windows, the operator two steps behind
-He walks down the runner, cup in hand, the parcel now under his arm. The windows grow; the sea fills the glass. Dana stays at the left row typing; the man on the phone stays at the right row talking with his back turned. The woman at the window stays at the railing in the centre.
+He walks down the runner, cup in hand, the parcel now under his arm; his pace slows on its own. The windows grow; the sea fills the glass. Dana stays at the left row typing; the man on the phone stays at the right row talking with his back turned. The woman at the window stays at the railing in the centre.
 
 SHOT 4 — 0:09–0:12 — Medium-wide from the side, Amit at the white railing beside the woman with the mug, the sea filling the frame behind them
-He arrives at the railing an arm's length from the woman, both looking out. He breathes out through his nose, a slow half smile: this is not his office. He raises the cup for one small sip, his eyes on the horizon, not on the woman, not on the lens. Hold the stillness. Final image: two backs at the railing, the bright sea, the cup lowering.
+He arrives at the railing an arm's length from the woman, both looking out. A long breath out through the nose; the errand drops out of his shoulders. He raises the cup for one small sip, his eyes on the horizon. Hold the stillness. Final image: two backs at the railing, the bright sea, the cup lowering.
 
 [FORBIDDEN — THIS SCENE]
 A second dark-haired woman anywhere; anyone sitting next to the man on the phone; Amit turning right toward the man on the phone; Amit handing anything to the woman at the window; jeans; a second coffee cup; anyone speaking; any music; anyone looking into the lens; slow motion; zooms.

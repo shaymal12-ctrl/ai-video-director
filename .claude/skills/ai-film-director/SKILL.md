@@ -114,11 +114,19 @@ Source: `.claude/skills/kolbo` (v0.9.53). Read `references/filmmaking/directing-
    and Kolbo rules). Show the prompts and the credit cost (cost-calc) before spending. Generate cheap first (draft/480p), finalize the keepers.
    **Standing rule (user, 15.12.2026): facial expressions are directed in every shot that shows a face.**
    The user cares about expressions above almost everything; they are what makes a shot feel
-   cinematic. Every image and video prompt with a visible face gets a `FACIAL PERFORMANCE` block:
-   the emotion in plain words ("half amazement, half awe"), then a timed beat for the face (eyes,
-   brows, mouth, breath, blink, smile building, head micro-moves) that matches the action beats,
-   and what the face must NOT do (talking lips during VO, frozen or fake smile, cartoon faces).
-   Start frames already carry the first expression; the clip carries the change. Reaction shots
+   cinematic. **How (updated 16.12, Kolbo `filmmaking/acting-direction.md`):** never name the
+   emotion ("sad", "happy", "amazed") and never choreograph brows, mouth and blinks. Every video
+   prompt with a visible face gets an `ACTING TASK` per character:
+   - WANT: what they need from someone or something right now.
+   - OBSTACLE: what is in the way.
+   - TACTIC: a playable verb toward the partner or object.
+   - One sentence of truth.
+   - Moment to moment: what the eyes are DOING per beat (checking, measuring, searching, deciding).
+   - The inner change as a beat of time ("his breath stops half a beat; the plan gives way to a quiet surrender").
+   - For listeners, a listener task.
+   The model works out the expression from the situation. Keep the per-shot EYELINE, and keep a
+   short "must NOT" list of behaviours only: no wide eyes, no gasp, no grin to camera, no
+   talking lips during VO. Reaction shots
    show what the character sees (eyeline toward the thing, the thing in frame or right before),
    so the reaction is earned. Check expressions in review (step 7) and regenerate flat faces.
    Lesson (Le Général "Water", 15.12): avoid macro hands operating small mechanisms (key in a
