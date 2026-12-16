@@ -348,3 +348,6 @@ Local copies are in exports/le_general_2027/frames/water/refs/.
   - Pass: Amit's face matches the sheet in every shot; beige chinos; cup + parcel + coiled charger; he turns LEFT to Dana; the charger is set on her desk; the walk from behind; ends at the railing beside the woman with the mug, sip, the sea.
   - No duplicated Dana.
   - Notes: the background has more office extras than the 4 written (distant, none duplicated, the room reads alive); in shot 2 his eyes go to Dana, not to the window; the railing shot is an open balcony, close to but not identical with the render's window bay.
+- Office pilot APPROVED by the user (16.12, "יצא מעולה").
+- Office edit: VO "אצלי במשרד, הים זה שומר מסך." VG Itamar stability 0.4 → keepers/vo5_office.mp3 (2.9 s), at 6.2 s over the walk to the windows; Ping Light caption 6.2–9.3; Happy Wan audio muted, replaced with sfx_water/office_air_1.mp3 (ElevenLabs SFX, no voices, ×3). Clip trimmed to 12.0 s → `s6_office_v1.mp4`.
+- `preview_to_office_v1.mp4` = lobby v3 + office v1, 56.6 s, −15.2 LUFS. Awaiting approval.
