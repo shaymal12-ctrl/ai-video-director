@@ -337,3 +337,10 @@ Local copies are in exports/le_general_2027/frames/water/refs/.
   - Good: the cup comes down with a smile (0–2 s), the walk down the runner, the sea reveal.
   - Faults: people are DUPLICATED. A second dark-haired woman appears next to the man on the phone (screen-right), and Amit hands the charger to her instead of Dana at the left. In the last second the man on the phone appears twice.
   - Proposed retake with explicit geography (Dana at screen-left, exactly the render's people, no others).
+
+### Office pilot, Kolbo method (16.12)
+- DNAs (project 6b1eedde63d31b18f49ed0d3):
+  - `amit_w` 6b22d51de7f97d5090954d55: sheet 01_Amit cropped to the dressed panels; the swim panel is held back for a separate `amit_swim` DNA.
+  - `office_06` 6b22d50fcfe8bf94545a7fbb: the full official render.
+- Take: gen 6b22d549cfe8bf94545a8116, happy-wan-elements, 480p, 12 s, 4 shots, 9:16, video session 6b22d549a94192a0c4168f54.
+- The prompt is the directing document in recovery-water.md, with ACTING TASK instead of emotion labels (7.4k characters).
