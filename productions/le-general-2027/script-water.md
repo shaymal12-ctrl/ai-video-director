@@ -365,3 +365,5 @@ Budget: everything after the office must fit in about 21.5 s (spa 4, pool 8, bal
 | Lobby | s5_lobby_v3 2.0–12.4 (1 s of the wide) | 12.4 | 10.4 |
 | Office | hw_t1 0.75–2.75 / 3.0–5.25 / 8.75–11.5 (walk dropped), VO at 3.75 | 12.0 | 7.0 |
 Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting approval.
+- User note on short v1: the screensaver line must land on the sip, and the sea needs more weight.
+- `preview_short_v2.mp4` (39.2 s, 0 credits). Office part 7.95 s: shot1 1.0–2.75, shot2 3.0–5.25, railing 8.75–12.04 at 0.83× speed (1.2× longer) with a slow push-in 1.0→1.15 toward the horizon. VO at office 5.25 s, as the cup rises to his lips; "הים" lands mid-sip. Sound: the office air dips from "הים" on and waves_1 swells in, so the office goes quiet and the sea takes over. The tower's real west view (kit 05) was not used, because towers block the sea in it and it would contradict the clip's open-sea railing.
