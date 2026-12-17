@@ -542,3 +542,27 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
   | B | 59.6 s | -14.1 LUFS | -1.7 dBFS |
 
 - v26 (the old single track) is kept for comparison.
+
+## v28 — brand VO on the end card (17 Dec)
+- **VO:** "Le Général. מעבר לים. מעל העיר." The tagline is used exactly as written, with the brand name before it.
+  - Voice: "גבר פרסומת נדלן" (ElevenLabs cO2RCr2obvOelsnL9kfg, the user's plan).
+  - File: `vo_water/slogan/p2_t.mp3`, 3.68 s.
+- **Pronunciation:**
+  - Hebrew spellings with nikud and geresh (לֶה זֶ'נֶרָאל, ז׳, syllables) were all read as "להזנרל".
+  - Writing the name in Latin letters, "Le Général", inside the Hebrew sentence gives the French zh. Hebrew STT returns "לז'נרל" and French STT returns "Le général".
+  - The legal line is not voiced; it stays on screen only.
+- **Timing:**
+  - Office balcony sea POV shortened from 4.5 to 2.0 s (`short_p3c.sh`, office 11.7 s).
+  - End card held to about 4.0 s in A and 4.45 s in B (last frame cloned), with waves and the VO at +0.25 s. Both versions are 60.0 s.
+- **Music** (`music_v28_A/B.wav`):
+  - 2.5 s of the silent pause removed from the track (30.5–33.0).
+  - The groove stops 0.8 s before the drops; the final chord lands on the card.
+- Build: `build_v28.sh v28`.
+- **QC:**
+
+  | Version | Loudness | Peak |
+  |---|---|---|
+  | A | -14.1 LUFS | -2.3 dBFS |
+  | B | -14.0 LUFS | -2.3 dBFS |
+
+- The end VO transcribes correctly.
