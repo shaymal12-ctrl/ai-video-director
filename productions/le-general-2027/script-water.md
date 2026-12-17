@@ -566,3 +566,27 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
   | B | -14.0 LUFS | -2.3 dBFS |
 
 - The end VO transcribes correctly.
+
+## v29 — livelier pool shot, mid-distance jump (17 Dec)
+- The user found the old jump too close (it landed on Amit) and asked for more life in the frame.
+- **Frame:**
+  - nano-banana-3 edits of the first frame of the old shot 3.
+  - t1 (gen 6b24276c7eb2e39f20032a3b, 8 credits): a couple in the water toasting with white wine, the woman in a straw hat. It had a wrong phone screen.
+  - t2 (gen 6b2427ec57b59c83950753de, 8.5 credits): Noa's video call on the phone screen (ref: a still of Noa's call), guests on the loungers, two people leaning on the railing looking at the view.
+  - The take-off and landing plan was marked on the frame (`frames/water/pool_jump_plan.jpg`): take-off from the right deck, landing about 3–4 m to the right of the phone.
+- **Video:**
+  - happy-wan-image-to-video, 3 s, 480p, gen 6b24293b57b59c8395075ba0, 24 credits → `s9_pool_jump_t2.mp4`.
+  - Action: clink, run, cannonball landing at about 1.5 s, splash to the right of the phone; Amit glances and smiles.
+  - Used 0.23–2.44, which replaces the old 6.04–8.25.
+- **Sound** (ElevenLabs, user's plan):
+  - `clink_1` at 6.15 s, vol 1.4.
+  - `splash_mid_1` (footsteps and cannonball) with the impact at 7.246 s, vol 0.9.
+  - Script: `short_p6d.sh`; build: `build_v29.sh v29`.
+- **QC:**
+
+  | Version | Length | Loudness | Peak |
+  |---|---|---|---|
+  | A | 60.0 s | -14.0 LUFS | -2.3 dBFS |
+  | B | 60.0 s | -14.0 LUFS | -2.3 dBFS |
+
+- Pool fix total: 40.5 credits.
