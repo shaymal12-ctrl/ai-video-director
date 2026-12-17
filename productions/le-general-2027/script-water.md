@@ -602,3 +602,9 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
 - Sound: clink_1 x3.6 at 6.126 s in p6 (contact); dive_mid_1 from 0.7 s (no steps), entry at 8.001 s. Later dialogue and ambience moved +0.207 s; p6 = 13.423 s.
 - build_v31.sh: music resumes 0.207 s later (atrim 32.793), pool music level until 47.877 s, brand VO delay 120 ms (card A 3.78 s, B 4.24 s).
 - QC A/B: 60.0 s, -14.0 LUFS, peak -2.3 dBFS. Phone files 7.0 / 7.2 MB.
+
+## v32 (note tags)
+- Each chore from Noa's note gets a small yellow sticky tag in the edit (Playpen Sans Hebrew, number + text, green ✓ drawn 0.3 s after the tag appears, fade in 0.1 / out 0.15).
+- Tags: 2 parcel 18.85-19.95 (office walk with the parcel), 3 Dana's charger 20.35-21.55, 4 cancel the massage 33.05-34.30 (on the massage, ironic), 5 sunglasses 34.75-36.00 (floating with them on), 1 water the plants 55.05-55.72 (the cocktail poured on the basil).
+- SFX: check_tick_1 (ElevenLabs, user plan) at each ✓, volume 0.55.
+- build_v32.sh = build_v31.sh + tag overlays. QC: A/B 60.0 s, -14.0 LUFS, peak -2.3 / -2.2 dBFS. 0 credits.
