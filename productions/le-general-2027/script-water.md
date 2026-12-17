@@ -484,3 +484,15 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
   - פותח את דלת הזכוכית; POV על הים והעיר; קלוז שבו השפתיים עושות "וואו" בלי קול, ואז חיוך קטן.
 - עריכה (`short_p12f.sh`): במקום הפרופיל המחייך: 0.45–1.55 / 1.85–2.65 / 3.0–4.55 (3.45 ש׳). שוט ההשקיה מתחיל מ-4.5 (שנייה פחות). SFX: `slide_wind_1`. vo2 נשאר ב-8.0.
 - v23A 60.0 / v23B 59.6. משימה בוצעה; נשאר הספא.
+
+## v24 — spa hands shot (17 Dec)
+- The spa's last overhead shot (1.55 s) was replaced with the therapist's hands gripping Amit's shoulders. Her fingers are hooked under toward the shoulder blades and her thumbs knead; his eyes stay closed and a small closed-lip smile appears.
+- Frame: nano-banana-3 edit of a frame from s8_spa_t1. t1 had flat resting hands (rejected), t2 had curled fingers (rejected as "placed"), t3 (gen 6b2411e0b1ff9a64a33941da) has the under-shoulder grip and was approved. Cost: 8.5 + 8 + 8.
+- Video: happy-wan-image-to-video, 2 s, 480p, gen 6b24123eb1ff9a64a33944f4, 16 credits → `s8_spa_hands_t1.mp4`. Used 0.48–2.03. Script `short_p5b.sh`.
+- Spa total: 40.5 credits.
+
+## Comic sting on the basil drops (open)
+- Round 1: pizzicato drops, sad trombone, boing. All rejected. The trombone came closest, but its falling ending clashes with the end title.
+- Round 2: crickets, record scratch, ding, plop, slide whistle, tuba. None chosen.
+- Round 3: plant slurp, harp sparkle, ukulele ta-da, kazoo ta-da, cork pop. Waiting for the user's choice.
+- Made on the user's ElevenLabs plan (no Kolbo credits). Only about 0.8 s between the drops (~57.6) and the end card (58.47 A / 58.05 B).
