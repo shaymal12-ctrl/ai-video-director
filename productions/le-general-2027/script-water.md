@@ -395,3 +395,9 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
   - Shot 2 side tracking: the city and a sea strip behind him; eyes drop to the empty treadmill, corner of the mouth, back to the far end. Mouth closed. Face matches the sheet.
 - Edit (4.0 s): shot 1 0–1.6, shot 2 3.6–6.0. Audio replaced: ElevenLabs SFX `sfx_water/gym_room_1.mp3` (treadmill, no voices) + the waves from the POV continue over the cut and fade out over 2 s. The office POV waves no longer fade before the cut.
 - preview_short_v12.mp4 (+ _phone), 39.0 s.
+- Gym change (user, 17.12): option 3, the runner greets Amit as a neighbour and Amit nods back.
+  - Take s7_gym_nod_t1.mp4: gen 6b23bc65779096f329db5878, happy-wan-elements 480p, 6 s, cut at 2.54, **48 credits** (approved).
+  - Shot 1 over Amit's shoulder: the runner looks back over his shoulder toward Amit (0.4–1.4) and keeps running; the chin-lift is small and soft.
+  - Shot 2 MCU: Amit looks screen-right (3.25), nods (4.0), chin up, closed-mouth smile (4.5–5). The background differs from the wide (bikes behind him).
+  - Edit 4.0 s: wide t1 0–1.3 → runner 0.4–1.4 → Amit 3.2–4.9. Same sound bridge.
+- preview_short_v13.mp4 (+ _phone), 39.0 s. Credits today: 48 + 48 = 96.
