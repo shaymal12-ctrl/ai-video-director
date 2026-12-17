@@ -518,3 +518,27 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
   |---|---|---|---|
   | A | 60.0 s | -14.3 LUFS | -2.1 dBFS |
   | B | 59.6 s | -14.2 LUFS | -2.3 dBFS |
+
+## v27 — scene-matched music (17 Dec)
+- **Concept:** one recurring melody in the same key and tempo (100 BPM), with the instruments changing per scene on the cuts (ElevenLabs music_v1 composition plan, user's plan). File: `music_water/music_scenes_2.mp3`.
+
+  | Scene | Time | Music |
+  |---|---|---|
+  | Apartment | 0–18.7 | solo nylon guitar |
+  | Office | 18.7–28.4 | staccato pizzicato with a woodblock tick |
+  | Office balcony | 28.4–32.9 | pause |
+  | Spa | 32.9–36.9 | harp and pad |
+  | Pool | 36.9–50.1 | bossa lounge with muted trumpet |
+  | Finale | 50.1–56.7 | full Mediterranean: guitar, accordion, cajon |
+  | Title | | final chord |
+
+- **First take (`music_scenes_1`) rejected:** it resolved early (about 53.5 s), which would have left the title silent. The second take keeps a 6.6 s groove section and a separate 3.3 s title-chord section.
+- **Ending edit:** the groove stops at 56.85 s (0.15 s fade), so the basil drops and the giggle play in silence as a comic beat. The final chord (track 56.95–59.5) is placed on the end card: 58.47 s in A, 58.05 s in B. Files: `music_v27_A.wav` and `music_v27_B.wav`, built with `MUSIC=../music_water/music_v27_%V.wav build_final.sh v27`.
+- **QC:**
+
+  | Version | Length | Loudness | Peak |
+  |---|---|---|---|
+  | A | 60.0 s | -14.1 LUFS | -2.1 dBFS |
+  | B | 59.6 s | -14.1 LUFS | -1.7 dBFS |
+
+- v26 (the old single track) is kept for comparison.
