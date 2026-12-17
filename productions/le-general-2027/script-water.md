@@ -401,3 +401,13 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
   - Shot 2 MCU: Amit looks screen-right (3.25), nods (4.0), chin up, closed-mouth smile (4.5–5). The background differs from the wide (bikes behind him).
   - Edit 4.0 s: wide t1 0–1.3 → runner 0.4–1.4 → Amit 3.2–4.9. Same sound bridge.
 - preview_short_v13.mp4 (+ _phone), 39.0 s. Credits today: 48 + 48 = 96.
+
+### Spa (17.12)
+- DNA `spa_12` 6b23dc0abaaf9f92c6c7eefc (environment, official render `12 Spa - treatment room`, free).
+- Take s8_spa_t1.mp4: gen 6b23dc36d734dcf2b4d18f67, happy-wan-elements 480p, 6 s, 3 shots (cuts 2.54 / 4.04), **48 credits** (approved).
+  - Shot 1: Amit by the table facing the therapist (from behind, face never seen); looks down at the note, pockets it, small smile. The room reads rounder than the render, with a second table edge in the background.
+  - Shot 2: his POV, the empty table with the rolled towel, curtains, city.
+  - Shot 3: top-down, under a white towel, eyes closed; lips part for a breath in the first 0.4 s, then a closed-mouth smile.
+- VO dropped (user approved). Therapist line shortened: "היא ביטלה... אבל התפנה מקום עכשיו." Tamar, takes vo_water/spa/ther_short_a/b/c; keeper ther_tight_a.mp3 (pause cut to 0.22 s, atempo 1.07, 3.03 s). "עכשיו" lands on the cut to the table.
+- Edit 4.0 s: shot 1 0.3–1.9, shot 2 2.55–3.4, shot 3 4.45–6.0. Room tone `sfx_water/spa_room_1.mp3` (ElevenLabs, water trickle).
+- preview_short_v14.mp4 (+ _phone), 43.0 s. Credits today: 48 + 48 + 48 = 144.
