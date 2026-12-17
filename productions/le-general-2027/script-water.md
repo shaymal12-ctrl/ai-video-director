@@ -411,3 +411,12 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
 - VO dropped (user approved). Therapist line shortened: "היא ביטלה... אבל התפנה מקום עכשיו." Tamar, takes vo_water/spa/ther_short_a/b/c; keeper ther_tight_a.mp3 (pause cut to 0.22 s, atempo 1.07, 3.03 s). "עכשיו" lands on the cut to the table.
 - Edit 4.0 s: shot 1 0.3–1.9, shot 2 2.55–3.4, shot 3 4.45–6.0. Room tone `sfx_water/spa_room_1.mp3` (ElevenLabs, water trickle).
 - preview_short_v14.mp4 (+ _phone), 43.0 s. Credits today: 48 + 48 + 48 = 144.
+
+### Pool, full version (17.12)
+- User choices: match cut from the spa overhead to floating overhead; video call; keep ALL lines (vo7, noa1, d1, noa2, d2). Cuts elsewhere to fit 60 s still to be applied (office −2, gym −1, spa −0.5, tower −1 approved in principle).
+- DNAs: `amit_swim` 6b23e27d1a21afdbbb477070 (swim panel of 01_Amit), `noa_w` 6b23e286cdfdef7eb17f7bf2 (02_Noa sheet), `pool_16` 6b23e291eb222b692f8fd489 (official render). Sunglasses ref: crop of 03_Props as @Image1.
+- Lip sync route: Happy Wan with the recorded voices attached (@Audio1 Noa track, @Audio2 Amit track, lines placed at exact times: vo_water/pool/noa_track.mp3, amit_track.mp3). No Kling needed.
+- Take s9_pool_t1.mp4: gen 6b23e30e1a21afdbbb47761e, happy-wan-elements 480p, 14 s, 5 shots (cuts 3.46 / 6.04 / 8.25 / 10.92), **112 credits** (approved budget was about 121).
+  - Shot 1 overhead float with the tortoiseshell sunglasses; shot 2 Noa selfie café; shot 3 from behind, splash by a jumper at about 7.5; shot 4 Noa narrows her eyes; shot 5 he lowers the glasses, answers, sets the phone on the edge, floats away.
+- Edit 14.0 s (cut_p6): shot 1 slowed ×1.16 to 4.0 s so vo7 fits before the ring; Noa shots trimmed; keeper voices laid at the shifted times (Noa with a light phone EQ); SFX ElevenLabs: pool_amb_1, cafe_amb_1, splash_1, ring_1 (original ringtone).
+- preview_short_v15.mp4 (+ _phone, 6.7 MB), 57.0 s. Credits today: 144 + 112 = 256.
