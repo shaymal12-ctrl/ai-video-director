@@ -608,3 +608,9 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
 - Tags: 2 parcel 18.85-19.95 (office walk with the parcel), 3 Dana's charger 20.35-21.55, 4 cancel the massage 33.05-34.30 (on the massage, ironic), 5 sunglasses 34.75-36.00 (floating with them on), 1 water the plants 55.05-55.72 (the cocktail poured on the basil).
 - SFX: check_tick_1 (ElevenLabs, user plan) at each ✓, volume 0.55.
 - build_v32.sh = build_v31.sh + tag overlays. QC: A/B 60.0 s, -14.0 LUFS, peak -2.3 / -2.2 dBFS. 0 credits.
+
+## v33 (ending B chosen; legal line in the safe zone)
+- User chose ending B.
+- QC found the legal line + AI disclosure at y≈1740 of 1920, under the Reels caption/UI zone. Moved up: endc/mk.js legal `bottom:440px` (text now ≈ y 1400-1480), dark gradient behind it raised to 860 px for the cocktail shot. Rebuilt endc/cut_end2.mov (backup of the v32 files in endc/bak_v32/).
+- The legal line is on screen from about 55.3 s to 60.0 s (4.7 s).
+- build_v33.sh = build_v32.sh with the new card. QC B: 60.0 s, -14.0 LUFS, peak -2.2 dBFS, phone 7.3 MB. 0 credits.
