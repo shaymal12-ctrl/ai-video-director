@@ -496,3 +496,9 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
 - Round 2: crickets, record scratch, ding, plop, slide whistle, tuba. None chosen.
 - Round 3: plant slurp, harp sparkle, ukulele ta-da, kazoo ta-da, cork pop. Waiting for the user's choice.
 - Made on the user's ElevenLabs plan (no Kolbo credits). Only about 0.8 s between the drops (~57.6) and the end card (58.47 A / 58.05 B).
+
+## v25 — giggle on the basil drops (17 Dec)
+- Round 4 was light laughs: audience, woman, man, group, and Noa on the phone. The user chose **13**: `sfx_water/laugh_woman_1.mp3`, a soft amused woman's giggle with no words (ElevenLabs SFX on the user's plan).
+- It is mixed in the final build, not in p11, so it can run into the end card: volume 0.8, fade out 0.9–1.23 s. Absolute start is 57.65 s in A and 57.70 s in B.
+- QC: A is 60.0 s, -15.0 LUFS integrated, peak -2.1 dBFS. B is 59.6 s, -14.9 LUFS, peak -2.1 dBFS.
+- Still open: the A/B ending choice, then the final QC and finals.
