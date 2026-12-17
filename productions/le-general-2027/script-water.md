@@ -502,3 +502,19 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
 - It is mixed in the final build, not in p11, so it can run into the end card: volume 0.8, fade out 0.9–1.23 s. Absolute start is 57.65 s in A and 57.70 s in B.
 - QC: A is 60.0 s, -15.0 LUFS integrated, peak -2.1 dBFS. B is 59.6 s, -14.9 LUFS, peak -2.1 dBFS.
 - Still open: the A/B ending choice, then the final QC and finals.
+
+## v26 — Guardio ring, quieter office sea (17 Dec)
+- **Ringtone:** the user rejected rounds of generated rings and asked for the ring from our Guardio "The Voice" film. It was extracted from `exports/guardio/Guardio_The_Voice.mp4` 0.3–2.25 s (clean, silence before it) → `sfx_water/ring_guardio_1.mp3`.
+  - Used on both of Noa's calls: the pool (`short_p6c.sh`, 1.0 s, vol 0.8) and the deck chair ending (`short_p11.sh` with BZF=ring_guardio_1 BZV=0.8 BZT=1.2).
+  - `short_p11.sh` now takes the env vars BZF/BZV/BZT/OUT.
+- **Office balcony sea:** `short_p3b.sh` lowers the sea, which the user said had to come down.
+  - Full waves on the POV go from 1.1 to 0.3 and the soft bed from 0.18 to 0.08.
+  - Gulls go from 0.6/1.2 to 0.5/0.7.
+  - Measured 30–33 s: about 6–7 dB quieter.
+- **Mastering:** moved to linear two-pass loudnorm (`build_final.sh VERSION`), so quiet passages are no longer pumped back up.
+- **QC:**
+
+  | Version | Length | Loudness | Peak |
+  |---|---|---|---|
+  | A | 60.0 s | -14.3 LUFS | -2.1 dBFS |
+  | B | 59.6 s | -14.2 LUFS | -2.3 dBFS |
