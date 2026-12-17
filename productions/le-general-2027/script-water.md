@@ -614,3 +614,10 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
 - QC found the legal line + AI disclosure at y≈1740 of 1920, under the Reels caption/UI zone. Moved up: endc/mk.js legal `bottom:440px` (text now ≈ y 1400-1480), dark gradient behind it raised to 860 px for the cocktail shot. Rebuilt endc/cut_end2.mov (backup of the v32 files in endc/bak_v32/).
 - The legal line is on screen from about 55.3 s to 60.0 s (4.7 s).
 - build_v33.sh = build_v32.sh with the new card. QC B: 60.0 s, -14.0 LUFS, peak -2.2 dBFS, phone 7.3 MB. 0 credits.
+
+## v34 B (upscale, master, cover)
+- Upscale test on s6_office_cu_t2 (5.7 s): P Video Upscale 22.4 credits (over-sharp, crackle texture on skin), Bytedance Upscaler aigc/standard/1080p/24 fps 12 credits (clean, natural). Chosen: Bytedance.
+- 13 more clips, each trimmed from 0 to just past the last used second (up_src/), upscaled with Bytedance (Kolbo session 6b24380257b59c839507ab97): 149 credits. Upscale total 183.4 credits (incl. the test).
+- Upscaled files in video_water/up_out/ (1080x1918; POV 1080x1890). Scripts short_*_up.sh read up_out/; build_v34.sh. Same edit, timing within 8 ms of v33.
+- QC B: 60.0 s, -14.0 LUFS, true peak -2.3 dBFS, H.264 1080x1920 24 fps ~6.1 Mb/s, AAC 48 kHz stereo 256k, 48 MB. Only dark segment is the end card.
+- Delivery (video_water/deliver/): LeGeneral_RakLehashkotAtsitsim_v34B_1080x1920.mp4, cover 9:16 and 3:4 (massage frame with tag 4 + title note "רק להשקות עציצים"), caption_draft.txt.
