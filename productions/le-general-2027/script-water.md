@@ -420,3 +420,10 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
   - Shot 1 overhead float with the tortoiseshell sunglasses; shot 2 Noa selfie café; shot 3 from behind, splash by a jumper at about 7.5; shot 4 Noa narrows her eyes; shot 5 he lowers the glasses, answers, sets the phone on the edge, floats away.
 - Edit 14.0 s (cut_p6): shot 1 slowed ×1.16 to 4.0 s so vo7 fits before the ring; Noa shots trimmed; keeper voices laid at the shifted times (Noa with a light phone EQ); SFX ElevenLabs: pool_amb_1, cafe_amb_1, splash_1, ring_1 (original ringtone).
 - preview_short_v15.mp4 (+ _phone, 6.7 MB), 57.0 s. Credits today: 144 + 112 = 256.
+
+### Cuts for 60 s (17.12): gym dropped by the user
+- Gym removed ("סתם, לא מוסיף"). Office now cuts straight from the sea POV to the spa; the waves bridge into the spa water trickle.
+- Opening: balcony 5.0 → 4.0 (vo2 at 8.0), reaction 4.3 → 3.3 ("טוב. בסדר." at 17.2), captions shifted (scripts short_p12b.sh).
+- Pool: float slowdown 1.16 → 1.08, VO from 0.0, Noa tails trimmed, end at the float (short_p6b.sh); 14.0 → 13.25.
+- Office and spa unchanged (14.2, 4.0).
+- preview_short_v16.mp4 (+ _phone 6.0 MB): 50.2 s. Left for the ending: about 9.5 s (balcony days later 6, tower 2, end card 1.5) → about 59.7 s.
