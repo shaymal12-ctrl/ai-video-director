@@ -590,3 +590,15 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
   | B | 60.0 s | -14.0 LUFS | -2.3 dBFS |
 
 - Pool fix total: 40.5 credits.
+
+## v30 (pool sync fix)
+- Pool jump shot trimmed from 0.0 so the toast is not cut; clink_1 louder (3.2) at 6.351 s in p6, splash at 6.796 s.
+- Feedback: toast motion too small and couple too small in frame -> regenerate.
+
+## v31 (Seedance pool shot)
+- New shot: Seedance 2.5 at 480p, gen 6b2430cd7eb2e39f20036361, 92 credits (pool total 132.5). File s9_pool_dive_sd25.mp4 (4.04 s).
+- In the clip: glasses touch at about 0.33 s, sip at 1.2 s; head-first dive enters frame at 1.75 s, water entry at 2.58 s; Amit turns with a closed-mouth smile at 2.9 s; Noa stays on the phone screen.
+- Edit (short_p6f.sh): source 0.15-3.05 at 1.2x = 2.417 s (+0.207 s vs v30); digital push-in 100->115% toward the couple and the phone.
+- Sound: clink_1 x3.6 at 6.126 s in p6 (contact); dive_mid_1 from 0.7 s (no steps), entry at 8.001 s. Later dialogue and ambience moved +0.207 s; p6 = 13.423 s.
+- build_v31.sh: music resumes 0.207 s later (atrim 32.793), pool music level until 47.877 s, brand VO delay 120 ms (card A 3.78 s, B 4.24 s).
+- QC A/B: 60.0 s, -14.0 LUFS, peak -2.3 dBFS. Phone files 7.0 / 7.2 MB.
