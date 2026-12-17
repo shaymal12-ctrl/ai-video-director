@@ -387,3 +387,11 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
 - `preview_short_v10.mp4` / `_phone.mp4` (35.0 s): v9 with CU t2; "תראו מה זה..." falls on the nod, "הים" on the cut to the sea.
 - User 17.12: add seagulls. `sfx_water/gulls_1.mp3` (ElevenLabs SFX, 10 s, distant gulls, no waves). In the office part from the railing wide (3.25) at 0.6, louder (1.2) from the sea POV cut, fading out with the waves. `preview_short_v11.mp4` / `_phone.mp4` (35.0 s). 0 Kolbo credits.
 - OPEN (remind the user at the final edit pass): maybe add seagulls flying over the sea in the sea POV (shot s6_office_pov_t2, mirrored). Options to offer then: a re-animation of pov_sea_916_v2.jpg with gulls crossing (Seedance 1.5 Pro 720p 6 s, about 39 credits), or a composited gull element in the edit.
+
+### Gym (17.12)
+- DNA `gym_09` 6b23b1ffe14e49a66b3ffe16 (environment, official render `09 Gym - cardio`, free).
+- Take s7_gym_t1.mp4: gen 6b23b45b038f2136db0a1929, happy-wan-elements 480p, 6 s, 2 shots (cut at 3.5), **48 credits** (approved).
+  - Shot 1 wide from the render angle: Amit in street clothes walks the rubber runner, passes behind the woman on the bike; runner and bike rider stay on their task.
+  - Shot 2 side tracking: the city and a sea strip behind him; eyes drop to the empty treadmill, corner of the mouth, back to the far end. Mouth closed. Face matches the sheet.
+- Edit (4.0 s): shot 1 0–1.6, shot 2 3.6–6.0. Audio replaced: ElevenLabs SFX `sfx_water/gym_room_1.mp3` (treadmill, no voices) + the waves from the POV continue over the cut and fade out over 2 s. The office POV waves no longer fade before the cut.
+- preview_short_v12.mp4 (+ _phone), 39.0 s.
