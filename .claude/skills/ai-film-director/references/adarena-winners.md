@@ -218,3 +218,10 @@ Always read the new brief before applying old winners.
 - Both winners show the sea and the Bat Yam skyline within the first 2 s.
 - yuvalbenisti also has a VO (from 0.5 s), not only captions; the ending is the official tagline as
   a spoken line plus a logo card held for about 4 s.
+
+## Le Général 2027 rival, family entry (Instagram, sent by the user 17 Dec 2026; placement unknown)
+Recording: exports/refs/rival_family_2027/rec.mp4. 36 s, English text only + music, no dialogue.
+Beats: 0-3 close-up, a mother's hand tightens a child's backpack strap ("Mom was always the last to let go.") → train-station goodbye with her own mother → she is now a mother, a toddler on her arm, staring at her phone ("Then I understood.") → grandma enters a sea-view living room ("We wanted more than Sunday visits.") → **gesture rhyme: grandma's hands tighten a bag strap, the same gesture as 0 s** → drone over a rooftop pool → grandma and granddaughter at the pool at sunset ("We came for the view") → hug ("We stayed for moments like these.") → tower render, logo, end card (5 s).
+Strong: a human action in the first second; the repeated gesture across generations; quiet, warm, restrained; the end card is exactly as the brief asks.
+Weak: three places (school, station, tower) instead of one; the pool is moved to the roof and the facade is invented (a brief violation); "Then I understood" is vague; no sound design.
+Lesson: the gesture rhyme (the same small hand action at the start and the payoff) is the cheapest way to make an emotional story read without dialogue.

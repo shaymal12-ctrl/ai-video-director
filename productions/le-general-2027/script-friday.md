@@ -95,3 +95,19 @@ The user wants "a family, an emotional video", with the street-interview hook th
 | 10 | 30-35 | The table, candles, grandpa raises the kiddush cup; the closed laptop rests on the shelf | "שבת שלום." | Music enters |
 | 11 | 35-40 | End card: logo, "מעבר לים. מעל העיר.", legeneral.co.il, legal line | — | Music tail |
 Why it works: the hook looks like content; the payoff (the laptop closes) is a silent, physical action; "מעבר לים" in the tagline is literally the grandparents. Brief: human action in 0-2 s, one apartment, one emotion, no prices, no tour.
+
+## Version C, "יד על המסך" (pitched 18 Dec 2026, not approved). Replaces the interview hook.
+Built from the rival family entry's gesture rhyme, kept to one place (the Bat Yam apartment; abroad is seen only on the screen).
+| # | Time | Shot | Line (captions) | Sound |
+|---|---|---|---|---|
+| 1 | 0-3 | Close: the daughter's small hand pressed flat on the laptop screen; on the screen grandma presses her hand against it from the other side | Grandma: "נו, מתי אתם באים?" | Call audio, rain abroad |
+| 2 | 3-9 | The same frame, three Fridays in a row (rule of three): candles; rain on grandma's window; the girl now with a missing tooth. Time passes, the distance stays | Girl: "תראי, נפלה לי שן!" | Three call rings |
+| 3 | 9-12 | Week four: the laptop on the set table, the call rings and nobody answers. Mother wipes her hands, looks at the door | — | Ring... then a doorbell |
+| 4 | 12-16 | The girl runs barefoot and opens the door: grandma and grandpa with a small suitcase | "סבתא!" | Footsteps, door |
+| 5 | 16-20 | **Gesture rhyme:** grandma kneels and presses her hand flat against the girl's hand, as on the screen, then closes her fingers around it. Acting task: grandma swallows before she smiles | — | Silence, one breath |
+| 6 | 20-23 | Mother quietly closes the laptop | — | Soft click |
+| 7 | 23-29 | Grandma at the window, sunset over the sea (official view), the girl beside her | Grandma: "אז זה הים שלכם." Girl: "עכשיו גם שלך." | Sea, very soft |
+| 8 | 29-35 | The table, candles, grandpa raises the kiddush cup; the closed laptop is on the shelf | "שבת שלום." | Music enters |
+| 9 | 35-40 | End card: logo, "מעבר לים. מעל העיר.", legeneral.co.il, legal line | — | Music tail |
+Brief: human action in 0-2 s, one apartment, one emotion, tactile sound, no prices, no tour, Hebrew + captions. Beats the rival: one real place, no invented architecture, the past is shown (three Fridays on a screen), not told.
+Reuses: cast sheets; test frames s02 (mother), s03 (grandparents on the webcam), s06 (daughter), s09 (window).
