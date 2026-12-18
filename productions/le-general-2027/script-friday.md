@@ -69,3 +69,12 @@ Our twist: the "נו, אתם באים?" comes from a laptop. Grandma and grandpa
 - Sheet QC: each person consistent across views; daughter's missing tooth visible; grandma has the hand-over-mouth close-up; grandma's glasses chain is beaded and hangs at both sides of the face (keep in prompts); grandpa and father have one close-up each.
 - 18.12.2026: 4 test frames (nano-banana-3 edit, session 6b23ff52a94192a0c416fb6a), 34.5 credits (approved 32): s02_t1 (mother, gen 6b2530e6ef4572f23d6b5d2d, 8.5), s03_t1 (grandparents webcam 16:9, gen 6b253132c8296b7456e1af9a, 8.5), s06_t1 (daughter, missing tooth, gen 6b25319eef4572f23d6b64b9, 8.5), s09_t1 (window at sunset with grandma on the screen, gen 6b2531cfed1e987cb92a45f6, 9). Files in exports/le_general_2027/frames/friday/.
   QC: faces match the sheets in all 4; architecture follows the Apartment D render; s03 kitchen + rain reads "abroad" at once. s09: the laptop looks held up by one arm at the window, a little floating; fix in the video prompt (both hands, elbows bent) or retake.
+
+## Lessons from re-watching the 2026 winners (18 Dec 2026), proposed changes (not approved yet)
+1. Hook: open on grandma's face in the webcam frame, line at 0.3 s ("נו, אתם באים?"), captions on. A video-call screen reads as native social content, like the winner's street interview.
+2. The sea in the first 2 s: sea sound + gulls under shot 1, and a soft glimpse of the window light. The reveal in shot 9 pays off something we already heard.
+3. Off-screen questions unlock the place (the winner's mechanic): grandma asks, the family answers by showing. Keep it to one question ("תראו לי את הים") per the 2027 brief, one place, one emotion.
+4. Webcam POV in shot 9: cut to what grandma sees through the laptop camera (call UI, slight compression), then back to cinema. Same as idea 3, the daughter turns the camera.
+5. Register switch at the end: after "שבת שלום", 2-3 s of the official tower render at dusk with a slow push (free, from the kit), then the end card.
+6. Make the tagline the punchline: the family is literally "מעבר לים". Grandma's last line leads straight into "מעבר לים. מעל העיר." on the end card.
+7. Seamless loop: the last call sound (the ring) is also the first sound of the film, so the reel replays.

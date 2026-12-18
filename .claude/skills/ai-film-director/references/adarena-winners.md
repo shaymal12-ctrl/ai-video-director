@@ -155,8 +155,8 @@ ad-case-studies.md. Lessons for real-estate / place challenges (and Le Général
 ### 2nd place, Le Général "Above the city" – yuvalbenisti (confirmed by the user)
 Recorded from his Instagram reel (exports/refs/legeneral_yuval/). The opposite approach to the
 winner: a **polished luxury montage**. 36.6 s · 31 shots · average 1.2 s · cuts on the music beat,
-flash cuts of 0.3 s in the last third. No dialogue; kinetic gold/white captions carry the brochure
-copy line by line: "מעבר לים ומעל העיר" → "הכירו את חוויית המגורים של Le Général" → "המציב סטנדרט
+flash cuts of 0.3 s in the last third. No dialogue, but a narrator VO from 0.5 s reads the brochure copy, and kinetic gold/white captions repeat it
+line by line: "מעבר לים ומעל העיר" → "הכירו את חוויית המגורים של Le Général" → "המציב סטנדרט
 חדש למגורים" → "שילוב מושלם של דירות יוקרה, משרדים ומלון – הכל במקום אחד" → "סקיי לובי לדיירים" →
 "בריכת אינפיניטי" → "ונוף שאין לו סוף" → "יצירה אדריכלית בלב רובע פארק הים" → "במרחק הליכה
 מהטיילת והחוף" → "זו לא רק דירה, זו הגשמת חלום" → "עכשיו בפריסייל – הזמן שלכם להיות הראשונים" →
@@ -205,3 +205,16 @@ architect model (pool on floor 18, Sky Lobby 17-18), and an end frame with the o
 legeneral.co.il and the legal line for 2+ s. Lesson: a brand's next brief often reacts against
 last round's winners (the 2026 winners were a tour and a feature montage ending on presale).
 Always read the new brief before applying old winners.
+
+### Re-watch notes, 18 Dec 2026 (STT with timings + 2 s contact sheets)
+- NEWSKOOL: 0-3.8 s is a silent walk toward camera; first word "סליחה?" at 3.8 s, the hook
+  question at 6.2 s. A slow hook still won, because the frame reads as social content from frame 1
+  (Bat Yam promenade, towers, sea, a face walking at you).
+- Every feature comes as an ANSWER to an off-screen question (gym? pool? prices?). The viewer is
+  the camera and the guest.
+- The film loops: at 64.7 s it cuts back to "סליחה? היי מה קורה?" so the reel replays seamlessly.
+- Register switch at 52 s: phone realism → 8 s of polished cinema (contract signed in gold, gold
+  line up the tower render, logo, tagline).
+- Both winners show the sea and the Bat Yam skyline within the first 2 s.
+- yuvalbenisti also has a VO (from 0.5 s), not only captions; the ending is the official tagline as
+  a spoken line plus a logo card held for about 4 s.
