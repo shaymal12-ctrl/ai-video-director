@@ -641,3 +641,8 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
 - Lesson: a pure R-G skin key leaves jagged finger edges and eats the lit side of kraft; open/close the matte and blur it 7 px.
 - QC v37 B: 60.0 s, -14.0 LUFS, peak -2.3 dBFS, phone file 7.5 MB.
 - Credits for the mattress shot: 49 (approved about 48.5).
+
+## v38 (18 Dec 2026)
+- Pool VO line changed from "המשקפיים שלה" to "המשקפיים של נועה" (user's choice, to make clear whose glasses). Take vo7c_3_s0.5 (VG Itamar, eleven_v4, stability 0.5), pause cut 1.95-2.70, +1.7 dB -> keepers/vo7_v3.wav (3.65 s). Caption c3 re-rendered (cap/v38).
+- Found while checking: the pool ambience at 0.9 masked "נועה" (STT heard "שלי" or "אמיר"). Fix in short_p6i_up.sh: ambience 0.3 under the line (0-3.7 s), VO x1.3; music ducked to 0.18 at 34.45-38.2 in build_v38.sh. After the fix, STT hears "של נועה" in the full mix on 2 of 2 runs.
+- QC v38 B: 60.0 s, -14.1 LUFS, peak -2.3 dBFS, phone file 7.5 MB.
