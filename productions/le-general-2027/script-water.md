@@ -621,3 +621,10 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
 - Upscaled files in video_water/up_out/ (1080x1918; POV 1080x1890). Scripts short_*_up.sh read up_out/; build_v34.sh. Same edit, timing within 8 ms of v33.
 - QC B: 60.0 s, -14.0 LUFS, true peak -2.3 dBFS, H.264 1080x1920 24 fps ~6.1 Mb/s, AAC 48 kHz stereo 256k, 48 MB. Only dark segment is the end card.
 - Delivery (video_water/deliver/): LeGeneral_RakLehashkotAtsitsim_v34B_1080x1920.mp4, cover 9:16 and 3:4 (massage frame with tag 4 + title note "רק להשקות עציצים"), caption_draft.txt.
+
+## v35 B ("טוב. בסדר." restored)
+- User report: after the note, Amit's "טוב. בסדר." is not heard.
+- Cause in v34: the opening takes ambience audio from s0_ots_door_t1, s2b_balcony_t2 and s3_note_t1 (up to 9.75 s), but the clips trimmed for the upscale were shorter, so the opening audio ended at 15.4 s and amix (duration=first) cut the line at 17.2 s. In v33 and earlier the line was there but quiet under the music (STT often heard it wrong).
+- Fix (short_p12g_up.sh): picture from up_out/, audio from the original clips; line volume 0.8 → 3.0 (now about -30 dB in the voice band, like the other opening VO); music ducked to 0.07 from 17.1 to 18.7 s (build_v35.sh); new caption "טוב. בסדר." 17.15–18.7 s (cap/ok/c2.png, PingHebrew-Light, same style as the opening captions).
+- Lesson: when trimming sources for upscaling, check every audio atrim too, or keep audio from the originals.
+- Full STT of v35B matches v33B plus the line. QC B: 60.0 s, -14.0 LUFS, peak -2.3 dBFS. 0 credits. Master: deliver/LeGeneral_RakLehashkotAtsitsim_v35B_1080x1920.mp4 (replaces v34B).
