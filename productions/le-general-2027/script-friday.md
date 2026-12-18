@@ -54,3 +54,6 @@ Our twist: the "נו, אתם באים?" comes from a laptop. Grandma and grandpa
 | Bytedance upscale 1080p | 90 |
 | Voices, SFX, music (ElevenLabs, user's plan) | 0 |
 | **Total** | **about 850** |
+
+## Log
+- 18.12.2026: free animatic (cards + temp ElevenLabs voices/SFX, drone view in shots 8/10): exports/le_general_2027/video_friday/friday_animatic_phone.mp4. User: "אהבתי". The user is making the 5 character sheets. Next: frames from the sheets (budget about 850 credits still needs the user's approval).
