@@ -124,3 +124,4 @@ Story changes for version C:
 - Shot 5 (the rhyme): grandma presses her palm to the girl's palm, as on the screen, then takes the finished mustard beret (a small copy of her own) out of the tote and puts it on the girl's head.
 - Shot 8 (the table): the girl wears the beret at the table; grandpa's big hand raises the kiddush cup.
 - The old s03 frame (generic grandparents) is replaced; rerun it with the new sheets.
+- 18 Dec 2026, later: the knitter/carpenter sheets were made but the user rejected them ("לא מתאימות"). Final direction: sporty grandparents of about 60 who look young. The knitting/beret beats are cancelled; the hand rhyme stays the core, and the tooth shows time passing. Sheets kept in cast/ as grandma2_knitter_sheet / grandpa2_carpenter_sheet (not in use).
