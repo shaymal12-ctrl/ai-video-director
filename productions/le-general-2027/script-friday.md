@@ -78,3 +78,20 @@ Our twist: the "נו, אתם באים?" comes from a laptop. Grandma and grandpa
 5. Register switch at the end: after "שבת שלום", 2-3 s of the official tower render at dusk with a slow push (free, from the kit), then the end card.
 6. Make the tagline the punchline: the family is literally "מעבר לים". Grandma's last line leads straight into "מעבר לים. מעל העיר." on the end card.
 7. Seamless loop: the last call sound (the ring) is also the first sound of the film, so the reel replays.
+
+## Version B, "באים לשישי" (pitched 18 Dec 2026, not approved)
+The user wants "a family, an emotional video", with the street-interview hook they liked. This joins the two and reuses the cast sheets and the test frames.
+| # | Time | Shot | Line (captions) | Sound |
+|---|---|---|---|---|
+| 1 | 0-2 | Street at the tower's base (official street-level render). A mic pushes into frame toward grandma and grandpa, a small suitcase and a cake box | "סליחה, כמה אתם משלמים שכירות?" | Street noise |
+| 2 | 2-5 | Grandpa laughs; grandma answers | "אנחנו? אנחנו רק באים לשישי." "מברלין." | |
+| 3 | 5-8 | Interviewer: "מברלין? בשביל ארוחה?" Grandma looks up | "בשביל הארוחה הזאת." | |
+| 4 | 8-10 | Tilt up the tower, golden hour (render 1:1) | — | Noise |
+| 5 | 10-14 | Inside: the mother sets the table. An open laptop sits at the head of the table, its screen dark (that is how they see each other every week) | — | Silence, plates, one breath |
+| 6 | 14-17 | Doorbell. The daughter runs barefoot to the door | — | Footsteps |
+| 7 | 17-21 | The door opens: grandma kneels, the daughter leaps into her arms, gap-tooth smile; grandpa's hand on her head | "סבתא!" | |
+| 8 | 21-24 | The mother, a plate in her hand, sees them. Acting task: she puts the plate down, then quietly closes the laptop | — | The laptop's soft click |
+| 9 | 24-30 | Grandma at the window, sunset over the sea (official view); the daughter holds her hand | Daughter: "אמרתי לך שרואים את הים." | Sea, very soft |
+| 10 | 30-35 | The table, candles, grandpa raises the kiddush cup; the closed laptop rests on the shelf | "שבת שלום." | Music enters |
+| 11 | 35-40 | End card: logo, "מעבר לים. מעל העיר.", legeneral.co.il, legal line | — | Music tail |
+Why it works: the hook looks like content; the payoff (the laptop closes) is a silent, physical action; "מעבר לים" in the tagline is literally the grandparents. Brief: human action in 0-2 s, one apartment, one emotion, no prices, no tour.
