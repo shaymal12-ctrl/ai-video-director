@@ -111,3 +111,4 @@ Built from the rival family entry's gesture rhyme, kept to one place (the Bat Ya
 | 9 | 35-40 | End card: logo, "מעבר לים. מעל העיר.", legeneral.co.il, legal line | — | Music tail |
 Brief: human action in 0-2 s, one apartment, one emotion, tactile sound, no prices, no tour, Hebrew + captions. Beats the rival: one real place, no invented architecture, the past is shown (three Fridays on a screen), not told.
 Reuses: cast sheets; test frames s02 (mother), s03 (grandparents on the webcam), s06 (daughter), s09 (window).
+- 18 Dec 2026: the user liked version C ("או, זה רעיון") and said "יאללה, תתחיל". Built a free animatic: exports/le_general_2027/video_friday/friday_C_handscreen_animatic_phone.mp4 (39 s). Uses test frames s03/s06/s02, the kit sunset aerial for shot 7, temp voices Tamar (grandma) / Danit (girl) / Itamar (grandpa), ElevenLabs SFX (call ring, doorbell, door, lid click). Scripts in scratchpad anim_c/. No credits spent.
