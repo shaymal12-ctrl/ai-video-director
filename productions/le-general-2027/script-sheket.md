@@ -28,7 +28,7 @@ The brief asked for "not another tour". The interviewer keeps trying to start on
 - One official space; the tower only from the kit renders, matched 1:1. Street, apartment and view from the official renders and drone photos only.
 - No prices, offers, calls to buy or facts outside the fact sheet. "כמה את משלמת שכירות?" is a question with no number in it, and nobody answers with a number. The interviewer names pool and gym; both are true (floors 17-18), and we do not show them.
 - One language (Hebrew) with matching captions. Fictional characters. End frame per the appendix.
-- Not one of the brief's suggested starting points, so it should stand out from the crowd. It also answers the "תמשיכו לגלול" crowd: the format looks like content.
+- Not one of the brief's suggested starting points, so it should stand out from the crowd.
 
 ## Risks
 - Same hook as the 2026 winner. The twist must land, so "שקט." has to be the clear punchline.
