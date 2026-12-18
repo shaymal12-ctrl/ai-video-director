@@ -113,3 +113,14 @@ Brief: human action in 0-2 s, one apartment, one emotion, tactile sound, no pric
 Reuses: cast sheets; test frames s02 (mother), s03 (grandparents on the webcam), s06 (daughter), s09 (window).
 - 18 Dec 2026: the user liked version C ("או, זה רעיון") and said "יאללה, תתחיל". Built a free animatic: exports/le_general_2027/video_friday/friday_C_handscreen_animatic_phone.mp4 (39 s). Uses test frames s03/s06/s02, the kit sunset aerial for shot 7, temp voices Tamar (grandma) / Danit (girl) / Itamar (grandpa), ElevenLabs SFX (call ring, doorbell, door, lid click). Scripts in scratchpad anim_c/. No credits spent.
 - 18 Dec 2026: the user wants new grandparents: the current pair is generic ("the grandparents you see every time"). New brief for the sheets: specific, against type, one signature detail each that can also pay off in the story. Three non-generic pairs pitched (artists from Berlin / the knitter and the carpenter / the sporty pair).
+
+### Grandparents chosen: "the knitter and the carpenter" (18 Dec 2026)
+- Grandma: tiny, about 70, oversized round red glasses, hand-knitted mustard beret, grey curls, patchwork knitted cardigan, yarn in her tote.
+- Grandpa: very tall and broad, about 72, carpenter's hands, thick grey beard, red flannel shirt, pencil behind the ear.
+- Prompts: in the chat of 18 Dec (option ב). The user makes the sheets.
+Story changes for version C:
+- Shot 2 (three Fridays): on the screen grandma knits every week, and the piece grows: a third, two thirds, finished. The knitting is the clock; no caption needed.
+- Shot 4 (the door): tiny grandma in front, giant grandpa behind her, filling the doorway.
+- Shot 5 (the rhyme): grandma presses her palm to the girl's palm, as on the screen, then takes the finished mustard beret (a small copy of her own) out of the tote and puts it on the girl's head.
+- Shot 8 (the table): the girl wears the beret at the table; grandpa's big hand raises the kiddush cup.
+- The old s03 frame (generic grandparents) is replaced; rerun it with the new sheets.
