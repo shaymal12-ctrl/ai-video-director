@@ -628,3 +628,9 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
 - Fix (short_p12g_up.sh): picture from up_out/, audio from the original clips; line volume 0.8 → 3.0 (now about -30 dB in the voice band, like the other opening VO); music ducked to 0.07 from 17.1 to 18.7 s (build_v35.sh); new caption "טוב. בסדר." 17.15–18.7 s (cap/ok/c2.png, PingHebrew-Light, same style as the opening captions).
 - Lesson: when trimming sources for upscaling, check every audio atrim too, or keep audio from the originals.
 - Full STT of v35B matches v33B plus the line. QC B: 60.0 s, -14.0 LUFS, peak -2.3 dBFS. 0 credits. Master: deliver/LeGeneral_RakLehashkotAtsitsim_v35B_1080x1920.mp4 (replaces v34B).
+
+## v36 B (sunglasses clarity, fewer tags, full captions)
+- Pool VO: "מצאתי אותם." → "מצאתי את המשקפיים שלה. לא מצאתי סיבה ללכת." (Amit, VG Itamar, eleven_v4, stability 0.4, "[soft, content]"; take vo7b_1_s0.4 with the pause shortened by 0.4 s → keepers/vo7_v2.wav, 3.73 s). STT of the file alone: "שלה" every time; in the mix STT once heard "שלי", so listen on the phone.
+- Tags: kept 4 (massage), 5 (sunglasses), 1 (cocktail); dropped 2 (parcel) and 3 (charger) and their ticks. A hand-drawn arrow to the glasses was tried and rejected by the user as too much. Tag 5 now sits beside the face at glasses level, on the water (tag/t5c_*.png, two lines, 50 px).
+- Captions added for spa, pool and ending (cap/v36, PingHebrew-Light, same style as the opening/office): היא ביטלה... / אבל התפנה מקום עכשיו. / מצאתי את המשקפיים שלה. / לא מצאתי סיבה ללכת. / נו, העציצים עוד בחיים? / כן, כן. הכל בשליטה. / עמית, אתה בבריכה? / ...העציצים בסדר. / אני חוזרת ביום ראשון. / מה עם העציצים שלי? הכל טוב איתם? / ...העציצים. Timed from STT word times. The towel caption uses a stronger shadow (cap_strong.js).
+- Scripts: short_p6g_up.sh, build_v36.sh. QC B: 60.0 s, -14.0 LUFS, peak -2.3 dBFS. 0 credits. Master: deliver/LeGeneral_RakLehashkotAtsitsim_v36B_1080x1920.mp4.
