@@ -634,3 +634,10 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
 - Tags: kept 4 (massage), 5 (sunglasses), 1 (cocktail); dropped 2 (parcel) and 3 (charger) and their ticks. A hand-drawn arrow to the glasses was tried and rejected by the user as too much. Tag 5 now sits beside the face at glasses level, on the water (tag/t5c_*.png, two lines, 50 px).
 - Captions added for spa, pool and ending (cap/v36, PingHebrew-Light, same style as the opening/office): היא ביטלה... / אבל התפנה מקום עכשיו. / מצאתי את המשקפיים שלה. / לא מצאתי סיבה ללכת. / נו, העציצים עוד בחיים? / כן, כן. הכל בשליטה. / עמית, אתה בבריכה? / ...העציצים בסדר. / אני חוזרת ביום ראשון. / מה עם העציצים שלי? הכל טוב איתם? / ...העציצים. Timed from STT word times. The towel caption uses a stronger shadow (cap_strong.js).
 - Scripts: short_p6g_up.sh, build_v36.sh. QC B: 60.0 s, -14.0 LUFS, peak -2.3 dBFS. 0 credits. Master: deliver/LeGeneral_RakLehashkotAtsitsim_v36B_1080x1920.mp4.
+
+## v37 (18 Dec 2026)
+- Pool float shot replaced: Amit on a cream inflatable mattress. Still edit nano-banana-3 (8 cr, gen 6b24f3c182d877d8473f61e6) -> Happy Wan i2v 4 s 480p (32 cr, gen 6b24f61b25783cd73e2e268b) -> Bytedance upscale 1080p aigc (9 cr, gen 6b24f74825783cd73e2e30dc). File up_out/s9_pool_mattress.mp4, used 0-3.726 s at normal speed (script short_p6h_up.sh). Tag 5 beside the face still fits.
+- Office balcony cup branded in post (0 cr): dark band #0F1416 at the top of the kraft sleeve with the gold Le Général wordmark, cylinder-mapped. Tracked with OpenCV LK optical flow + estimateAffinePartial2D from the reference frame at 2.7 s; soft skin matte (R-G ramp plus a brightness ramp only where R-G is high) keeps the fingers in front. File up_out/s6_office_cu_t2_brand.mp4 (script short_p3d_up.sh).
+- Lesson: a pure R-G skin key leaves jagged finger edges and eats the lit side of kraft; open/close the matte and blur it 7 px.
+- QC v37 B: 60.0 s, -14.0 LUFS, peak -2.3 dBFS, phone file 7.5 MB.
+- Credits for the mattress shot: 49 (approved about 48.5).
