@@ -125,3 +125,4 @@ Story changes for version C:
 - Shot 8 (the table): the girl wears the beret at the table; grandpa's big hand raises the kiddush cup.
 - The old s03 frame (generic grandparents) is replaced; rerun it with the new sheets.
 - 18 Dec 2026, later: the knitter/carpenter sheets were made but the user rejected them ("לא מתאימות"). Final direction: sporty grandparents of about 60 who look young. The knitting/beret beats are cancelled; the hand rhyme stays the core, and the tooth shows time passing. Sheets kept in cast/ as grandma2_knitter_sheet / grandpa2_carpenter_sheet (not in use).
+- 18 Dec 2026: athletic grandparents sheets received and approved for use: cast/grandma3_athletic_sheet.png, grandpa3_athletic_sheet.png, grandparents3_athletic_couple.png (he is a head taller). In shot prompts: plain unbranded sneakers (the sheet's yellow pair has sports-brand stripes).
