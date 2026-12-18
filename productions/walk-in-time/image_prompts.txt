@@ -1,0 +1,84 @@
+"WALK IN TIME" (הליכה בזמן) – key-frame image prompts (5 frames)
+
+IDEA
+I walk down Rothschild Boulevard, Tel Aviv's first street. The camera walks backwards in front of
+me at the same pace. Every few steps something passes close to the lens (a tree trunk, a bus,
+a pole, a passer-by) and when it clears, the city around me is another era. Only I stay the same.
+1909 dunes -> 1930s -> 1980s -> today -> 2077 -> one step back to the 1909 dunes (loop).
+
+HOW TO USE IN CHATGPT (important: the framing must be IDENTICAL in all 5)
+1. Open ONE new chat. Attach 2-3 clear photos of yourself (face + full body if you have it).
+2. Paste the LOOK BIBLE once.
+3. Paste FRAME A (TODAY) first. Regenerate until you love it: your face, the framing, the walk.
+4. Then paste FRAME B, C, D, E one at a time IN THE SAME CHAT. Each one starts with
+   "Edit the previous TODAY image" so ChatGPT keeps the exact same camera, my position and pose,
+   and only rebuilds the world around me.
+5. If a frame drifts (camera higher, me smaller, different clothes) say:
+   "Keep my size, position, pose and clothes exactly like the TODAY image. Change only the surroundings."
+6. Vertical 9:16. No readable text, letters, signs or logos anywhere.
+7. Send me all 5 images (zip or one by one).
+
+==================================================
+LOOK BIBLE (applies to every frame)
+Photorealistic cinematic film still, vertical 9:16. Location: the central pedestrian promenade of
+a wide tree-lined boulevard in Tel Aviv, Israel, running straight away from the camera to a
+vanishing point in the center of the frame; low buildings on both sides beyond the trees.
+CAMERA (identical in every frame): eye level (about 1.6 m), straight on, facing back along the
+promenade, 35mm lens feel, I am about 3 meters from the camera, centered, framed from the head to
+just below the knees, my head in the upper third of the frame. Late-afternoon golden sun from the
+left, long soft shadows to the right. Shallow depth of field, background softly out of focus.
+SHAY (use my photos exactly, photorealistic, same face in every frame): 42-year-old Israeli man,
+lean, angular face, very short dark buzz cut, short stubble beard. Wearing a black zip jacket
+(open), heather-grey t-shirt, black trousers, black sneakers. Mid-stride walking toward the camera,
+left foot forward, arms relaxed, calm confident face, looking slightly past the camera.
+My clothes, pose and position NEVER change between frames. Only the world around me changes.
+No readable text, letters, signs, posters, logos or watermarks anywhere. No famous people.
+
+==================================================
+FRAME A – TODAY (generate this first)
+Vertical 9:16, follow the LOOK BIBLE exactly. Today's boulevard: mature ficus trees with thick
+trunks lining the promenade, a gravel-and-paving path, a small modern kiosk-cafe with people at
+outdoor tables, a cyclist and two people on electric scooters passing in the background, white
+Bauhaus apartment buildings with balconies behind the trees, glass towers rising far behind them.
+Warm golden light through the leaves.
+
+==================================================
+FRAME B – 1909, THE DUNES
+Edit the previous TODAY image. Keep the camera, my size, position, pose and clothes EXACTLY the
+same. Change only the world: the year 1909, before the city existed. Open golden sand dunes
+everywhere, no trees, no buildings, no road. A straight line of short wooden survey stakes with
+thin rope marks out the future boulevard running to the vanishing point where the path was.
+Wind lifting fine sand in the low sun, a few dry bushes, the faint blue line of the sea far to the
+left, a lone camel resting on a distant dune. Empty, quiet, wide sky. No people except me.
+
+==================================================
+FRAME C – THE 1930s
+Edit the previous TODAY image. Keep the camera, my size, position, pose and clothes EXACTLY the
+same. Change only the world: the same boulevard in the 1930s. Young thin trees freshly planted
+along a new sandy promenade with simple low railings, brand-new bright white Bauhaus buildings
+with rounded balconies and strip windows behind them, a man on an old bicycle and a horse-drawn
+cart in the background, a few passers-by in 1930s clothes (light linen suits, flat caps, simple
+dresses) at a distance. Clean white light, slightly warmer film tone. No cars from later decades.
+
+==================================================
+FRAME D – THE 1980s
+Edit the previous TODAY image. Keep the camera, my size, position, pose and clothes EXACTLY the
+same. Change only the world: the same boulevard in the 1980s. Medium-size trees, a small green
+metal kiosk with fridges and colourful drink crates, a man reading a newspaper on a bench, a few
+boxy 1980s cars and an old city bus on the road beyond the trees, passers-by in 1980s clothes
+(high-waist jeans, big sunglasses, shorts and sandals) in the background, the white buildings
+now weathered and grey with laundry on the balconies. Slight 1980s colour film look, warm and
+a little faded. No readable text on the kiosk or the bus.
+
+==================================================
+FRAME E – 2077
+Edit the previous TODAY image. Keep the camera, my size, position, pose and clothes EXACTLY the
+same. Change only the world: the same boulevard in the year 2077, calm and optimistic, not
+dystopian. The old ficus trees are still there but taller, the path is smooth light stone with
+thin glowing lines, slim green towers covered in hanging gardens rise behind the restored white
+Bauhaus buildings, small quiet delivery drones float high above the trees, a sleek pod vehicle
+glides silently on the road, a few people in simple modern clothes walking at a distance. Soft
+golden light with a faint warm haze. No screens, holograms with text, or logos.
+
+==================================================
+(The last beat - one step back into the 1909 dunes - reuses FRAME B. No sixth image needed.)
