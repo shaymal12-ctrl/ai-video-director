@@ -57,3 +57,12 @@ Our twist: the "נו, אתם באים?" comes from a laptop. Grandma and grandpa
 
 ## Log
 - 18.12.2026: free animatic (cards + temp ElevenLabs voices/SFX, drone view in shots 8/10): exports/le_general_2027/video_friday/friday_animatic_phone.mp4. User: "אהבתי". The user is making the 5 character sheets. Next: frames from the sheets (budget about 850 credits still needs the user's approval).
+- 18.12.2026: the user's family character sheet received (5 rows: grandma, grandpa, mother, father, daughter). Saved to exports/le_general_2027/frames/friday/cast/ (family_sheet.png + one strip per character). Uploaded to Kolbo project 6b1eedde63d31b18f49ed0d3:
+  - grandma: .../1797599076336-grandma_sheet.jpg
+  - grandpa: .../1797599078624-grandpa_sheet.jpg
+  - mother: .../1797599080513-mother_sheet.jpg
+  - father: .../1797599082475-father_sheet.jpg
+  - daughter: .../1797599088990-daughter_sheet.jpg
+  - family: .../1797599091591-family_sheet.jpg
+  (prefix https://media.kolbo.ai/kolboai-media/uploaded-images/693fbbe6e20d59ec3984502b/6b1eedde63d31b18f49ed0d3/)
+- Sheet QC: each person consistent across views; daughter's missing tooth visible; grandma has the hand-over-mouth close-up; grandma's glasses chain is beaded and hangs at both sides of the face (keep in prompts); grandpa and father have one close-up each.
