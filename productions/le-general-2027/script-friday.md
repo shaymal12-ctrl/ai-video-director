@@ -1,0 +1,56 @@
+# Le Général 2027, entry 2: "בשישי, בואו אלינו" (working title: "שישי בווידאו")
+
+Status: chosen by the user 18.12.2026 ("בשישי"). Shot list draft for approval.
+Brief starting point 5B "Friday, come over": 0-2 s a warm "Are you coming?" over a table being set; one fictional family, one apartment; payoff "the view is beautiful; the people make it home".
+Our twist: the "נו, אתם באים?" comes from a laptop. Grandma and grandpa live abroad and join every Friday by video. Tonight she asks to see the sea, and the laptop becomes a guest at the table. The first line comes back flipped at the end: "בשישי הבא, אנחנו באים."
+
+## Rules
+- One official space: Apartment D, living and dining (render + our December key frame as a base), the window view from the kit's drone photos (about floor 31, west). The grandparents' kitchen abroad is invented (not the tower): small, grey winter light, rain or snow on the window.
+- Hebrew dialogue, matching captions (Ping Hebrew, cream #F3EBD6). Few lines. The grandparents speak only from the laptop screen: the screen content is generated as its own clip and composited onto the screen in the edit (screen tracking, like the cup in entry 1), so lip-sync is small and controllable.
+- Every face shot has an ACTING TASK; shots without lines say "no dialogue, lips closed".
+- Shabbat candles are the tactile beat: a match strikes in Bat Yam and abroad, cut on the action.
+- No prices, no facts beyond the fact sheet. End frame with the official logo, "מעבר לים. מעל העיר.", legeneral.co.il and the legal line for 2+ s.
+
+## Cast (character sheets by the user)
+- Mother, about 35: warm, practical, dark hair in a loose clip, linen shirt.
+- Daughter, 7: curly hair, Friday dress, cardigan.
+- Father, about 37: short beard, white shirt (small part).
+- Grandma, about 70, abroad: short silver hair, glasses on a chain, knitted cardigan. Lead voice.
+- Grandpa, about 73, abroad: bald, kippah or flat cap, quiet.
+
+## Shot list (target 38-40 s)
+
+| # | Time | Shot | Action / ACTING TASK | Line (caption) | Sound |
+|---|---|---|---|---|---|
+| 1 | 0.0-2.5 | CU, table in Apartment D, late afternoon | Hands put down a plate; an open laptop stands on the table | Grandma (from the laptop, before we see her): "נו, אתם באים?" | Plate on wood, laptop speaker |
+| 2 | 2.5-5.0 | MS mother over the table, laptop in the foreground (screen visible) | She laughs at the question they ask every week. ACTING TASK: she answers while still setting the table, not looking up | Mother: "באים, באים." | Cutlery |
+| 3 | 5.0-6.5 | CU laptop screen | Reveal: grandma and grandpa at their own small table abroad, the same white cloth, grey rain on their window | — | Their room tone, rain |
+| 4 | 6.5-8.0 | ECU match strike, Bat Yam | The mother strikes a match for the candles | — | Match strike |
+| 5 | 8.0-9.5 | ECU match strike, abroad (on the screen) | Grandma strikes a match at the same moment; cut on the action | — | Match strike, echo |
+| 6 | 9.5-12.5 | MS daughter at the laptop | She waves to the screen; on the screen grandpa raises his kiddush cup to her. ACTING TASK: she shows grandpa her missing tooth | — (no dialogue, lips closed) | Small laugh from the laptop |
+| 7 | 12.5-15.0 | CU laptop screen, grandma | ACTING TASK: she has seen this apartment only in photos and is trying to sound casual about it | Grandma: "תראו לי את הים." | — |
+| 8 | 15.0-20.0 | Over the daughter's shoulder, she carries the laptop to the window; slow push | The sea at sunset fills the window (official view, about floor 31 west) | — | Footsteps, the city drops away |
+| 9 | 20.0-25.0 | CU laptop screen, abroad | Wow: the sunset light from the screen turns their grey kitchen orange. ACTING TASK: grandma covers her mouth with her hand; grandpa puts his arm around her without looking away from the screen. No dialogue, lips closed | — | One breath, rain stops in the mix |
+| 10 | 25.0-29.0 | Wide from behind | Mother, father and daughter at the window, the laptop held up between them; the sun touches the sea | — | Room tone, far sea |
+| 11 | 29.0-33.5 | MS table | The daughter puts the laptop at the head of the table and sets a plate in front of it, like for a guest. Everyone sits | Father: "שבת שלום." All: "שבת שלום." | Chairs, candles |
+| 12 | 33.5-36.0 | CU laptop screen | ACTING TASK: grandma has just decided something and says it like a threat | Grandma: "בשישי הבא, אנחנו באים." | Laughter at the table |
+| 13 | 36.0-40.0 | End card | Official logo, "מעבר לים. מעל העיר.", legeneral.co.il, legal line | — | Music tail |
+
+## Character sheet prompts (for the user)
+- **Grandma:** Character sheet of an Israeli grandmother of about 70, short silver hair, reading glasses on a beaded chain, warm round face, light lines, a soft knitted grey cardigan over a cream blouse. Front, three-quarter, side and back views, a close-up with a neutral face and one with a hand over her mouth, moved. Plain light grey background, soft daylight, photoreal, no text.
+- **Grandpa:** Character sheet of a man of about 73, bald with a white trimmed beard, a dark knitted kippah, a navy sweater over a white shirt, a calm, quiet face. Front, three-quarter, side, back, close-up. Plain light grey background, soft daylight, photoreal, no text.
+- **Mother:** Character sheet of an Israeli woman of about 35, dark hair in a loose claw clip, light olive skin, natural make-up, an oversized white linen shirt and wide beige trousers. Front, three-quarter, side, back, close-up neutral and laughing with lips closed. Plain light grey background, soft daylight, photoreal, no text.
+- **Daughter:** Character sheet of a girl of 7, curly brown hair, a missing front tooth, a navy Friday dress with a cream cardigan. Front, three-quarter, side, back, close-up. Plain light grey background, soft daylight, photoreal, no text.
+- **Father:** Character sheet of an Israeli man of about 37, short dark beard, a white button shirt with rolled sleeves. Front, three-quarter, side, back, close-up. Plain light grey background, soft daylight, photoreal, no text.
+
+## Cost estimate (credits)
+| Item | Total |
+|---|---|
+| Stills: 9 apartment frames + 4 screen frames + kitchen abroad (14 x 8) | 112 |
+| Video, apartment shots (9 x about 4 s, Happy Wan 480p) | 290 |
+| Video, screen clips abroad (4 x about 3 s) | 100 |
+| Lip-sync for grandma's 3 lines on the screen | about 60 |
+| Retake reserve (about 35%) | 200 |
+| Bytedance upscale 1080p | 90 |
+| Voices, SFX, music (ElevenLabs, user's plan) | 0 |
+| **Total** | **about 850** |
