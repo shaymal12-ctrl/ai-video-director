@@ -20,3 +20,4 @@ Emotion: longing, then the joy of reunion. Almost no dialogue: Noa's line in the
 
 Storyboard image: exports/le_general_2027/frames/step/storyboard_v1.jpg (render crops as the location; cast comes in the frames). 0 credits so far.
 Risk: a walking baby in AI. Plan: short 2-3 s clips, feet close-ups and his face as cutaways.
+- 19 Dec 2026: user approved the structure and keeping "יום 74" (an edit overlay, can be dropped later at no cost). Still open: the end text (keep or silent), the cast (new sheets or the Friday parents). Budget proposed (not approved): frames ~90, video ~470, upscale ~65, 20% reserve ~125, total ~750 of 4,141.3.
