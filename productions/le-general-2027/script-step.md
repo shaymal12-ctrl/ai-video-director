@@ -38,3 +38,10 @@ Photorealistic character reference sheet, three fictional Israeli family members
 - 19 Dec 2026: 07 fix (eyelines + light, approved): 07_walk_wide_v2.png, gen 6b266da2d24f9c135fc07815, 8.5. Dad now looks at the baby, still smiling; warm sunset light with long shadows. The baby still faces mostly toward the lens: direct it in the video prompt. Frames total 42.
 - 19 Dec 2026: user wants 07 as an over-the-shoulder from behind the dad: his back to camera, the baby walking toward him face on, the camera moving in, eyes locked until they meet. 07_ots.png, gen 6b266e937accb20a23f95997, 9 credits (run on the user's correction, without a separate OK). Dad seen three-quarter from behind (beard edge visible), the baby faces him and the camera, mom far back, sunset light. Gap about 1.3 m; in the video she starts at mom. Frames total 51.
 - 19 Dec 2026: user approved 07_ots ("כן מעולה"). Locked key frames: 03_base_phone, 06_mom_baby, 07_ots (+ 07_walk_wide_v2 as the reverse on his smile).
+- 19 Dec 2026: the remaining 5 frames (approved ~45; spent 43):
+  - 02_phone_video.jpg, gen 6b266fcdaf882244e9d7bec7, 8.5: phone home video, the baby's first step toward the lens, mom's hand in frame, daylight.
+  - 04_empty_sunset.png, gen 6b266ff6636f6901ece6c367, 8.5: the render (left crop) at sunset, no people; lands the screen transition (same framing as 02).
+  - 05_boots.jpg, gen 6b2670667accb20a23f962ce, 8.5: boots on the sunlit parquet, the bag dropped, dust in the sunbeam.
+  - 08_catch.jpg, gen 6b2670c0d24f9c135fc0895d, 9: he lifts her at the sea window, her hand on his beard, mom hugs him. Light is cooler than sunset: warm it in the grade.
+  - 09_text_bg.png, gen 6b2670e9636f6901ece6c6f0, 8.5: the window crop at sunset, the sun touching the sea, no people.
+  All frames total 94 credits.
