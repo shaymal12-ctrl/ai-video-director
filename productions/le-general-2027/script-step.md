@@ -45,3 +45,4 @@ Photorealistic character reference sheet, three fictional Israeli family members
   - 08_catch.jpg, gen 6b2670c0d24f9c135fc0895d, 9: he lifts her at the sea window, her hand on his beard, mom hugs him. Light is cooler than sunset: warm it in the grade.
   - 09_text_bg.png, gen 6b2670e9636f6901ece6c6f0, 8.5: the window crop at sunset, the sun touching the sea, no people.
   All frames total 94 credits.
+- 19 Dec 2026: user moves the meeting to the balcony at sunset (Apartment D balcony render: deck, glass railing, sea on the left, glass door to the living room on the right). Plan: 06 stays inside; the baby walks out through the open glass door onto the deck; redo 07 OTS (dad kneels on the deck, back to camera, sea and sunset through the railing on the left, she comes from the door), 07 reverse (his smile, sea behind him), 08 catch at the railing. Armchairs moved aside (props). ~27 credits, awaiting OK.
