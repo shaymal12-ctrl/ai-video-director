@@ -29,3 +29,8 @@ Photorealistic character reference sheet, three fictional Israeli family members
 - 19 Dec 2026: user sent a personal photo as a style reference for the baby. Not uploaded anywhere. Prompt v3 describes the style in words only (dark-brown hair, fair skin, rosy cheeks, tiny gold studs, blush-pink knit outfit, cream knit beanie); the Minnie-print blanket is left out (brand). The baby stays fictional.
 - 19 Dec 2026: user delivered the cast sheet (ChatGPT): frames/step/cast_in/00_Complete_Reference_Sheet.png (1536x1024) + 19 small crops (~200x320, too small to use alone). Reviewed: consistent faces, plain fatigues with no insignia, the kneeling and phone-light poses fit shots 03/07. Next: frames, awaiting credit approval.
 - 19 Dec 2026: user note for shots 07-08: the kneeling dad must smile (not the blank face on the sheet). Acting task for the frame: as she lets go of mom's hands his smile breaks wide, eyes crease, he laughs silently through his nose, keeps his hands low and open so as not to grab too early.
+- 19 Dec 2026: 3 key frames (approved ~27), nano-banana-3 edit, Kolbo session 6b2668bda94192a0c417dcb5. Refs uploaded: render crop up_D_left.jpg, cast sheet up_cast.jpg.
+  - 03_base_phone.jpg, gen 6b2668be636f6901ece69e0c, 8: tent at night, blue phone light, held smile, sleeping soldiers behind. Good.
+  - 06_mom_baby.jpg, gen 6b26693ed24f9c135fc05f78, 8.5: hand to her lips, baby holds one hand, the render kept. Good.
+  - 07_walk.png, gen 6b2669d9d24f9c135fc06223, 8.5: dad smiles wide (user note met), but the baby faces camera-left, away from him, and stands almost inside his hands; mom too close. Needs a retake: baby walking toward him with a gap of about 1.5 m.
+  Total 25 credits.
