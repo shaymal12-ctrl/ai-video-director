@@ -61,3 +61,5 @@ Photorealistic character reference sheet, three fictional Israeli family members
   - H/04b_threshold.jpg, gen 6b2696c49012d0a1f158b603, 9: dad at the glass door, hand on the handle, mom and baby on the terrace beyond the glass. Problems: black boots (05 has tan dusty boots), light not sunset, face too neutral. Retake suggested.
   Frames total 179.
 - 19 Dec 2026: threshold retake (approved 9): H/04b_threshold_v2.png, gen 6b2697632f4f397717c7d3d0, 9. Tan dusty boots and olive bag as in 05, sunset over the sea through the glass, warm light on him, a wide soft smile. Mom and baby on the terrace beyond the glass. Good. Frames total 188.
+- 19 Dec 2026: video, first clip only (user approved 03 alone; nothing else approved). Happy Wan i2v 480p, 5 s, sound off, Kolbo video session 6b2698fda94192a0c417e9e9.
+  - video_step/s03_base_t1.mp4, gen 6b269900d510f0e3d4d081ed, 40: slow push-in on his face, the smile builds, the face stays consistent, the screen faces away. Phone preview sent. Awaiting the user's verdict.
