@@ -33,7 +33,7 @@ Film length: about 45 s. First pass total: **328 credits**.
 Night inside an army tent, the only light is the blue glow of the cracked phone in his hands. Very slow handheld push-in toward his face. ACTING TASK: he is watching his daughter's first steps; he presses his lips together to hide a smile from the sleeping soldiers around him, glances once to the side to check nobody sees, then drags his thumb back across the screen to watch it again. No dialogue, lips closed. Other soldiers stay asleep, motionless. No music. No text, no logos.
 
 **02 phone video (5 s)**
-Amateur smartphone footage held by the mother, kneeling, handheld with small shakes and a slight tilt. The baby girl wobbles toward the lens with her arms up for balance: one step, a second step, then she sits down hard on her bottom on the stone tiles and bursts out laughing, looking up at the phone. The mother's hand stays reaching toward her in the lower corner. Bright midday light, the jacuzzi water sparkles behind her. Natural baby proportions and gait, no extra limbs. No music. No text, no UI, no logos.
+Amateur smartphone footage held by the mother, kneeling, handheld with small shakes and a slight tilt. The baby girl wobbles toward the lens with her arms up for balance: one step, a second step, then she sits down hard on her bottom on the stone tiles, bursts out laughing, looks up at the phone and opens and closes her little hand in a clumsy wave. The mother's hand stays reaching toward her in the lower corner. Bright midday light, the jacuzzi water sparkles behind her. Natural baby proportions and gait, no extra limbs. No music. No text, no UI, no logos.
 
 **04 empty terrace (3 s)**
 Static wide shot of the empty terrace at sunset, a very slow dolly-in toward the railing. The jacuzzi water ripples slightly, the sun shimmers on the sea, the olive tree leaves move in a light breeze. No people. Architecture stays exactly the same. No music. No text, no logos.
@@ -60,7 +60,7 @@ Medium handheld at chest height. The father holds the baby up at his face; she p
 Locked-off, almost still. The afterglow fades slowly, the jacuzzi lights glow, the first city lights flicker on below. No people. No music. No text, no logos.
 
 ## Sound (ElevenLabs, the user's plan, no Kolbo credits)
-- Base: generator hum, a distant radio. Phone: thin phone audio, a laugh, mom: "יאללה, לאבא!".
+- Base: generator hum, a distant radio. Phone: thin phone audio, a laugh, mom off screen: "תגידי שלום לאבא!".
 - Home: sea, breeze, a door. Bare feet on stone. Whisper "תראי מי בא.". Baby laugh.
 - Music: a piano from the walk onward, swelling into the catch. Source to be decided (Kolbo music or the user's ElevenLabs).
 - End card VO: the line to be decided with the user.
@@ -69,7 +69,7 @@ Locked-off, almost still. The afterglow fades slowly, the jacuzzi lights glow, t
 | # | Time | Room tone | Spot sounds |
 |---|---|---|---|
 | 03 | 0-5 | Tent at night: generator hum, wind on the canvas, crickets, a far-off radio | A soldier breathing in his sleep, a sleeping bag zipper, thumb on glass |
-| 02 | 5-10 | Thin, compressed phone audio, a little wind on the mic | Mom laughing "יאללה, לאבא!", bare feet slapping stone, a soft thud as she sits, baby giggle, mom "וואו!" |
+| 02 | 5-10 | Thin, compressed phone audio, a little wind on the mic | Mom off screen, laughing: "תגידי שלום לאבא!", bare feet slapping stone, a soft thud as she sits, baby giggle |
 | 03→04 | 10-11 | The generator and phone audio drop out into a short "whoosh" | Low air swell |
 | 04 | 11-14 | Terrace: soft sea far below, a light breeze, jacuzzi water bubbling | Distant gulls, faint city hum |
 | 05 | 14-17 | Same terrace | Glass door slides, boot on stone x2, heavy bag thump, buckle rattle |
