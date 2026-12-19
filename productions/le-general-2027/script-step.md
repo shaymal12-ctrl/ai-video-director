@@ -88,3 +88,7 @@ Photorealistic character reference sheet, three fictional Israeli family members
 - 03c_street (H/03c_street.png) — gen 6b26aec41b3491872e8b31f3, 8.5 cr. Ref: kit render 18 (street, sea side). Dad from behind, bag on shoulder, looks up at the tower at sunset. Tower checked against render 18: matches 1:1 (cantilever, grid, roof greenery).
 - 03d_lobby_gf (H/03d_lobby_gf.png) — gen 6b26af068f6182104fd0a00f, 8.5 cr. Ref: kit render 01 (hotel/office lobby). Dad strides in, fixes collar, held-back smile. No elevator, no signage. Note: he looks into the lens — in the video prompt, eyeline goes past the camera, forward.
 - Cost: 17 cr (approved 18).
+- User: "תייצר סביבה עם אנשים מסביב חיי חברה אנשים רצים" + "תוסיף אנשים גם בלובי".
+  - 03c_street_people.jpg — gen 6b26b0d81b3491872e8b4403, 8 cr. Joggers, stroller, cyclist, dog walkers — but tiny in the bottom strip (low angle leaves little street).
+  - 03d_lobby_people.jpg — gen 6b26b1121b3491872e8b4571, 8 cr. Resident with gym bag, couple on sofa, older man with newspaper. No elevator/signage. Dad's eyeline still close to lens.
+  - Cost 16 cr.
