@@ -655,3 +655,4 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
 - Estimate: still 9 + Happy Wan 3 s 480p 24 + upscale about 7 = about 40 credits (50 with a retake).
 - Storyboard: scratchpad diveplan/plan_dive.jpg. Nothing generated yet.
 - 19 Dec 2026: user approved the still. s9_underwater_t1 (nano-banana-3 edit from the mattress still, 8 credits, gen 6b2635cf9898d85cd78c4703, Kolbo session 6b2635cea94192a0c417cfeb) -> frames/water/s9_underwater_t1.png. Amit dives head-first, hand reaching for Noa's tortoiseshell cat-eye sunglasses on the pale tile floor. Next, if approved: Happy Wan i2v 3 s 480p (24) + upscale.
+- Video: happy-wan-image-to-video 3 s 480p, 24 credits, gen 6b2636a4d924f7727c468b30 -> video_water/s9_underwater_t1.mp4 (3.04 s). Grab at 0.5-1.0 s, lifts the glasses at 1.25 s, rises out of the top of frame by 2.75 s. Dive total so far 32 credits.
