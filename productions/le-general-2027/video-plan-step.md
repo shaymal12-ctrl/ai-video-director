@@ -65,6 +65,21 @@ Locked-off, almost still. The afterglow fades slowly, the jacuzzi lights glow, t
 - Music: a piano from the walk onward, swelling into the catch. Source to be decided (Kolbo music or the user's ElevenLabs).
 - End card VO: the line to be decided with the user.
 
+## Background sound per shot (approx. times)
+| # | Time | Room tone | Spot sounds |
+|---|---|---|---|
+| 03 | 0-5 | Tent at night: generator hum, wind on the canvas, crickets, a far-off radio | A soldier breathing in his sleep, a sleeping bag zipper, thumb on glass |
+| 02 | 5-10 | Thin, compressed phone audio, a little wind on the mic | Mom laughing "יאללה, לאבא!", bare feet slapping stone, a soft thud as she sits, baby giggle, mom "וואו!" |
+| 03→04 | 10-11 | The generator and phone audio drop out into a short "whoosh" | Low air swell |
+| 04 | 11-14 | Terrace: soft sea far below, a light breeze, jacuzzi water bubbling | Distant gulls, faint city hum |
+| 05 | 14-17 | Same terrace | Glass door slides, boot on stone x2, heavy bag thump, buckle rattle |
+| 06 | 17-22 | Same terrace, quieter | Mom's breath catches, whisper "תראי מי בא.", baby "אה?" |
+| 07 | 22-28 | Terrace, the sea lower; piano enters | Small bare steps on stone, baby breathing and babbling "בָּה... בָּה", his breath as she nears |
+| 07R | 28-32 | Piano | His silent laugh through the nose, cloth rustle |
+| 08 | 32-38 | Piano swells, sea | Baby squeal-laugh, his laugh, mom sniffling and laughing, a kiss |
+| 09 | 38-42 | Music only, sea very faint | None |
+| 10 | 42-46 | Music ending | Brand VO (line to be decided) |
+
 ## Budget
 | Item | Credits |
 |---|---|
