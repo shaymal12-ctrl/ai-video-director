@@ -93,3 +93,6 @@ Photorealistic character reference sheet, three fictional Israeli family members
   - 03d_lobby_people.jpg — gen 6b26b1121b3491872e8b4571, 8 cr. Resident with gym bag, couple on sofa, older man with newspaper. No elevator/signage. Dad's eyeline still close to lens.
   - Cost 16 cr.
 - User chose option 2 (wider street shot). 03c_street_wide.jpg — gen 6b26b256f8c236730ee85d67, 8.5 cr. Refs: kit render 18 + street_people frame. Tower checked vs render 18: 1:1. Joggers both sides, stroller, cyclist, dog, people on the podium. Dad stands still, looks up. Light cooler than the first take (less sunset).
+- Street video, Seedance 2.5 draft 4s: s03c_street_sd1.mp4 — gen 6b26b32b1b3491872e8b5527, 92 cr (approved ~92).
+  - Problem: Seedance did NOT keep the source composition. It reframed to a frontal medium-wide: dad faces the camera, the tower reads only as a facade wall behind him (cantilever barely visible at the end). One jogger at the start, a few people far back. Head lift up at 2-4s works well, face is consistent.
+  - Lesson: for Seedance i2v with a wide establishing frame, lock the framing explicitly ("keep the exact first-frame composition, camera behind him, full tower visible") or use Wan for establishing shots.
