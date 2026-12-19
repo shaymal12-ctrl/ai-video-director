@@ -648,3 +648,9 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
 - QC v38 B: 60.0 s, -14.1 LUFS, peak -2.3 dBFS, phone file 7.5 MB.
 - Cup and mattress approved by the user. Master: deliver/LeGeneral_RakLehashkotAtsitsim_v38B_1080x1920.mp4 (H.264 yuv420p 1080x1920 24 fps, AAC 48 kHz, 60.0 s, 47.4 MB, -14.1 LUFS, peak -2.3). Covers unchanged (massage frame, scene not changed since v36). Old v36 master moved to deliver/old.
 - Scheduled (user approved "מאשר לתזמן"): Instagram visiongen.ai reel, Kolbo post 6b25023582d877d8473fdda6, 20 Dec 2026 20:00 IST (18:00Z). Media 6b250219a94192a0c4177117 (v38B master), cover 6b25021ba94192a0c4177118, collaborators adarena.app + legeneral.batyam, is_ai_generated, share_to_feed. Caption = deliver/caption_draft.txt.
+
+## Proposal (19 Dec 2026, not approved): underwater dive
+- Idea: a 2 s underwater shot before the mattress: Amit dives to the pool floor and picks up Noa's sunglasses; cut to the mattress with the glasses on and the line "מצאתי את המשקפיים של נועה". Makes the line visual.
+- Make room: trim the sea shot before the spa (the master is exactly 60.0 s).
+- Estimate: still 9 + Happy Wan 3 s 480p 24 + upscale about 7 = about 40 credits (50 with a retake).
+- Storyboard: scratchpad diveplan/plan_dive.jpg. Nothing generated yet.
