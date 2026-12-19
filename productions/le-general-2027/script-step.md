@@ -35,3 +35,4 @@ Photorealistic character reference sheet, three fictional Israeli family members
   - 07_walk.png, gen 6b2669d9d24f9c135fc06223, 8.5: dad smiles wide (user note met), but the baby faces camera-left, away from him, and stands almost inside his hands; mom too close. Needs a retake: baby walking toward him with a gap of about 1.5 m.
   Total 25 credits.
 - 19 Dec 2026: 07 retake (user: wide shot, right angle, she walks a few meters to him): 07_walk_wide.jpg, gen 6b266c90505f905396576c47, 8.5. Better: wide, the whole path visible, a big smile. Problems: dad and baby both look into the lens, not at each other; daylight rather than golden hour; the gap is about 1.2 m. Frames total 33.5.
+- 19 Dec 2026: 07 fix (eyelines + light, approved): 07_walk_wide_v2.png, gen 6b266da2d24f9c135fc07815, 8.5. Dad now looks at the baby, still smiling; warm sunset light with long shadows. The baby still faces mostly toward the lens: direct it in the video prompt. Frames total 42.
