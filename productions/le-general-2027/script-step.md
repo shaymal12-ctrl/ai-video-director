@@ -92,3 +92,4 @@ Photorealistic character reference sheet, three fictional Israeli family members
   - 03c_street_people.jpg — gen 6b26b0d81b3491872e8b4403, 8 cr. Joggers, stroller, cyclist, dog walkers — but tiny in the bottom strip (low angle leaves little street).
   - 03d_lobby_people.jpg — gen 6b26b1121b3491872e8b4571, 8 cr. Resident with gym bag, couple on sofa, older man with newspaper. No elevator/signage. Dad's eyeline still close to lens.
   - Cost 16 cr.
+- User chose option 2 (wider street shot). 03c_street_wide.jpg — gen 6b26b256f8c236730ee85d67, 8.5 cr. Refs: kit render 18 + street_people frame. Tower checked vs render 18: 1:1. Joggers both sides, stroller, cyclist, dog, people on the podium. Dad stands still, looks up. Light cooler than the first take (less sunset).
