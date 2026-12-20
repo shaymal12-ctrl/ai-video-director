@@ -103,3 +103,5 @@ Photorealistic character reference sheet, three fictional Israeli family members
   - Issue: from ~1.5s his eyeline drifts toward the lens and the smile opens wide (less "held back"). Possible fix in edit: use 0-1.8s only.
 - User: "לא אוהב את המחווה עם הצווארון... הוא צריך להראות מחוייך ומרוצה" → reshoot lobby.
   - 03d_lobby_v2.png — gen 6b2798b097b9a804aed0bfea, 8 cr. Hand off collar: right hand relaxed, left hand on bag strap, calm content smile, mouth closed, eyes slightly off-lens. Lobby and residents unchanged.
+- Lobby video take 2: s03d_lobby_wan2.mp4 — gen 6b279a4497b9a804aed0cb54, Wan 480p 3s, 24 cr (from 03d_lobby_v2).
+  - No collar gesture; hand stays on the bag strap, other arm swings. Calm closed-mouth smile throughout. Eyeline mostly just off-lens, drifts closer to the lens near the end (~2.5s).
