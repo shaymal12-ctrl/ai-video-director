@@ -43,3 +43,8 @@ All 15 files reviewed (L2 fixed + F01–F12; F07 a/b/c):
 ## 20.12.2026 — clock second hand + Nana's reaction note
 - Clock rebuilt (0 cr): F06 region x365–821 y20–831 (9:16, finial to hub), pivot (593,762). An oxblood second hand with a counterweight and a soft shadow ticks 54→57 s at 0.3/1.3/2.3 s, with a small overshoot. Eased push-in 1.0→1.12. Each tick has `sfx/tick1.mp3` laid on the beat → video/clock_edit_v2.mp4. Rough cut v3 = A_sign + clock_v2 + B + C_keyed (50.3 s) → edit/roughcut_v3_phone.mp4.
 - User note: at the start of Part A, Nana waves politely (shot 1) and smiles warmly at "Thank you, sweetie" (shot 2), which doesn't fit being called rotten. Fix plan: in shot 1, at "ROTTEN", she narrows her eyes and raises one spotted banana upright at him. The user said no real middle finger. In shot 2: no smile, a cold look over her glasses, the line said through her teeth. Edit F01+F02 (~18 cr), then rerun shots 1–2 only (~7 s, ~165 cr). Waiting for approval.
+
+## 20.12.2026 — Part A opening v2 (Nana's reaction)
+- Frames: F01_v2 (gen 6b27c5247399132c0ca4abf5, 9 cr) — Nana in the background raises one upright spotted banana with a stern look, no wave. F02_v2 (gen 6b27c693c893cbc4c29ed14c, 8.5 cr) — no smile, a cold sideways look over her glasses. Files in exports/fruit_market/frames_v2/.
+- Video: partA_open_v2.mp4 — gen 6b27c7b83ff7bd510e0fce74, Seedance 2.5 elements 480p-draft, 7 s, 2 shots, 161 cr (approved ~165). STT: both lines word-perfect. Nana raises the banana right after "ROTTEN" (~1.9 s) and holds it. In shot 2 she says the line cold, with no smile.
+- Spliced: new 0–7.04 s + old partA_sign from 7.0417 s (shot 3 cut) → video/partA_v2.mp4 (18.08 s, same length, so the subtitle timings hold). Rough cut v4 → edit/roughcut_v4_phone.mp4.
