@@ -334,3 +334,38 @@ Works for: real estate, hotels, gyms, restaurants, campuses, malls, any place yo
   and closer than the presenter, like a phone mic.
 - Captions: plain white, one line, like the trend itself (not branded) until the ending.
 - Ending: 6-8 s polished shots in a different grade + the brand line + the offer super.
+
+## Case: Fruit-people bakery "the beggar is the owner" (Instagram fruit-character reel, sent by the user 20.12.2026)
+
+720x1280, 1:50, English dialogue, about 20 shots. Pixar-style 3D people with fruit heads (strawberry
+cashier, orange co-worker, coconut "beggar", a boss) in a warm, realistic bakery.
+
+### Beats
+1. 0-5 s hook: a ragged coconut man at the counter: "Sir, I'm really hungry."
+2. The strawberry cashier refuses (rules), then gives him a croissant anyway: "Don't tell the manager."
+3. The orange co-worker, to camera: "If I tell the boss, I get his position." He snitches.
+4. The boss fires the strawberry: "This is a business, not a charity."
+5. The fired strawberry tells the coconut. The coconut: "You've just hit the jackpot. Wait and watch tomorrow."
+6. Reveal: the coconut is the owner of the chain, in disguise. The strawberry becomes the new manager. Ding + music.
+
+### Why it works
+- **A known reversal:** "the beggar was the millionaire" / undercover boss. Viewers stay for the payoff they can feel coming.
+- **Plain moral and justice:** good is rewarded and the snitch is punished. That gets comments like "this is how it should be".
+- **Fruit heads = instant casting:** every character reads in one frame with no exposition. It is a hot format in 2026 reels.
+- **The villain speaks to the camera:** the viewer is let in on the plan, which builds tension.
+
+### What is weak (where to beat it)
+- Too long (1:50). The middle has repeated dialogue ("Hey homie, the manager is calling you").
+- The fruit is only a costume. Nothing in the story comes from being a strawberry or a coconut.
+- Flat camera work: mostly static mid shots and over-the-shoulder at the counter, with no wow moment.
+
+### Reusable formula
+Small kindness against the rules → a rival exploits it → punishment → hidden identity or hidden
+truth flips it → the kind one rises, the rival falls. Target 45-60 s.
+**Our upgrade:** make the twist come from a real fact about the fruit (spots mean sweetness, an
+onion makes you cry, a pomegranate's seeds), so the fruit is the plot and not a mask.
+
+### How to make it (Kolbo)
+- One Visual DNA per fruit character (a sheet with the face on the fruit, clothes, scale).
+- Dialogue: Seedance 2.5 with lip-sync for short lines, otherwise voice-over or speech to camera in close-up.
+- Do not reuse the reference's cast (strawberry, orange, coconut) or its bakery and "boss in disguise" reveal. Take only the mechanic.

@@ -121,3 +121,6 @@ not the surface. Aim to improve every project; perfection is not required, progr
   transition must be either inside one generated move (the world changes during an orbit or a
   push-in, in-camera) or a true match cut on action (same foot, same hand, same head turn, same
   screen position and speed). Show a 3-5 s transition test before using any transition type.
+- **Reference reels go into the skill first (2026-12-20):** when he sends a viral reel he likes,
+  add its breakdown to ad-case-studies.md before pitching. Then pitch an original idea in the same
+  format: keep the mechanic and change the cast, the world and the twist.

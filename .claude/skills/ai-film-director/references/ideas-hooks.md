@@ -13,6 +13,14 @@ Trends expire in days. Research them each time with web search (use the thorough
 Turn a trend into a format, not a copy: keep the mechanic (the structure, the reveal, the sound
 cue), replace the content with the user's world.
 
+## Fruit-character micro-dramas (trend seen 20.12.2026)
+
+Pixar-style people with fruit heads acting out a short moral drama (kindness, betrayal, reversal)
+in a realistic place: a bakery, a shop, an office. Reels of 1-2 minutes with high views. Rules for us:
+- **The fruit must be the plot:** the twist comes from a real trait of the fruit, not a costume.
+- **Local world:** an Israeli shuk, a kiosk, a bus. Under 60 s, a hook in the first line.
+- **Series potential:** each episode gets a new fruit with a new trait (the onion everyone cries around, the sour lemon with a sweet heart).
+
 ## 2. Idea engines (use 2-3 to get 3 genuinely different concepts)
 
 - **What if + familiar world:** "What if David vs Goliath was a sports broadcast?"
