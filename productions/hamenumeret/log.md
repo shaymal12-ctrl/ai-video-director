@@ -39,3 +39,7 @@ All 15 files reviewed (L2 fixed + F01–F12; F07 a/b/c):
 - Story screens (Inter, PIL): "the most ROTTEN stand in the market" until 16.6 s, a white flash, then "the SWEETEST stand in town", keyed into the phone → partC_keyed.mp4.
 - Rough cut v1 = A + clock + B + C_keyed → edit/roughcut_v1_phone.mp4 (50.3 s, -14 LUFS). No captions, music or end card yet.
 - Kolbo spend for the episode so far: 414 + 230 + 437 = 1,081 cr.
+
+## 20.12.2026 — clock second hand + Nana's reaction note
+- Clock rebuilt (0 cr): F06 region x365–821 y20–831 (9:16, finial to hub), pivot (593,762). An oxblood second hand with a counterweight and a soft shadow ticks 54→57 s at 0.3/1.3/2.3 s, with a small overshoot. Eased push-in 1.0→1.12. Each tick has `sfx/tick1.mp3` laid on the beat → video/clock_edit_v2.mp4. Rough cut v3 = A_sign + clock_v2 + B + C_keyed (50.3 s) → edit/roughcut_v3_phone.mp4.
+- User note: at the start of Part A, Nana waves politely (shot 1) and smiles warmly at "Thank you, sweetie" (shot 2), which doesn't fit being called rotten. Fix plan: in shot 1, at "ROTTEN", she narrows her eyes and raises one spotted banana upright at him. The user said no real middle finger. In shot 2: no smile, a cold look over her glasses, the line said through her teeth. Edit F01+F02 (~18 cr), then rerun shots 1–2 only (~7 s, ~165 cr). Waiting for approval.
