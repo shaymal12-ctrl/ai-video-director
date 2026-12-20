@@ -1,157 +1,144 @@
-# המנומרת — תסריט ושוטים מלאים
+# Nana Banana (המנומרת) — English version
 
-**פורמט:** ריל 9:16, כ-53 שניות, עברית, כתוביות צרובות.
-**ערוץ:** VisionGen.AI, פרק 1 בסדרת "שוק הפירות".
-**מנגנון (מהרפרנס):** מעשה טוב → לעג → היפוך. **שלנו:** העולם (שוק ישראלי ביום שישי), הדמויות, והטוויסט שבא מעובדה אמיתית על הפרי (בננה מנומרת = מתוקה, ורק ממנה עושים עוגה).
-**לא לקחת מהרפרנס:** תות, תפוז, קוקוס, מאפייה, בוס מחופש.
+**פורמט:** ריל 9:16, כ-53 שניות. **דיאלוג באנגלית**, כתוביות באנגלית (Inter, צרובות), לקהל גלובלי.
+**סדרה:** "The Fruit Market", פרק 1. הגרסה העברית הקודמת נשמרה ב-`script_he.md`.
+**מנגנון מהרפרנס:** מעשה טוב → לעג → היפוך. **שלנו:** עולם השוק, הדמויות, וטוויסט שבא מעובדה אמיתית על הפרי (בננה מנומרת = מתוקה, ורק ממנה עושים banana bread).
 
----
+## מה השתנה מהגרסה העברית
+- **השוק:** במקום שוק ישראלי ביום שישי, שוק איכרים בשבת בבוקר (farmers market). נשאר חם וביתי, אבל כל העולם מבין אותו.
+- **הסיבה לתור:** במקום עוגת שבת, **תחרות אפייה של העיירה בצהריים (the town bake-off)**, ו-banana bread אפשר לאפות רק מבננות מנומרות.
+- **השעון:** "Saturday 11:58. Bake-off at noon."
+- **שמות:**
+  - סבתא בננה ← **Nana Banana**
+  - לימון ← **Lemon**
+  - אננס ← **Pineapple**
+  - אבטיח ← **Big Mel**, המוכר עם הבננות הצהובות המושלמות
+- **שלטים בעריכה:** באנגלית.
 
-## לוק (Look bible)
+## לוק
+- **סגנון:** דמויות תלת-ממד בסגנון אנימציה קולנועית, בתוך שוק איכרים ריאליסטי. ארגזי עץ, סוככי בד, נורות תלויות, אבן.
+- **אור:** בוקר חם, אבק באוויר.
+- **ניגוד צבע:** הצהוב המושלם של Big Mel קר ו"פלסטיקי". המנומרות חמות.
+- **מצלמה:** מראה של ARRI, עומק שדה רדוד. בכל שוט תנועה אמיתית.
+- **שלטים:** בלי לוגואים ובלי מותגים.
 
-- **סגנון:** דמויות תלת-ממד בסגנון אנימציה קולנועית, בתוך שוק ריאליסטי וממשי: אבן, ברזנט, ארגזי עץ, נורות תלויות.
-- **אור:** בוקר שישי חם. שמש נמוכה שחודרת בין הברזנטים, אבק באוויר.
-- **צבע:** צהוב-חום חם. הצהוב המושלם של הדוכן השכן מעט "פלסטיקי" וקר, והמנומרות חמות.
-- **מצלמה:** מראה של ARRI, עומק שדה רדוד, 35–50 מ"מ. בכל שוט תנועה אמיתית: דחיפה, מעקב, קריין.
-- **שלטים:** בלי לוגואים ובלי מותגים. שלטים בכתב יד בלבד, ובעריכה אני מוסיף את הטקסט בעברית.
+## דמויות (דפי הדמויות: אתה מכין)
+פרומפטי הדמויות נשארו כמו ב-`script_he.md`, כי הם כבר כתובים באנגלית. שני שינויים:
+- **Nana Banana:** במקום מטפחת ראש, "a knitted cardigan and a small sun hat".
+- **Big Mel:** במקום "money belt pouch", "a canvas apron with a coin pouch".
 
-## דמויות (דפי דמויות: אתה מכין, אלה הפרומפטים)
-
-**1. סבתא בננה (Savta Banana).** חמה, חדה, לא נעלבת לעולם.
-> 3D animated character sheet, an elderly grandmother whose head is a ripe banana with natural brown sugar spots, soft wrinkles around kind warm eyes, small reading glasses on a beaded chain, a floral headscarf, a simple flowered apron over a cardigan, small and sturdy body, human hands. Front, 3/4, side, back views + 4 expressions (polite smile, deadpan, surprised, tender). Neutral grey background, cinematic animation style, no text, no logos.
-
-**2. אננס (Pineapple).** אינפלואנסר בן 25, רועש ובטוח בעצמו, ובפנים ילד של אמא.
-> 3D animated character sheet, a young man in his mid-20s whose head is a pineapple, the leafy crown styled like a trendy quiff, bright confident eyes, tinted sunglasses pushed up on the crown, an oversized plain pastel shirt, white sneakers, holding a phone with a small clip-on ring light. Front, 3/4, side, back + 4 expressions (showman grin, mocking laugh, embarrassed, moved). Neutral grey background, no text, no logos.
-
-**3. לימון (Lemon).** בן 17, עובד בדוכן ליד. חמוץ מבחוץ, טוב מבפנים.
-> 3D animated character sheet, a 17-year-old boy whose head is a lemon, heavy grumpy eyebrows, a plain canvas market apron over a grey t-shirt, hands in pockets, slightly slouched. Front, 3/4, side, back + 4 expressions (sour, annoyed, shy, first small smile). Neutral grey background, no text, no logos.
-
-**4. אבטיח (Watermelon).** המוכר השכן עם הבננות הצהובות המושלמות. גדול, קולני, "יאללה יאללה".
-> 3D animated character sheet, a big loud market vendor in his 50s whose head is a whole watermelon with a striped green rind, a wide grin, a money belt pouch, rolled-up sleeves, a towel on the shoulder. Front, 3/4, side + 3 expressions (shouting a sale, smug, confused). Neutral grey background, no text, no logos.
-
-**5. סבתות השוק (קאמאו, שוט 7–8):** תאנה, רימון, אגס, שזיף. אפשר לעשות אותן בדף אחד.
-> 3D animated character lineup, four elderly grandmothers with fruit heads — a fig, a pomegranate (with a small crown), a pear, a plum — each with a shopping trolley or a woven basket, cardigans and headscarves in different colours, determined faces. Front view lineup, neutral grey background, no text, no logos.
-
-**קולות (ElevenLabs, עברית, רגש ולא TTS שטוח):**
-- **סבתא:** קול חם וצרוד של סבתא ישראלית, איטי וחד.
-- **אננס:** אנרגיה של סטורי, מהיר וגבוה.
-- **לימון:** נמוך, קצר, עייף.
-- **אבטיח:** צועק מכירות.
-- **סבתות:** כל אחת קצרה ונחושה.
-- **אמא של אננס:** בטלפון.
-
-את הקולות אבחר עם voice-direction, ותשמע אותם לפני שנתקדם. לא משתמשים בקול "Mia".
+**קולות (ElevenLabs, אנגלית, רגש ולא TTS שטוח):**
+- **Nana:** warm, raspy grandma, slow and sharp, dry humor.
+- **Pineapple:** fast, loud, "influencer voice".
+- **Lemon:** low, flat, short words.
+- **Big Mel:** booming market caller.
+- **Grandmas:** short and determined, each a different texture.
+- **Pineapple's Mom:** on the phone, warm but bossy.
 
 ---
 
-## תסריט
+## Script
 
-**1. סטורי (0:00–0:04)**
-אננס מצלם את עצמו בסלפי עם טבעת אור.
-**אננס:** "גבירותיי ורבותיי — הדוכן הכי רקוב בשוק!"
-הוא מסובב את הטלפון אל ארגזי הבננות המנומרות. סבתא בננה מאחוריהם מנופפת בנימוס.
+**1. STORY (0:00–0:04)**
+Pineapple films himself, selfie, ring light.
+**PINEAPPLE:** "Ladies and gentlemen... the most ROTTEN stand in the market!"
+He flips the phone to the crates of spotted bananas. Behind them, Nana Banana waves politely.
 
-**2. סבתא (0:04–0:07)**
-**סבתא** (בלי להרים את הראש): "תודה חמוד. תזוז, אתה מסתיר לי את השמש."
+**2. NANA (0:04–0:07)**
+**NANA** (without looking up): "Thank you, sweetie. Now move. You're blocking my sun."
 
-**3. השוק (0:07–0:11)**
-קונים עוברים ליד הדוכן שלה וקונים אצל אבטיח.
-**אבטיח:** "צהובות! מושלמות! יאללה!"
-הדוכן של סבתא ריק מקונים.
+**3. THE MARKET (0:07–0:11)**
+Shoppers walk past her stand to Big Mel's pile of perfect yellow bananas.
+**BIG MEL:** "Perfect yellow! Come on, come on!"
+Nana's stand is empty.
 
-**4. לימון (0:11–0:15)**
-לימון מניח לידה כוס קפה ומתחיל לכתוב שלט על קרטון.
-**אננס** (מצלם): "מה אתה, הנכד שלה?"
-**לימון** (חמוץ): "השכן."
+**4. LEMON (0:11–0:15)**
+Lemon sets a paper cup of coffee next to her and starts writing on a piece of cardboard.
+**PINEAPPLE** (filming): "What are you, her grandson?"
+**LEMON** (sour): "Neighbor."
 
-**5. השלט (0:15–0:18)**
-תקריב: לימון תולה את השלט, ועליו כתוב "לעוגה ✓". סבתא מסתכלת עליו בחום.
+**5. THE SIGN (0:15–0:18)**
+Close-up: Lemon hangs the sign: "FOR BANANA BREAD ✓". Nana looks at him warmly.
 
-**6. השעון (0:18–0:21)**
-שעון השוק מראה 11:58. כתובית: "שישי. שעתיים לשבת."
+**6. THE CLOCK (0:18–0:21)**
+The market clock: 11:58. Caption: "Saturday. Bake-off at noon."
 
-**7. הסבתות (0:21–0:26)**
-סבתות נכנסות בזו אחר זו, עגלה אחרי עגלה.
-**תאנה:** "יש מנומרות?"
-**רימון:** "לעוגה!"
-**אגס:** "תשאירי לי שלוש!"
+**7. THE GRANDMAS (0:21–0:26)**
+Grandmas roll in one after another, trolley after trolley.
+**FIG:** "Got spotty ones?"
+**POMEGRANATE:** "For banana bread!"
+**PEAR:** "Save me three!"
 
-**8. רגע הוואו (0:26–0:31)**
-המצלמה עולה בקריין גבוה מעל השוק. תור של סבתות מתפתל בין הדוכנים עד לדוכן של סבתא. הערימה הצהובה של אבטיח לא נגעו בה, והוא מגרד את הראש.
+**8. WOW (0:26–0:31)**
+The camera cranes high over the awnings. A line of grandmas winds through the market to Nana's stand. Big Mel's yellow pile is untouched, and he scratches his head.
 
-**9. הטלפון (0:31–0:35)**
-אננס בסוף התור, ממשיך לצלם. הטלפון מצלצל.
-**אמא (V.O.):** "קנית בננות לעוגה? רק מנומרות, שמעת?"
-הוא מוריד את הטלפון לאט.
+**9. THE CALL (0:31–0:35)**
+Pineapple at the back of the line, still filming. His phone rings.
+**MOM (V.O.):** "Did you get the bananas for the banana bread? Spotty ones only, you hear me?"
+He slowly lowers the phone.
 
-**10. האחרונה (0:35–0:40)**
-הוא מגיע לדוכן. נשארה בננה אחת.
-**אננס** (בשקט): "...כמה?"
-סבתא מסתכלת עליו שנייה ארוכה.
+**10. THE LAST ONE (0:35–0:40)**
+He reaches the stand. One banana left.
+**PINEAPPLE** (quietly): "...How much?"
+Nana looks at him for a long beat.
 
-**11. המתנה (0:40–0:46)**
-סבתא מניחה את הבננה בידו וסוגרת את אצבעותיו עליה.
-**סבתא:** "על חשבון הבית. הנקודות, מאמי — זה המתיקות."
+**11. THE GIFT (0:40–0:46)**
+Nana places the banana in his hand and closes his fingers around it.
+**NANA:** "On the house. The spots, honey... that's where the sweet is."
 
-**12. התיקון (0:46–0:50)**
-מעל הכתף של אננס רואים את המסך: הוא מוחק את הסטורי "הדוכן הכי רקוב בשוק" ומעלה סטורי חדש, "הדוכן הכי מתוק בשוק 🍌". ברקע לימון מחייך בפעם הראשונה.
+**12. THE FIX (0:46–0:50)**
+Over his shoulder, on the screen: he deletes the story "the most ROTTEN stand" and posts a new one: "the SWEETEST stand in town 🍌". In the background, Lemon smiles for the first time.
 
-**13. סיום (0:50–0:53)**
-כרטיס סיום: "בשבוע הבא: הבצל שכולם בוכים לידו." ושם הערוץ.
+**13. END CARD (0:50–0:53)**
+"Next week: The Onion everyone cries around." + the channel name.
 
 ---
 
-## רשימת שוטים מלאה
+## Shot list
 
-| # | זמן | שוט | מצלמה | פעולה / משחק | דיאלוג | מודל |
+| # | Time | Shot | Camera | Action / acting task | Line | Model |
 |---|---|---|---|---|---|---|
-| 1 | 0:00–0:04 | סלפי של אננס, ואז הטלפון מסתובב לדוכן | פורמט סטורי בגובה יד, וויפ פאן מהיר אל הבננות | אננס מחייך כמו שואומן, מסובב את הטלפון. סבתא מנופפת בנימוס | אננס | Seedance |
-| 2 | 0:04–0:07 | תקריב של סבתא | דחיפה איטית, 50 מ"מ | מנגבת נקודה מבננה באגודל, לא מרימה את הראש. ממש בסוף: מבט חד מעל המשקפיים | סבתא | Seedance |
-| 3 | 0:07–0:11 | רחב, השוק | מעקב צידי לאורך הדוכנים | קונים עוברים ליד סבתא אל הערימה הצהובה. אבטיח צועק | אבטיח (מחוץ לפריים / ברקע) | Wan |
-| 4 | 0:11–0:15 | בינוני, שלושתם | מצלמה קבועה עם דחיפה קלה | לימון מניח כוס קפה ומתחיל לכתוב שלט. אננס נכנס לפריים עם הטלפון | אננס, לימון | Seedance |
-| 5 | 0:15–0:18 | אינסרט על השלט | טילט מהשלט אל פני סבתא | לימון תולה את השלט. סבתא מחייכת אליו בחום | — | Wan |
-| 6 | 0:18–0:21 | שעון השוק | דחיפה אל השעון | המחוג זז ל-11:58 | — (כתובית) | Wan |
-| 7 | 0:21–0:26 | שלוש סבתות, שוטים מהירים של 1.5 שנ' | שוטים קצרים בזוויות נמוכות, עגלות נכנסות לפריים | כל סבתא אומרת שורה אחת, נחושה | תאנה, רימון, אגס | Seedance |
-| 8 | 0:26–0:31 | **וואו**: מבט על | קריין עולה מעל הברזנטים | התור מתפתל אל סבתא. אבטיח מגרד את הראש ליד הערימה הצהובה | — | Seedance |
-| 9 | 0:31–0:35 | אננס בסוף התור | מעקב מקדימה, 50 מ"מ | הטלפון מצלצל. הוא שומע, החיוך נופל, מוריד את הטלפון לאט | אמא (V.O.) | Seedance |
-| 10 | 0:35–0:40 | מעל הכתף, הבננה האחרונה | OTS על אננס אל סבתא | "...כמה?" בשקט. סבתא מסתכלת עליו שנייה ארוכה | אננס | Seedance |
-| 11 | 0:40–0:46 | תקריב על הידיים, ואז שני השחקנים | התחלה באינסרט על הידיים, ואז פול-פוקוס אל פני סבתא | סבתא סוגרת את אצבעותיו על הבננה ואומרת את השורה בחום | סבתא | Seedance |
-| 12 | 0:46–0:50 | מעל הכתף על המסך, ואז לימון | פוקוס מהמסך אל לימון ברקע | אננס מוחק את הסטורי ומעלה חדש. לימון מחייך לראשונה | — | Wan + המסך בעריכה |
-| 13 | 0:50–0:53 | כרטיס סיום | — | טקסט | — | עריכה |
+| 1 | 0:00–0:04 | Pineapple selfie → phone flips to the stand | handheld story format, fast whip pan to the bananas | showman grin, flips the phone; Nana waves politely | Pineapple | Seedance |
+| 2 | 0:04–0:07 | Nana close-up | slow push-in, 50mm | rubs a spot on a banana with her thumb, never looks up; at the end a sharp glance over her glasses | Nana | Seedance |
+| 3 | 0:07–0:11 | Wide market | side tracking along the stands | shoppers pass her by for the yellow pile; Big Mel shouts | Big Mel (bg) | Wan |
+| 4 | 0:11–0:15 | Medium three-shot | locked with a slight push | Lemon sets the coffee down and writes the sign; Pineapple steps in filming | Pineapple, Lemon | Seedance |
+| 5 | 0:15–0:18 | Sign insert | tilt from the sign up to Nana's face | Lemon hangs the sign; Nana smiles at him | — | Wan |
+| 6 | 0:18–0:21 | Market clock | push-in on the clock | the hand ticks to 11:58 | — (caption) | Wan |
+| 7 | 0:21–0:26 | Three grandmas, 1.5s cuts | low angles, trolleys rolling into frame | one determined line each | Fig, Pomegranate, Pear | Seedance |
+| 8 | 0:26–0:31 | **WOW** top shot | crane up over the awnings | the line winds to Nana; Big Mel scratches his head | — | Seedance |
+| 9 | 0:31–0:35 | Pineapple at the back of the line | front tracking, 50mm | phone rings; he listens, his smile drops, he slowly lowers the phone | Mom (V.O.) | Seedance |
+| 10 | 0:35–0:40 | OTS on the last banana | over Pineapple's shoulder to Nana | "...How much?"; Nana holds a long look | Pineapple | Seedance |
+| 11 | 0:40–0:46 | Hands insert → two-shot | start on the hands, rack focus to Nana's face | she closes his fingers on the banana; warm line | Nana | Seedance |
+| 12 | 0:46–0:50 | OTS on the screen → Lemon | focus from the screen to Lemon in the background | delete + new post; Lemon smiles for the first time | — | Wan + screen in edit |
+| 13 | 0:50–0:53 | End card | — | text | — | edit |
 
-**משימות משחק (בלי תוויות רגש):**
-- **סבתא:** "מסדרת סחורה כמו כל שישי ב-40 השנים האחרונות. כלום לא מזיז לה."
-- **אננס בשוט 9:** "שומע את אמא, מבין, ומסתיר את הטלפון מתחת לירך."
-- **לימון בשוט 12:** "מנסה לא לחייך ולא מצליח."
+**Acting tasks (no emotion labels):**
+- **Nana:** "She has set up this stand every Saturday for 40 years. Nothing moves her."
+- **Pineapple, shot 9:** "He hears his mom, gets it, and hides the phone against his leg."
+- **Lemon, shot 12:** "He tries not to smile, and fails."
 
----
+## Sound
+- **Ambience:** farmers-market murmur, far-off callers, trolleys on stone, birds. Made in ElevenLabs, with an STT check that no words come out in another language.
+- **Music:**
+  - **0:00–0:18:** light and playful (pizzicato, soft percussion).
+  - **After the clock:** builds with the grandmas.
+  - **Shot 10:** stops.
+  - **Shot 11:** warm piano comes in.
+- **Effects:**
+  - soft phone ring (not the iPhone ringtone)
+  - cardboard thump
+  - soft "ding" when the story posts
 
-## סאונד
+## English captions
+- **Font:** Inter, sentence case, 2–4 words per caption, above the Reels UI zone.
+- **Uppercase:** only on the emphasized words in the story ("ROTTEN", "SWEETEST"), as screen text.
 
-- **אמביאנס:** רחש של שוק, קריאות מוכרים רחוקות, עגלות על אבן, יונים. ב-ElevenLabs, ובודק ב-STT שאין מילים בשפה אחרת.
-- **מוזיקה:** קלה וצוחקת עד 0:18 (פיציקטו וכלי הקשה עדינים). אחרי השעון הקצב מתגבר עם הסבתות, נעצר בשוט 10, ונכנס פסנתר חם בשוט 11.
-- **אפקטים:**
-  - צלצול טלפון רך (לא רינגטון של אייפון).
-  - טריקת קרטון.
-  - "דינג" רך של העלאת סטורי.
+## Workflow and budget
+Same as the Hebrew version:
+- **Character sheets:** you make them.
+- **Frames:** each one is approved before any video.
+- **Dialogue shots:** Seedance draft. Its audio is dropped and the ElevenLabs voice goes on top.
+- **Non-dialogue shots:** Wan.
+- **Video clips:** each one is approved separately.
 
-## דרך העבודה (כמו ב"צעד ראשון")
-
-1. **דפי דמויות:** אתה מכין לפי הפרומפטים למעלה.
-2. **פריים לכל שוט:** בערך 8.5 קרדיטים כל אחד, ואני שולח לאישור לפני כל וידאו.
-3. **וידאו:**
-   - **שוטים עם דיאלוג:** Seedance 2.5 draft. את האודיו שלו מורידים, ושמים קול מ-ElevenLabs. בפרומפט כותבים "speaking" בלי טקסט בעברית.
-   - **שוטים בלי דיאלוג:** Wan, כי הוא שומר על הפריים.
-4. **כל קליפ מקבל אישור נפרד.**
-
-## תקציב משוער
-
-| פריט | חישוב | קרדיטים |
-|---|---|---|
-| פריימים | 12 × ~8.5 | ~102 |
-| Seedance draft | 8 שוטים, ~36 שנ' × ~23 | ~830 |
-| Wan 480p | 4 שוטים, ~14 שנ' × 8 | ~112 |
-| רזרבה לטייקים חוזרים (20%) | | ~210 |
-| **סה"כ** | | **~1,250** |
-
-קולות, אפקטים ומוזיקה: מהתוכנית שלך ב-ElevenLabs, בלי קרדיטים של Kolbo.
+**Estimate:** about 1,250 Kolbo credits including the retake reserve. Voices, effects and music come from your ElevenLabs plan.
