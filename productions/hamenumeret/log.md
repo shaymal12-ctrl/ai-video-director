@@ -75,5 +75,5 @@ All 15 files reviewed (L2 fixed + F01–F12; F07 a/b/c):
 - Note: the page also shows the project's media library (character sheets, frames, drafts). story_only would hide it if the user prefers.
 
 ## 20.12.2026 — Published on Instagram (by the user)
-- The user posted the Reel himself: https://www.instagram.com/reel/Dg-D6MWKf15/
+- The user posted the Reel himself on visiongen.ai on 20.12 at 13:39 UTC, with the caption I suggested: https://www.instagram.com/reel/DhLB9UWPtpN/ (post id 18120039479025167). The link Dg-D6MWKf15 is a different reel, not this one.
 - The planned Kolbo post is cancelled (not needed). Next: check its results in about 24–48 hours.
