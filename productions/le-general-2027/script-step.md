@@ -98,3 +98,6 @@ Photorealistic character reference sheet, three fictional Israeli family members
   - Lesson: for Seedance i2v with a wide establishing frame, lock the framing explicitly ("keep the exact first-frame composition, camera behind him, full tower visible") or use Wan for establishing shots.
 - User: "רחוב wan". s03c_street_wan1.mp4 — gen 6b279574e8c8e49285a9e10c, Wan 480p 4s, 32 cr.
   - Composition kept 1:1 (camera behind, full tower, cantilever). Joggers cross both ways, cyclist, stroller, people on the podium — clean, no visible distortion. Dad stands still, lifts his head, turns slightly right toward the tower. Wan proved better than Seedance for establishing shots that must hold the frame.
+- Lobby video: s03d_lobby_wan1.mp4 — gen 6b2796ede8c8e49285a9ea2b, Wan 480p 3s, 24 cr.
+  - Lobby kept, no new architecture. Camera tracks back, he walks briskly, finishes collar and drops hand. Background people move a little (couple, man with newspaper).
+  - Issue: from ~1.5s his eyeline drifts toward the lens and the smile opens wide (less "held back"). Possible fix in edit: use 0-1.8s only.
