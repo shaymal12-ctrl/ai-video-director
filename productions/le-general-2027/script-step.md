@@ -101,3 +101,5 @@ Photorealistic character reference sheet, three fictional Israeli family members
 - Lobby video: s03d_lobby_wan1.mp4 — gen 6b2796ede8c8e49285a9ea2b, Wan 480p 3s, 24 cr.
   - Lobby kept, no new architecture. Camera tracks back, he walks briskly, finishes collar and drops hand. Background people move a little (couple, man with newspaper).
   - Issue: from ~1.5s his eyeline drifts toward the lens and the smile opens wide (less "held back"). Possible fix in edit: use 0-1.8s only.
+- User: "לא אוהב את המחווה עם הצווארון... הוא צריך להראות מחוייך ומרוצה" → reshoot lobby.
+  - 03d_lobby_v2.png — gen 6b2798b097b9a804aed0bfea, 8 cr. Hand off collar: right hand relaxed, left hand on bag strap, calm content smile, mouth closed, eyes slightly off-lens. Lobby and residents unchanged.
