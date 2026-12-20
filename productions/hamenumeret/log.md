@@ -73,3 +73,7 @@ All 15 files reviewed (L2 fixed + F01–F12; F07 a/b/c):
 - Published: https://app.kolbo.ai/project-link/nana-banana-the-fruit-market-90c33ed1f69eeaa76929b5711cedeb01b7fb39a0c3f3005b
 - allow_fork=false (viewers cannot copy the project). The "About" text is in English and covers the logline and how it was made. Not submitted to the public catalog (that needs separate approval).
 - Note: the page also shows the project's media library (character sheets, frames, drafts). story_only would hide it if the user prefers.
+
+## 20.12.2026 — Published on Instagram (by the user)
+- The user posted the Reel himself: https://www.instagram.com/reel/Dg-D6MWKf15/
+- The planned Kolbo post is cancelled (not needed). Next: check its results in about 24–48 hours.
