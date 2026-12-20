@@ -56,3 +56,8 @@ All 15 files reviewed (L2 fixed + F01–F12; F07 a/b/c):
 - Grade: contrast 1.05, saturation 1.04, soft vignette, light grain.
 - v5 → video/nana_ep1_v5.mp4, phone version edit/nana_ep1_v5_phone.mp4 (54.2 s, -14.4 LUFS, peak -0.9). The STT dialogue check passed in full.
 - Open: upscale to 1080p (get a Kolbo draft quote first, ask before spending); final master TP ≤ -1.
+
+## 20.12.2026 — v6: funnier, faster score + upscale quote
+- The user asked for background music that is "more rhythmic and funny". New cues (cue2_*, 120 BPM, F major): A = oompah tuba + muted trumpet + ukulele + claps + xylophone; B = full brass band + slide whistle + snare rolls (the grannies' stampede); C = sneaky bassoon/pizzicato/woodblock; D = ukulele + whistling + glockenspiel, ending in a "ta-da" brass button around the end card (D starts at 41.2). STT on every cue: music tags only. "How much?" stays silent. → video/nana_ep1_v6.mp4, edit/nana_ep1_v6_phone.mp4 (-13.7 LUFS); dialogue STT passed in full.
+- Upscale quote, Seedance Draft Render to 1080p (110 cr/s): A t1 18 s = 1980, A open v2 7 s = 770, B 10 s = 1100, C 19 s = 2090 → 5940 cr total. Drafts expire on 27.12. Caveat: a Draft Render renders the shots again, so performances, the tracked sign and the green screen may change.
+- Cheaper option: Bytedance Upscaler (aigc preset) on the finished clean cut, 1080p at about 1 cr/s → ~55 cr for 54 s, with no change to the picture. Then re-burn the subtitles and the end card at 1080.
