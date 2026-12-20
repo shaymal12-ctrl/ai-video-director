@@ -19,3 +19,9 @@ All 15 files reviewed (L2 fixed + F01–F12; F07 a/b/c):
 - L2_Fixed ✓ spotted. F01 ✓ selfie POV, Nana waving behind. F02 ✓ thumb on a spot, glasses low. F03 ✓ Big Mel shouting, apple/kiwi/peach shoppers, Nana alone. F04 ✓ coffee + cardboard + Pineapple filming. F05 ✓ blank sign. F06 = L5 source, crop in edit. F07a/b/c ✓ (pear's three fingers are correct). F08 ✓ queue readable; Big Mel not identifiable (fine for the crane move). F09 ✓ phone to ear, smile gone. F10 ✓ empty crates, one banana. F11 ✓ hands clean, both of Nana's hands close his fingers. F12 ✓ green screen + Lemon's first smile.
 - Character consistency across frames: good (Nana's scarf, glasses chain, cardigan; Pineapple's sunglasses and mint shirt; Lemon's apron).
 - Approved for video.
+
+## 20.12.2026 — Part A video
+- Kolbo project 6b27b89f7c8fecd9b618cac6; refs uploaded (urls in exports/fruit_market/up/urls.txt).
+- partA_t1.mp4 — gen 6b27b9b64825137958004861, Seedance 2.5 elements, 480p-draft, 18s, 5 shots, 414 cr (approved ~415).
+- STT: all 5 lines spoken in English and on time (0.2 / 4.0 / 7.5 / 12.4 / 13.9 s).
+- Look: characters match the sheets, a whip pan between shots 1 and 2 works. Notes: shot 4 is wider than F04 (Pineapple small at frame right); shot 5 holds on the sign and does not tilt up (Nana visible top right); the spots on the close-up bananas in shot 2 are lighter than in the frame.
