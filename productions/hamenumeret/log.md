@@ -13,3 +13,9 @@
 - L4_Spotted_Bananas: approved. Nana's crates are now clearly spotted; Big Mel's pyramid stays clean yellow; the contrast reads.
 - L5_Clock_1158_Final: hands at 11:58 ✓. But the numerals are garbled from III to VIII (e.g. "IIII" at 3, broken forms at 4–8). X, XI, XII and I are fine. Plan: frame shot 6 tight on the upper half of the dial (push-in toward XII), so the broken numerals stay out of frame. Costs nothing.
 - L2 (Nana's stand, used in 6 shots) is still the unspotted version → still needs the same fix.
+
+## 20.12.2026 — shot frames v1 (3 zips → exports/fruit_market/frames_v1/)
+All 15 files reviewed (L2 fixed + F01–F12; F07 a/b/c):
+- L2_Fixed ✓ spotted. F01 ✓ selfie POV, Nana waving behind. F02 ✓ thumb on a spot, glasses low. F03 ✓ Big Mel shouting, apple/kiwi/peach shoppers, Nana alone. F04 ✓ coffee + cardboard + Pineapple filming. F05 ✓ blank sign. F06 = L5 source, crop in edit. F07a/b/c ✓ (pear's three fingers are correct). F08 ✓ queue readable; Big Mel not identifiable (fine for the crane move). F09 ✓ phone to ear, smile gone. F10 ✓ empty crates, one banana. F11 ✓ hands clean, both of Nana's hands close his fingers. F12 ✓ green screen + Lemon's first smile.
+- Character consistency across frames: good (Nana's scarf, glasses chain, cardigan; Pineapple's sunglasses and mint shirt; Lemon's apron).
+- Approved for video.
