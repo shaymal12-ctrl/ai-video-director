@@ -48,3 +48,11 @@ All 15 files reviewed (L2 fixed + F01–F12; F07 a/b/c):
 - Frames: F01_v2 (gen 6b27c5247399132c0ca4abf5, 9 cr) — Nana in the background raises one upright spotted banana with a stern look, no wave. F02_v2 (gen 6b27c693c893cbc4c29ed14c, 8.5 cr) — no smile, a cold sideways look over her glasses. Files in exports/fruit_market/frames_v2/.
 - Video: partA_open_v2.mp4 — gen 6b27c7b83ff7bd510e0fce74, Seedance 2.5 elements 480p-draft, 7 s, 2 shots, 161 cr (approved ~165). STT: both lines word-perfect. Nana raises the banana right after "ROTTEN" (~1.9 s) and holds it. In shot 2 she says the line cold, with no smile.
 - Spliced: new 0–7.04 s + old partA_sign from 7.0417 s (shot 3 cut) → video/partA_v2.mp4 (18.08 s, same length, so the subtitle timings hold). Rough cut v4 → edit/roughcut_v4_phone.mp4.
+
+## 20.12.2026 — v5: Hebrew subs, score, end card, grade
+- Subtitles: Hebrew only, per the user (English is heard in the dialogue). Heebo clean, size 0.036, y 0.66. The sign and story-screen translations are in brackets. The three new opening lines were retimed (4.05 / 5.15 / 5.95).
+- Score (the user's ElevenLabs plan, music_v1): a single 54 s composition plan did not keep its section timings, so I used 4 separate cues: A sly pizzicato+marimba (0–18.08, fades out before the clock, so the clock has ticks only), B accordion/mandolin build (21.10–31.18), C sneaky pizzicato+clarinet (31.18–37.8), then silence through "How much?", D warm piano+strings (41.6 to the end, carrying the end card). STT on every cue: "[instrumental music]", no words. Mix: music ×0.42 with sidechain ducking under the dialogue. Files in exports/fruit_market/music/.
+- End card 4 s: last frame of C blurred and darkened. "NEXT WEEK" / "The Onion" / "everyone cries around" (Permanent Marker), Hebrew line (Heebo), "NANA BANANA · EPISODE 1", VisionGen.AI.
+- Grade: contrast 1.05, saturation 1.04, soft vignette, light grain.
+- v5 → video/nana_ep1_v5.mp4, phone version edit/nana_ep1_v5_phone.mp4 (54.2 s, -14.4 LUFS, peak -0.9). The STT dialogue check passed in full.
+- Open: upscale to 1080p (get a Kolbo draft quote first, ask before spending); final master TP ≤ -1.
