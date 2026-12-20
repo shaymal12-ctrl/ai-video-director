@@ -25,3 +25,9 @@ All 15 files reviewed (L2 fixed + F01–F12; F07 a/b/c):
 - partA_t1.mp4 — gen 6b27b9b64825137958004861, Seedance 2.5 elements, 480p-draft, 18s, 5 shots, 414 cr (approved ~415).
 - STT: all 5 lines spoken in English and on time (0.2 / 4.0 / 7.5 / 12.4 / 13.9 s).
 - Look: characters match the sheets, a whip pan between shots 1 and 2 works. Notes: shot 4 is wider than F04 (Pineapple small at frame right); shot 5 holds on the sign and does not tilt up (Nana visible top right); the spots on the close-up bananas in shot 2 are lighter than in the frame.
+
+## 20.12.2026 — Part B video + clock
+- The clock was taken out of Seedance (the model would redraw the broken numerals). It is built in the edit instead: an upper-dial crop of F06 (finial, XI, XII, hands at 11:58) with a 3 s slow push + ElevenLabs SFX sfx/clock_tick.mp3 (STT: tags only, no words) → video/clock_edit.mp4. Costs 0 Kolbo credits.
+- partB_t1.mp4 — gen 6b27bf2dc893cbc4c29e8d09, Seedance 2.5 elements 480p-draft, 10 s / 4 shots, 230 cr (approved ~300; shorter because the clock moved to the edit).
+- STT: "Got spotty ones" 0.3 s, "For banana bread" 2.2 s, "Save me three" 4.0 s ✓. Pear holds up exactly 3 fingers ✓. Aerial: the line of grandmas moves toward the terracotta stand.
+- Preview A + clock + B: edit/partAB_phone.mp4 (31.2 s).
