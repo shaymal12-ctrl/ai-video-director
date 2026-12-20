@@ -31,3 +31,11 @@ All 15 files reviewed (L2 fixed + F01–F12; F07 a/b/c):
 - partB_t1.mp4 — gen 6b27bf2dc893cbc4c29e8d09, Seedance 2.5 elements 480p-draft, 10 s / 4 shots, 230 cr (approved ~300; shorter because the clock moved to the edit).
 - STT: "Got spotty ones" 0.3 s, "For banana bread" 2.2 s, "Save me three" 4.0 s ✓. Pear holds up exactly 3 fingers ✓. Aerial: the line of grandmas moves toward the terracotta stand.
 - Preview A + clock + B: edit/partAB_phone.mp4 (31.2 s).
+
+## 20.12.2026 — Part C video + rough cut v1
+- partC_t1.mp4 — gen 6b27c058c893cbc4c29e9677, Seedance 2.5 elements 480p-draft, 19 s / 4 shots, 437 cr (approved ~440).
+- STT: mom "Did you get the bananas... Spotty ones only, you hear me?" 1.2 s; "How much?" 6.6 s; Nana "On the house. The spots, honey, that's where the sweet is." 10.7 s ✓. Lemon's first smile at the end of shot 4 ✓. Green screen clean (bbox x164–295, y306–587 from 15.3 s).
+- Issue: Seedance added soft instrumental music in shots 2–3 despite "No music" (STT tag). Fine for now; when the score goes in, separate the stems or keep it under the score.
+- Story screens (Inter, PIL): "the most ROTTEN stand in the market" until 16.6 s, a white flash, then "the SWEETEST stand in town", keyed into the phone → partC_keyed.mp4.
+- Rough cut v1 = A + clock + B + C_keyed → edit/roughcut_v1_phone.mp4 (50.3 s, -14 LUFS). No captions, music or end card yet.
+- Kolbo spend for the episode so far: 414 + 230 + 437 = 1,081 cr.
