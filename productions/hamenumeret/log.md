@@ -67,3 +67,9 @@ All 15 files reviewed (L2 fixed + F01–F12; F07 a/b/c):
 - Master assembly: upscaled picture scaled to 1080x1920, the clock (frames 433–504) replaced by the native 1080 render clock_edit_v2, grade, then the 1080 end card, then Hebrew subs (Heebo), audio from v6 (new score) at -14/TP -1.5.
 - edit/NanaBanana_Ep1_master_1080.mp4 — 1080x1920, 24 fps, 54.17 s, -13.5 LUFS, peak -1.4. Phone version: edit/NanaBanana_Ep1_master_phone.mp4.
 - Next: Instagram Reel on visiongen.ai, waiting for approval of the caption and the time.
+
+## 20.12.2026 — Kolbo showcase page (the user's choice for the portfolio)
+- Master uploaded to the project (media 6b27dc13a94192a0c41865c4) and set as the page hero.
+- Published: https://app.kolbo.ai/project-link/nana-banana-the-fruit-market-90c33ed1f69eeaa76929b5711cedeb01b7fb39a0c3f3005b
+- allow_fork=false (viewers cannot copy the project). The "About" text is in English and covers the logline and how it was made. Not submitted to the public catalog (that needs separate approval).
+- Note: the page also shows the project's media library (character sheets, frames, drafts). story_only would hide it if the user prefers.
