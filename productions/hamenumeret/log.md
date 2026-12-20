@@ -61,3 +61,9 @@ All 15 files reviewed (L2 fixed + F01–F12; F07 a/b/c):
 - The user asked for background music that is "more rhythmic and funny". New cues (cue2_*, 120 BPM, F major): A = oompah tuba + muted trumpet + ukulele + claps + xylophone; B = full brass band + slide whistle + snare rolls (the grannies' stampede); C = sneaky bassoon/pizzicato/woodblock; D = ukulele + whistling + glockenspiel, ending in a "ta-da" brass button around the end card (D starts at 41.2). STT on every cue: music tags only. "How much?" stays silent. → video/nana_ep1_v6.mp4, edit/nana_ep1_v6_phone.mp4 (-13.7 LUFS); dialogue STT passed in full.
 - Upscale quote, Seedance Draft Render to 1080p (110 cr/s): A t1 18 s = 1980, A open v2 7 s = 770, B 10 s = 1100, C 19 s = 2090 → 5940 cr total. Drafts expire on 27.12. Caveat: a Draft Render renders the shots again, so performances, the tracked sign and the green screen may change.
 - Cheaper option: Bytedance Upscaler (aigc preset) on the finished clean cut, 1080p at about 1 cr/s → ~55 cr for 54 s, with no change to the picture. Then re-burn the subtitles and the end card at 1080.
+
+## 20.12.2026 — 1080 master
+- Upscale: Bytedance Upscaler (aigc, standard, 1080p/24) on the clean 480 cut (no subs, grade or end card), gen 6b27d6eada88928563be7710, **104 cr**. The quote was ~55 cr, so this came in about 49 cr over; the user was told.
+- Master assembly: upscaled picture scaled to 1080x1920, the clock (frames 433–504) replaced by the native 1080 render clock_edit_v2, grade, then the 1080 end card, then Hebrew subs (Heebo), audio from v6 (new score) at -14/TP -1.5.
+- edit/NanaBanana_Ep1_master_1080.mp4 — 1080x1920, 24 fps, 54.17 s, -13.5 LUFS, peak -1.4. Phone version: edit/NanaBanana_Ep1_master_phone.mp4.
+- Next: Instagram Reel on visiongen.ai, waiting for approval of the caption and the time.
