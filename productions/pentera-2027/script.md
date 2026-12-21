@@ -41,20 +41,21 @@ Voices:
 | # | Time | Dur | Shot | Picture | Sound / words |
 |---|------|-----|------|---------|---------------|
 | 0 | 0.00–1.00 | 1.00 | Logo card | Supplied Pentera Apps logo (black@4x on warm off-white, or white@4x on the outro's orange, colour sampled from the outro). Centre, unaltered, simple cut in and out. | Soft "pop" tick; music starts on the cut |
-| 1a | 1.00–2.80 | 1.80 | **HOOK: MEDIUM on the window, slow push-in** | No context: only Dana's legs, dark jeans and white sneakers kicking out of a window in pale-blue siding (legs point frame-left, toward Walt). Dana's travel mug (prop sheet) stands at the far right end of the outside sill, a clear gap of about 30 cm from her legs, which are on the left part of the sill. Her legs never touch it; it stays completely still and upright. The viewer wonders: "what is this?" | Window creak, sneaker scuffs, birdsong. No dialogue. |
-| 1b | 2.80–4.20 | 1.40 | **REACTION: dirty single, 85mm, rack focus** | Foreground right, out of focus: Dana's kicking sneaker on the sill. Background left of centre, in focus after a half-second rack: Walt, waist-up, his WHOLE face readable (not an eye close-up), looking screen-right straight at the legs. ACTING TASK: he tries to work out what he is seeing: brows lift and pull together, eyes narrow then widen, head tilts slowly to one side and leans a few cm forward, mouth opens slightly and closes again, a slow half-blink. The hose drifts and soaks his slippers without him noticing. | Hose spray. No dialogue. |
-| 2 | 4.20–6.60 | 2.40 | **PAYOFF: MCU Dana** | Dana wriggles back out, her head and shoulders pop out of the window, and in the same move she turns to Walt, unbothered. | **DANA:** "Morning, Walt. Just checking." |
-| 3 | 6.60–8.20 | 1.60 | MEDIUM, garage | Dana lifts the garage door a few centimetres, rattles it, nods. | **VO:** "Dana is an AppSec engineer. She checks every way in…" |
-| 4 | 8.20–9.80 | 1.60 | LOW, back door | Dana's arm reaches in through the dog door. Inside, Biscuit lies on the mat and watches the arm, unimpressed. | Flap clack. **VO:** "…at home," |
-| 5 | 9.80–12.60 | 2.80 | WIDE office, Dana at desk | The wall screen counter (added in post) ticks up: UPDATES TODAY 45, 46, 47. With each tick a developer cheers, high-fives or hits a desk bell. Dana sips coffee, outnumbered. | **VO:** "…and at work. But her team ships forty-seven updates a day." (office shot may need +0.5 s in the edit) Ding, ding, ding. |
-| 6 | 12.60–14.20 | 1.60 | CU laptop and hand | Dana presses Enter. The screen shows the Pentera Apps UI (built in post, Pentera Apps logo plus "Testing update 47"). | Key click. **VO:** "So now she has Pentera Apps." |
-| 7 | 14.20–19.20 | 5.00 | **WOW: push-in through the screen** | The camera flies into the laptop. The app appears as a **3D wireframe blueprint of a house**: thin glowing orange lines on clean white, like a CAD model. A swarm of small orange points flows in and tries every door, window and drawer at once; each spot it checks flashes and pins a neat orange note. As the points pass, the wireframe **materialises room by room into the real, finished dollhouse** (rooms labelled LOGIN, PAYMENT and PERMISSIONS in post). (User's idea, 21.12.) | Whoosh, playful chimes, music lifts. **VO:** "It breaks into every update first. Safely, on purpose, and shows exactly what to fix." |
-| 8 | 19.20–21.80 | 2.60 | WIDE, same house, golden hour | Dana walks up the path and unlocks the front door with a key. Walt, at the hedge with the hose again, lowers it. | Key in lock. **WALT:** "No window today?" |
-| 9 | 21.80–23.60 | 1.80 | MCU Dana on the porch | Small, satisfied half-smile. | **DANA:** "Pentera Apps has it covered." |
-| 10 | 23.60–25.56 | 1.96 | MEDIUM Walt, his own house | Walt looks at his own kitchen window, then tries to lift it, just checking. | **VO:** "Pentera Apps. Visit pentera.io." On-screen text in post: www.pentera.io. Music button on 25.50. |
+| 1 | 1.00–2.60 | 1.60 | **HOOK: MEDIUM on the window, slow push-in** | Only Dana's legs and white sneakers kicking out of the kitchen window (legs point frame-left). Her mug stands still at the far right of the sill, ~30 cm clear of her legs; never touched. | Window creak, sneaker scuffs, birdsong. No VO. |
+| 2 | 2.60–4.00 | 1.40 | **REACTION: dirty single, 85mm, rack focus** | Sneaker and mug edge soft in the foreground; Walt waist-up, whole face readable, acting beats (brows, eyes, head tilt, mouth opens and closes, slow blink). Hose hand drifts down. | Hose spray. No VO. |
+| 3 | 4.00–4.70 | 0.70 | INSERT, wet slippers | Slipper-height 50mm: the nozzle tilts down, water lands on his slippers, fabric darkens, small puddle; feet don't move. | Close water splatter. No VO. |
+| 4 | 4.70–6.90 | 2.20 | **PAYOFF: MCU Dana** | Empty window, Dana leans out on her forearms, turns only her head to Walt, line, small smile, picks up the mug without looking. | **DANA:** "Morning, Walt. Just checking." |
+| 5 | 6.90–8.70 | 1.80 | MEDIUM, garage | Dana lifts the garage door 5 cm, two rattles, nods. | Rattle. **VO:** "Dana is an AppSec engineer." |
+| 6 | 8.70–10.40 | 1.70 | LOW, dog door | Arm through the flap; Biscuit lifts his head, ears perk, slow tilt, stays lying. | Flap clack. **VO:** "She checks every way in… at home," |
+| 7 | 10.40–13.40 | 3.00 | WIDE office | Counter 45, 46, 47; a cheer per tick; Dana outnumbered. | **VO:** "…and at work. But her team ships forty-seven updates a day." Ding ×3. |
+| 8 | 13.40–15.00 | 1.60 | CU laptop and hand | Enter; Pentera Apps UI (post), "Testing update 47". | Key click. **VO:** "So now she has Pentera Apps." (may spill 0.3 s into 9) |
+| 9 | 15.00–19.00 | 4.00 | **WOW: 3D wireframe house** | Orange wireframe, points test every door and window, materialises into the dollhouse (LOGIN, PAYMENT, PERMISSIONS). | Whoosh, chimes, music lifts. **VO:** "It breaks into every update first. Safely, on purpose," |
+| 10 | 19.00–21.40 | 2.40 | WIDE, golden hour | Dana walks up and unlocks the front door with a normal key ring; Walt at the hedge lowers the hose. | **VO:** "…and shows exactly what to fix." then **WALT:** "No window today?" (tightest spot: +0.5 s here, −0.5 s from 9 if needed) |
+| 11 | 21.40–23.00 | 1.60 | MCU Dana on the porch | Small satisfied half-smile. | **DANA:** "Pentera Apps has it covered." |
+| 12 | 23.00–25.56 | 2.56 | MEDIUM Walt, his own house | Walt tries his own kitchen window, just checking. | **VO:** "Visit pentera.io." On screen: www.pentera.io. Music button 25.50. |
 | — | 25.56–30.00 | 4.44 | Official outro | `PenteraApps_Outro.mov`, unaltered, with its own audio. | — |
 
-Word count: VO about 45 words, dialogue 9 words. Speed is about 2.7 words/s across the VO beats, which is comfortable.
+Timeline v2 LOCKED 21.12 (user). Clip A is generated at 10 s and trimmed to 9.40 s in the edit. Word count: VO about 43 words, dialogue 9 words. Speed is about 2.7 words/s across the VO beats, which is comfortable.
 "Pentera Apps" appears 6 times: logo, VO ×3, Dana's line, laptop UI, plus the outro.
 
 ### Brief checklist
@@ -188,7 +189,7 @@ She checks every way in… at home, and at work.
 But her team ships forty-seven updates a day.
 So now she has Pentera Apps.
 It breaks into every update first. Safely, on purpose, and shows exactly what to fix.
-Pentera Apps. Visit pentera.io.
+Visit pentera.io.
 ```
 Say "AppSec" as "app-sec", "Pentera" as "pen-TEH-ra", and "pentera.io" as "pentera dot I-O".
 
