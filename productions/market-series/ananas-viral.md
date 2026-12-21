@@ -139,3 +139,9 @@ NO: no dialogue, no lip movement, no text or numbers anywhere, no letters on the
 
 Total 18 s, 11 shots.
 ```
+
+## 21.12 – Clip A v1 generated
+- Gen 6b292e5b85df6b7d89a1746c, Seedance 2.5 480p-draft, 18 s, 9:16. Cost 414 cr (= quote). exports/market-series/ananas/clipA_v1.mp4 (+ _phone).
+- Cuts: 1.46, 2.88, 3.71, 5.42, 7.63, 10.58, 12.29, 14.33, 15.88, 17.04.
+- Good: phone hook + crack, eye twitch, throw + point, pigeon landing and eye-roll, hazard board falls with sneakers out, tomato+cucumber witnesses, tears CU, Grandpa Onion head shake.
+- Problems: shot 5 shoppers are HUMANS (and human silhouettes in background of 6–7); juggling shows 5 onions and no clear squash; the sign is the hazard board from the poses sheet (fine). STT: one "Hmm." and model-added instrumental music → replace audio bed in the edit.
