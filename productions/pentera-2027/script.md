@@ -1,0 +1,193 @@
+# Old Habits — Pentera Apps, 30 s (AdArena Big Game challenge)
+
+Status: script v1, 21.12.2026. Nothing generated yet.
+Specs: 1920x1080, 16:9, **25 fps**, exactly 30.00 s = 25.56 s story + 4.44 s official outro (unaltered).
+Deadline: Wed 30.12.2026 23:59 IST.
+
+## Logline
+Dana, an AppSec engineer, is so used to breaking in first that she breaks into her own house every morning.
+At work her team ships faster than she can check, so Pentera Apps now breaks into every update first.
+That evening, for the first time, she uses the key.
+
+## The one idea (lay viewer, first 5 s)
+A woman climbing into her own kitchen window, saying "Just checking". You break in first to keep it safe.
+
+## Cast (all adults, original faces, no likeness of real people)
+- **Dana** (mid-30s). Warm brown skin, dark curly hair in a low bun, round tortoiseshell glasses, mustard cardigan over a white tee, dark jeans, white sneakers, plain blue lanyard with a blank badge (no logo). Calm, precise, deadpan. Never flustered.
+- **Walt** (about 65), the neighbour. White moustache, bald on top, plaid flannel bathrobe over a polo shirt, slippers, green garden hose. Kind, puzzled, says little.
+- **Biscuit**, Dana's golden retriever. Unimpressed.
+- **Three developers** (25–40), casual: a denim shirt, a striped sweater, a T-shirt. **No hoodies.**
+
+Voices:
+- Dana: native Seedance English, dry and level, American.
+- Walt: native Seedance English, warm gravel, American.
+- Narrator: ElevenLabs, on the user's paid plan. An original library or designed voice, never a clone. Warm, confident and amused, like a friendly late-night host who is not doing a bit.
+
+## Locations
+- **Dana's house.** A sunny American suburb, pale-blue clapboard house, white trim, kitchen window beside the side path, attached garage with a white roll-up door, dog door in the back door, small front porch, neat lawn. Walt's yellow house next door, low hedge between them.
+  - Morning light: 8 am, soft and clean.
+  - Evening light: golden hour.
+- **The office.** A bright, airy open-plan office with plants, light wood, big windows and daylight. It has one large wall screen. **No dark room and no code rain.**
+
+## Look
+- Bright, warm, slightly heightened sitcom-cinema look, deadpan symmetrical framing. Think "premium comedy commercial".
+- Shot on ARRI Alexa 35 with Cooke S4 lenses, light and clean grade.
+- Brand-orange accents (cardigan mustard sits next to it, the house light swarm is orange).
+- No green-matrix screens, no hoods, no darkness, no alarms, no breach drama.
+
+## Timeline (25 fps; story 0.00–25.56, outro 25.56–30.00)
+
+| # | Time | Dur | Shot | Picture | Sound / words |
+|---|------|-----|------|---------|---------------|
+| 0 | 0.00–1.00 | 1.00 | Logo card | Supplied Pentera Apps logo (black@4x on warm off-white, or white@4x on the outro's orange, colour sampled from the outro). Centre, unaltered, simple cut in and out. | Soft "pop" tick; music starts on the cut |
+| 1 | 1.00–4.40 | 3.40 | WIDE, static, symmetrical | Sunny morning. Dana is halfway through her own kitchen window, legs and sneakers sticking out, travel mug balanced on the sill. In the foreground, Walt is watering his lawn and freezes. The hose keeps running onto his slippers. | Birds, hose spray, window creak. No dialogue. |
+| 2 | 4.40–6.60 | 2.20 | MCU Dana, half inside the window | She turns her head to Walt, unhurried. | **DANA:** "Morning, Walt. Just checking." |
+| 3 | 6.60–8.20 | 1.60 | MEDIUM, garage | Dana lifts the garage door a few centimetres, rattles it, nods. | **VO:** "Dana is an AppSec engineer." |
+| 4 | 8.20–9.80 | 1.60 | LOW, back door | Dana's arm reaches in through the dog door. Inside, Biscuit lies on the mat and watches the arm, unimpressed. | Flap clack. **VO:** "She breaks into her company's apps…" |
+| 5 | 9.80–12.60 | 2.80 | WIDE office, Dana at desk | The wall screen counter (added in post) ticks up: UPDATES TODAY 45, 46, 47. With each tick a developer cheers, high-fives or hits a desk bell. Dana sips coffee, outnumbered. | **VO:** "…before anyone else can. But her team ships forty-seven updates a day." Ding, ding, ding. |
+| 6 | 12.60–14.20 | 1.60 | CU laptop and hand | Dana presses Enter. The screen shows the Pentera Apps UI (built in post, Pentera Apps logo plus "Testing update 47"). | Key click. **VO:** "So now she has Pentera Apps." |
+| 7 | 14.20–19.20 | 5.00 | **WOW: push-in through the screen** | The camera flies into the laptop. The app becomes a bright miniature house, cut away like a dollhouse, with rooms labelled LOGIN, PAYMENT and PERMISSIONS (labels in post). A swarm of small warm-orange lights flows through it and tries every door, window and drawer at once. Each spot it gets through flashes and pins a neat orange note: "Found. Here's how to fix it." | Whoosh, playful chimes, music lifts. **VO:** "It breaks into every update first. Safely, on purpose, and shows exactly what to fix." |
+| 8 | 19.20–21.80 | 2.60 | WIDE, same house, golden hour | Dana walks up the path and unlocks the front door with a key. Walt, at the hedge with the hose again, lowers it. | Key in lock. **WALT:** "No window today?" |
+| 9 | 21.80–23.60 | 1.80 | MCU Dana on the porch | Small, satisfied half-smile. | **DANA:** "Pentera Apps has it covered." |
+| 10 | 23.60–25.56 | 1.96 | MEDIUM Walt, his own house | Walt looks at his own kitchen window, then tries to lift it, just checking. | **VO:** "Pentera Apps. Visit pentera.io." On-screen text in post: www.pentera.io. Music button on 25.50. |
+| — | 25.56–30.00 | 4.44 | Official outro | `PenteraApps_Outro.mov`, unaltered, with its own audio. | — |
+
+Word count: VO about 45 words, dialogue 9 words. Speed is about 2.7 words/s across the VO beats, which is comfortable.
+"Pentera Apps" appears 6 times: logo, VO ×3, Dana's line, laptop UI, plus the outro.
+
+### Brief checklist
+- Logo at the start: yes. Name throughout: yes. Spoken CTA plus www.pentera.io: yes.
+- AppSec engineer is the hero, and the film makes her feel seen: yes. Message: FAST (47 a day) + SMART (breaks in like an attacker, safely).
+- Small story with beginning, middle and end, plus a callback (window → key, Walt now checks his own).
+- Forbidden list: no league or event words, no brands, no hoodies or dark rooms, no real attack technique, no doom, no "100% secure", all adults.
+
+## Generation plan
+
+Four Seedance 2.5 clips (elements, 16:9), each starting on approved frames. On-screen text (counter, UI, room labels, URL) is added in post, never generated.
+
+| Clip | Shots | Gen length | Notes |
+|------|-------|-----------|-------|
+| A Morning | 1–4 | 10 s | 4 shots, native Dana line |
+| B Office | 5–6 | 5 s | Screen left blank-white for the UI comp |
+| C Wow | 7 | 5 s | Start frame = laptop screen CU, end frame = dollhouse wide. If Seedance struggles, first-last-frame route. |
+| D Evening | 8–10 | 7 s | Native Walt and Dana lines |
+
+Then: 24→25 fps conform (pitch-safe, `setpts` + `atempo`), Bytedance upscale to 1080p, grade, text comps, VO, SFX, music, mix to broadcast loudness, append the outro, and check the total is exactly 30.00 s.
+
+### Cost estimate (Kolbo credits; ask before every step)
+| Item | Credits |
+|------|---------|
+| Key frames, about 11 stills × about 9 | ~100 |
+| Seedance 480p draft, 27 s × ~23 | ~620 |
+| Retake reserve (about 40%) | ~250 |
+| Bytedance upscale to 1080p, about 27 s (last time ~2.1 cr/s) | ~60 |
+| **Total** | **~1,030** |
+
+VO, SFX and music are on the user's own ElevenLabs plan (no Kolbo credits).
+
+### Open checks before submission
+- Kolbo and ElevenLabs terms: commercial use including TV. Save dated copies, and keep a tool and plan log until 5 Jan.
+- Run STT on music and SFX (no stray words).
+
+## Prompts
+
+### Character and location sheets (the user makes these)
+
+**Dana sheet:**
+> Character reference sheet, white background, five views (front, 3/4 left, profile, back, 3/4 right) plus a head close-up row with three expressions: neutral deadpan, one eyebrow raised, small satisfied half-smile. A woman in her mid-30s, warm brown skin, dark curly hair in a low bun, round tortoiseshell glasses, mustard cardigan over a plain white tee, dark straight jeans, white sneakers, plain blue lanyard with a blank white badge. Calm, precise posture. Photorealistic, soft even studio light, 85mm look, true skin texture, no logos, no text.
+
+**Walt sheet:**
+> Character reference sheet, white background, five views plus a head close-up row with three expressions: neutral, puzzled squint, mild surprise. A man about 65, white moustache, bald on top with short white sides, friendly lined face, red-and-green plaid flannel bathrobe over a navy polo shirt, khaki trousers, brown slippers, holding a green garden hose with a spray nozzle. Photorealistic, soft even studio light, no logos, no text.
+
+**Biscuit sheet:**
+> Reference sheet of an adult golden retriever, front, side, lying down on a mat, and a head close-up with a flat, unimpressed look. Photorealistic, white background.
+
+**House location sheet (morning and evening):**
+> Location reference, two panels. A sunny American suburban street. A pale-blue clapboard single-storey house with white trim. A kitchen window beside a side path, an attached garage with a white roll-up door, a small front porch with two steps, and a neat lawn. Next door on the left is a yellow house, with a low boxwood hedge between them. Panel 1 is morning at 8 am, soft clean light. Panel 2 is the same angle at golden hour, warm low sun. Photorealistic, 35mm, no people, no text, no logos.
+
+**Office location:**
+> Bright airy open-plan tech office in daylight, big windows, plants, light oak desks, white walls, one large blank white wall screen, pastel chairs. Cheerful and calm. Photorealistic, 24mm, no people, no logos, no text, nothing dark.
+
+### Key frames (16:9, 1920x1080; refs: @Dana, @Walt, @Biscuit, house, office)
+
+Global line for every frame:
+> Photorealistic premium comedy commercial still, ARRI Alexa 35, Cooke S4 lenses, bright clean natural light, gentle warm grade, deadpan symmetrical composition, 16:9. No text, no logos, no hoods, nothing dark.
+
+- **F01 (shot 1):** Wide static symmetrical, 32mm, eye level from Walt's lawn. Dana (@Dana) is halfway through the open kitchen window of the pale-blue house. Her legs and white sneakers stick out, and a travel mug sits on the sill. In the foreground left, Walt (@Walt) in his bathrobe holds the running garden hose, frozen mid-step. Water pools on his slippers. 8 am sun. ACTING TASK: Walt has just seen her and is deciding whether to say something. No dialogue, lips closed.
+- **F02 (shot 2):** MCU, 50mm, from outside the window. Dana's upper body is inside the window frame, head turned back toward camera-left, glasses catching the sun, one hand on the sill. ACTING TASK: she greets a neighbour as if this is the most normal thing in the world.
+- **F03 (shot 3):** Medium, 40mm. Dana is crouched at the white garage door, lifting its bottom edge a few centimetres with two fingers and listening to it. ACTING TASK: she tests whether it gives. No dialogue, lips closed.
+- **F04 (shot 4):** Low angle inside the kitchen, 28mm at floor level. Dana's arm in the mustard sleeve reaches through the dog door. In the foreground, Biscuit (@Biscuit) lies on a mat and looks at the arm, deeply unimpressed. Morning light on the floor.
+- **F05 (shot 5):** Wide, 28mm, the bright office. Background: the large blank white wall screen. Midground: three developers cheering, one with a high-five and one tapping a desk bell. Foreground right: Dana at her desk, coffee mug raised to her lips, looking at the wall screen. ACTING TASK: she counts how many more she now has to check. No dialogue, lips closed.
+- **F06 (shot 6):** Close-up, 65mm. Dana's index finger presses Enter on a silver laptop. The screen is blank bright white (UI added later). Soft daylight.
+- **F07 (shot 7 end frame):** A bright miniature dollhouse-cutaway of a modern house floating in clean white space, three rooms visible with doors, windows and drawers. A swarm of small glowing warm-orange lights flows through it, some passing through a window, one opening a drawer, small orange sticky notes pinned where they got in. Playful, clean, precise. Tilt-shift macro look, 100mm.
+- **F08 (shot 8):** Wide, the same framing as F01 at golden hour. Dana walks up the path to the front porch, key in hand. Walt at the hedge with the hose, lowering it. ACTING TASK: Walt notices she is using the door.
+- **F09 (shot 9):** MCU on the porch, 50mm, golden backlight. Dana half-turned to Walt, key in the open door. ACTING TASK: she tells him, quietly proud, that it is handled.
+- **F10 (shot 10):** Medium, 40mm. Walt at his own yellow house, hose dropped, both hands under his kitchen window sash, lifting it slightly. He looks over his shoulder at camera-left. ACTING TASK: he checks his own window and hopes nobody sees. No dialogue, lips closed.
+
+### Seedance clip prompts (format: Total, GLOBAL LOOK, CAST, LOCATION, CONTINUITY, SHOT blocks, AUDIO, Total)
+
+**Clip A, Morning (10 s, 4 shots), refs: @Image1 F01, @Image2 F02, @Image3 F03, @Image4 F04**
+```
+Total 10 s, 4 shots, 16:9.
+[GLOBAL LOOK] Photorealistic premium comedy commercial, ARRI Alexa 35, Cooke S4, bright 8 am suburban sun, clean warm grade, deadpan locked-off framing.
+[CAST] DANA (@Image1, @Image2): mid-30s woman, curly bun, round tortoiseshell glasses, mustard cardigan, lanyard. VOICE: dry, level, American, unhurried. WALT (@Image1): 65, white moustache, plaid bathrobe, garden hose. VOICE: none in this clip. BISCUIT (@Image4): golden retriever.
+[LOCATION] Pale-blue clapboard house, side kitchen window, white garage door, back door with dog door; Walt's yellow house and hedge next door.
+[CONTINUITY] Same morning light and wardrobe in every shot. Hose water keeps running in shot 1.
+SHOT 1 — 0.0–3.4 s: Start exactly on @Image1. Locked-off wide. Dana's legs wiggle once as she pulls herself further in through the window. Walt stays frozen; the hose keeps spraying onto his slippers. Walt: no dialogue, lips closed.
+SHOT 2 — 3.4–5.6 s: Start exactly on @Image2. MCU. Dana turns her head to Walt and says, calm and matter-of-fact: "Morning, Walt. Just checking." Then she slides out of frame inside.
+SHOT 3 — 5.6–7.2 s: Start exactly on @Image3. Dana lifts the garage door edge a few centimetres, it rattles, she lets it drop and gives one small nod. No dialogue, lips closed.
+SHOT 4 — 7.2–8.8 s (hold to 10 s): Start exactly on @Image4. Dana's arm pats around through the dog door. Biscuit watches the hand, blinks once, does not get up.
+[AUDIO] Birdsong, hose spray, window creak, garage rattle, dog-door flap clack. Only spoken line: Dana's, in shot 2. No music.
+Total 10 s.
+```
+
+**Clip B, Office (5 s), refs: @Image1 F05, @Image2 F06**
+```
+Total 5 s, 2 shots, 16:9.
+[GLOBAL LOOK] Same as the campaign: bright daylight office, clean warm grade.
+[CAST] DANA (@Image1): as before. THREE DEVELOPERS (@Image1): casual shirts and sweaters, no hoodies.
+[LOCATION] Bright open-plan office, large blank white wall screen (keep it blank white, no text).
+[CONTINUITY] The wall screen and laptop screen stay plain white for the whole clip.
+SHOT 1 — 0.0–2.8 s: Start exactly on @Image1. Locked wide. Three quick celebrations in the background, a high-five, a desk-bell tap, a fist pump, each about a second apart. Dana sips her coffee and slowly lowers the mug. No dialogue, lips closed.
+SHOT 2 — 2.8–5.0 s: Start exactly on @Image2. Dana's finger presses Enter firmly once. Slight push-in toward the white screen.
+[AUDIO] Office murmur, three small cheers, desk bell, a single key click. No speech, no music.
+Total 5 s.
+```
+
+**Clip C, Wow (5 s), first-last frame: start F06 screen CU, end F07**
+```
+Total 5 s, one continuous shot, 16:9.
+Start exactly on @Image1, end exactly on @Image2.
+Continuous fast-to-smooth push-in through the white laptop screen; the white becomes clean bright space and a miniature cut-away house assembles around the camera. A swarm of small warm-orange glowing lights pours in and checks every door, window and drawer at once; where one gets through, a tiny orange note pins itself. Ends on the full dollhouse wide.
+Bright, playful, precise; no dark, no code, no red alarms.
+[AUDIO] Whoosh, light glassy chimes. No speech.
+Total 5 s.
+```
+
+**Clip D, Evening (7 s, 3 shots), refs: @Image1 F08, @Image2 F09, @Image3 F10**
+```
+Total 7 s, 3 shots, 16:9.
+[GLOBAL LOOK] Same campaign look, golden-hour warm sun.
+[CAST] DANA (@Image1, @Image2): as before. VOICE: dry, level, American. WALT (@Image1, @Image3): as before. VOICE: warm, gravelly, curious, American.
+[LOCATION] Same pale-blue house and yellow house next door, golden hour.
+[CONTINUITY] Same framing in shot 1 as the morning wide. Dana carries a key.
+SHOT 1 — 0.0–2.6 s: Start exactly on @Image1. Dana walks up the path and turns the key in the front door. Walt lowers his hose and asks, genuinely curious: "No window today?"
+SHOT 2 — 2.6–4.4 s: Start exactly on @Image2. Dana half-turns to Walt and says, quietly proud: "Pentera Apps has it covered." She steps inside.
+SHOT 3 — 4.4–7.0 s: Start exactly on @Image3. Walt, at his own house, glances around, then lifts his kitchen window a few centimetres to test it. No dialogue, lips closed.
+[AUDIO] Evening birds, key in lock, door click, window sash slide. Only the two spoken lines. No music.
+Total 7 s.
+```
+
+## VO script (ElevenLabs, recorded as one take then cut)
+```
+Dana is an AppSec engineer.
+She breaks into her company's apps before anyone else can.
+But her team ships forty-seven updates a day.
+So now she has Pentera Apps.
+It breaks into every update first. Safely, on purpose, and shows exactly what to fix.
+Pentera Apps. Visit pentera.io.
+```
+Say "AppSec" as "app-sec", "Pentera" as "pen-TEH-ra", and "pentera.io" as "pentera dot I-O".
+
+## Music
+Light, confident comedy groove at about 100 BPM: plucked bass, brushed kit, muted guitar and a little glockenspiel. It lifts at 14.2 s (shot 7) and lands a clean button at 25.5 s before the outro. One ElevenLabs cue per section, then run STT on the result.
