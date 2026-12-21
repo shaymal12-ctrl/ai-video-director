@@ -194,3 +194,38 @@ Say "AppSec" as "app-sec", "Pentera" as "pen-TEH-ra", and "pentera.io" as "pente
 
 ## Music
 Light, confident comedy groove at about 100 BPM: plucked bass, brushed kit, muted guitar and a little glockenspiel. It lifts at 14.2 s (shot 7) and lands a clean button at 25.5 s before the outro. One ElevenLabs cue per section, then run STT on the result.
+
+## Clip A v2 – Seedance 2.5 prompt (draft, not run yet)
+
+References: @Image1 Dana sheet, @Image2 Walt sheet, @Image3 Biscuit sheet, @Image4 house sheet (morning), @Image5 F01h, @Image6 F01r, @Image7 F02e, @Image8 F03, @Image9 F04.
+
+```
+Total 10 s, 5 shots, 16:9, photoreal live-action TV commercial, dry suburban comedy.
+
+[GLOBAL LOOK] Shot on ARRI Alexa 35 with Cooke S4 primes, 24 fps, 180° shutter, real-time speed (no slow motion, no speed ramp). 8 am low sun from camera-left: warm soft key, cool sky fill, light haze in the air. Kodak 2383 print-film grade: warm skin, gentle contrast, creamy highlights, fine grain. Shallow depth of field on close shots.
+
+[CAST]
+Dana = @Image1 exactly (face, hair, dark jeans, white sneakers). Calm AppSec engineer, early 30s. VOICE: warm, dry, quiet, unhurried American English.
+Walt = @Image2 exactly (face, build, bathrobe, slippers). Retired neighbour, 60s. No dialogue.
+Biscuit = @Image3 exactly. The family dog. No barking.
+
+[LOCATION] @Image4 morning version: pale-blue clapboard house, white window frames, Walt's lawn to the LEFT of the kitchen window.
+
+[CONTINUITY] Walt is always frame-left of the window; Dana's legs point frame-left; Walt looks screen-right; Dana turns her head frame-left to him. The windowsill is empty: nothing stands on it. Same clothes and light in every shot.
+
+SHOT 1 – 0.0–2.0 s – HOOK. Start exactly on @Image5. Medium, 50mm, camera at sill height on the lawn, very slow dolly-in (about 5% over the shot). Only Dana's legs from mid-thigh down hang out of the open kitchen window, pointing frame-left. Beat 1 (0.0–0.8): the sneakers kick twice, small and alternating, toes scuffing the siding. Beat 2 (0.8–2.0): her hips slide inward over the sill, knees bend on the sill edge, the left leg then the right leg are drawn in, the white sneakers disappear last. The window frame, sash and siding stay perfectly still. No faces. No dialogue.
+
+SHOT 2 – 2.0–3.6 s – REACTION. Start exactly on @Image6. Dirty single, 85mm, camera beside the window at sill height looking across the lawn, locked off. Foreground right, out of focus: Dana's last sneaker sliding in over the sill. At 0.2 s the focus racks (0.4 s) to Walt, waist-up, left of centre, his whole face lit by the sun, eyeline screen-right just past the lens, at the window. ACTING TASK, small and real: his brows lift, then pull together; his eyes narrow as he tries to work out what he just saw, then widen; his head tilts slowly a few centimetres to his right and leans forward a little; his mouth opens slightly as if to say something and closes again with no word; one slow blink. His hand holding the hose drifts down and the water splashes over his slippers; he does not notice. No dialogue, no lip movement after the mouth closes.
+
+SHOT 3 – 3.6–6.2 s – PAYOFF. Start exactly on @Image7. MCU, 50mm, camera outside slightly below sill height, locked off. Beat 1 (0.0–0.5): the empty open window, the curtain inside stirs. Beat 2 (0.5–1.1): Dana rises into frame from inside the kitchen and leans out; both forearms land flat on the sill, her head ducks slightly under the raised sash. Beat 3 (1.1–2.6): only her head turns frame-left toward Walt; her body stays steady; calm and matter-of-fact she says: "Morning, Walt. Just checking." Then a small polite closed-mouth smile.
+
+SHOT 4 – 6.2–8.0 s – GARAGE. Start exactly on @Image8. Medium, 35mm, three-quarter angle, slow lateral track left to right. Beat 1: Dana grips the bottom handle of the closed garage door with both hands. Beat 2: she lifts it about 5 cm and gives two short rattles. Beat 3: she lowers it and gives one small satisfied nod. The door panels stay rigid and straight. No dialogue, lips closed.
+
+SHOT 5 – 8.0–10.0 s – DOG DOOR. Start exactly on @Image9. Low angle, 35mm, camera on the kitchen floor, locked off. Biscuit lies on the mat, chin on his paws. Beat 1 (0.0–0.6): the dog-door flap pushes in and Dana's arm reaches through up to the elbow, the hand patting the floor. Beat 2 (0.6–2.0): ACTING TASK for Biscuit, small and real: he lifts his head a few centimetres, ears perk forward, eyes follow the hand, a slow head tilt to one side, one slow blink. He stays lying down, does not get up, does not bark.
+
+[AUDIO] Birdsong and distant sprinkler throughout; window creak and sneaker scuffs (shot 1); hose spray and water on slippers (shot 2); Dana's line only (shot 3); garage door metal rattle (shot 4); dog-flap clack and the dog's soft nose-breath (shot 5). No music, no narration, no other voices.
+
+NO: no passing through walls, no floating, no rubber or extra limbs, no impossible joints, no jump cuts inside a shot, no objects appearing or morphing, no slow motion, no speed ramps, no exaggerated cartoon faces, no text or logos.
+
+Total 10 s, 5 shots.
+```
