@@ -52,3 +52,4 @@
 
 ## 21.12 – Concept switch: "The Royal Taster" chosen
 - User picked the castle concept from the first pitch (IDEAS.md). Script v1 in royal-taster.md. Dana's face and the office are reused; new sheets: Dana 1520, King, brass cook, great hall.
+- 21.12: hero is a NEW character, Maren (not Dana), face from the GPT look test. Brass cooks redesigned away from a famous film robot (pot head, clock chest, light slot).

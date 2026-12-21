@@ -5,7 +5,7 @@ Chosen by the user on 21.12 after dropping "Old Habits". Brief: brief.md. Messag
 **Logline:** In 1520 the royal taster must try every dish before the King eats, but the new brass kitchen turns out pies faster than she can chew. Match cut: today she is an AppSec engineer and her team ships 47 updates a day. Pentera Apps now tests every update first, and the King finally gets his pie.
 
 ## Cast (adults only)
-- **Dana** – same face as the existing Dana sheet (01_Dana). 1520: plain dark-green wool gown, linen coif, a silver tasting spoon on a chain. Today: her office look. Deadpan, competent, outnumbered.
+- **Maren** – NEW hero (user, 21.12: not Maren). Face from the GPT look test (exports/pentera/royal/look_test_gpt_01.png): early 30s, brown wavy hair, warm skin, expressive brows. 1520: dark-green wool gown, linen coif, silver tasting spoon on a chain. Today: office look (see sheet). Same face in both eras for the match cut. Deadpan, competent, outnumbered.
 - **The King** – 60s, round, kind, impatient; red velvet, small gold crown, napkin tucked in. Fictional, no real monarch.
 - **Brass cooks** – three identical brass clockwork automatons in white aprons, round faces with two glowing amber eyes, no text.
 - Office developers (reuse office sheet).
@@ -20,19 +20,19 @@ Chosen by the user on 21.12 after dropping "Old Habits". Brief: brief.md. Messag
 |---|------|------|---------|---------------|
 | 0 | 0.00–1.00 | Logo | Supplied logo, white@4x on #FF6500 | Pop, music starts |
 | 1 | 1.00–2.40 | **HOOK: ECU** | A brass mechanical hand slams a steaming pie onto oak – thunk – and a second, a third, in rhythm. No context. | Thunk ×3, clockwork whirr |
-| 2 | 2.40–3.80 | **REACTION: MCU Dana (1520)** | Cheeks full, spoon raised, mid-chew. ACTING: eyes slide right to the next pie landing, chewing slows, one slow blink, she swallows and dips the spoon again. | Chewing, thunk |
+| 2 | 2.40–3.80 | **REACTION: MCU Maren (1520)** | Cheeks full, spoon raised, mid-chew. ACTING: eyes slide right to the next pie landing, chewing slows, one slow blink, she swallows and dips the spoon again. | Chewing, thunk |
 | 3 | 3.80–6.60 | **PAYOFF: WIDE hall, crane up** | Reveal: three brass cooks firing pies down the endless table toward her; pies stack around her; at the far end the King taps his fork. | **KING:** "Is it safe yet?" **DANA** (mouth full): "Checking." |
-| 4 | 6.60–8.40 | MCU Dana, pie tower | Pies stacked above her head; she takes another bite without looking. | **VO:** "In 1520, the royal taster checked every dish by hand." |
-| 5 | 8.40–10.00 | **MATCH CUT** | She lowers the spoon → same framing, today: Dana lowers her coffee mug in the bright office. | **VO:** "Today, she's an AppSec engineer…" |
-| 6 | 10.00–12.80 | WIDE office | Wall counter 45, 46, 47; a cheer per tick; Dana outnumbered. | **VO:** "…and her team ships forty-seven updates a day." Ding ×3 |
+| 4 | 6.60–8.40 | MCU Maren, pie tower | Pies stacked above her head; she takes another bite without looking. | **VO:** "In 1520, the royal taster checked every dish by hand." |
+| 5 | 8.40–10.00 | **MATCH CUT** | She lowers the spoon → same framing, today: Maren lowers her coffee mug in the bright office. | **VO:** "Today, she's an AppSec engineer…" |
+| 6 | 10.00–12.80 | WIDE office | Wall counter 45, 46, 47; a cheer per tick; Maren outnumbered. | **VO:** "…and her team ships forty-seven updates a day." Ding ×3 |
 | 7 | 12.80–14.20 | CU laptop | Enter; Pentera Apps UI (post) "Testing update 47". | **VO:** "So now she has Pentera Apps." |
 | 8 | 14.20–19.00 | **WOW: digital banquet** | Camera flies into the screen: an endless white banquet of glowing silver cloches labelled LOGIN, PAYMENT, PERMISSIONS (post). A swarm of small orange lights lifts every cloche at once and tastes, like a sharp attacker would; one cloche flashes and pins an orange note "Fix this". | Whoosh, chimes. **VO:** "It tests every update first, like an attacker would. Safely. And shows exactly what to fix." |
-| 9 | 19.00–21.60 | WIDE hall, golden light | The King bites his pie, delighted. Dana sits for the first time, feet up, eating a pie of her own. | **KING:** "Who tasted this one?" |
-| 10 | 21.60–23.40 | MCU Dana | Small satisfied smile, mouth closed, then: | **DANA:** "Pentera Apps." |
+| 9 | 19.00–21.60 | WIDE hall, golden light | The King bites his pie, delighted. Maren sits for the first time, feet up, eating a pie of her own. | **KING:** "Who tasted this one?" |
+| 10 | 21.60–23.40 | MCU Maren | Small satisfied smile, mouth closed, then: | **DANA:** "Pentera Apps." |
 | 11 | 23.40–25.56 | MEDIUM brass cook | A brass cook sets down a pie wearing a tiny orange flag; it gives a polite bow. | **VO:** "Visit pentera.io." On screen www.pentera.io. Music button 25.50 |
 | — | 25.56–30.00 | Outro | Official, unaltered | — |
 
-"Pentera Apps": logo, VO ×2, Dana's line, laptop UI, outro.
+"Pentera Apps": logo, VO ×2, Maren's line, laptop UI, outro.
 
 ## Generation plan (refs = sheets only, per-second director prompts)
 - Clip A castle open (shots 1–4), 10 s
@@ -42,4 +42,4 @@ Chosen by the user on 21.12 after dropping "Old Habits". Brief: brief.md. Messag
 Estimate at 480p-draft: about 230 + 138 + 115 + 161 ≈ 644 cr, plus retakes. Balance before: about 1,410.
 
 ## Sheets needed (user makes in ChatGPT)
-Dana 1520 costume, the King, brass cook, great hall. Reuse: Dana, office.
+Maren (both eras on one sheet), the King, brass cook (original design, not a famous film robot), great hall. Reuse: office.
