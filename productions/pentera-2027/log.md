@@ -34,3 +34,9 @@
 - New line: "Dana is an AppSec engineer. She checks every way in… at home, and at work. But her team ships forty-seven updates a day." Replaces "She breaks into her company's apps before anyone else can."
 - Recorded with Chris (ElevenLabs, user's plan): exports/pentera/vo/vo_chris_v2.mp3, 23.7 s raw with pauses (cut to fit in the edit, as v1). STT word-perfect.
 - 21.12: full VO timeline v2 locked by the user (clip A trimmed to 9.4 s; final VO line is only "Visit pentera.io.").
+
+## 21.12 – Clip A v2 generated
+- Seedance 2.5 480p-draft, 10 s, 6 shots, refs = 4 sheets only, no start frames. Gen 6b29071669b5af85fa3a4d75. Cost 230 cr (= quote).
+- exports/pentera/video/clipA_v2.mp4 (+ _phone). Cuts at 1.50, 2.88, 4.04, 6.50, 8.04 (6 shots as planned).
+- STT: "Morning, Walt. Just checking." word-perfect at 5.00–6.2 s.
+- QC: mug stays still, legs don't touch it; Walt reads puzzled (frown, head); legs rest horizontally on the sill rather than kicking out and are not drawn in before the cut; insert water hits the grass next to the slippers (trousers wet, slippers barely); garage lift is small; dog-door arm reaches the floor (slightly long); Biscuit lifts his head, stays lying.
