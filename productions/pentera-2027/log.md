@@ -45,3 +45,4 @@
 - Seedance 2.5 480p-draft, 4 s, 1 shot, refs Dana + house sheets. Gen 6b290973bba665b6664694b7. Cost 92 cr (= quote). (First submit was refused for a stray @Image4 tag; no charge.)
 - exports/pentera/video/hook_v3.mp4. Legs stick out perpendicular to the wall, kick, then slide in; mug untouched. Light is hazier/more backlit than clip A: match in the grade.
 - Day spend on Pentera clips: 230 + 92.
+- 21.12: rough cut of the opening (logo + hook_v3 + clip A v2 shots + VO v2): exports/pentera/edit/clipA_cut_v1_phone.mp4, 11.4 s. VO 'at home,' runs ~0.6 s past the dog shot (lands on the office cut in the full edit).
