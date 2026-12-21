@@ -40,3 +40,8 @@
 - exports/pentera/video/clipA_v2.mp4 (+ _phone). Cuts at 1.50, 2.88, 4.04, 6.50, 8.04 (6 shots as planned).
 - STT: "Morning, Walt. Just checking." word-perfect at 5.00–6.2 s.
 - QC: mug stays still, legs don't touch it; Walt reads puzzled (frown, head); legs rest horizontally on the sill rather than kicking out and are not drawn in before the cut; insert water hits the grass next to the slippers (trousers wet, slippers barely); garage lift is small; dog-door arm reaches the floor (slightly long); Biscuit lifts his head, stays lying.
+
+## 21.12 – Hook retake (user: legs must stick OUT of the window, not lie along the sill)
+- Seedance 2.5 480p-draft, 4 s, 1 shot, refs Dana + house sheets. Gen 6b290973bba665b6664694b7. Cost 92 cr (= quote). (First submit was refused for a stray @Image4 tag; no charge.)
+- exports/pentera/video/hook_v3.mp4. Legs stick out perpendicular to the wall, kick, then slide in; mug untouched. Light is hazier/more backlit than clip A: match in the grade.
+- Day spend on Pentera clips: 230 + 92.
