@@ -101,3 +101,41 @@
 - הטקסט היחיד על המסך: מונה הצפיות והלבבות בטלפון (פוסט), ובסוף 🍍👑.
 - בכל פרומפט: "No dialogue, no voices, no speech, no narration, lips closed." צחוק הקהל בשוט 18 הוא צחוק בלבד, בלי מילים.
 - בדיקת STT על הסאונד של כל קליפ ועל המוזיקה, כדי לתפוס מילים שהמודל הכניס בטעות. אם יש מילים: להשתיק את הסאונד של הקליפ ולבנות סאונד מאפקטים.
+
+## Kolbo
+- Project: Nana Banana — The Fruit Market `6b27b89f7c8fecd9b618cac6`.
+- Refs (uploaded 21.12): @Image1 ananas-sheet, @Image2 ananas-viral-poses-sheet, @Image3 saba-batzal-sheet, @Image4 pigeon-sheet, @Image5 market-crowd-sheet, @Image6 supporting-cast-notext (Hebrew caption cropped off). URLs in exports/market-series/refs_urls.txt.
+
+## Clip A prompt (shots 1–11, 18 s, 9:16) – draft
+```
+Total 18 s, 11 shots, 9:16 vertical, premium 3D animated comedy short, Pixar-quality stylised realism, NO dialogue.
+
+[GLOBAL LOOK] Virtual camera like an ARRI Alexa 35 with Cooke primes, 24 fps, real-time speed. A sunny open-air Mediterranean fruit-and-vegetable market at late morning: striped awnings, wooden crates of fruit, stone paving, warm sun from frame-left, soft bounce, gentle haze, rich saturated warm colours, shallow depth of field on close shots. Fruit and vegetable characters are the only people in this world.
+
+[CAST]
+Pineapple = @Image1 exactly: pineapple head with green crown, purple sunglasses pushed up on the crown, green t-shirt, thin silver chain, light jeans, cream sneakers, black smartwatch. His poses and props match @Image2 (cracked phone, pointing at himself, gold chain pose, the sign, onion juggling).
+Grandpa Onion = @Image3 exactly: onion head, round glasses, white moustache, cream shirt, brown vest and apron, works a vegetable stall.
+The pigeon = @Image4 exactly: grey city pigeon with green-purple neck.
+Shoppers = @Image5 style: tomato, cucumber, lemon, chili, eggplant characters.
+Witness couple = @Image6: the tomato lady in the red polka-dot dress and the cucumber man in the cream shirt, suspenders and brown trousers.
+
+[CONTINUITY] The Pineapple's crown and sunglasses stay identical in every shot. Same market, same light. Everyone's lips stay closed: no talking anywhere.
+
+SHOT 1 – 0.0–1.2 s – HOOK, ECU phone screen. A smartphone held vertically fills the frame, its screen a plain glowing light-blue social-video screen with no readable text. The Pineapple's orange textured fingertip taps the screen once, twice, harder. Locked off, 100mm macro.
+SHOT 2 – 1.2–2.4 s – MCU Pineapple, 50mm, eye level, locked off. ACTING TASK: he tries to stay calm and fails: his jaw clenches, his left eye twitches twice, his nostrils flare, his lips stay pressed shut.
+SHOT 3 – 2.4–3.2 s – ECU the same phone screen. His fingertip taps a fourth time, hard; one crack line shoots across the glass. 
+SHOT 4 – 3.2–5.0 s – MEDIUM, 35mm, market aisle behind him. Beat 1 (0.0–0.6): his right hand flicks the phone backward over his shoulder without looking; it drops out of frame into a wooden crate of bananas behind him. Beat 2 (0.6–1.8): he turns square to the camera, points both index fingers at his own chest and gives one firm nod: today is the day.
+SHOT 5 – 5.0–7.4 s – ATTEMPT 1, WIDE, 28mm, centre of the busy market aisle. He drops the sunglasses onto his eyes, a thick gold chain on his chest, arms crossed, chin up, a superstar pose, standing still. Fruit and vegetable shoppers walk past on both sides carrying bags; nobody looks at him.
+SHOT 6 – 7.4–8.8 s – MCU, 50mm, locked off. The pigeon flutters down and lands softly on top of his crown and settles. ACTING TASK: he pretends this was planned: his body does not move at all, only his eyes roll slowly upward toward the pigeon.
+SHOT 7 – 8.8–11.2 s – ATTEMPT 2, MEDIUM, 35mm. He holds up a huge cardboard sign on a wooden stick with a big plain arrow pointing down at himself (no words on the sign). Beat 1: a breeze catches the sign; it tilts slowly backward. Beat 2: it falls forward fast and flat onto him, covering him completely; only his two cream sneakers stick out from under it. He stays where he stood.
+SHOT 8 – 11.2–12.6 s – WITNESSES, MEDIUM two-shot, 50mm. The tomato lady and the cucumber man from @Image6 stop, look down at the sign with the sneakers sticking out, look at each other, and walk on without a word. Lips closed.
+SHOT 9 – 12.6–15.4 s – ATTEMPT 3, MEDIUM, 35mm. He juggles three brown onions in a low steady arc, confident, sunglasses on the crown. The third onion lands in his right hand and his fingers close on it too hard: the onion squashes and a small puff of pale onion mist rises into his face. The onions never change shape in the air and never vanish.
+SHOT 10 – 15.4–16.6 s – CU Pineapple, 85mm. ACTING TASK: he tries to stay cool and his eyes refuse: they fill with water, one tear rolls down, his lower lip trembles, mouth closed.
+SHOT 11 – 16.6–18.0 s – Grandpa Onion behind his vegetable stall in the background, 50mm, slight push-in. ACTING TASK: he has seen this before: he shakes his head slowly twice and rolls his eyes, mouth closed.
+
+[AUDIO] Light market ambience throughout (crates, distant footsteps, birds), NO voices, NO speech, NO words, NO crowd talking. Shot 1 and 3: crisp screen taps; shot 3: glass crack. Shot 4: soft thud into bananas. Shot 6: wing flutter. Shot 7: whoosh and a muffled cardboard thump. Shot 9: soft onion catches, a squish. No music (music is added in the edit).
+
+NO: no dialogue, no lip movement, no text or numbers anywhere, no letters on the sign or phone, no extra limbs, no rubber limbs, no floating, no objects morphing, no slow motion, no speed ramps, no jump cuts inside a shot, no human people.
+
+Total 18 s, 11 shots.
+```
