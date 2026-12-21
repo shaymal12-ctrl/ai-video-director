@@ -225,3 +225,7 @@ Beats: 0-3 close-up, a mother's hand tightens a child's backpack strap ("Mom was
 Strong: a human action in the first second; the repeated gesture across generations; quiet, warm, restrained; the end card is exactly as the brief asks.
 Weak: three places (school, station, tower) instead of one; the pool is moved to the roof and the facade is invented (a brief violation); "Then I understood" is vague; no sound design.
 Lesson: the gesture rhyme (the same small hand action at the start and the payoff) is the cheapest way to make an emotional story read without dialogue.
+
+## Our own result: Guardio Creative Challenge (21.12.2026)
+- 414 submissions, 60 winners. **"Scammers Anonymous" won #55 ($100 Kolbo AI credits, +25 XP).** The other three entries (Gone Phishing, Stranger Danger 2.0, The Voice) did not place in what we saw.
+- What won for us: POV swap onto the villains, deadpan support-group comedy, a line that sells the whole idea in one breath ("Hi, I'm Kevin… and I used to be a bank."), the brand as the reason they failed. Lesson: the funny, character-led angle beat the emotional and the pun-based angles.
