@@ -22,6 +22,7 @@ Voices:
 - Dana: native Seedance English, dry and level, American.
 - Walt: native Seedance English, warm gravel, American.
 - Narrator: ElevenLabs, on the user's paid plan. An original library or designed voice, never a clone. Warm, confident and amused, like a friendly late-night host who is not doing a bit.
+  Chosen: **Chris** (premade, iP95p4xoKVk53GoZ742B), take exports/pentera/vo/vo_chris.mp3.
 
 ## Locations
 - **Dana's house.** A sunny American suburb, pale-blue clapboard house, white trim, kitchen window beside the side path, attached garage with a white roll-up door, dog door in the back door, small front porch, neat lawn. Walt's yellow house next door, low hedge between them.
