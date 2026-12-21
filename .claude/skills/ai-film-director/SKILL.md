@@ -99,6 +99,22 @@ Source: `.claude/skills/kolbo` (v0.9.53). Read `references/filmmaking/directing-
    - **Reveal the wide only after the hook** (or not at all), as a punctuation or a callback frame, never as shot 1.
    - **Each shot is the answer to the last one and asks the next question.** That chain (detail, reaction, payoff, new question) is the coverage for every comedy beat.
    - **Write the shot list this way before any frame is made.** Show it to the user in this form: shot size, what the viewer wonders, what answers it.
+   - **Physical actions are choreographed, not named (user, 21.12.2026).** Models fail on body moves such as climbing through a window, sitting down, standing up, or picking something up. They produce weird, cringe, unrelated motion. So:
+     - Never write "she climbs out". Break the move into 2–4 beats, each with:
+       - the contact points: which hand or foot is on what;
+       - where the weight is;
+       - the direction and speed (slow, steady);
+       - what stays still (the sash, the mug, the camera).
+     - Write the start pose and the end pose explicitly. When possible, lock both with a start frame and a matching end frame.
+     - Pick the simplest physically true version of the gag, and hide the hardest part in a cut. Example: the legs disappear inside, cut, then she leans back out through the window. Do not have her reverse out on camera.
+     - Add a NO list:
+       - no teleporting or sliding through walls;
+       - no rubber limbs, extra arms or bending at impossible joints;
+       - no floating;
+       - no jump-cut inside the shot;
+       - no object morphing;
+       - no speed-ramp.
+     - Keep a body move to 2 seconds or less per shot.
    - **Self-check before showing a shot list:**
      - Would shot 1 stop a scroll with the sound off?
      - Is there a reaction shot for every gag?
