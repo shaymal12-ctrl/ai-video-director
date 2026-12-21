@@ -18,3 +18,7 @@
 - Clip A (morning, 4 shots, 10 s) Seedance 2.5 480p-draft, gen 6b28fa6063d977ea218fd65b, session 6b28fa5fa94192a0c418da9c, **230 cr** (as quoted). exports/pentera/video/clipA_v1.mp4 (854x480, 24 fps). STT: "Morning, Walt. Just checking." word-perfect (3.14–4.6 s). Shot 1 came out slightly tighter than F01 (the wide is cropped in). Sent phone preview.
 - User rejected clip A v1: "לא טוב לא קולנועי". Opening rewritten as a hook (1a legs kicking out of window, 1b Walt reaction MCU, 2 Dana pops out with her line), then garage, dog. Rule added to ai-film-director SKILL.md (step 3) and creative-ideation §7. Needs 2 new frames (F01h legs, F01r Walt reaction), then clip A v2.
 - User: choreograph the window move precisely; models do weird cringe motion. Plan: 1a ends with her finishing the climb IN (hips slide over the sill, legs fold and disappear); cut to Walt; shot 2 starts on the EMPTY window (new frame F02e) and she leans out into frame with her forearms on the sill (end pose = F02). Body-move rule added to SKILL.md.
+
+## 21.12 – Clip A v2 notes (user)
+- Mug removed from the opening (user: "תוריד את הכוס"). Nothing on the sill in F01h/F01r/F02e.
+- Walt reaction (1b): dirty single with rack focus so the viewer sees he is looking at her. Whole face visible, full facial acting (puzzled/confused) written as physical beats, not an eye close-up.
