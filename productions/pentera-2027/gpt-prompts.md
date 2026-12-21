@@ -48,3 +48,22 @@ F08. Wide shot, same framing as F01 but at golden hour. Dana walks up the path t
 F09. Medium close-up on the porch, 50mm, golden backlight. Dana half-turned to Walt, key in the open front door, a small quietly proud half-smile.
 
 F10. Medium shot, 40mm, golden hour. Walt at his own yellow house, hose dropped on the grass, both hands under his kitchen window sash, lifting it slightly, glancing over his shoulder, hoping nobody sees. Lips closed.
+
+=====================================================
+PART 3: FIXES (21.12). Attach the original frame each time.
+=====================================================
+
+F01 + F08 (scale). Do F01 first, then make F08 from the new F01.
+Keep this exact scene, house, lighting and characters. Fix the scale: Walt is too big and too close to the camera compared to Dana. Move Walt back so he stands on his own lawn about halfway between the camera and Dana's house, next to the hedge, roughly 1.3 times Dana's height on screen (not 3 times). Both people at believable real-world scale for their distance. Keep the composition wide and balanced, same camera position, 16:9.
+
+F08 extra (key). Same image. Dana holds a normal small house key on a small keyring with two or three keys, in proportion to her hand (the key must not be bigger than her fingers). Golden hour.
+
+F06 (hand). Keep everything the same. Fix Dana's right hand: relaxed natural typing hand, wrist low and resting near the trackpad, fingers gently curved, only the index finger pressing the Enter key on the right side of the keyboard. Correct anatomy, five fingers, natural knuckles. Laptop screen stays plain white.
+
+F07a (new start frame for the wow shot, attach F07). The exact same house, same angle, same size and position as the attached image, but shown only as a 3D wireframe blueprint: thin glowing orange lines (#FF6500) on clean white, every wall, door, window, stair and drawer outlined like a CAD model, a faint grid floor under it, no colour fill, no furniture textures. A few small glowing orange points are entering through the open left window. Precise, technical, bright, 16:9. No text.
+
+F07 (end frame, small fix). Keep everything. Make all the glowing lights and the sticky notes a clear brand orange (#FF6500) instead of yellow. Notes stay blank.
+
+F09 (door). Same framing and light. The front door is still closed. Dana's hand turns a normal small house key on a small keyring in the deadbolt lock; her other hand rests on the door handle, ready to push it open. Natural hand pose, key in proportion to her fingers. She looks over her shoulder toward Walt with a small, quietly proud half-smile.
+
+F10 (Walt's arms). Keep this exact scene and pose idea. Fix Walt's proportions: normal arm length and normal-size hands for a 65-year-old man of average build. He stands closer to the window, elbows bent, both hands under the bottom of the sash, lifting it a few centimetres. Glancing over his shoulder at the camera. Correct anatomy.

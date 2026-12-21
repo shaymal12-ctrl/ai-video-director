@@ -47,7 +47,7 @@ Voices:
 | 4 | 8.20–9.80 | 1.60 | LOW, back door | Dana's arm reaches in through the dog door. Inside, Biscuit lies on the mat and watches the arm, unimpressed. | Flap clack. **VO:** "She breaks into her company's apps…" |
 | 5 | 9.80–12.60 | 2.80 | WIDE office, Dana at desk | The wall screen counter (added in post) ticks up: UPDATES TODAY 45, 46, 47. With each tick a developer cheers, high-fives or hits a desk bell. Dana sips coffee, outnumbered. | **VO:** "…before anyone else can. But her team ships forty-seven updates a day." Ding, ding, ding. |
 | 6 | 12.60–14.20 | 1.60 | CU laptop and hand | Dana presses Enter. The screen shows the Pentera Apps UI (built in post, Pentera Apps logo plus "Testing update 47"). | Key click. **VO:** "So now she has Pentera Apps." |
-| 7 | 14.20–19.20 | 5.00 | **WOW: push-in through the screen** | The camera flies into the laptop. The app becomes a bright miniature house, cut away like a dollhouse, with rooms labelled LOGIN, PAYMENT and PERMISSIONS (labels in post). A swarm of small warm-orange lights flows through it and tries every door, window and drawer at once. Each spot it gets through flashes and pins a neat orange note: "Found. Here's how to fix it." | Whoosh, playful chimes, music lifts. **VO:** "It breaks into every update first. Safely, on purpose, and shows exactly what to fix." |
+| 7 | 14.20–19.20 | 5.00 | **WOW: push-in through the screen** | The camera flies into the laptop. The app appears as a **3D wireframe blueprint of a house**: thin glowing orange lines on clean white, like a CAD model. A swarm of small orange points flows in and tries every door, window and drawer at once; each spot it checks flashes and pins a neat orange note. As the points pass, the wireframe **materialises room by room into the real, finished dollhouse** (rooms labelled LOGIN, PAYMENT and PERMISSIONS in post). (User's idea, 21.12.) | Whoosh, playful chimes, music lifts. **VO:** "It breaks into every update first. Safely, on purpose, and shows exactly what to fix." |
 | 8 | 19.20–21.80 | 2.60 | WIDE, same house, golden hour | Dana walks up the path and unlocks the front door with a key. Walt, at the hedge with the hose again, lowers it. | Key in lock. **WALT:** "No window today?" |
 | 9 | 21.80–23.60 | 1.80 | MCU Dana on the porch | Small, satisfied half-smile. | **DANA:** "Pentera Apps has it covered." |
 | 10 | 23.60–25.56 | 1.96 | MEDIUM Walt, his own house | Walt looks at his own kitchen window, then tries to lift it, just checking. | **VO:** "Pentera Apps. Visit pentera.io." On-screen text in post: www.pentera.io. Music button on 25.50. |
@@ -70,7 +70,7 @@ Four Seedance 2.5 clips (elements, 16:9), each starting on approved frames. On-s
 |------|-------|-----------|-------|
 | A Morning | 1–4 | 10 s | 4 shots, native Dana line |
 | B Office | 5–6 | 5 s | Screen left blank-white for the UI comp |
-| C Wow | 7 | 5 s | Start frame = laptop screen CU, end frame = dollhouse wide. If Seedance struggles, first-last-frame route. |
+| C Wow | 7 | 5 s | First-last frame: start F07a (orange wireframe house), end F07 (finished dollhouse). The push into the laptop is a cut/whoosh from F06, or a 0.4 s white flash in post. |
 | D Evening | 8–10 | 7 s | Native Walt and Dana lines |
 
 Then: 24→25 fps conform (pitch-safe, `setpts` + `atempo`), Bytedance upscale to 1080p, grade, text comps, VO, SFX, music, mix to broadcast loudness, append the outro, and check the total is exactly 30.00 s.
@@ -120,6 +120,7 @@ Global line for every frame:
 - **F04 (shot 4):** Low angle inside the kitchen, 28mm at floor level. Dana's arm in the mustard sleeve reaches through the dog door. In the foreground, Biscuit (@Biscuit) lies on a mat and looks at the arm, deeply unimpressed. Morning light on the floor.
 - **F05 (shot 5):** Wide, 28mm, the bright office. Background: the large blank white wall screen. Midground: three developers cheering, one with a high-five and one tapping a desk bell. Foreground right: Dana at her desk, coffee mug raised to her lips, looking at the wall screen. ACTING TASK: she counts how many more she now has to check. No dialogue, lips closed.
 - **F06 (shot 6):** Close-up, 65mm. Dana's index finger presses Enter on a silver laptop. The screen is blank bright white (UI added later). Soft daylight.
+- **F07a (shot 7 start frame):** The same house as F07, same angle and size, but only as a 3D wireframe blueprint: thin glowing orange lines (#FF6500) on clean white, every door, window and drawer outlined, faint grid floor, a few small orange points entering through the left window. Precise, technical, bright. No text.
 - **F07 (shot 7 end frame):** A bright miniature dollhouse-cutaway of a modern house floating in clean white space, three rooms visible with doors, windows and drawers. A swarm of small glowing warm-orange lights flows through it, some passing through a window, one opening a drawer, small orange sticky notes pinned where they got in. Playful, clean, precise. Tilt-shift macro look, 100mm.
 - **F08 (shot 8):** Wide, the same framing as F01 at golden hour. Dana walks up the path to the front porch, key in hand. Walt at the hedge with the hose, lowering it. ACTING TASK: Walt notices she is using the door.
 - **F09 (shot 9):** MCU on the porch, 50mm, golden backlight. Dana half-turned to Walt, key in the open door. ACTING TASK: she tells him, quietly proud, that it is handled.
@@ -155,11 +156,11 @@ SHOT 2 — 2.8–5.0 s: Start exactly on @Image2. Dana's finger presses Enter fi
 Total 5 s.
 ```
 
-**Clip C, Wow (5 s), first-last frame: start F06 screen CU, end F07**
+**Clip C, Wow (5 s), first-last frame: start F07a wireframe, end F07 dollhouse**
 ```
 Total 5 s, one continuous shot, 16:9.
 Start exactly on @Image1, end exactly on @Image2.
-Continuous fast-to-smooth push-in through the white laptop screen; the white becomes clean bright space and a miniature cut-away house assembles around the camera. A swarm of small warm-orange glowing lights pours in and checks every door, window and drawer at once; where one gets through, a tiny orange note pins itself. Ends on the full dollhouse wide.
+Slow push-in. An orange 3D wireframe blueprint of a house on white. A swarm of small glowing orange points pours in through the left window and checks every door, window and drawer at once; each spot it checks flashes and a tiny orange note pins itself. Wherever the points pass, the wireframe fills in and materialises into real walls, furniture and light, room by room, until the whole finished dollhouse stands complete.
 Bright, playful, precise; no dark, no code, no red alarms.
 [AUDIO] Whoosh, light glassy chimes. No speech.
 Total 5 s.
