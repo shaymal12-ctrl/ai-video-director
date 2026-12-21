@@ -25,3 +25,7 @@
 
 ## 21.12 – Route change (user)
 - No per-shot frames. Seedance 2.5 gets the character/location sheets as refs plus a precise per-second director prompt. The 3 planned frames (F01h, F01r, F02e) are cancelled (saved ~35 cr). Rule added to the ai-film-director skill.
+
+## 21.12 – Mug back, no start frame (user)
+- No start frame for the hook; trust Seedance with sheets + prompt.
+- Mug returns (wobble in shot 1, she takes it after her line in shot 3). It gets its own prop sheet as @Image5 so it stays identical.
