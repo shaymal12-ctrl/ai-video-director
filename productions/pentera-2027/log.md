@@ -46,3 +46,6 @@
 - exports/pentera/video/hook_v3.mp4. Legs stick out perpendicular to the wall, kick, then slide in; mug untouched. Light is hazier/more backlit than clip A: match in the grade.
 - Day spend on Pentera clips: 230 + 92.
 - 21.12: rough cut of the opening (logo + hook_v3 + clip A v2 shots + VO v2): exports/pentera/edit/clipA_cut_v1_phone.mp4, 11.4 s. VO 'at home,' runs ~0.6 s past the dog shot (lands on the office cut in the full edit).
+
+## 21.12 – Story pivot
+- User watched the opening cut: "nice, but I lose interest… what is she checking? doesn't make sense, not that funny." Picked the burglar direction. Concept v2 pitched in chat; nothing generated yet. v1 opening clips kept on disk (some shots may be reused).
