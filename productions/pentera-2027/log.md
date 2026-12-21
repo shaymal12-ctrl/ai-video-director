@@ -49,3 +49,6 @@
 
 ## 21.12 – Story pivot
 - User watched the opening cut: "nice, but I lose interest… what is she checking? doesn't make sense, not that funny." Picked the burglar direction. Concept v2 pitched in chat; nothing generated yet. v1 opening clips kept on disk (some shots may be reused).
+
+## 21.12 – Concept switch: "The Royal Taster" chosen
+- User picked the castle concept from the first pitch (IDEAS.md). Script v1 in royal-taster.md. Dana's face and the office are reused; new sheets: Dana 1520, King, brass cook, great hall.
