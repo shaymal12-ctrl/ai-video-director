@@ -91,6 +91,18 @@ Source: `.claude/skills/kolbo` (v0.9.53). Read `references/filmmaking/directing-
    decided before the first credit. Shot-list check: no two consecutive shots the same size, a
    camera move or a strong angle on every shot, an emotion on every face, transitions that are
    match cuts or in-camera moves. Test the riskiest shot or transition alone before batching.
+   **Standing rule (user, 21.12.2026, every video): direct like a feature director. Every scene is built to grab, and the opening is a hook, never an establishing wide.**
+   The rejected version: Pentera "Old Habits" clip A opened on a static wide of the whole yard. The gag was visible from far away all at once, nobody's face read, and the line came in a separate flat shot. The user called it "not cinematic". The fix he gave is the pattern:
+   - **Open close, on a question.** Start with a close-up or a medium on the strangest detail, with no context. Example: only her legs and sneakers kicking out of a window. The viewer asks "what is this?" in the first second.
+   - **Then the witness's reaction.** Cut to a medium close-up of the person watching (Walt with the hose, puzzled, not understanding), so the audience laughs through his face. Use the eyeline toward the thing, and hold half a beat longer than feels safe.
+   - **Then the payoff, with the character's own action and line.** The subject pops out or turns into frame and delivers the line in the same move. The line lands on the action, not in a separate static shot.
+   - **Reveal the wide only after the hook** (or not at all), as a punctuation or a callback frame, never as shot 1.
+   - **Each shot is the answer to the last one and asks the next question.** That chain (detail, reaction, payoff, new question) is the coverage for every comedy beat.
+   - **Write the shot list this way before any frame is made.** Show it to the user in this form: shot size, what the viewer wonders, what answers it.
+   - **Self-check before showing a shot list:**
+     - Would shot 1 stop a scroll with the sound off?
+     - Is there a reaction shot for every gag?
+     - Does any shot only "show the place"? If so, cut it or move it later.
 4. **Look bible.** One short paragraph that every prompt inherits: era, palette (3 colours max),
    light quality, lens family, grain, aspect ratio. Consistency beats beauty.
 5. **References first.** Characters, locations and products get reference images before any video:

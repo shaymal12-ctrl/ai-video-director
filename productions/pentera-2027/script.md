@@ -41,8 +41,9 @@ Voices:
 | # | Time | Dur | Shot | Picture | Sound / words |
 |---|------|-----|------|---------|---------------|
 | 0 | 0.00–1.00 | 1.00 | Logo card | Supplied Pentera Apps logo (black@4x on warm off-white, or white@4x on the outro's orange, colour sampled from the outro). Centre, unaltered, simple cut in and out. | Soft "pop" tick; music starts on the cut |
-| 1 | 1.00–4.40 | 3.40 | WIDE, static, symmetrical | Sunny morning. Dana is halfway through her own kitchen window, legs and sneakers sticking out, travel mug balanced on the sill. In the foreground, Walt is watering his lawn and freezes. The hose keeps running onto his slippers. | Birds, hose spray, window creak. No dialogue. |
-| 2 | 4.40–6.60 | 2.20 | MCU Dana, half inside the window | She turns her head to Walt, unhurried. | **DANA:** "Morning, Walt. Just checking." |
+| 1a | 1.00–2.80 | 1.80 | **HOOK: MEDIUM on the window, slow push-in** | No context: only Dana's legs, dark jeans and white sneakers kicking out of a window in pale-blue siding, a travel mug wobbling on the sill. The viewer wonders: "what is this?" | Window creak, sneaker scuffs, birdsong. No dialogue. |
+| 1b | 2.80–4.20 | 1.40 | **REACTION: MCU Walt** | Walt in his bathrobe, hose in hand, eyeline locked on the window. He doesn't understand what he is looking at; the hose drifts and soaks his slippers without him noticing. | Hose spray. No dialogue, lips closed. |
+| 2 | 4.20–6.60 | 2.40 | **PAYOFF: MCU Dana** | Dana wriggles back out, her head and shoulders pop out of the window, and in the same move she turns to Walt, unbothered. | **DANA:** "Morning, Walt. Just checking." |
 | 3 | 6.60–8.20 | 1.60 | MEDIUM, garage | Dana lifts the garage door a few centimetres, rattles it, nods. | **VO:** "Dana is an AppSec engineer." |
 | 4 | 8.20–9.80 | 1.60 | LOW, back door | Dana's arm reaches in through the dog door. Inside, Biscuit lies on the mat and watches the arm, unimpressed. | Flap clack. **VO:** "She breaks into her company's apps…" |
 | 5 | 9.80–12.60 | 2.80 | WIDE office, Dana at desk | The wall screen counter (added in post) ticks up: UPDATES TODAY 45, 46, 47. With each tick a developer cheers, high-fives or hits a desk bell. Dana sips coffee, outnumbered. | **VO:** "…before anyone else can. But her team ships forty-seven updates a day." Ding, ding, ding. |

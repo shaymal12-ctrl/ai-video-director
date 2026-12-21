@@ -121,6 +121,7 @@ not the surface. Aim to improve every project; perfection is not required, progr
   transition must be either inside one generated move (the world changes during an orbit or a
   push-in, in-camera) or a true match cut on action (same foot, same hand, same head turn, same
   screen position and speed). Show a 3-5 s transition test before using any transition type.
+- **Open on a hook, never an establishing wide (2026-12-21, Pentera "Old Habits" clip A):** "לא טוב לא קולנועי". A static wide of the whole yard, with the gag visible all at once, was rejected. His fix: a close-up or medium on her legs kicking out of the window (a question), then Walt's puzzled reaction, then she pops out and says her line. Detail, reaction, payoff, for every gag. Full rule in SKILL.md workflow step 3.
 - **Reference reels go into the skill first (2026-12-20):** when he sends a viral reel he likes,
   add its breakdown to ad-case-studies.md before pitching. Then pitch an original idea in the same
   format: keep the mechanic and change the cast, the world and the twist.
