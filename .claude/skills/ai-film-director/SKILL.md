@@ -107,7 +107,8 @@ Source: `.claude/skills/kolbo` (v0.9.53). Read `references/filmmaking/directing-
        - where the weight is;
        - the direction and speed (slow, steady);
        - what stays still (the sash, the mug, the camera).
-     - Write the start pose and the end pose explicitly. When possible, lock both with a start frame and a matching end frame.
+     - Write the start pose and the end pose explicitly in words.
+   - **No per-shot frames by default (user, 21.12.2026).** Don't generate a still for every shot or frame. Modern video models (Seedance 2.5 etc.) build the shots from a precise per-second prompt plus well-defined character sheets and location sheets as references. So the default route is: sheets as @Image refs + a second-by-second director prompt (composition, lens, move, light, acting beats, sound, NO list) for each shot. Make a still only for a single hard shot the model failed on twice, or when the user asks.
      - Pick the simplest physically true version of the gag, and hide the hardest part in a cut. Example: the legs disappear inside, cut, then she leans back out through the window. Do not have her reverse out on camera.
      - Add a NO list:
        - no teleporting or sliding through walls;

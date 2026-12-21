@@ -22,3 +22,6 @@
 ## 21.12 – Clip A v2 notes (user)
 - Mug removed from the opening (user: "תוריד את הכוס"). Nothing on the sill in F01h/F01r/F02e.
 - Walt reaction (1b): dirty single with rack focus so the viewer sees he is looking at her. Whole face visible, full facial acting (puzzled/confused) written as physical beats, not an eye close-up.
+
+## 21.12 – Route change (user)
+- No per-shot frames. Seedance 2.5 gets the character/location sheets as refs plus a precise per-second director prompt. The 3 planned frames (F01h, F01r, F02e) are cancelled (saved ~35 cr). Rule added to the ai-film-director skill.
