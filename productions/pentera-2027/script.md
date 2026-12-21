@@ -44,9 +44,9 @@ Voices:
 | 1a | 1.00–2.80 | 1.80 | **HOOK: MEDIUM on the window, slow push-in** | No context: only Dana's legs, dark jeans and white sneakers kicking out of a window in pale-blue siding (legs point frame-left, toward Walt). Dana's travel mug (prop sheet) stands at the far right end of the outside sill, a clear gap of about 30 cm from her legs, which are on the left part of the sill. Her legs never touch it; it stays completely still and upright. The viewer wonders: "what is this?" | Window creak, sneaker scuffs, birdsong. No dialogue. |
 | 1b | 2.80–4.20 | 1.40 | **REACTION: dirty single, 85mm, rack focus** | Foreground right, out of focus: Dana's kicking sneaker on the sill. Background left of centre, in focus after a half-second rack: Walt, waist-up, his WHOLE face readable (not an eye close-up), looking screen-right straight at the legs. ACTING TASK: he tries to work out what he is seeing: brows lift and pull together, eyes narrow then widen, head tilts slowly to one side and leans a few cm forward, mouth opens slightly and closes again, a slow half-blink. The hose drifts and soaks his slippers without him noticing. | Hose spray. No dialogue. |
 | 2 | 4.20–6.60 | 2.40 | **PAYOFF: MCU Dana** | Dana wriggles back out, her head and shoulders pop out of the window, and in the same move she turns to Walt, unbothered. | **DANA:** "Morning, Walt. Just checking." |
-| 3 | 6.60–8.20 | 1.60 | MEDIUM, garage | Dana lifts the garage door a few centimetres, rattles it, nods. | **VO:** "Dana is an AppSec engineer." |
-| 4 | 8.20–9.80 | 1.60 | LOW, back door | Dana's arm reaches in through the dog door. Inside, Biscuit lies on the mat and watches the arm, unimpressed. | Flap clack. **VO:** "She breaks into her company's apps…" |
-| 5 | 9.80–12.60 | 2.80 | WIDE office, Dana at desk | The wall screen counter (added in post) ticks up: UPDATES TODAY 45, 46, 47. With each tick a developer cheers, high-fives or hits a desk bell. Dana sips coffee, outnumbered. | **VO:** "…before anyone else can. But her team ships forty-seven updates a day." Ding, ding, ding. |
+| 3 | 6.60–8.20 | 1.60 | MEDIUM, garage | Dana lifts the garage door a few centimetres, rattles it, nods. | **VO:** "Dana is an AppSec engineer. She checks every way in…" |
+| 4 | 8.20–9.80 | 1.60 | LOW, back door | Dana's arm reaches in through the dog door. Inside, Biscuit lies on the mat and watches the arm, unimpressed. | Flap clack. **VO:** "…at home," |
+| 5 | 9.80–12.60 | 2.80 | WIDE office, Dana at desk | The wall screen counter (added in post) ticks up: UPDATES TODAY 45, 46, 47. With each tick a developer cheers, high-fives or hits a desk bell. Dana sips coffee, outnumbered. | **VO:** "…and at work. But her team ships forty-seven updates a day." (office shot may need +0.5 s in the edit) Ding, ding, ding. |
 | 6 | 12.60–14.20 | 1.60 | CU laptop and hand | Dana presses Enter. The screen shows the Pentera Apps UI (built in post, Pentera Apps logo plus "Testing update 47"). | Key click. **VO:** "So now she has Pentera Apps." |
 | 7 | 14.20–19.20 | 5.00 | **WOW: push-in through the screen** | The camera flies into the laptop. The app appears as a **3D wireframe blueprint of a house**: thin glowing orange lines on clean white, like a CAD model. A swarm of small orange points flows in and tries every door, window and drawer at once; each spot it checks flashes and pins a neat orange note. As the points pass, the wireframe **materialises room by room into the real, finished dollhouse** (rooms labelled LOGIN, PAYMENT and PERMISSIONS in post). (User's idea, 21.12.) | Whoosh, playful chimes, music lifts. **VO:** "It breaks into every update first. Safely, on purpose, and shows exactly what to fix." |
 | 8 | 19.20–21.80 | 2.60 | WIDE, same house, golden hour | Dana walks up the path and unlocks the front door with a key. Walt, at the hedge with the hose again, lowers it. | Key in lock. **WALT:** "No window today?" |
@@ -184,7 +184,7 @@ Total 7 s.
 ## VO script (ElevenLabs, recorded as one take then cut)
 ```
 Dana is an AppSec engineer.
-She breaks into her company's apps before anyone else can.
+She checks every way in… at home, and at work.
 But her team ships forty-seven updates a day.
 So now she has Pentera Apps.
 It breaks into every update first. Safely, on purpose, and shows exactly what to fix.
