@@ -91,6 +91,8 @@ Source: `.claude/skills/kolbo` (v0.9.53). Read `references/filmmaking/directing-
    decided before the first credit. Shot-list check: no two consecutive shots the same size, a
    camera move or a strong angle on every shot, an emotion on every face, transitions that are
    match cuts or in-camera moves. Test the riskiest shot or transition alone before batching.
+   **Short vertical videos (9:16, up to 60 s, Reels/TikTok/Shorts): read and apply the `viral-hook` skill (.claude/skills/viral-hook/SKILL.md) before the script or any prompt, and run its checklist before generating.** It adds the recognisable frame at second 0, the one impossible thing by second 1, the open question at second 2, loop or cliffhanger ending, a send/tag caption, and VisionGen's own skip-rate data. It works together with the hook rule below.
+
    **Standing rule (user, 21.12.2026, every video): direct like a feature director. Every scene is built to grab, and the opening is a hook, never an establishing wide.**
    The rejected version: Pentera "Old Habits" clip A opened on a static wide of the whole yard. The gag was visible from far away all at once, nobody's face read, and the line came in a separate flat shot. The user called it "not cinematic". The fix he gave is the pattern:
    - **Open close, on a question.** Start with a close-up or a medium on the strangest detail, with no context. Example: only her legs and sneakers kicking out of a window. The viewer asks "what is this?" in the first second.

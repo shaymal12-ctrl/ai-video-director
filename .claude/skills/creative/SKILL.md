@@ -19,6 +19,8 @@ Craft references live in the director skill; this skill is the process that uses
 
 ## 0. Read memory first (every time)
 
+0. For a short vertical social video, also read `.claude/skills/viral-hook/SKILL.md` and judge every concept against its checklist (especially "would someone send this to a friend?").
+
 1. `productions/IDEAS.md` - what was already pitched; never re-pitch a rejected idea or its
    twin (same engine + same payoff) unless the user asks.
 2. Taste memory: `creative-ideation.md` §7.
