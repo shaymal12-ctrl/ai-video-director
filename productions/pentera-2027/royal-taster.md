@@ -92,3 +92,4 @@ NO: no text, no logos, no subtitles, no extra people, no servants, no guards, no
 
 Total: 10 seconds, 4 shots.
 ```
+- 22.12: user chose to wait for credits (27.12) before generating clip A. Reminder trig_01RZVjbgK9p7mNZSUsNXMibF on 27.12 10:00.
