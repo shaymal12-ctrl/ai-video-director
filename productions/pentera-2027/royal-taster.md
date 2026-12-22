@@ -28,7 +28,7 @@ Chosen by the user on 21.12 after dropping "Old Habits". Brief: brief.md. Messag
 | 7 | 12.80–14.20 | CU laptop | Enter; Pentera Apps UI (post) "Testing update 47". | **VO:** "So now she has Pentera Apps." |
 | 8 | 14.20–19.00 | **WOW: digital banquet** | Camera flies into the screen: an endless white banquet of glowing silver cloches labelled LOGIN, PAYMENT, PERMISSIONS (post). A swarm of small orange lights lifts every cloche at once and tastes, like a sharp attacker would; one cloche flashes and pins an orange note "Fix this". | Whoosh, chimes. **VO:** "It tests every update first, like an attacker would. Safely. And shows exactly what to fix." |
 | 9 | 19.00–21.60 | WIDE hall, golden light | The King bites his pie, delighted. Maren sits for the first time, feet up, eating a pie of her own. | **KING:** "Who tasted this one?" |
-| 10 | 21.60–23.40 | MCU Maren | Small satisfied smile, mouth closed, then: | **DANA:** "Pentera Apps." |
+| 10 | 21.60–23.40 | MCU Maren | Small satisfied smile, mouth closed, then: | **MAREN:** "Pentera Apps." |
 | 11 | 23.40–25.56 | MEDIUM brass cook | A brass cook sets down a pie wearing a tiny orange flag; it gives a polite bow. | **VO:** "Visit pentera.io." On screen www.pentera.io. Music button 25.50 |
 | — | 25.56–30.00 | Outro | Official, unaltered | — |
 
