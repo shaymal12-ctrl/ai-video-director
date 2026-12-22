@@ -406,3 +406,60 @@ Pacing: Q1 7 cuts · **Q2 15 cuts (the scam montage)** · Q3 6 · Q4 5. Burned-i
 **How to make it in Kolbo:** one hero sheet (strong silhouette: hair, glasses, one-colour garment) + the recurring adult; Seedance 2.5 multi-shot 10-12 s clips, 3-4 shots each, ECU props shot separately as 4 s inserts; stamps and real UI as post graphics (never AI text); kid dialogue via ElevenLabs child-like designed voices or VO-only; STT check, captions burned in.
 
 **Lesson vs our #55:** our villain-POV support-group was funny but talked about scams; the winner *showed* each scam being caught in one second and made the brand a lovable person. Show the catch, don't describe it.
+
+## Case: "She's got Guardio" – the scam crew vs Judy, 61 (AdArena, Guardio Creative Challenge, 2nd place of 414, Dec 2026)
+
+Source: adarena.app/watch/e2f2da43-… (9:16, photoreal live-action look).
+Stats: 40.5 s · 15 shots · average shot 2.70 s · 3.5 cuts/10 s · first cut 3.87 s. Calm, dialogue-paced edit; captions burned in.
+
+| # | Time | What we see | Beat | Function | Camera | Sound / text |
+|---|---|---|---|---|---|---|
+| 1-3 | 0:00-9.4 | Crew boss at a pin board with Judy's photo; young hacker in a beanie at a laptop, red string map | The plan | Hook: we are in the villains' room | Handheld MCU/MS, soft window light, muted office | "Judy Brennan, sixty-one, plays pickleball every Tuesday." / "We text her 'Your package is stuck'." |
+| 4-6 | 9.4-15.9 | Old guy Sal eating a sandwich, deadpan: "She's got Guardio." Boss: "Guardio?" → phone insert, real "Hold up – this site is malicious" screen | Obstacle #1 | Product demo inside a joke | MS on Sal mid-bite, CU boss, phone UI insert | "Blocks the page before it loads. Nothing to tap." |
+| 7-10 | 15.9-27.5 | "Fine. We call her. I do a good grandson." → real "Suspected as spam" call screen → Judy on the court ignoring the ringing bag | Obstacle #2 | Escalation + the only cut to the victim | Wide office, UI insert, outdoor wide of Judy | "Phone flags it." / "She just watches it ring." |
+| 11-12 | 27.5-31.5 | Boss waves leaked-passwords printout; Sal, still chewing: "She ran the phone scan, changed them Sunday." | Obstacle #3 | Third beat = the CTA feature | CU paper, CU Sal | — |
+| 13-15 | 31.5-40.5 | "Everybody's got this thing?" "Over two million people." "We gotta find something else, man." → white end card "Run a phone scan" + phone | Defeat + CTA | Social proof as punchline | CU boss, 2-shot, end card | — |
+
+**Why it works**
+- **Villain-POV planning meeting** (same engine as our #55, executed tighter): every plan is shot down by one product feature, so the script IS the feature list (block page → flag call → phone scan) without sounding like an ad.
+- **The deadpan old guy with a sandwich** is the comic engine: the one who never panics and always says the product's name. A character "tic" (chewing) makes him memorable.
+- **Rule of three obstacles**, each = one real product feature with its real UI screen.
+- **The victim never acts**: Judy just plays pickleball. Protection looks effortless, which is the brand promise.
+- **Grounded, believable acting and sets** – reads like a real TV spot; nothing AI-weird to distract.
+
+**Weak / how to beat it:** slow open (plain MS of a man reading a card), low energy edit (3.5 cuts/10 s), almost no visual spectacle. A stronger opening line or prop would grab faster.
+
+**Formula:** Villains plan to scam a named everyday person → each plan dies on one product feature (show the real screen) → the calm sidekick says the brand name every time → "everybody's got it" social proof → the crew gives up → CTA card.
+
+**Lesson vs our #55:** same villain-POV engine, but they kept it to ONE scene, THREE features, ONE target with a name and a hobby, and every rejection showed the real UI. Our support group described pasts; theirs showed live obstacles.
+
+## Case: "The First Scam" – Trojan Horse vs Guardio (AdArena, Guardio Creative Challenge, 3rd place of 414, Dec 2026)
+
+Source: adarena.app/watch/fe87fb8a-… (9:16, 1440x2560, cinematic period + modern kitchen).
+Stats: 37.6 s · 15 shots · average shot 2.51 s · 3.7 cuts/10 s · first cut 3.10 s.
+
+| # | Time | What we see | Beat | Function | Camera | Sound / text |
+|---|---|---|---|---|---|---|
+| 1 | 0:00-3.1 | Title "THE FIRST SCAM" over Troy's walls at golden hour, wooden horse | Title hook | Promise of a famous story with a twist | Low-angle epic wide | VO "Ten years of siege undone by one unexpected delivery." |
+| 2-3 | 3.1-8.4 | Greek soldiers cramped inside the dark horse, whispering | Scammers' POV | Comedy: soldiers as nervous scammers | Tight CUs, low-key light | "Do you think it'll work?" "It's all about horsepower." |
+| 4-7 | 8.4-17.5 | Peephole view of Trojans outside; a Trojan beams "A gift? Yay! Let's bring it in."; horse head looms | The scam works | Setup of the "gift" lure | POV through a hole, MCU, epic low angle | Dialogue + crowd |
+| 8-12 | 17.5-27 | Match to today: woman in a robe in a modern kitchen, phone in hand, a Greek soldier standing behind her; she taps a gift-box ad → Guardio "Hold up. This site is a scam." → she smiles | Time jump | Same lure, new era, product stops it | MS kitchen, phone ECU, UI insert, CU smile | "Don't." / "Dude, come on." |
+| 13-15 | 27-37.6 | Soldier slumps at the kitchen island with a coffee mug; super "Don't click the gift horse." → logo card | Payoff + line | Punchline + brand | Wide, MS 2-shot, white logo card | VO "Some lessons take 3,000 years, but we finally got there." |
+
+**Why it works**
+- **History's most famous scam as a metaphor** that needs zero explanation: the horse = the "gift" link. Instant recognition, then a twist.
+- **Era match cut** (Troy → modern kitchen) with the same lure (a gift) – the product is the only thing that changed.
+- **The ancient soldier as a fish out of water** in a modern kitchen is the visual gag and the poster frame.
+- **Pun as a tagline, earned by the story** ("Don't click the gift horse") – the pun comes after the story, not instead of it.
+
+**Weak / how to beat it:** the pun angle is the one many entrants take; the modern half is thin (one tap, one screen) and the soldier's role there is unclear. Show 2 lures and give the soldier a clearer want.
+
+**Formula:** Famous historical scam/con told from inside → the same lure in today's form → the product stops it in one screen → the ancient character stranded in the present → pun line that the story earned → logo.
+
+## Pattern across the Guardio top 3 (and our #55)
+
+All three: **comedy, a recurring character, 3-ish real product moments with the real UI screens, 37-55 s, captions burned in, plain white logo/CTA card.** None used fear, hackers in hoodies, or emotional drama.
+- #1 personified the product (a boy with a gift) – most memorable, most cuts.
+- #2 villains defeated by the product – best script, simplest production.
+- #3 history-to-today match cut – most cinematic.
+Our #55 had the villain POV but no real UI screens and talked instead of showed. **Checklist for brand-app challenges:** 2-3 real product screens shown on cue · each screen kills one joke/threat · a character the audience can name · the brand name said as a punchline · CTA card in the brand's own style.
