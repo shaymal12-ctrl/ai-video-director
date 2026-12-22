@@ -5,9 +5,9 @@ Chosen by the user on 21.12 after dropping "Old Habits". Brief: brief.md. Messag
 **Logline:** In 1520 the royal taster must try every dish before the King eats, but the new brass kitchen turns out pies faster than she can chew. Match cut: today she is an AppSec engineer and her team ships 47 updates a day. Pentera Apps now tests every update first, and the King finally gets his pie.
 
 ## Cast (adults only)
-- **Maren** – NEW hero (user, 21.12: not Maren). Face from the GPT look test (exports/pentera/royal/look_test_gpt_01.png): early 30s, brown wavy hair, warm skin, expressive brows. 1520: dark-green wool gown, linen coif, silver tasting spoon on a chain. Today: office look (see sheet). Same face in both eras for the match cut. Deadpan, competent, outnumbered.
+- **Maren** – NEW hero (user, 21.12: not Dana). Face from the GPT look test (exports/pentera/royal/look_test_gpt_01.png): early 30s, brown wavy hair, warm skin, expressive brows. 1520: dark-green wool gown, linen coif, silver tasting spoon on a chain. Today: office look (see sheet). Same face in both eras for the match cut. Deadpan, competent, outnumbered.
 - **The King** – 60s, round, kind, impatient; red velvet, small gold crown, napkin tucked in. Fictional, no real monarch.
-- **Brass cooks** – three identical brass clockwork automatons in white aprons, round faces with two glowing amber eyes, no text.
+- **Brass cooks** – three identical clockwork cooks: a copper-pot head with its lid as a hat, one amber light slot for a face, a clock face on the chest, white aprons, no text. Original design, not a famous film robot.
 - Office developers (reuse office sheet).
 
 ## Locations
@@ -21,7 +21,7 @@ Chosen by the user on 21.12 after dropping "Old Habits". Brief: brief.md. Messag
 | 0 | 0.00–1.00 | Logo | Supplied logo, white@4x on #FF6500 | Pop, music starts |
 | 1 | 1.00–2.40 | **HOOK: ECU** | A brass mechanical hand slams a steaming pie onto oak – thunk – and a second, a third, in rhythm. No context. | Thunk ×3, clockwork whirr |
 | 2 | 2.40–3.80 | **REACTION: MCU Maren (1520)** | Cheeks full, spoon raised, mid-chew. ACTING: eyes slide right to the next pie landing, chewing slows, one slow blink, she swallows and dips the spoon again. | Chewing, thunk |
-| 3 | 3.80–6.60 | **PAYOFF: WIDE hall, crane up** | Reveal: three brass cooks firing pies down the endless table toward her; pies stack around her; at the far end the King taps his fork. | **KING:** "Is it safe yet?" **DANA** (mouth full): "Checking." |
+| 3 | 3.80–6.60 | **PAYOFF: WIDE hall, crane up** | Reveal: three brass cooks firing pies down the endless table toward her; pies stack around her; at the far end the King taps his fork. | **KING:** "Is it safe yet?" **MAREN** (mouth full): "Checking." |
 | 4 | 6.60–8.40 | MCU Maren, pie tower | Pies stacked above her head; she takes another bite without looking. | **VO:** "In 1520, the royal taster checked every dish by hand." |
 | 5 | 8.40–10.00 | **MATCH CUT** | She lowers the spoon → same framing, today: Maren lowers her coffee mug in the bright office. | **VO:** "Today, she's an AppSec engineer…" |
 | 6 | 10.00–12.80 | WIDE office | Wall counter 45, 46, 47; a cheer per tick; Maren outnumbered. | **VO:** "…and her team ships forty-seven updates a day." Ding ×3 |
