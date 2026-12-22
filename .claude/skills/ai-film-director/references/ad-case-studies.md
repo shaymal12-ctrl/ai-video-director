@@ -369,3 +369,40 @@ onion makes you cry, a pomegranate's seeds), so the fruit is the plot and not a 
 - One Visual DNA per fruit character (a sheet with the face on the fruit, clothes, scale).
 - Dialogue: Seedance 2.5 with lip-sync for short lines, otherwise voice-over or speech to camera in close-up.
 - Do not reuse the reference's cast (strawberry, orange, coconut) or its bakery and "boss in disguise" reveal. Take only the mechanic.
+
+## Case: "Meet Guardio" – the boy who spots every scam (AdArena, Guardio Creative Challenge, 1st place of 414, Dec 2026)
+
+Source: adarena.app/watch/35ffda7d-… (fully AI, 9:16). Our "Scammers Anonymous" placed #55.
+Stats: 55.0 s · 34 shots · average shot 1.62 s · 6.0 cuts/10 s · first cut 3.07 s.
+Pacing: Q1 7 cuts · **Q2 15 cuts (the scam montage)** · Q3 6 · Q4 5. Burned-in captions all through.
+
+| # | Time | What we see | Beat | Function | Camera | Sound / text |
+|---|---|---|---|---|---|---|
+| 1-2 | 0:00-0:04 | School class photo, push in to the one red-haired boy in glasses and a blue sweater vest, deadpan | Meet the hero | Hook: "find him" + odd line | Wide → slow push to MCU, frontal | VO "Meet Guardio. He had a rather unfortunate gift." |
+| 3-8 | 0:04-0:14.5 | Kids' party magician; boy, arms crossed: "Left sleeve." ECU card in sleeve, rabbit under the table; magician's dead stare | Gift exposes a trickster | Setup + first laugh | Wide stage → MS boy → ECU inserts → slow push on magician CU | Kid lines, VO "He was never invited to another birthday party." |
+| 9-14 | 0:14.5-18 | Paper plane folded, thrown in class, boy catches it: SPAM stamp | Scam #1 | Escalation, rhythm | Insert hands, 0.3-0.6 s shots, MCU catch | Stamp graphic + whoosh |
+| 15-18 | 0:18-23 | Kid offers lollipop "Free candy. What's your password?" → hand-stop, PHISHING stamp, lollipop bagged as EVIDENCE | Scam #2 | Escalation, cop-show parody | ECU prop → 2-shot → MCU → insert | Lines + stamp |
+| 19-23 | 0:23-29.8 | Fake designer sneakers in a backpack, boy peels off the logo sticker; seller: "Five bucks… four bucks?" | Scam #3 | Payoff by a prop detail | ECU, 2-shot in hallway, insert, reverse singles | Haggling = laugh |
+| 24-26 | 0:29.8-36.5 | Kids at a 90s CRT: "CONGRATULATIONS 1,000,000th VISITOR"; boy: "You didn't win." | Tech era bridge | Time jump inside the same gag | OTS screen, group 3-shot | VO "As technology evolved, so did Guardio." |
+| 27-31 | 0:36.5-44.9 | Adult on a bus, phone: 80 % OFF site → Guardio "Hold up. This site is a scam." screen; "Suspected spam" call | Product | Proof, 2 real UI screens | MS, OTS phone, phone inserts | VO "over two million people carry him in their pockets. He blocks scams and flags suspicious calls." |
+| 30, 32 | 0:42-46.6 | Same magician, older, at a new party (balloon "7"); his phone flags the call; he smiles | Callback | Closes the loop, warm laugh | Wide → CU | — |
+| 33-34 | 0:46.6-55 | Boy looks into the lens, tiny smile; white end card, logo + "Your info might be out there." | CTA | Brand + action | Frontal CU, then card | VO "Turns out everyone needs a Guardio." / "Run a security scan." |
+
+**Why it works**
+- **The brand IS the character.** The boy is named Guardio, so every laugh is a product demo; the product is personified, not explained.
+- **One deadpan face, one repeatable gag.** Same hero, same reaction, new scam every 3-5 s; the audience learns the pattern and enjoys the variations (rule of 3+).
+- **Origin-story arc** (childhood → 90s internet → today's phone) gives a beginning, a middle and an end and justifies the product at exactly 2/3 of runtime.
+- **Callback ending:** the exposed magician returns, now protected by Guardio. Closes the loop and turns the "victim" into a customer.
+- **Clean, kid-safe, warm** comedy with a strong recurring look (red hair, round glasses, blue vest), period film grade, and real product UI screens (2 of them) as proof.
+- **Stamps (SPAM / PHISHING / EVIDENCE)** teach the category words visually without a single explanation line.
+
+**Weak / how to beat it**
+- 55 s; the montage dips after the CRT shot. A 30-40 s cut would hold better on Reels.
+- Opens on a wide group photo (we would open on the detail, e.g. ECU of the card in the sleeve, and reveal the boy).
+- Adult section (bus guy) is generic; the callback magician is stronger and could carry the whole product beat alone.
+
+**Formula:** Personify the product as a child with a "gift" → one deadpan gag repeated with 3-4 escalating everyday scams (stamp each one) → time jump to today's phone (real UI) → callback to the first victim, now a user → hero looks into lens + logo + CTA.
+
+**How to make it in Kolbo:** one hero sheet (strong silhouette: hair, glasses, one-colour garment) + the recurring adult; Seedance 2.5 multi-shot 10-12 s clips, 3-4 shots each, ECU props shot separately as 4 s inserts; stamps and real UI as post graphics (never AI text); kid dialogue via ElevenLabs child-like designed voices or VO-only; STT check, captions burned in.
+
+**Lesson vs our #55:** our villain-POV support-group was funny but talked about scams; the winner *showed* each scam being caught in one second and made the brand a lovable person. Show the catch, don't describe it.
