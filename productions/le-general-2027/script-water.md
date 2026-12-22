@@ -661,3 +661,10 @@ Cuts at 3.5, 6, 11, 14.4, 16.4, 20.75, 21.75, 25.2, 31.2, 33.2, 35.4. Awaiting a
 - 19 Dec 2026: user postponed the Instagram post until further notice. Kolbo post 6b25023582d877d8473fdda6 (20 Dec 20:00, v38B) CANCELLED; the 20:15 check reminder disabled. To publish later: new post with the same caption and settings (collaborators adarena.app + legeneral.batyam, cover 1797587483250-LeGeneral_RakLehashkotAtsitsim_cover_9x16.jpg, is_ai_generated, share_to_feed). Caption saved in the cancelled post and below.
   Caption: נועה ביקשה רק להשקות לה את העציצים. חמש דקות. / ואז הוא ראה את הפתק 📝 / אפשר להיות הגנן שלך? 🌿 / Le General בת ים. מעבר לים. מעל העיר. / legeneral.co.il / AI disclosure + legal line / @adarena.app @legeneral.batyam / #LeGeneral #בתים #AdArena
 - 19 Dec 2026: user approved v39. Master deliver/LeGeneral_RakLehashkotAtsitsim_v39B_1080x1920.mp4: 1080x1920, 24 fps, H.264/AAC 48 kHz, 60.0 s, -14.1 LUFS, peak -2.3 dBFS, no black frames. Covers unchanged (v38 covers still match). Not uploaded; post on hold until the user says.
+
+## Lesson from the Guardio top 3 (22.12.2026)
+The list device is the same engine as Guardio 1st place (one repeated gag, a new variation every 4-6 s) and 2nd place (each plan dies on one feature, a deadpan line every time). Keep from them:
+- Each list item must pay off in ONE visible second (the parcel + coffee, the sea behind the desk, the towel) – show, don't narrate.
+- Amit's dry comparison line ("אצלי בבניין...") is our running punchline; keep it identical in shape every time (rule of three, then break it at the pool with silence).
+- The official renders are our "real product screens": every item lands on one recognisable official space, never invented.
+- Callback ending (watering every day) = Guardio 1st place's magician returning. Keep it.
