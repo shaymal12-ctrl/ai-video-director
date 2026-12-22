@@ -233,3 +233,10 @@ Lesson: the gesture rhyme (the same small hand action at the start and the payof
 - **2nd place ("She's got Guardio", 40 s):** a scam crew plans to hit Judy, 61, pickleball player; a deadpan old guy eating a sandwich kills every plan with one feature (block page, spam-call flag, phone scan, each with the real UI); "Everybody's got this thing?" "Over two million people." Villain POV done tight: one scene, three features, a named target.
 - **3rd place ("The First Scam", 38 s):** soldiers inside the Trojan horse whisper like scammers, Trojans fall for "a gift", match cut to a modern kitchen where a gift-box link is blocked by Guardio with an ancient soldier standing by; tagline "Don't click the gift horse."
 - **Top-3 pattern:** comedy + a nameable character + 2-3 real product UI screens each killing one threat + plain brand CTA card. See "Pattern across the Guardio top 3" in ad-case-studies.md.
+
+## Pentera Big Game rival entry (sent by the user 22.12.2026, placement unknown)
+- 30 s, 16:9, one continuous office scene with dissolves (no hard cuts). AppSec engineer at three monitors full of red alerts, coffee, a grimace → dashboards turn clean → she leans back smiling → own PENTERA card "Find it. Fix it. Before they do."
+- VO: "Monday morning, hundreds of red alerts and somehow still only one cup of coffee." then one 16 s feature sentence (tests like attackers, clears the noise, highlights what matters, ship with confidence).
+- Strong: a relatable first line with a small joke, real-looking product dashboards, a clear face arc (frown → relief).
+- Weak: the obvious "tired engineer vs red screens" angle most entrants will make; 16 s of explaining VO; no hook detail at 0 s (opens wide on the workplace); no wow, no callback; weak "Big Game factor" (30 % of the score); as sent it replaced the mandatory unaltered 4.44 s outro with its own card, and was 480p 24 fps.
+- Lesson for us: the brief's obvious lane is crowded. Win on Big Game factor (a world, a character, a twist: Royal Taster), keep the product screens, and use the official outro untouched.
