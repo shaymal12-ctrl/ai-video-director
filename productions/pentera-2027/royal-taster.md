@@ -53,3 +53,42 @@ Maren (both eras on one sheet), the King, brass cook (original design, not a fam
 2. **The King:** "Character reference sheet of one fictional king, around 60, round belly, kind face, ruddy cheeks, short grey beard, impatient eyebrows. Red velvet robe with plain gold trim (no real coat of arms), a small simple gold crown, a white linen napkin tucked into his collar, a silver fork in hand. Full body front, 3/4, back, seated on a carved oak chair, and a head close-up with three expressions (impatient, hopeful, delighted). Photoreal, neutral grey background, no text, no labels. Not resembling any real monarch or actor."
 3. **Brass cook:** "Design sheet of an original clockwork kitchen cook from 1520: a polished copper cooking-pot head whose lid sits on top like a hat, one horizontal glowing amber light slot as its only face, a round clock face set into its brass chest, riveted brass arms with articulated hands, a white cloth apron. Friendly and polite, slightly comic. Full body front, side, back, 3/4, a close-up of the head, and a close-up of the hands holding a steaming pie. Photoreal brass and copper materials, neutral grey background, no text. Must not resemble any famous film or game robot."
 4. **Great hall, 1520:** "Location reference sheet of a fictional great hall in 1520: grey stone walls, tall arched windows with warm morning shafts of light and dust, plain-coloured banners with no heraldry, a single 20-metre oak banquet table running from a stone kitchen arch at one end to a carved oak king's chair at the other. Views: wide from the kitchen arch end, wide from the king's chair end, high crane angle over the table, and a medium of the empty king's chair. Photoreal, cinematic, no people, no text."
+
+## Sheets (22.12.2026, user made in ChatGPT) – exports/pentera/royal/sheets/, Kolbo project 6b28f1c52cc43f488970f074
+- @Image1 Maren (1520 + today): .../1797950015634-01_Maren.jpg
+- @Image2 King: .../1797950018292-02_The_King.jpg
+- @Image3 Brass cook: .../1797950020260-03_Brass_Cook.jpg
+- @Image4 Great hall: .../1797950022410-04_Great_Hall_1520.jpg
+(full URLs in exports/pentera/royal/sheets/refs_urls.txt)
+
+## Clip A prompt v1 (shots 1–4, 10 s, Seedance 2.5 480p-draft, multi_shots, quote 230 cr)
+```
+Total: 10 seconds, 4 shots, 16:9, photoreal live-action period comedy.
+
+[GLOBAL LOOK] Shot on ARRI Alexa 35, anamorphic-feel spherical primes, warm golden morning light through tall arched windows, dust in the light shafts, rich warm grade with deep but open shadows, fine 35 mm film grain. Comedy played completely straight.
+
+[CAST]
+@Image1 is MAREN, the royal taster: use ONLY the 1520 look from the left half of the sheet – dark-green wool gown, cream linen coif, silver tasting spoon on a chain. Preserve her exact face.
+@Image2 is the KING: preserve exact face, red velvet robe, small gold crown; add a white linen napkin tucked into his collar; he holds a silver fork.
+@Image3 is a BRASS COOK: copper-pot head with its lid as a hat, one glowing amber light slot as its face, clock face on the brass chest, white apron. There are THREE identical brass cooks. They never speak.
+
+[PROPS] Golden round meat pies in copper pie tins, steaming. One silver tasting spoon.
+
+[LOCATION] @Image4 is the great hall: one 20-metre oak table running from the stone kitchen arch (cooks' end) to the carved oak king's chair on its dais (far end). All the side chairs are empty. Maren sits alone at the middle of the table, the cooks at the kitchen end, the King at the far end.
+
+[CONTINUITY] Screen direction is fixed: kitchen arch is frame-left, the King is frame-right. Pies always travel left to right. Maren faces frame-left toward the cooks, the King is behind her, frame-right.
+
+SHOT 1 (0.0–2.0 s) – HOOK, extreme close-up, low angle at table height, 50 mm macro feel, locked off. Only the oak tabletop fills the frame. 0.0 s: a brass mechanical hand enters from frame-left and slams a steaming pie down – thunk, crumbs jump. 0.6 s: a second brass hand slams a second pie right beside it. 1.2 s: a third. Rhythm like a drum. Steam rises. No faces, no context. No dialogue.
+
+SHOT 2 (2.0–4.0 s) – REACTION, medium close-up of MAREN, eye level, 85 mm, shallow focus, the pies soft in the foreground. Her cheeks are full, mid-chew, spoon raised. ACTING beats: 2.0 s her eyes slide frame-left toward the next thunk; 2.5 s her chewing slows; 3.0 s one slow, long blink; 3.4 s she swallows, brows lift a millimetre, and she dips the spoon into the next pie without looking. Whole face readable. No dialogue, lips closed except chewing.
+
+SHOT 3 (4.0–7.5 s) – PAYOFF, wide, the camera cranes up and back from behind Maren to a high angle over the whole table. Revealed: three brass cooks at the kitchen arch frame-left sliding pies down the long table toward her in a steady stream; pies stack around her; at the far end, frame-right, the KING sits in his carved chair with his napkin, taps his fork on the table twice and leans forward. 5.6 s the KING calls, impatient but hopeful: "Is it safe yet?" 6.6 s MAREN, mouth full, without turning, raises the spoon like a finger: "Checking." Only these two lines.
+
+SHOT 4 (7.5–10.0 s) – medium close-up of MAREN, slightly low angle, 50 mm, a tower of pies now stacked higher than her head beside her, a new pie lands on top – thunk. ACTING: she does not look up; a tiny exhale through the nose; she takes another bite, deadpan, eyes straight to camera-left. No dialogue, lips closed while chewing.
+
+[AUDIO] Thunks of pies on oak, clockwork whirr and ticking from the cooks, chewing, room echo of a stone hall. Only the two lines in shot 3. No music, no narration, no other speech.
+
+NO: no text, no logos, no subtitles, no extra people, no servants, no guards, no modern objects, no chef hats on the cooks, no faces on the cooks other than the single amber slot, no robot resembling famous film robots, no Maren in modern clothes, no Maren looking at camera, no smiling Maren, no extra dialogue.
+
+Total: 10 seconds, 4 shots.
+```
