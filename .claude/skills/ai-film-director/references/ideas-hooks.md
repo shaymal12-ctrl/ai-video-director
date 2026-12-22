@@ -21,6 +21,17 @@ in a realistic place: a bakery, a shop, an office. Reels of 1-2 minutes with hig
 - **Local world:** an Israeli shuk, a kiosk, a bus. Under 60 s, a hook in the first line.
 - **Series potential:** each episode gets a new fruit with a new trait (the onion everyone cries around, the sour lemon with a sweet heart).
 
+### Recurring formula: "the beggar is the owner" (user, 22.12.2026: "a story pattern that repeats in many reels I see")
+Seen again and again on Instagram (a bakery with fruit people on 20.12, a hotel on 22.12). The structure is a public template, free to use; never copy one specific video's scenes, lines or look.
+1. **Hook:** a ragged/poor stranger asks for help at a counter (bakery, hotel reception, shop).
+2. **Kindness against the rules:** a low-level worker helps in secret ("don't tell the manager").
+3. **Betrayal / punishment:** a co-worker snitches or the manager finds out; the kind worker is scolded or fired, the stranger is thrown out.
+4. **Second kindness:** the worker helps again outside (food, a blanket) though it cost her.
+5. **To-camera promise:** the stranger tells the camera "he doesn't know who I am" / "wait and watch tomorrow".
+6. **Reveal:** the stranger is the owner / a millionaire / buys the place. The snob is fired, the kind worker is promoted. Ding + music.
+Why it spreads: clear villain, moral payoff, the viewer knows the secret before the villain (dramatic irony from beat 5), and a comment bait ("I knew it!").
+How to make ours: keep the beats, change the world and the twist so it is not a clone. Twist ideas: the stranger is a hotel critic deciding a star, the worker is the secret owner testing the manager, the snob films the stranger for a mocking viral video and the comments reveal who he is (ties to our pineapple series). Fruit trait must drive the twist. Our first use: "המנומרת" (spotted banana = sweetest).
+
 ## 2. Idea engines (use 2-3 to get 3 genuinely different concepts)
 
 - **What if + familiar world:** "What if David vs Goliath was a sports broadcast?"
