@@ -98,3 +98,8 @@ Total: 10 seconds, 4 shots.
 - Tripo H3.1 model (51 cr) + 5 s turntable rendered locally: `exports/pentera/royal/cook3d/cook_turntable_1080.mp4`, on Kolbo: https://media.kolbo.ai/kolboai-media/uploaded-videos/693fbbe6e20d59ec3984502b/6b28f1c52cc43f488970f074/1798029677529-cook_turntable_1080.mp4
 - Seedance test with it (137 cr): design held from every angle. Use the turntable as @Video1 in every clip with the cook ("copy his design from every angle, not the grey background or the spin"). Remember it adds 5 s of input billing at the combined rate.
 - Fix in the real shots: static or slower camera so the walk reads, flag placement in its own line, bow max 20°.
+
+## Split-screen "tasting in two eras" (23.12.2026, v1 draft, 219 cr)
+- Previz: `exports/pentera/royal/split/previz_split_1080.mp4` (Kolbo: https://media.kolbo.ai/kolboai-media/uploaded-videos/693fbbe6e20d59ec3984502b/6b28f1c52cc43f488970f074/1798047337377-previz_split_1080.mp4). v1: `split_seedance_v1.mp4`, gen 6b2c0681141371a147c4bed3.
+- Worked: layout, same Maren in both eras, sync lift, look-up, orange flash. Fix for v2: per-half NO list (no modern mug on the 1520 table), stronger look-up in the top half.
+- Candidate to replace the spoon→mug match cut (8.4-10 s). DECISION 23.12: wait for 27.12 credits, then decide on v2 and whether it enters the script.
