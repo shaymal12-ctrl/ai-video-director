@@ -77,3 +77,12 @@ video model:
 ## Motion-driven generation: a reference video drives the motion (seen 23.12.2026, fal.ai tutorial short)
 Pipeline shown: photo of a person in A-pose → 3D model (Tripo H3.5) → auto-rig + a stock animation (Meshy Rigging, e.g. "Run") → render the grey clay character on a plain floor → Seedance 2.5 with that render as @Video1: "Match the run in @Video1. Place him on a city lawn between stone buildings. Make the scene photoreal." Cost there ≈ $11.50 for 10 s.
 For us in Kolbo: Seedance 2.5 `generate_elements` accepts `reference_videos` (@Video1). Use it when a precise body move or camera move must be exact (a stunt, a dance, the hand-raise timing in the bullet stop): feed a rough guide clip (the user filming himself on the phone, a stock clip, a grey 3D render) + the character sheet as @Image1, and say what to copy ("copy only the body motion and timing of @Video1, not its look"). Never feed someone else's film as the motion source of a recreation.
+
+### Facial performance transfer (user's own acting drives the character's face) – 23.12.2026
+Seedance @Video1 copies body motion and timing well but face detail only loosely. For an exact facial performance (micro-expressions, eye moves, a look, a reaction, even mouth shapes of a line) use a performance-transfer model: the user films his own face (phone, eye level, even light, head and shoulders, 3-10 s, same framing as the planned shot) and the character still/sheet frame is driven by it.
+Kolbo video_to_video options (check list_models before use, prices per output second as of 23.12):
+- `wan/v2.2-14b/animate/move` (Wan Animate Move, ~10 cr/s): character image + reference video, replicates facial expressions and movement. First choice for a face test.
+- `kling-video/v3/standard/motion-control` (Kling Motion Control V3, ~21 cr/s; Pro ~27): best for body + face together.
+- `bytedance/dreamactor/v2` (~10 cr/s), `prunaai/p-video-animate` (~6.8 cr/s): cheap motion transfer, test quality first.
+- `minimax/h3-max/recast` (~51 cr/s): recasts people in a filmed scene while keeping the performances, cuts and audio (needs 5-30 s source).
+Rules: the actor's face angle must match the character still; one clean performance per clip; human-like faces transfer best (fruit/animal characters only loosely, test 3-4 s first); STT the output if the source had speech; the user's own face/voice only (no other real people).
