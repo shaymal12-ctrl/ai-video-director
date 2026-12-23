@@ -93,3 +93,8 @@ NO: no text, no logos, no subtitles, no extra people, no servants, no guards, no
 Total: 10 seconds, 4 shots.
 ```
 - 22.12: user chose to wait for credits (27.12) before generating clip A. Reminder trig_01RZVjbgK9p7mNZSUsNXMibF on 27.12 10:00.
+
+## Brass Cook 3D reference (23.12.2026, test stopped here by user)
+- Tripo H3.1 model (51 cr) + 5 s turntable rendered locally: `exports/pentera/royal/cook3d/cook_turntable_1080.mp4`, on Kolbo: https://media.kolbo.ai/kolboai-media/uploaded-videos/693fbbe6e20d59ec3984502b/6b28f1c52cc43f488970f074/1798029677529-cook_turntable_1080.mp4
+- Seedance test with it (137 cr): design held from every angle. Use the turntable as @Video1 in every clip with the cook ("copy his design from every angle, not the grey background or the spin"). Remember it adds 5 s of input billing at the combined rate.
+- Fix in the real shots: static or slower camera so the walk reads, flag placement in its own line, bow max 20°.
