@@ -73,3 +73,7 @@ video model:
 - Is the effect readable on a phone at full speed (not too fast, not too busy)?
 - Does it serve the story (the payoff) or is it decoration? Cut decoration.
 - Does every effect have a sound? (impact, shimmer, swell). Silent effects feel fake.
+
+## Motion-driven generation: a reference video drives the motion (seen 23.12.2026, fal.ai tutorial short)
+Pipeline shown: photo of a person in A-pose → 3D model (Tripo H3.5) → auto-rig + a stock animation (Meshy Rigging, e.g. "Run") → render the grey clay character on a plain floor → Seedance 2.5 with that render as @Video1: "Match the run in @Video1. Place him on a city lawn between stone buildings. Make the scene photoreal." Cost there ≈ $11.50 for 10 s.
+For us in Kolbo: Seedance 2.5 `generate_elements` accepts `reference_videos` (@Video1). Use it when a precise body move or camera move must be exact (a stunt, a dance, the hand-raise timing in the bullet stop): feed a rough guide clip (the user filming himself on the phone, a stock clip, a grey 3D render) + the character sheet as @Image1, and say what to copy ("copy only the body motion and timing of @Video1, not its look"). Never feed someone else's film as the motion source of a recreation.
