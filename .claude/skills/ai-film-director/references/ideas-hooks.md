@@ -32,6 +32,13 @@ Seen again and again on Instagram (a bakery with fruit people on 20.12, a hotel 
 Why it spreads: clear villain, moral payoff, the viewer knows the secret before the villain (dramatic irony from beat 5), and a comment bait ("I knew it!").
 How to make ours: keep the beats, change the world and the twist so it is not a clone. Twist ideas: the stranger is a hotel critic deciding a star, the worker is the secret owner testing the manager, the snob films the stranger for a mocking viral video and the comments reveal who he is (ties to our pineapple series). Fruit trait must drive the twist. Our first use: "המנומרת" (spotted banana = sweetest).
 
+### Recurring formula: "superpower dropped into the wrong world" (seen 23.12.2026, an AI fan-film reel reshared in Israeli stories with "I'd happily watch this")
+A well-known super-villain with magnetic powers placed in a 90s West Coast street, cut like a rap music video: 32 s, 19 shots, 1.7 s average, cuts on the beat. Beats: deadpan cool intro next to a girl on a porch → rival lowrider rolls up → the power used on everyday street objects (a car lifted off the ground, cans pulled into a metal ball, a bike rider stopped, a guard dog frozen mid-leap) → back to the porch, loop.
+Why it spreads: instant recognition (a famous icon) + an unexpected world + the power shown on ordinary objects, not on a battlefield; music-video pacing; it loops.
+What we take: the engine "one power x one ordinary world x everyday objects", cut on the beat, deadpan hero, loop ending.
+What we never take: the famous character, costume or film logo, the real song (copyrighted, explicit), real people. Ours = an ORIGINAL character with an original power in a local world (Bat Yam promenade, a shuk, a Tel Aviv kiosk), original music.
+Original seeds: a grandma with magnetic powers in the shuk (every steel pot flies to her stall); our brass cook in a 2027 food truck; an Israeli reservist who stops time at a red light.
+
 ## 2. Idea engines (use 2-3 to get 3 genuinely different concepts)
 
 - **What if + familiar world:** "What if David vs Goliath was a sports broadcast?"
