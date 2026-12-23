@@ -1,0 +1,255 @@
+ Creative brief
+
+PENTERA APPS 30-SECOND VIDEO
+COMPETITION
+EXECUTIVE SUMMARY
+Every day, attackers get better at using AI to find the weak spots in web applications and break through.
+Every day, developers ship more code, also with AI's help. And every day, somewhere, a security engineer
+is trying to keep up with both.
+Pentera Apps is the autonomous AI software that lets security engineers break into their company's web
+apps first, safely and on purpose, to find the weak spots and make their apps secure.
+
+   Your task, should you choose to accept it, is to make the most
+   memorable 30-second commercial about Pentera Apps.
+
+
+
+
+                                                                                                     1 / 13
+BACKGROUND
+While malicious hackers try to get access to data and services without authorization, companies lay
+down layers of security controls in order to block them.
+But who is to say that said security controls are well configured, up and running to do their job in
+blocking malicious hacking attempts? How would the security engineers know that their company’s
+customer data and services are protected and can’t be breached?
+That is where Pentera comes in with its autonomous cybersecurity testing (or ‘penetration testing’)
+software, that is built to allow every cyber defender in every company to safely test their security
+controls from an adversarial perspective.
+Pentera’s software does so by emulating cyber attacks in a safe way, so they can test themselves and fix
+what is needed, before any security vulnerabilities or misconfigurations are exploited by malicious
+hackers for real.
+THE LATEST ADDITION: PENTERA APPS
+Pentera is the biggest provider of adversarial security testing and has been for 10 years. Its portfolio is
+made of products to test each ‘attack surface’ which stands for where the malicious hackers may try to
+infiltrate - the company internal network, its cloud based network and its web facing assets.
+Our recent addition is Pentera Apps. It’s an AI-Native product that tests internet facing web applications
+(e.g. banking applications, shopping or airline flight ticketing applications).
+Once a security weakness has been found, Pentera Resolve kicks in. This is a dedicated product that
+takes in all the vulnerabilities and manages the process of fixing them to improve the company’s cyber
+resilience.
+
+
+
+
+                                                                                                        2 / 13
+WHAT PENTERA APPS DOES
+Web applications are where a company takes orders and payments and collects customer data. One
+flaw in the wrong place can lead to a leak of customer data or payment details, or to that data being held
+for ransom.
+Pentera Apps uses AI to automate what till now was a manual application testing service (aka ‘Web
+Application Pentesting’). Just point Pentera Apps to the application and it will explore it the way a real
+attacker would. It will try to break in, show exactly how it did it, and give the team what they need to
+reproduce the issue, fix it, and confirm the fix took effect.
+Pentera Apps can test as frequently as needed (‘continuous testing’), so every new version of the
+application gets tested. Safety is built into how Pentera Apps works, not left solely to the AI model’s
+judgment. The AI decides what to test, but built-in controls and guardrails decide what is allowed to run
+within limits the company sets.
+
+
+
+
+                                                                                                         3 / 13
+THE PROBLEM
+APPLICATIONS ARE VULNERABLE.
+Thanks to AI tools and vibe coding, companies ship web app updates faster than ever. Every update can
+open a new weak spot: in a login, a payment, or the rules for who can see what.
+Attackers are using AI too, to find those weak spots faster and with more precision than before. Manual
+application testing just can’t keep up in terms of availability, frequency, affordability (it’s a very
+expensive service!), and scale. Security scanners flag possible problems without testing which ones are
+exploitable and the security teams responsible, called AppSec (application security) teams, are buried
+in alerts they cannot tell which are real.
+
+
+
+
+                                                                                                   4 / 13
+KEY MESSAGE OPTIONS
+EASY & FUN                        FAST                              SMART
+Testing web apps used to be       Apps are developed faster than    Testing the security controls of
+hard. Pentera Apps is the 'easy   ever before. Pentera Apps helps   your apps the way a
+button' for testing web           the AppSec people who protect     sophisticated attacker may do,
+applications. AppSec teams        them to keep up with the pace     is the only way you can know for
+love Pentera Apps.                of development.                   sure they are secured. Pentera
+                                                                    Apps uses AI to do just that.
+
+
+
+
+                                                                                                   5 / 13
+WHO YOU'RE MAKING THIS FOR
+Meet the person you're celebrating: an AppSec engineer at a company that builds web apps. Developers
+ship new features every day, and AI tools make them ship even faster. Their job is to make sure none of it
+can be broken into. They cope with findings that are hard to prioritize, and they are rarely thanked.
+
+THEY ARE THE QUIET HEROES WHO KEEP OUR DIGITAL WORLD SAFE. MAKE
+THEM FEEL SEEN, AND MAKE THEM SMILE.
+
+
+
+
+                                                                                                      6 / 13
+YOUR TASK
+
+   FEB 14
+   2027 · BIG GAME SUNDAY
+                            The first-place video may be considered for the pre-game broadcast on
+                            Big Game Sunday, February 14, 2027, subject to approval and broadcast
+                            clearance. Airing is not guaranteed.
+
+Most viewers don't work in security and have never heard of Pentera Apps. After 30 seconds, they
+should remember the name and feel something: a smile, a nod, a "finally, someone gets it."
+Anyone watching should understand your idea within five seconds, even with zero security knowledge.
+
+
+
+
+                                                                                                    7 / 13
+PRIZES
+                       $3,000 CASH AND A POSSIBLE SPOT BEFORE THE BIG
+                       GAME
+                       $3,000 in cash. Your ad may also be considered for a 30-second
+                       commercial in the pre-game broadcast on Big Game Sunday,
+   1ST                 February 14, 2027, proposed for 1:00 to 2:00 p.m. PT, San Francisco
+                       market, plus public credit as the creator on the Pentera social media
+                       channels, with your consent. The TV spot is not guaranteed: it airs
+                       only if the judges and Pentera’s brand leaders approve it and written
+                       rights, airtime and broadcast clearance are in place, and Pentera
+                       may still decide not to air it.
+
+
+                       16" MACBOOK PRO
+   2ND                 A top-of-the-line 16" MacBook Pro featuring the stunning Liquid
+                       Retina XDR display, with shipping included.
+
+
+
+
+   3RD                 $3,000 IN AI VIDEO TOOLS
+                       $3,000 in AI video tool credits of your choice.
+
+
+
+                       17 ADARENA-ONLY PRIZES: $100 IN AI VIDEO TOOL CREDITS EACH
+   +17                 17 additional prizes go only to creators who enter on AdArena: the highest-ranked eligible
+                       AdArena entrants who have not won a main prize each receive $100 in AI video tool credits.
+
+The fine print: Pentera funds and guarantees all 20 prizes for eligible winners: three main prizes for the top three overall and 17
+additional prizes for AdArena entrants. Only the TV spot is optional: the market, time, and placement above are proposed, not
+guaranteed, and Pentera buys and controls all media and may decide not to air an ad, even after approval. If an ad can't be
+cleared for broadcast, it won't air, and every prize is still delivered. The MacBook Pro and AI video tool credits can't be exchanged
+for cash. One prize per person or team. Winners cover any taxes on their prizes.
+
+
+
+
+                                                                                                                                 8 / 13
+WHAT MAKES A WINNING AD
+Five things we'll be looking for.
+         LEAD WITH THE HUMAN, NOT THE TECH
+  1
+         Show what it feels like to be the AppSec professional who is always behind, then suddenly
+         ahead. Focus on the person, not the feature.
+         BE VISUALLY AMBITIOUS
+  2      First place may air on TV. Design for a big screen and make every frame worth stopping for.
+         TELL A STORY, NOT A FEATURE LIST
+  3      Thirty seconds is enough for a beginning, a middle, and an end. A small story lands harder than
+         a product rundown.
+         KEEP PENTERA APPS FRONT AND CENTER
+  4
+         Creative risk is welcome, but the name should be woven through the whole piece, not saved for
+         the end card.
+         BE UNEXPECTED
+  5
+         The entries that stick come at the brief from an angle nobody saw coming. Skip the obvious
+         one: the hooded hacker.
+
+
+
+
+                                                                                                       9 / 13
+TONE
+   WITTY       WARM         CONFIDENT          HUMAN
+
+Security professionals are known for their dry, sarcastic humor, so a deadpan tone will feel familiar to
+them. Aim the sarcasm at the situation (the flood of alerts, the time pressure), never at the people.
+Celebrate security professionals, never mock them.
+Friendly means friendly: no hoodies, no dark rooms, no code rain. Lastly, avoid scare or dread tactics
+built on breach and calamity. These do not go well in the cybersecurity industry.
+
+
+
+
+                                                                                                         10 / 13
+REQUIRED ELEMENTS
+✓   Exactly 30 seconds, including the Pentera end card, with English voiceover or dialogue (AI-
+    generated, or your own or your team's voice). On-screen text is optional.
+✓   End with the Pentera Apps outro (download on the landing page).
+✓   Call to action: check out or visit the Pentera website www.pentera.io
+✓   Use the provided logo and outro without alteration.
+✓   Always call the product Pentera Apps, not just Pentera.
+✓   All music and other assets must be original or free to use commercially, with nothing owed to
+    anyone, ever. You'll confirm this when you submit.
+✓   AI tools are welcome. You are responsible for using them under a license that allows commercial
+    use of the output, including advertising on TV. If you use AI tools, you'll need to keep records of how
+    you used them. Details are in the Terms and Conditions.
+
+
+
+
+                                                                                                       11 / 13
+PLEASE AVOID
+ × Offensive or discriminatory content. Respect everyone.
+ × Mentioning or mocking competitors or any real company or brand.
+ × Anything you don't own or have the right to use: other people's music, footage, images, fonts,
+      characters, logos, voices, or likenesses.
+ ×    Cloning or imitating real people's voices or likenesses, and prompting AI to copy existing
+      characters, brands, or named creators' work.
+ ×    Scary or doom-laden stories. We celebrate the people who keep things safe, we don't frighten
+      anyone.
+ ×    Hacker clichés and anything that shows a real attack technique.
+ ×    Claims that anything is "100% secure" or "unbreakable."
+** All music and other assets must be original or free to use commercially, with nothing owed to anyone, ever. You'll confirm this
+when you submit.
+
+
+
+
+                                                                                                                               12 / 13
+SUPPORTING MATERIALS
+  PENTERA APPS LOGO AND                                      PENTERA APPS OUTRO
+  PLACEMENT GUIDE
+                                                               DOWNLOAD ↓
+    DOWNLOAD ↓
+
+
+AI tools are welcome. You are responsible for using them under a license that allows commercial use of
+the output, including advertising on TV. When you submit, you'll list the tools and plans you used.
+Finalists will be asked to confirm this.
+
+   AI TOOLS AND RECORDS
+   If you use AI tools to create any part of your video, you must use them under terms that permit commercial
+   use of the output, including advertising on television and online. You must keep the following records until
+   January 5th and provide them to us within 2 days of request: the name, version, and plan of each tool used; a
+   dated copy of each tool's terms of service and usage policy as they applied when you generated the
+   material; and your project files showing how the video was made. If you do not provide these records, your
+   entry’s eligibility is decided under the competition terms.
+
+
+   Deadline, specs, judging criteria, eligibility, rights are on the landing       GO TO THE LANDING PAGE
+   page. Prizes are as set out above.
+
+
+
+
+                                                                                                              13 / 13
+
