@@ -1,0 +1,130 @@
+# הכרטיס האחרון 🚂 (גרסה 2, 24.12.2026)
+
+לפי התסריט של שי, עם התיקונים: 15 שניות, הוק בשנייה 0, בלי אלמנטים של Polar Express
+(אין כרטיסן, אין מנקב, אין רכבת קיטור, אין שלג), ולילה עקבי עם זריחה רק בשוט האחרון.
+
+**הטוויסט במשפט אחד:** הזקן של 2026 לא עולה לרכבת. הוא רק נותן לילד את הכרטיס האחרון שלו, ונשאר על הרציף.
+
+**פורמט:** 9:16, 1080×1920, 15 שניות, בלי דיאלוג. פרסום: 31.12.2026.
+**סגנון:** אנימציית 3D CG חמה, כמו סדרת השוק. לילה כחול-קר, וכל האור החם בא מהכרטיס ומהרכבת.
+**הדבר הבלתי אפשרי היחיד:** הכרטיס זוהר באור של זריחה, ונשאר זוהר עד הסוף.
+**התוויות "2026" ו-"2027":** מוסיפים בעריכה (Heebo, לבן, צל רך), צפות מעל הראשים כמו ברפרנס. אף טקסט לא נוצר ב-AI.
+
+## הדמויות
+
+- **2026, אבנר (שם עבודה):** זקן קטן ונמוך, שפם לבן, עיניים עייפות ומחייכות. סוודר צמר כחול-כהה, צעיף אפור, כובע גרב כחול. מזוודה קטנה מעור חום ובלוי. **אביזר מזהה: המזוודה.** הוא לא כרטיסן ואין לו מדים. הוא סתם נוסע ותיק שנשאר אחרון.
+- **2027, הילד:** בן 6 בערך, עיניים גדולות, צעיף אדום ארוך, מעיל צהוב-חרדל, תיק גב קטן וריק. סקרן וקצת חושש. **אביזר מזהה: הצעיף האדום.**
+- **המקום:** רציף קטן של תחנת פרברים בלילה. ספסל עץ, עמוד תאורה אחד, שעון תחנה עגול ופשוט (בלי לוגו). רכבת חשמלית מודרנית ונקייה, בלי לוגו ובלי צבעים של חברה אמיתית, עם חלונות מוארים בצהוב חם.
+
+## תסריט לפי שניות
+
+| זמן | שוט | מה קורה | סאונד |
+|---|---|---|---|
+| **0–3** | **1. ההוק.** קלוז-אפ קיצוני, 100 מ"מ, גובה הידיים | יד זקנה ומקומטת כבר מניחה כרטיס נייר קטן בכף יד קטנה עם כפפה. הכרטיס **זוהר באור זריחה זהוב**, והאור עולה על שתי הפנים. המצלמה עולה לאט ומגלה את שניהם. התוויות 2026 ו-2027 צפות מעליהם (בעריכה, מ-0.5 שניות). | שקט של לילה, רחש נייר, זמזום חם של אור |
+| **3–7** | **2.** רחב, 24 מ"מ, גובה עיניים של ילד | שעון התחנה מראה 23:59. רכבת חשמלית נכנסת בשקט, והדלתות נפתחות. הילד עולה, נעצר על המדרגה, מסתובב ומושיט יד: "אתה לא בא?" (מבט בלבד, בלי מילים). הזקן מניד בראשו לאט ומחייך. | בלמים רכים, דלתות נפתחות, צליל פעמון אחד של התחנה |
+| **7–11** | **3.** בינוני, 50 מ"מ, מהרציף | הדלתות נסגרות. הילד בחלון לוחץ את הכרטיס הזוהר לזכוכית, והאור ממלא את כל הקרון. הרכבת יוצאת. הזקן מנופף, וברקע השעון עובר ל-00:00. | גלגלים מתרחקים, המוזיקה נכנסת במלואה |
+| **11–15** | **4.** רחב, 35 מ"מ, דחיפה איטית פנימה | הזקן לבד על הספסל, מחייך. הוא פותח את המזוודה, מוציא סנדוויץ' קטן ונוגס. באופק, היכן שהרכבת נעלמה, מתחילה זריחה זהובה. | ציפור בוקר ראשונה, ביס, שקט |
+| **15** | כרטיס סיום | **"תודה, 2026."** קאט חד לשחור על התו האחרון. | |
+
+**לופ:** הסוף על הזקן שמחייך מתחבר להתחלה, יד זקנה שנותנת, כך שהצפייה החוזרת מרגישה טבעית.
+
+## מוזיקה וצלילים
+
+- **מוזיקה:** פסנתר חם ופשוט. תו בודד ב-0–7, מיתרים נכנסים ב-7 כשהדלתות נסגרות, ותו אחרון רך ב-15. נייצר ב-Kolbo או ב-ElevenLabs (בתוכנית בתשלום של שי), לא מספרייה מוגנת.
+- **אפקטים:** רק CC0, Kolbo או ElevenLabs. על כל קובץ להריץ STT.
+- **מיקס:** -14 LUFS, בלי דיאלוג.
+
+## הפקה ב-Kolbo
+
+- **שתי הפקות Seedance 2.5, טיוטה 480p:**
+  - **A:** שוטים 1–2, 7 שניות.
+  - **B:** שוטים 3–4, 8 שניות.
+- **רפרנסים לכל הפקה:**
+  - @Image1: דף הדמות של הזקן.
+  - @Image2: דף הדמות של הילד.
+  - @Image3: דף המקום.
+- **עלות משוערת:**
+  - 15 שניות × כ-23 = כ-345 קרדיטים.
+  - עם טייק חוזר אחד לכל הפקה: כ-690.
+  - רזרבה סבירה: כ-520, בהנחה שאחת מהן תצליח בטייק הראשון.
+- **מחכה לקרדיטים של 27.12.** קודם פנתרה, ואחר כך זה.
+
+## פרומפטים לדפי דמויות ב-ChatGPT (שי מכין)
+
+**זקן (2026):**
+> Character sheet, warm stylized 3D CG animation style (feature-film quality, soft subsurface skin, gentle shapes). A small elderly man, about 75, short, slightly hunched, thick white moustache, tired but kind smiling eyes, rosy cheeks. Navy blue wool sweater, grey knitted scarf, navy knitted beanie, brown corduroy trousers, old brown leather shoes. Carries a small worn brown leather suitcase with brass corners. No uniform, no badge, no text or logos anywhere. Sheet layout on plain light-grey background: full-body front, 3/4 view, side view, back view; 4 facial expressions (warm smile, tired eyes closed, gentle head shake "no", biting a small sandwich); close-up of his wrinkled hands; the suitcase alone. Consistent proportions and colours in every view.
+
+**ילד (2027):**
+> Character sheet, warm stylized 3D CG animation style (feature-film quality). A small boy, about 6, big curious eyes, messy brown hair, slightly nervous. Long bright red knitted scarf, mustard-yellow winter coat, dark blue trousers, small red sneakers, a small empty grey backpack, knitted mittens. No text or logos anywhere. Sheet layout on plain light-grey background: full-body front, 3/4, side, back; 4 expressions (curious wide-eyed, hesitant, amazed looking at a glowing ticket in his mitten, waving with both hands); close-up of his mittened hand holding a small paper ticket that glows warm golden. Consistent proportions and colours in every view.
+
+**מקום:**
+> Environment sheet, warm stylized 3D CG animation style. A small empty suburban train platform at night, cold blue moonlight, one warm street lamp, a simple wooden bench, a plain round station clock with no logo, light mist. A clean modern electric commuter train with warm yellow lit windows, neutral silver-white body, no logos, no company colours, no text. Views: wide platform from the bench, the train at the platform with doors open, the empty platform after the train left with a golden sunrise on the far horizon. No people. No snow. No steam locomotive.
+
+## פרומפט Seedance, הפקה A (0–7 שניות)
+
+```
+@Image1 is the old man (2026): preserve exact face, moustache, navy sweater, grey scarf, navy beanie, brown suitcase.
+@Image2 is the boy (2027): preserve exact face, red scarf, mustard coat, mittens, small backpack.
+@Image3 is the platform and train: preserve layout, plain round clock, silver-white train with no logos.
+Warm stylized 3D CG animation, feature-film quality, vertical 9:16, 7 seconds, two shots with one hard cut at 3.0s.
+
+SHOT 1 (0.0-3.0s) — extreme close-up, 100mm macro feel, f/2.0, shallow focus, camera at hand height, slow tilt up.
+0.0-1.0: the old man's wrinkled hand is already placing a small paper ticket into the boy's mittened palm; the ticket glows with warm golden sunrise light. Focus on the ticket.
+1.0-2.0: the glow spills up onto both faces; the old man gently closes the boy's mitten around the ticket with two fingers.
+2.0-3.0: tilt up to reveal both faces in profile, lit only by the ticket. Old man ACTING TASK: he is letting go of something precious and wants the boy not to notice it costs him — small proud smile, eyes slightly wet, one slow blink. Boy ACTING TASK: he is trying to understand why a stranger gives him this — eyes move from the ticket to the man's face and back. No dialogue, lips closed.
+
+SHOT 2 (3.0-7.0s) — wide, 24mm, boy's eye height, locked camera.
+3.0-4.5: a clean modern electric train glides into the platform from frame right and stops; warm yellow windows; plain round clock on the pole reads 23:59.
+4.5-5.5: doors slide open; the boy steps onto the train step, then stops.
+5.5-6.5: the boy turns back and holds out his free hand toward the old man, an unspoken "aren't you coming?".
+6.5-7.0: the old man, standing by the bench with his suitcase, shakes his head slowly once and smiles. No dialogue, lips closed.
+
+Light: cold blue night, mist, one warm street lamp; all warm light comes from the ticket and the train windows. Grade: teal night, golden highlights, soft bloom on the ticket.
+Sound: quiet night ambience, paper rustle, a soft warm hum from the ticket, gentle train brakes, doors sliding, one soft station chime.
+NO: text, numbers on clothing, logos, train company colours, steam locomotive, conductor uniform, ticket punch, snow, extra people, talking, open mouths, camera shake, morphing faces.
+```
+
+## פרומפט Seedance, הפקה B (7–15 שניות)
+
+```
+@Image1 is the old man (2026): preserve exact face, moustache, navy sweater, grey scarf, navy beanie, brown suitcase.
+@Image2 is the boy (2027): preserve exact face, red scarf, mustard coat, mittens.
+@Image3 is the platform and train: preserve layout, plain round clock, silver-white train with no logos.
+Warm stylized 3D CG animation, feature-film quality, vertical 9:16, 8 seconds, two shots with one hard cut at 4.0s.
+
+SHOT 3 (0.0-4.0s) — medium, 50mm, f/2.8, from the platform, camera locked.
+0.0-1.0: the train doors close; the boy is behind the window.
+1.0-2.0: the boy presses the glowing ticket against the glass with both mittens; golden light floods the whole carriage. Boy ACTING TASK: he wants to show the old man he is keeping it safe — presses it carefully, then waves hard with both hands. Lips closed.
+2.0-4.0: the train pulls away slowly to frame left; in the background the plain round clock flips from 23:59 to 00:00; the old man, in the foreground left, waves slowly with one hand.
+
+SHOT 4 (4.0-8.0s) — wide, 35mm, slow push in, camera at bench height.
+4.0-5.0: the old man sits alone on the wooden bench, suitcase beside him, the empty platform around him.
+5.0-6.5: he opens the suitcase, takes out a small wrapped sandwich and takes one bite. ACTING TASK: he is telling himself he did the right thing — chews slowly, small satisfied nod, a little smile.
+6.5-8.0: on the far horizon, where the train disappeared, a golden sunrise begins; warm light reaches his face; he looks toward it. Lips closed except the bite.
+
+Light: blue night turning to first golden sunrise only in the last 1.5 seconds. Grade: teal to gold, soft bloom.
+Sound: train wheels fading, warm piano and strings, first bird of morning, one small bite.
+NO: text, logos, train company colours, steam locomotive, conductor uniform, snow, extra people, talking, camera shake, morphing faces, second train.
+```
+
+## כיתוב לפרסום
+
+הוא לא עלה לרכבת. הוא רק דאג שהילד יעלה. 🚂✨
+תודה על כל מה שלימדת אותנו, 2026.
+תייגו מישהו שנתן לכם את הכרטיס שלו השנה 👇
+#2026 #2027 #שנהחדשה #אנימציה #AI #VisionGen
+
+תגובה ראשונה: "אני לוקח איתי רק דבר אחד: את האנשים. ומה אתם? 🚂"
+
+לפרסם רק אחרי אישור מפורש, ולסמן כ-AI בהגדרות הפלטפורמה.
+
+## צ'קליסט viral-hook
+
+- [x] דמות ברורה כבר בפריים הראשון (ידיים ואחר כך פנים), ופעולה שכבר באמצע.
+- [x] דבר בלתי אפשרי אחד: כרטיס שזוהר. כל השאר אמין.
+- [x] שאלה בשנייה 2: למה הוא נותן לו? והוא לא בא?
+- [x] אין לוגו ואין טקסט ארוך ב-2 השניות הראשונות. התוויות 2026 ו-2027 קצרות.
+- [x] 15 שניות.
+- [x] יש לופ.
+- [x] הכיתוב מזמין לתייג.
+- [ ] סאונד אמין: לבדוק אחרי ההפקה.
