@@ -160,3 +160,6 @@ NO: text, logos, train company colours, steam locomotive, conductor uniform, sno
 
 URL: https://media.kolbo.ai/kolboai-media/video-elements-results/693fbbe6e20d59ec3984502b/6b28f1c52cc43f488970f074/Total-7-seconds-vertical-916-2-6b2cdd9f6b626aaf25fff983-happy-wan-elements.mp4
 Kolbo session: 6b2cdd9fa94192a0c41b00a6
+| 24.12.2026 | B v1 (7–15 שניות) | happy-wan-elements | 720p, 9:16, 8 שניות, 2 שוטים, ועוד @Image4 (הפריים האחרון של A) | 128 (כמו בהערכה) | 6b2ce11c31426b482633fba6 | ההמשכיות מ-A נשמרה. הילד מנופף מחלון פתוח (במקום להצמיד את הכרטיס לזכוכית) והכרטיס זוהר. אבנר מנופף, והרכבת יוצאת ימינה. שוט 4: ספסל, ביס בסנדוויץ', זריחה זהובה. יפה. השעון לא מראה 00:00. ה-STT החזיר רק `[laughs]`. סה"כ הוצא על הסרטון: 240 |
+
+URL B: https://media.kolbo.ai/kolboai-media/video-elements-results/693fbbe6e20d59ec3984502b/6b28f1c52cc43f488970f074/Total-8-seconds-vertical-916-2-6b2ce11c31426b482633fba6-happy-wan-elements.mp4
