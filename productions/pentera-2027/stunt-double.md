@@ -22,7 +22,7 @@ Sunny backlot: a two-storey façade with a balcony and a door labelled LOGIN (po
 | 1 | 1.00–2.60 | **HOOK** ECU slate "TAKE 47 · UPDATE 47" (post) clacks → WIDE: Rita flies off the balcony into a foam mat, FLUMP | Slate clap, whoosh, flump |
 | 2 | 2.60–4.60 | MCU Rita in the foam | ACTING: she surfaces slowly, spits out a foam crumb, lifts the clipboard and ticks a box without looking | **MAX** (megaphone): "Perfect! Again – with fire!" |
 | 3 | 4.60–7.40 | WIDE backlot, crane up | Crew rolls in the next rigs: car on a ramp, flaming hoop, rope swing. Leo in a robe, smoothie: "Ready when you are!" | **VO:** "This is Rita. She tests every stunt before the star does." |
-| 4 | 7.40–10.40 | Fast montage, 3 cuts | Rita on the rope swing; Rita in the car off the ramp; Rita through a sugar-glass window. Each lands in foam. | **VO:** "Today they want forty-seven. By lunch." |
+| 4 | 7.40–10.40 | Fast montage, 3 cuts | Rita on the rope swing; Rita in the car off the ramp; Rita through a sugar-glass window. Each lands in foam. | **VO:** "Today they want forty-seven stunts. By lunch." |
 | 5 | 10.40–12.80 | **REVEAL** push in on the props | Door sign LOGIN, vault sign PAYMENT, a rope tag PERMISSIONS (post). | **VO:** "Because Rita is an AppSec engineer, and every scene is an app update." |
 | 6 | 12.80–14.60 | CU laptop on Rita's chair | Flat UI (post): **"Pentera Apps · Test update 47"**. She taps Run. The screen flares orange and the first double vaults OUT of the screen light; dozens more drop from the lighting rig. | Whoosh, power-up |
 | 7 | 14.60–16.00 | Two-shot Max / Rita | ACTING: Max lowers the megaphone, mouth open, points at the orange crowd. | **MAX:** "Who are THEY?" **RITA** (not looking up): "Pentera Apps." |
