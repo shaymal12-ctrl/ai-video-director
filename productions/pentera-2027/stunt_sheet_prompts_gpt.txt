@@ -1,0 +1,75 @@
+PENTERA APPS – "THE STUNT COORDINATOR"
+Character, location and prop sheets for ChatGPT (image generation)
+
+How to use:
+- Paste the GLOBAL RULES first, then one sheet prompt at a time.
+- One image per prompt, 16:9 landscape, photorealistic.
+- After Rita's sheet is approved, attach it to every later prompt that shows her (same for the others), so faces stay identical.
+- Save the files with the names in brackets, for example 01_Rita.png.
+
+==================================================
+GLOBAL RULES (paste this first)
+==================================================
+Photorealistic, like stills from a high-end cinematic TV commercial. Shot on a cinema camera, natural skin texture, real fabric, no plastic look, no illustration, no 3D-cartoon look.
+Warm golden afternoon sunlight, bright and friendly mood, saturated but natural colours.
+All people are adults with original, fictional faces. They must not look like any real actor, celebrity or famous person.
+No text, no letters, no numbers, no logos, no brand names, no watermarks anywhere in the image.
+Do not use the colour orange anywhere, EXCEPT on the orange stunt doubles (sheet 04). Orange belongs only to them.
+Character sheets: plain light-grey studio background, even soft light, full body visible, no props except those listed.
+
+==================================================
+CHARACTERS
+==================================================
+
+[01_Rita.png] RITA – the stunt coordinator (hero)
+Character sheet, 16:9. Left: three full-body views (front, three-quarter, back). Right: four head-and-shoulders close-ups with expressions: deadpan neutral, dry unimpressed look with one eyebrow raised, surprised (eyes slightly wide, lips closed), small proud smile with lips closed.
+Rita: woman, early 40s, compact and strong, athletic build, warm olive skin, dark brown hair in a tidy practical bun with a few loose strands, light freckles, sharp intelligent eyes, no make-up look. Practical stunt-crew wardrobe: dark navy fitted long-sleeve top, charcoal cargo work trousers, black knee pads, black fingerless gloves, worn black boots, a black radio headset around her neck, a clipboard with a pen clipped to it in one hand. Calm, competent, dry humour, never flustered.
+
+[02_Max.png] MAX – the director
+Character sheet, 16:9, same layout as Rita (three full-body views + four close-ups). Expressions: shouting with excitement into a megaphone, pointing forward with big energy, mouth open in shock, happy cheering.
+Max: man, early 50s, big and energetic, broad shoulders, slight belly, tanned skin, short salt-and-pepper beard, grey baseball cap (plain, no logo), loose light-blue linen shirt with rolled sleeves, beige chino trousers, white sneakers, a white megaphone (no markings) in one hand, sunglasses hanging on his shirt. Larger than life, always wants "bigger".
+
+[03_Leo.png] LEO – the action star
+Character sheet, 16:9, same layout. Expressions: confident movie-star smile, relaxed sipping from a straw, sincere grateful look (soft eyes, lips closed), heroic serious face.
+Leo: man, mid 30s, handsome classic leading-man look, tall and fit, light-brown skin, perfectly styled dark wavy hair, clean-shaven. Wears a spotless white suit with a white shirt open at the collar, and over it a fluffy white bathrobe draped on his shoulders. Holds a tall clear cup of green smoothie with a paper straw. Pampered, friendly, never gets a scratch.
+
+[04_OrangeDouble.png] THE ORANGE STUNT DOUBLE (one design, used for the whole crowd)
+Character sheet, 16:9: front, side, back and three-quarter full-body views, plus one action pose (landing in a crouch, one hand on the ground) and one polite pose (a small bow with one hand on the chest).
+An original stunt-double design: an adult of average athletic build in a sleek bright orange (#FF6500) one-piece stunt suit with subtle padded panels on the shoulders, elbows and knees, matte white motorcycle-style helmet with a dark smoked visor that hides the face completely, white gloves, white boots, a thin white stripe down each side. No text, no numbers, no logo, no patch, no face visible. Friendly, precise and athletic, not scary, not a robot, not a superhero, not a soldier.
+
+==================================================
+LOCATION
+==================================================
+
+[05_Backlot_Wide.png] THE FILM BACKLOT – wide establishing shot
+Wide 16:9 photograph of a sunny outdoor film studio backlot in the late afternoon. In the centre: a two-storey building façade (a film set, wooden frame visible at the side) with a balcony on the second floor and a large blue foam crash mat on the ground below it. To the left: a big steel bank-vault door prop standing on its own frame. To the right: a car on a wooden launch ramp, a rope swing hanging from a tall steel truss, a metal hoop on a stand. Film lights on stands, a camera crane, reflectors, cables, a few film crew members in neutral clothing (navy, grey, black, khaki). Clear blue sky, palm trees behind the set walls. Golden backlight, long soft shadows. No people in orange. No text or signs.
+
+[06_Backlot_Reverse.png] THE BACKLOT – reverse angle
+The same backlot from the opposite direction, looking back from the stunt area toward the crew: the director's area with a monitor tent (white canopy), canvas director's chairs, a coffee table with cups, a lighting truss overhead with a steel catwalk, crew members watching. The balcony façade is visible small in the background. Same golden afternoon light. No text, no names on the chairs.
+
+==================================================
+PROPS
+==================================================
+
+[07_Props_Sheet_A.png] PROPS SHEET A – the big stunt rigs
+16:9 product-style sheet on a plain light-grey background, four objects in a 2x2 grid, each photographed realistically with soft studio light, no text:
+1. Film-set balcony section: a wooden balcony with a white railing on a scaffold frame, with a thick blue foam crash mat (about 4 x 4 m) below it.
+2. A plain wooden film-set door in a free-standing frame, painted light grey, with a brass handle and a small keypad lock beside it.
+3. A huge round steel bank-vault door prop on a steel frame, with a big spoked wheel handle and visible locking bolts, slightly open.
+4. A mid-size older car (generic, no brand badges, painted dark blue) on a steep wooden launch ramp.
+
+[08_Props_Sheet_B.png] PROPS SHEET B – small rigs and Rita's gear
+16:9 sheet on a plain light-grey background, six objects in a 3x2 grid, realistic, soft studio light, no text:
+1. A metal stunt hoop (about 2 m) on a stand, with clean controlled flames around the ring.
+2. A thick rope swing with a padded grip, hanging from a section of steel truss, with a steel safety cable and carabiner.
+3. A sugar-glass film window in a wooden frame (clear, ready to break).
+4. Rita's canvas director-style chair in navy, with a laptop on a small side table next to it.
+5. The laptop: modern silver laptop, open, the screen glowing plain white (empty, no interface, we add it later).
+6. A classic black-and-white film clapperboard (slate), blank, no writing on it.
+
+==================================================
+OPTIONAL – KEY FRAME TEST (to check the idea reads)
+==================================================
+
+[09_KeyFrame_Reveal.png]
+Wide 16:9 cinematic frame on the backlot: Rita (attach 01_Rita) sits in her navy chair and presses a key on the laptop. The laptop screen bursts with bright white light, and the first orange stunt double (attach 04_OrangeDouble) is vaulting out of the light toward the stunts, while more orange doubles drop on ropes from the lighting truss above. Max (attach 02_Max) stands beside her with the megaphone lowered and his mouth open in shock. The vault door and the balcony are in the background. Golden afternoon light, comedic, epic, no text.
