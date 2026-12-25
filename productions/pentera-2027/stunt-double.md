@@ -1,0 +1,51 @@
+# Pentera Apps – "The Stunt Coordinator" (concept + script v0, 25.12.2026)
+
+Second entry candidate (AdArena allows up to 3 films; one prize per person). Pitched by voice 25.12, written up here. Status: pitched, not approved.
+
+**Logline:** On a sunny film backlot, stunt coordinator Rita tests every stunt herself before the star does it. The director wants 47 stunts by lunch. Twist: the set IS an app (the doors say LOGIN, the safe says PAYMENT), and Rita is an AppSec engineer. She presses Pentera Apps: 47 orange stunt doubles drop in and try to break every stunt like a real attacker would, safely, and flag exactly what to fix. The star nails the jump, and for the first time someone thanks Rita.
+
+**How it differs from The Royal Taster:** same core (one quiet hero, too many updates), but Royal Taster sells FAST (keeping up). This one sells SMART ("like an attacker": the doubles kick, pull and pick, not only repeat), stays in one world (the set is the app, no office cut), and is a bigger action spectacle (Big Game factor).
+
+## Cast (adults, original faces)
+- **Rita** – AppSec hero. Early 40s, compact, strong, dry. Headset, knee pads, clipboard, a tidy bun that gets foam in it. Deadpan, competent, never thanked.
+- **Max, the director** – 50s, big energy, megaphone, baseball cap, "Again! Bigger!" = the dev team shipping.
+- **Leo, the star** – 30s, handsome action star in a spotless white suit and robe, sips a green smoothie, never gets a scratch = the app's users.
+- **The doubles (Pentera Apps)** – identical orange stunt doubles (#FF6500 suits, white helmet with a dark visor, small white "P"-free chest patch, no text). Original design; make a 3D model + turntable like the brass cook.
+
+## Location
+Sunny backlot: a two-storey façade with a balcony and a door labelled LOGIN (post), a bank-vault prop labelled PAYMENT (post), a car on a ramp, a rope swing, big foam crash mats, crew, lights. Bright, golden afternoon. No dark rooms.
+
+## Timeline (25.56 s + 4.44 s outro, 25 fps)
+| # | Time | Shot | Picture | Sound / words |
+|---|---|---|---|---|
+| 0 | 0.00–1.00 | Logo | Supplied logo on #FF6500 | Pop |
+| 1 | 1.00–2.60 | **HOOK** ECU slate "TAKE 47" clacks → WIDE: Rita flies off the balcony into a foam mat, FLUMP | Slate clap, whoosh, flump |
+| 2 | 2.60–4.60 | MCU Rita in the foam | ACTING: she surfaces slowly, spits out a foam crumb, lifts the clipboard and ticks a box without looking | **MAX** (megaphone): "Perfect! Again – with fire!" |
+| 3 | 4.60–7.40 | WIDE backlot, crane up | Crew rolls in the next rigs: car on a ramp, flaming hoop, rope swing. Leo in a robe, smoothie: "Ready when you are!" | **VO:** "This is Rita. She tests every stunt before the star does." |
+| 4 | 7.40–10.40 | Fast montage, 3 cuts | Rita on the rope swing; Rita in the car off the ramp; Rita through a sugar-glass window. Each lands in foam. | **VO:** "Today they want forty-seven. By lunch." |
+| 5 | 10.40–12.80 | **REVEAL** push in on the props | Door sign LOGIN, vault sign PAYMENT, a rope tag PERMISSIONS (post). | **VO:** "Because Rita is an AppSec engineer, and every scene is an app update." |
+| 6 | 12.80–14.20 | CU Rita's hand | She presses a big orange button on her chair: "Pentera Apps" (post UI) | **RITA:** "Okay. Pentera Apps." |
+| 7 | 14.20–19.40 | **WOW** wide, drone | 47 orange doubles drop from the lighting rig and hit every stunt at once, like attackers: one kicks the PAYMENT vault and it swings open, one yanks the swing cable and it slips, one picks the LOGIN door. Each weak spot pops an orange flag "Fix this". | **VO:** "It tests every update first, like a real attacker would. Safely. And shows exactly what to fix." |
+| 8 | 19.40–22.00 | WIDE | Crew fixes the flags; Leo does the jump perfectly, lands clean. Crew cheers. | Cheer, music lift |
+| 9 | 22.00–23.40 | MCU Leo → Rita | Leo, sincere: "Thanks, Rita." ACTING: Rita blinks once, surprised to be thanked, a small smile with closed lips. | **RITA:** "Thank Pentera Apps." |
+| 10 | 23.40–25.56 | MEDIUM orange double | It gives a thumbs-up and a small bow. www.pentera.io on screen. | **VO:** "Visit pentera.io." Music button |
+| – | 25.56–30.00 | Outro | Official, unaltered | – |
+
+"Pentera Apps": logo, Rita x2, VO, button UI, outro.
+
+## Direction
+- Look: bright warm comedy, sunny backlot, saturated but natural; deadpan framing for Rita (centred MCU, 85 mm, locked), big wide action for stunts (24 mm, crane/drone).
+- Every face shot gets an acting task; non-dialogue shots "lips closed".
+- No injuries, no breach, no doom: every fall lands in foam; failures are flags, not disasters.
+- Labels (LOGIN, PAYMENT, PERMISSIONS, "Fix this", UI) added in post, never generated.
+
+## Production plan (refs = sheets + double turntable)
+- Clip A hook + setup (shots 1–3), 6.4 s
+- Clip B montage + reveal (4–5), 5.4 s
+- Clip C WOW doubles (6–7), 6.6 s
+- Clip D ending (8–10), 6.2 s
+Estimate at 480p draft roughly the same as Royal Taster (~650 cr + retakes + upscale).
+Sheets needed: Rita, Max, Leo, backlot; orange double = 3D model + turntable.
+
+## Risks
+Crowd of identical doubles (consistency), physics of falls and car jump, motion blur on the swing. Keep each action on its own beat line.
