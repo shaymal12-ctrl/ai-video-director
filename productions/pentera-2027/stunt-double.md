@@ -19,19 +19,28 @@ Sunny backlot: a two-storey façade with a balcony and a door labelled LOGIN (po
 | # | Time | Shot | Picture | Sound / words |
 |---|---|---|---|---|
 | 0 | 0.00–1.00 | Logo | Supplied logo on #FF6500 | Pop |
-| 1 | 1.00–2.60 | **HOOK** ECU slate "TAKE 47" clacks → WIDE: Rita flies off the balcony into a foam mat, FLUMP | Slate clap, whoosh, flump |
+| 1 | 1.00–2.60 | **HOOK** ECU slate "TAKE 47 · UPDATE 47" (post) clacks → WIDE: Rita flies off the balcony into a foam mat, FLUMP | Slate clap, whoosh, flump |
 | 2 | 2.60–4.60 | MCU Rita in the foam | ACTING: she surfaces slowly, spits out a foam crumb, lifts the clipboard and ticks a box without looking | **MAX** (megaphone): "Perfect! Again – with fire!" |
 | 3 | 4.60–7.40 | WIDE backlot, crane up | Crew rolls in the next rigs: car on a ramp, flaming hoop, rope swing. Leo in a robe, smoothie: "Ready when you are!" | **VO:** "This is Rita. She tests every stunt before the star does." |
 | 4 | 7.40–10.40 | Fast montage, 3 cuts | Rita on the rope swing; Rita in the car off the ramp; Rita through a sugar-glass window. Each lands in foam. | **VO:** "Today they want forty-seven. By lunch." |
 | 5 | 10.40–12.80 | **REVEAL** push in on the props | Door sign LOGIN, vault sign PAYMENT, a rope tag PERMISSIONS (post). | **VO:** "Because Rita is an AppSec engineer, and every scene is an app update." |
-| 6 | 12.80–14.20 | CU Rita's hand | She presses a big orange button on her chair: "Pentera Apps" (post UI) | **RITA:** "Okay. Pentera Apps." |
-| 7 | 14.20–19.40 | **WOW** wide, drone | 47 orange doubles drop from the lighting rig and hit every stunt at once, like attackers: one kicks the PAYMENT vault and it swings open, one yanks the swing cable and it slips, one picks the LOGIN door. Each weak spot pops an orange flag "Fix this". | **VO:** "It tests every update first, like a real attacker would. Safely. And shows exactly what to fix." |
-| 8 | 19.40–22.00 | WIDE | Crew fixes the flags; Leo does the jump perfectly, lands clean. Crew cheers. | Cheer, music lift |
-| 9 | 22.00–23.40 | MCU Leo → Rita | Leo, sincere: "Thanks, Rita." ACTING: Rita blinks once, surprised to be thanked, a small smile with closed lips. | **RITA:** "Thank Pentera Apps." |
-| 10 | 23.40–25.56 | MEDIUM orange double | It gives a thumbs-up and a small bow. www.pentera.io on screen. | **VO:** "Visit pentera.io." Music button |
+| 6 | 12.80–14.60 | CU laptop on Rita's chair | Flat UI (post): **"Pentera Apps · Test update 47"**. She taps Run. The screen flares orange and the first double vaults OUT of the screen light; dozens more drop from the lighting rig. | Whoosh, power-up |
+| 7 | 14.60–16.00 | Two-shot Max / Rita | ACTING: Max lowers the megaphone, mouth open, points at the orange crowd. | **MAX:** "Who are THEY?" **RITA** (not looking up): "Pentera Apps." |
+| 8 | 16.00–20.20 | **WOW** wide, drone | The doubles hit every stunt at once, like attackers: one kicks the PAYMENT vault and it swings open, one yanks the swing cable and it slips, one picks the LOGIN door. Each weak spot gets a flat **finding card** (post): the unaltered Pentera Apps logo + "Fix this: cable loose". | **VO:** "Pentera Apps tests every update like a real attacker would. Safely. And shows exactly what to fix." |
+| 9 | 20.20–22.20 | WIDE | Crew fixes the cards; Leo does the jump perfectly, lands clean. Crew cheers. | Cheer, music lift |
+| 10 | 22.20–23.60 | MCU Leo → Rita | Leo, sincere: "Thanks, Rita." ACTING: Rita blinks once, surprised to be thanked, then tilts her head toward the orange double beside her. | **RITA:** "Thank him." |
+| 11 | 23.60–25.56 | MEDIUM orange double | It gives a thumbs-up and a small bow; flat end card www.pentera.io. | **VO:** "Pentera Apps. Visit pentera.io." Music button |
 | – | 25.56–30.00 | Outro | Official, unaltered | – |
 
-"Pentera Apps": logo, Rita x2, VO, button UI, outro.
+"Pentera Apps": logo, laptop UI, Rita's line, every finding card, VO x2, outro.
+
+## How the viewer knows the orange doubles ARE Pentera Apps (fix 25.12, user: "the orange is our weak point")
+Orange alone proves nothing, so it is only the backup. Four explicit links, in this order:
+1. **Cause and effect:** Rita taps a button that reads "Pentera Apps · Test update 47", and the doubles come out of that screen.
+2. **Spoken name:** Max asks "Who are THEY?", Rita answers "Pentera Apps."
+3. **Logo on every result:** each "Fix this" finding is a flat card with the real, unaltered logo (2D in post, never on a moving costume, so the logo rules hold).
+4. **VO starts with the name:** "Pentera Apps tests every update..."
+Orange (logo colour) ties it together. Seeded early: slate reads "TAKE 47 · UPDATE 47", Rita's chair reads "AppSec".
 
 ## Direction
 - Look: bright warm comedy, sunny backlot, saturated but natural; deadpan framing for Rita (centred MCU, 85 mm, locked), big wide action for stunts (24 mm, crane/drone).
