@@ -68,8 +68,47 @@ PROPS
 6. A classic black-and-white film clapperboard (slate), blank, no writing on it.
 
 ==================================================
+EXTRA SHEETS (so every shot in the script is covered)
+==================================================
+
+[10_Rita_Action.png] RITA – stunt poses and stunt gear (attach 01_Rita)
+16:9 sheet on a plain light-grey background, same Rita, same face and bun, same navy top and charcoal cargo trousers. Six full-body poses in a 3x2 grid:
+1. Falling backward through the air, arms out, calm face.
+2. Lying sunk in a blue foam crash mat, a few foam crumbs in her hair, deadpan.
+3. Hanging from a rope swing with both hands, legs tucked.
+4. Seated at a car steering wheel wearing a plain white stunt helmet (open face, her face visible), seat belt on.
+5. Bursting through a sugar-glass window, arms crossed in front of her face, glass shards flying.
+6. Standing, ticking a box on her clipboard without looking at it.
+Her stunt helmet: plain white, open face, no markings (not the doubles' visored helmet).
+
+[11_Doubles_Crowd.png] THE ORANGE DOUBLES – group (attach 04_OrangeDouble)
+16:9 photo on the sunny backlot: twelve identical orange stunt doubles (exact design from the attached sheet, faces hidden behind dark visors) in different action poses: two dropping on ropes from a steel truss, one landing in a crouch, one kicking a steel vault door, one pulling hard on a rope-swing cable, one kneeling at a door lock, one giving a thumbs-up, the others running toward the stunts. All twelve must look identical in suit, helmet and build. Golden afternoon light. No text, no numbers.
+
+[12_Crew.png] BACKGROUND FILM CREW
+16:9 sheet on a plain light-grey background: six different adult film-crew members, full body, in a row: a camera operator with a cinema camera on the shoulder, a grip carrying a sandbag, a woman with a boom microphone, a safety officer with a radio, a make-up artist with a small kit, a runner holding coffee cups. Neutral working clothes only (navy, grey, black, khaki, denim), no orange, no logos, no text. Original fictional faces, mixed ages and backgrounds.
+
+[13_Balcony_Hook.png] THE HOOK SPOT – balcony and crash mat, low angle
+16:9 photo on the backlot: low camera angle from beside the big blue foam crash mat, looking up at the second-floor balcony of the set façade against a clear blue sky, golden sun flare at the edge of the balcony, a film light and a camera crane at the side. Empty of people (Rita is added in the video). No text.
+
+==================================================
 OPTIONAL – KEY FRAME TEST (to check the idea reads)
 ==================================================
 
 [09_KeyFrame_Reveal.png]
 Wide 16:9 cinematic frame on the backlot: Rita (attach 01_Rita) sits in her navy chair and presses a key on the laptop. The laptop screen bursts with bright white light, and the first orange stunt double (attach 04_OrangeDouble) is vaulting out of the light toward the stunts, while more orange doubles drop on ropes from the lighting truss above. Max (attach 02_Max) stands beside her with the megaphone lowered and his mouth open in shock. The vault door and the balcony are in the background. Golden afternoon light, comedic, epic, no text.
+
+==================================================
+CHECKLIST – what is covered (do not make anything else)
+==================================================
+Shot 1 hook (slate, balcony fall) ......... 08 slate, 13, 10 pose 1, 01
+Shot 2 Rita in the foam ................... 10 pose 2 + 6
+Shot 3 crew rolls in the rigs, Leo ........ 05, 07, 08, 12, 03
+Shot 4 montage (swing, car, window) ....... 10 poses 3-5, 07, 08
+Shot 5 reveal of the props ................ 07 (door, vault), 08 (rope) – signs added in edit
+Shot 6 laptop button, first double ........ 08 chair + laptop, 04, 06 truss
+Shot 7 Max "Who are THEY?" ................ 02, 06
+Shot 8 WOW, doubles attack ................ 11, 04, 05
+Shot 9 fix + Leo's clean jump ............. 03, 05, 12
+Shot 10 "Thanks, Rita" / "Thank him" ...... 01, 03, 04
+Shot 11 double bows, end card ............. 04 (bow pose)
+Made by us in edit, not in ChatGPT: Pentera Apps logo and outro (official files), LOGIN / PAYMENT / PERMISSIONS signs, "TAKE 47 · UPDATE 47" on the slate, laptop UI, "Fix this" cards, www.pentera.io end card.
