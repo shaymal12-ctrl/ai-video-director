@@ -1,0 +1,53 @@
+# Director notes: the user's corrections (read before writing any video prompt)
+
+Each line is a correction the user gave on a real shot. Apply all of them by default, so he does
+not have to repeat them. Add new ones the same day, with the film and date.
+
+## Physical truth (stunts, props, bodies)
+- **Real-world physics, not "AI soft".** A stunt fall lands on an inflatable airbag that
+  compresses and springs back a little. Never a body sinking into a hole in foam, never foam
+  chunks flying, never debris that would not happen on a real set. (Stunt Coordinator, 26.12)
+- **A stunt performer falls the way pros fall:** backward, back first, arms spread wide from the
+  jump and still spread after the landing. No head-first dive, nothing in the hands. (26.12)
+- **Ask "what would really be in her hands?"** Do not give a character a prop in a moment where a
+  real person would not hold it (no clipboard during a fall). Fewer props, cleaner beat. (26.12)
+- **After an impact the character is clean** unless the story needs mess. (26.12)
+
+## Props that carry the genre
+- **Iconic props must look classic, as the viewer pictures them.** A film slate = two hinged sticks
+  with diagonal black-and-white stripes, metal hinge, slightly worn matte black slate. Always make
+  a dedicated reference image for a hero prop and tag it; tell the model to ignore the same prop
+  on older sheets. (26.12)
+- **Text on props is added in post, in the style of the world** (handwritten white chalk in English
+  on a slate), never generated. Ask the user for the text style. (26.12)
+
+## Sound
+- **Sync sound to the action on the exact frame:** "Action!" lands on the clapper CLACK; the
+  landing sound lands on the frame of contact. (26.12)
+- **One impact = one sound.** Say "ONE single sound, heard once only, the bounce is silent". (26.12)
+- **The user wants to HEAR key physical moments** (the landing thud). Name them as the loudest SFX.
+- Plan to re-record lines that matter in post (ElevenLabs) when the model may change a word
+  ("with fire" came out "with power"). Run STT on every take. (26.12)
+
+## Camera on the punchline
+- **When a character speaks or reacts, the face must be big enough to read.** A graphic wide (top
+  shot) is fine to open, then push in to a close-up before the line. (26.12)
+- **Off-screen voice + stay on the listener's face** is the comic engine: hold the close-up while
+  the other character shouts off-screen. (26.12)
+- **The reaction comes AFTER the other line ends** (tiny pause, then the eye-roll), not on a word
+  in the middle. (26.12)
+- **Expressions at medium strength:** clear but natural, never exaggerated or cartoonish, unless he
+  asks for big. (26.12)
+- Show the star properly: a medium shot, not a tiny figure in a wide. (26.12)
+
+## Dialogue
+- A deadpan hero gets a short, flat line that shows character ("Okay. What's next?"); ask the user
+  for the exact wording and keep his words. (26.12)
+- Retime the clip (add a second) rather than squeeze a beat. Tell him the new cost. (26.12)
+
+## Process
+- Before running, walk the user through what he will SEE and HEAR, shot by shot, second by second.
+  He catches problems there for free.
+- Every reference attached must be tagged and described; check old sheets for things that
+  contradict the new direction (a prop, a foam mat) and override them in words.
+- Quote before every paid run, including small image fixes (5 cr).

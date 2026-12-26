@@ -174,6 +174,9 @@ Source: `.claude/skills/kolbo` (v0.9.53). Read `references/filmmaking/directing-
    In every non-dialogue shot, put "no dialogue, no speech, lips stay closed (sighs/breaths
    only)" in the AUDIO block. If it still talks: mute it and dub Hebrew over small mouth
    movement, or for visible speech use a lipsync pass (Kolbo generate_lipsync) with the real line.
+   **Before writing any video prompt, read `references/director-notes.md`** (the user's own
+   corrections: physics, props, sound sync, camera on the punchline, expression strength) and
+   apply every note. When he corrects a shot, add the lesson there the same day.
 7. **Review every generation.** Run video-qc on it, then read the sheets and check faces, hands, props, text,
    continuity, logos and anything the model invented. Regenerate only what fails; say why.
 8. **Edit.** Assemble on the music grid, colour-match all shots, add text, transitions and sound
