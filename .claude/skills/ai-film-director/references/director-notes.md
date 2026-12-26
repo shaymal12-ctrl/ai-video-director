@@ -65,3 +65,6 @@ not have to repeat them. Add new ones the same day, with the film and date.
 - **No blur boxes / patches in post.** A visible blurred square looks worse than the problem it hides; fix it at generation or leave it. (26.12)
 - **Check that the prop is readable from the chosen angle.** A ring filmed exactly side-on is a line: the fire hoop looked like a burning pole. Use a 3/4 angle so the circle is visible. (26.12)
 - **Choreograph every stunt in exact detail** (pose, hands, direction, path, timing, what the body must not do) before running; he asked for this explicitly. It worked: no flips in clip B. (26.12)
+- **Every second must be defined for every person in frame:** what moves, which hand or finger, what stays still, where they look. Whatever is not written, the model invents. Include composition, angle and camera movement per shot, to the last detail. (26.12)
+- **Small actions must look real:** a key press shows the finger lift, the key travel and one click. (26.12)
+- **Every character needs a reason the viewer understands at once;** if not, cut them and give the time to other scenes. (26.12)
