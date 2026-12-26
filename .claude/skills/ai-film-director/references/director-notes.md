@@ -74,3 +74,6 @@ not have to repeat them. Add new ones the same day, with the film and date.
 - A reaction after the last line (smile, look) needs at least 1 full second of its own in the clip: Seedance lands lines late and eats the ending. End the last line by total minus 1.2 s.
 - Product characters in a payoff shot stand CLOSE and in one straight line, logo fully visible (arms crossed low, below it). Small background extras kill both the gag and the branding. The gag gesture comes AFTER the line and the smile, never before. (Pentera ending, 26.12)
 - Never point at one of several identical characters by number or by "his right / frame-left" in the same sentence: the model picked the wrong one and moved him first. Name him by what he touches ("the one next to Max") and give an END-FRAME still that shows who does the gesture. (Pentera D2, 26.12)
+
+- **Crossed arms on a row of identical people give extra hands.** Use hands clasped behind the back, so no hand is in frame. Zoom into every arm of the still before animating it: the video copies the mistake. (Pentera, 26.12)
+- **A gesture by a background person needs both arms planned.** If it does not add to the story, drop it: a still row plus one line and a smile was the stronger ending. (Pentera, 26.12)
