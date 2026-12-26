@@ -1,0 +1,79 @@
+# Director notes: the user's corrections (read before writing any video prompt)
+
+Each line is a correction the user gave on a real shot. Apply all of them by default, so he does
+not have to repeat them. Add new ones the same day, with the film and date.
+
+## Physical truth (stunts, props, bodies)
+- **Real-world physics, not "AI soft".** A stunt fall lands on an inflatable airbag that
+  compresses and springs back a little. Never a body sinking into a hole in foam, never foam
+  chunks flying, never debris that would not happen on a real set. (Stunt Coordinator, 26.12)
+- **A stunt performer falls the way pros fall:** backward, back first, arms spread wide from the
+  jump and still spread after the landing. No head-first dive, nothing in the hands. (26.12)
+- **Ask "what would really be in her hands?"** Do not give a character a prop in a moment where a
+  real person would not hold it (no clipboard during a fall). Fewer props, cleaner beat. (26.12)
+- **Landings are BACK FIRST:** the back and shoulder blades take the hit, chin tucked, head
+  lifted; the head never strikes first (a head hit means she would not get up). Spell it out at the
+  frame of contact and in the NO list. (26.12)
+- **After an impact the character is clean** unless the story needs mess. (26.12)
+
+## Props that carry the genre
+- **Iconic props must look classic, as the viewer pictures them.** A film slate = two hinged sticks
+  with diagonal black-and-white stripes, metal hinge, slightly worn matte black slate. Always make
+  a dedicated reference image for a hero prop and tag it; tell the model to ignore the same prop
+  on older sheets. (26.12)
+- **Text on props is added in post, in the style of the world** (handwritten white chalk in English
+  on a slate), never generated. Ask the user for the text style. (26.12)
+
+## Sound
+- **Sync sound to the action on the exact frame:** "Action!" lands on the clapper CLACK; the
+  landing sound lands on the frame of contact. (26.12)
+- **One impact = one sound.** Say "ONE single sound, heard once only, the bounce is silent". (26.12)
+- **The user wants to HEAR key physical moments** (the landing thud). Name them as the loudest SFX.
+- Plan to re-record lines that matter in post (ElevenLabs) when the model may change a word
+  ("with fire" came out "with power"). Run STT on every take. (26.12)
+
+## Camera on the punchline
+- **When a character speaks or reacts, the face must be big enough to read.** A graphic wide (top
+  shot) is fine to open, then push in to a close-up before the line. (26.12)
+- **Off-screen voice + stay on the listener's face** is the comic engine: hold the close-up while
+  the other character shouts off-screen. (26.12)
+- **The reaction comes AFTER the other line ends** (tiny pause, then the eye-roll), not on a word
+  in the middle. (26.12)
+- **Expressions at medium strength:** clear but natural, never exaggerated or cartoonish, unless he
+  asks for big. (26.12)
+- Show the star properly: a medium shot, not a tiny figure in a wide. (26.12)
+
+## Dialogue
+- A deadpan hero gets a short, flat line that shows character ("Okay. What's next?"); ask the user
+  for the exact wording and keep his words. (26.12)
+- Retime the clip (add a second) rather than squeeze a beat. Tell him the new cost. (26.12)
+
+## Process
+- Before running, walk the user through what he will SEE and HEAR, shot by shot, second by second.
+  He catches problems there for free.
+- Every reference attached must be tagged and described; check old sheets for things that
+  contradict the new direction (a prop, a foam mat) and override them in words.
+- Quote before every paid run, including small image fixes (5 cr).
+- **A stunt must look dangerous.** A fall from a low balcony onto a nearby mat reads as a "small
+  jump". Make the height obvious: a tall building, the whole drop in one locked wide frame, the
+  landing target small far below, a fall long enough to feel. (Stunt Coordinator, 26.12)
+- **Never describe a referenced thing differently from its reference.** If @ImageN shows it, say
+  "use it exactly as in @ImageN" and list its details; never add words that remove or simplify
+  details ("a long empty wall" erased the windows of the referenced building). (26.12)
+- **Seedance flips long single falls** (3 tries, head-down every time). Build a fall from two cuts:
+  tip-back on the ledge (cut before rotation) + enter frame already flat on the back and land. (26.12)
+- **No blur boxes / patches in post.** A visible blurred square looks worse than the problem it hides; fix it at generation or leave it. (26.12)
+- **Check that the prop is readable from the chosen angle.** A ring filmed exactly side-on is a line: the fire hoop looked like a burning pole. Use a 3/4 angle so the circle is visible. (26.12)
+- **Choreograph every stunt in exact detail** (pose, hands, direction, path, timing, what the body must not do) before running; he asked for this explicitly. It worked: no flips in clip B. (26.12)
+- **Every second must be defined for every person in frame:** what moves, which hand or finger, what stays still, where they look. Whatever is not written, the model invents. Include composition, angle and camera movement per shot, to the last detail. (26.12)
+- **Small actions must look real:** a key press shows the finger lift, the key travel and one click. (26.12)
+- **Every character needs a reason the viewer understands at once;** if not, cut them and give the time to other scenes. (26.12)
+- **Dialogue must be answered by the next picture.** After "Again, with fire!" the very next shot has to be the fire stunt. Check every line against the shot that follows it. (26.12)
+- One character = one voice in the whole film. If one line is re-recorded, re-record every other line of that character in the same voice before showing the cut (user, 26.12).
+- Give the exact pronunciation of every brand name in the FIRST prompt (syllables, stress, what it must not sound like), and pass the character's earlier line as a voice reference, so the native voice stays the same in every clip (user, 26.12).
+- A reaction after the last line (smile, look) needs at least 1 full second of its own in the clip: Seedance lands lines late and eats the ending. End the last line by total minus 1.2 s.
+- Product characters in a payoff shot stand CLOSE and in one straight line, logo fully visible (arms crossed low, below it). Small background extras kill both the gag and the branding. The gag gesture comes AFTER the line and the smile, never before. (Pentera ending, 26.12)
+- Never point at one of several identical characters by number or by "his right / frame-left" in the same sentence: the model picked the wrong one and moved him first. Name him by what he touches ("the one next to Max") and give an END-FRAME still that shows who does the gesture. (Pentera D2, 26.12)
+
+- **Crossed arms on a row of identical people give extra hands.** Use hands clasped behind the back, so no hand is in frame. Zoom into every arm of the still before animating it: the video copies the mistake. (Pentera, 26.12)
+- **A gesture by a background person needs both arms planned.** If it does not add to the story, drop it: a still row plus one line and a smile was the stronger ending. (Pentera, 26.12)

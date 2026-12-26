@@ -2,3 +2,9 @@ node_modules
 .next
 .env
 .DS_Store
+
+# rendered video exports (large binaries)
+exports/
+
+# python bytecode
+__pycache__/
