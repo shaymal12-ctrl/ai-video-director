@@ -33,7 +33,7 @@ def frame(i):
     if i<44 or R:
         a=cv2.resize(raw[c][n],FHD,interpolation=cv2.INTER_LANCZOS4).astype(np.float32);m=M[i].astype(np.float32);d=m-a
         if i<44:                                               # chalk text on the clapper
-            k=np.zeros((H,W,1),np.float32);k[420:935,505:1430]=1;return np.clip(o+np.maximum(d-5,0)*k,0,255).astype(np.uint8)
+            k=np.zeros((H,W,1),np.float32);k[420:935,505:1430]=1;return np.clip(o+np.maximum(d-5,0)*1.6*k,0,255).astype(np.uint8)
         g=(cv2.cvtColor(np.clip(a,0,255).astype(np.uint8),6)>130).astype(np.uint8);g[:,1300:]=0      # the blank white screen in the source
         h=next(q for q in cv2.findContours(g,0,2)[0] if cv2.pointPolygonTest(q,(600,300),False)>0)
         k=np.zeros((H,W),np.uint8);cv2.fillConvexPoly(k,cv2.convexHull(h),255);k=cv2.dilate(k,np.ones((9,9),np.uint8));k=(cv2.GaussianBlur(k,(0,0),1.2)/255.)[...,None]
