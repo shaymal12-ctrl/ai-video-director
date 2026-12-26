@@ -29,6 +29,7 @@ def frame(i):
     c=clip(i);R=c=="clipC1_v1";s=rs[c][R]@sig(M[i],R);L=[n for (k,n) in up if k==c];t=int((s if not R else s[:28]).argmax());n=min(L,key=lambda n:abs(n-t))
     if abs(n-t)>1:print("range warning",i,c,t,n)
     o=up[(c,n)]
+    if 99<=i<189:o=cv2.addWeighted(o,.55,cv2.resize(raw[c][n],FHD,interpolation=cv2.INTER_LANCZOS4),.45,0)   # close-up: Starlight over-etches the skin
     if i<44 or R:
         a=cv2.resize(raw[c][n],FHD,interpolation=cv2.INTER_LANCZOS4).astype(np.float32);m=M[i].astype(np.float32);d=m-a
         if i<44:                                               # chalk text on the clapper
