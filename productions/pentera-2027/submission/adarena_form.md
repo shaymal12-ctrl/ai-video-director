@@ -8,7 +8,7 @@ The idea: AppSec engineers take the fall so nobody else has to. That is a stunt 
 
 Process: script and shot list first, then character sheets for Rita, Max and the orange Pentera Apps doubles, so faces, suits and logo stay the same in every shot. Each clip was directed second by second: camera, lens, light, acting and dialogue.
 
-Tools: GPT Image 2.5 (characters, sets, key frames), Seedance 2.6 (video and character dialogue) and Topaz Starlight (upscale), all through Kolbo AI, Professional plan. ElevenLabs, Starter plan (narration, stock AI voice). Music: [MUSIC SOURCE AND LICENCE]. Edit, laptop screen, "Fix this" cards, sound mix and beat-matched cut: custom Python, OpenCV and FFmpeg. Claude assisted with writing and editing.
+Tools: GPT Image 2.5 (characters, sets, key frames), Seedance 2.6 (video and character dialogue) and Topaz Starlight (upscale), all through Kolbo AI, Professional plan. ElevenLabs, Starter plan (narration with a stock AI voice, and original 70s-style funk music generated from a prompt). Edit, laptop screen, "Fix this" cards, sound mix and beat-matched cut: custom Python, OpenCV and FFmpeg. Claude assisted with writing and editing.
 
 All characters and voices are AI-generated. No real people, no voice clones. Official Pentera Apps logo and outro are unaltered.
 
