@@ -11,6 +11,9 @@ not have to repeat them. Add new ones the same day, with the film and date.
   jump and still spread after the landing. No head-first dive, nothing in the hands. (26.12)
 - **Ask "what would really be in her hands?"** Do not give a character a prop in a moment where a
   real person would not hold it (no clipboard during a fall). Fewer props, cleaner beat. (26.12)
+- **Landings are BACK FIRST:** the back and shoulder blades take the hit, chin tucked, head
+  lifted; the head never strikes first (a head hit means she would not get up). Spell it out at the
+  frame of contact and in the NO list. (26.12)
 - **After an impact the character is clean** unless the story needs mess. (26.12)
 
 ## Props that carry the genre
