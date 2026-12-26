@@ -70,3 +70,8 @@ Crowd of identical doubles (consistency), physics of falls and car jump, motion 
 - Files: exports/pentera/stunt/sheets/14_Suit_Final.png, 04_OrangeDouble_v2.png, 11_Doubles_Crowd_v2.png, 09_KeyFrame_Reveal_v2.png (Nano Banana 3 edits, Kolbo session 6b2f44519c56bf6eee7c5ddf).
 - Cost: suit tests 5 + 5 + 8.5 + 8.5 = 27; sheet updates 9 x 3 = 27. Total 54 cr.
 - Risk: small logos come out garbled (sheet 04 back/side, crowd). Video plan: real logo only where it is big and frontal (hero double, final shot), replaced with the official file in post; wide shots keep the print small or soft.
+
+## Clip A v1 (26.12.2026) – Seedance 2.6 720p, 6 s, 300 cr, gen 6b2f4c4d754e39b109035181
+- File: exports/pentera/stunt/video/clipA_v1.mp4 (1280x720, 24 fps). Prompt: productions/pentera-2027/stunt_clipA_prompt.txt.
+- Good: slate hook, set and palette match the sheets, Rita's face and wardrobe exact, foam reaction shot (crumbs, spit, clipboard tick, blink) strong.
+- Issues: fall is small in frame and head-first (reads OK); megaphone line came out "Again, with power" (STT) instead of "with fire" -> replace with ElevenLabs line in post (off-screen voice); shot 4 wide: Leo tiny in the background, smoothie and line not readable, Rita missing from the foreground, little crew action.
