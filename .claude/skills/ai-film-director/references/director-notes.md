@@ -68,3 +68,4 @@ not have to repeat them. Add new ones the same day, with the film and date.
 - **Every second must be defined for every person in frame:** what moves, which hand or finger, what stays still, where they look. Whatever is not written, the model invents. Include composition, angle and camera movement per shot, to the last detail. (26.12)
 - **Small actions must look real:** a key press shows the finger lift, the key travel and one click. (26.12)
 - **Every character needs a reason the viewer understands at once;** if not, cut them and give the time to other scenes. (26.12)
+- **Dialogue must be answered by the next picture.** After "Again, with fire!" the very next shot has to be the fire stunt. Check every line against the shot that follows it. (26.12)
