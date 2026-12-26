@@ -58,3 +58,8 @@ Sheets needed: Rita, Max, Leo, backlot; orange double = 3D model + turntable.
 
 ## Risks
 Crowd of identical doubles (consistency), physics of falls and car jump, motion blur on the swing. Keep each action on its own beat line.
+
+## Status 26.12.2026
+- User chose to focus only on this film (25.12, voice: "let's leave everything, only the stunt video"). Style: photorealistic.
+- Sheets 01-13 made by the user in ChatGPT, all received: exports/pentera/stunt/sheets/ (1680x945). Review: faces consistent, doubles identical, sets match between 05/06/13, props clean. Watch: the car in 07/05 has a grille close to a real brand – ask for "no badges, generic grille" in the video prompt or fix the sheet.
+- Next: upload the sheets to Kolbo as refs, write the 4 Seedance clip prompts, quote, approve clip A.
