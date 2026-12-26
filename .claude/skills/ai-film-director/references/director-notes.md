@@ -62,3 +62,4 @@ not have to repeat them. Add new ones the same day, with the film and date.
   details ("a long empty wall" erased the windows of the referenced building). (26.12)
 - **Seedance flips long single falls** (3 tries, head-down every time). Build a fall from two cuts:
   tip-back on the ledge (cut before rotation) + enter frame already flat on the back and land. (26.12)
+- **No blur boxes / patches in post.** A visible blurred square looks worse than the problem it hides; fix it at generation or leave it. (26.12)
