@@ -75,3 +75,4 @@ Crowd of identical doubles (consistency), physics of falls and car jump, motion 
 - File: exports/pentera/stunt/video/clipA_v1.mp4 (1280x720, 24 fps). Prompt: productions/pentera-2027/stunt_clipA_prompt.txt.
 - Good: slate hook, set and palette match the sheets, Rita's face and wardrobe exact, foam reaction shot (crumbs, spit, clipboard tick, blink) strong.
 - Issues: fall is small in frame and head-first (reads OK); megaphone line came out "Again, with power" (STT) instead of "with fire" -> replace with ElevenLabs line in post (off-screen voice); shot 4 wide: Leo tiny in the background, smoothie and line not readable, Rita missing from the foreground, little crew action.
+- Clapper reference (26.12): sheets/15_Clapper_Classic_v2.png (gpt-image-2.5 gen 5 cr + edit 5 cr). Clean worn black slate, striped sticks. Post: handwritten chalk-style English text on the slate (production title, SCENE, TAKE 47), tracked onto the slate in shot 1.
