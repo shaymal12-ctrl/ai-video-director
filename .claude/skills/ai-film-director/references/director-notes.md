@@ -63,3 +63,5 @@ not have to repeat them. Add new ones the same day, with the film and date.
 - **Seedance flips long single falls** (3 tries, head-down every time). Build a fall from two cuts:
   tip-back on the ledge (cut before rotation) + enter frame already flat on the back and land. (26.12)
 - **No blur boxes / patches in post.** A visible blurred square looks worse than the problem it hides; fix it at generation or leave it. (26.12)
+- **Check that the prop is readable from the chosen angle.** A ring filmed exactly side-on is a line: the fire hoop looked like a burning pole. Use a 3/4 angle so the circle is visible. (26.12)
+- **Choreograph every stunt in exact detail** (pose, hands, direction, path, timing, what the body must not do) before running; he asked for this explicitly. It worked: no flips in clip B. (26.12)
