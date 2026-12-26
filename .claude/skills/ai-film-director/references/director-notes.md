@@ -69,3 +69,4 @@ not have to repeat them. Add new ones the same day, with the film and date.
 - **Small actions must look real:** a key press shows the finger lift, the key travel and one click. (26.12)
 - **Every character needs a reason the viewer understands at once;** if not, cut them and give the time to other scenes. (26.12)
 - **Dialogue must be answered by the next picture.** After "Again, with fire!" the very next shot has to be the fire stunt. Check every line against the shot that follows it. (26.12)
+- One character = one voice in the whole film. If one line is re-recorded, re-record every other line of that character in the same voice before showing the cut (user, 26.12).
