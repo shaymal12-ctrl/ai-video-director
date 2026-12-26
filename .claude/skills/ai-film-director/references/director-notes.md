@@ -51,3 +51,6 @@ not have to repeat them. Add new ones the same day, with the film and date.
 - Every reference attached must be tagged and described; check old sheets for things that
   contradict the new direction (a prop, a foam mat) and override them in words.
 - Quote before every paid run, including small image fixes (5 cr).
+- **A stunt must look dangerous.** A fall from a low balcony onto a nearby mat reads as a "small
+  jump". Make the height obvious: a tall building, the whole drop in one locked wide frame, the
+  landing target small far below, a fall long enough to feel. (Stunt Coordinator, 26.12)
