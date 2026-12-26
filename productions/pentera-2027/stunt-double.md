@@ -63,3 +63,10 @@ Crowd of identical doubles (consistency), physics of falls and car jump, motion 
 - User chose to focus only on this film (25.12, voice: "let's leave everything, only the stunt video"). Style: photorealistic.
 - Sheets 01-13 made by the user in ChatGPT, all received: exports/pentera/stunt/sheets/ (1680x945). Review: faces consistent, doubles identical, sets match between 05/06/13, props clean. Watch: the car in 07/05 has a grille close to a real brand – ask for "no badges, generic grille" in the video prompt or fix the sheet.
 - Next: upload the sheets to Kolbo as refs, write the 4 Seedance clip prompts, quote, approve clip A.
+
+## Suit redesign 26.12.2026 (user)
+- Logo on the doubles: user rejected flat sticker mock-ups (A/B/C). Chosen: orange suit + black shoulder yokes, black collar with white edge, black/white cuffs, one black + one white side stripe, white boots with black laces, logo screen-printed on chest and back.
+- Lesson: the logo PNG is transparent; uploaded as JPG it lost the white box and the dot, so the model "removed" them. Always send logo_ref_on_orange.png (logo composited on #FF6500).
+- Files: exports/pentera/stunt/sheets/14_Suit_Final.png, 04_OrangeDouble_v2.png, 11_Doubles_Crowd_v2.png, 09_KeyFrame_Reveal_v2.png (Nano Banana 3 edits, Kolbo session 6b2f44519c56bf6eee7c5ddf).
+- Cost: suit tests 5 + 5 + 8.5 + 8.5 = 27; sheet updates 9 x 3 = 27. Total 54 cr.
+- Risk: small logos come out garbled (sheet 04 back/side, crowd). Video plan: real logo only where it is big and frontal (hero double, final shot), replaced with the official file in post; wide shots keep the print small or soft.
