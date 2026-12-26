@@ -57,3 +57,8 @@ not have to repeat them. Add new ones the same day, with the film and date.
 - **A stunt must look dangerous.** A fall from a low balcony onto a nearby mat reads as a "small
   jump". Make the height obvious: a tall building, the whole drop in one locked wide frame, the
   landing target small far below, a fall long enough to feel. (Stunt Coordinator, 26.12)
+- **Never describe a referenced thing differently from its reference.** If @ImageN shows it, say
+  "use it exactly as in @ImageN" and list its details; never add words that remove or simplify
+  details ("a long empty wall" erased the windows of the referenced building). (26.12)
+- **Seedance flips long single falls** (3 tries, head-down every time). Build a fall from two cuts:
+  tip-back on the ledge (cut before rotation) + enter frame already flat on the back and land. (26.12)
