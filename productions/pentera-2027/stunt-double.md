@@ -76,3 +76,8 @@ Crowd of identical doubles (consistency), physics of falls and car jump, motion 
 - Good: slate hook, set and palette match the sheets, Rita's face and wardrobe exact, foam reaction shot (crumbs, spit, clipboard tick, blink) strong.
 - Issues: fall is small in frame and head-first (reads OK); megaphone line came out "Again, with power" (STT) instead of "with fire" -> replace with ElevenLabs line in post (off-screen voice); shot 4 wide: Leo tiny in the background, smoothie and line not readable, Rita missing from the foreground, little crew action.
 - Clapper reference (26.12): sheets/15_Clapper_Classic_v2.png (gpt-image-2.5 gen 5 cr + edit 5 cr). Clean worn black slate, striped sticks. Post: handwritten chalk-style English text on the slate (production title, SCENE, TAKE 47), tracked onto the slate in shot 1.
+
+## Clip A v2 (26.12.2026) – Seedance 2.6 720p, 7 s, 350 cr, gen 6b2f5402b7be05180b0d1b1b
+- File: exports/pentera/stunt/video/clipA_v2.mp4. STT: "Action. [laughs] Okay, what's next? Perfect. Again, with fire. Ready when you are." All 4 lines correct.
+- Good: classic clapper from ref; airbag compresses (no hole, no foam); overhead close-up on Rita, arms spread, clean; line + off-screen Max + eyes sideways; Leo medium with smoothie and sip, hoop flames.
+- Issues: fall is head-first again (legs up) despite prompt; "Action!" at 0.14 s vs clack peak 0.45 s (fix in post: ElevenLabs line on the clack frame); stray laugh at 0.58 s (cut in post); shot 3 opens already in close-up (no full-body push-in); eye-roll reads as a side-look then a blink, mild; background car in Leo shot resembles a real brand's classic sedan grille (soft focus) -> extra blur/defocus or crop in post.
