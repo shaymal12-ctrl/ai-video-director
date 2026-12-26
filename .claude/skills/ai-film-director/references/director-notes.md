@@ -72,3 +72,4 @@ not have to repeat them. Add new ones the same day, with the film and date.
 - One character = one voice in the whole film. If one line is re-recorded, re-record every other line of that character in the same voice before showing the cut (user, 26.12).
 - Give the exact pronunciation of every brand name in the FIRST prompt (syllables, stress, what it must not sound like), and pass the character's earlier line as a voice reference, so the native voice stays the same in every clip (user, 26.12).
 - A reaction after the last line (smile, look) needs at least 1 full second of its own in the clip: Seedance lands lines late and eats the ending. End the last line by total minus 1.2 s.
+- Product characters in a payoff shot stand CLOSE and in one straight line, logo fully visible (arms crossed low, below it). Small background extras kill both the gag and the branding. The gag gesture comes AFTER the line and the smile, never before. (Pentera ending, 26.12)
