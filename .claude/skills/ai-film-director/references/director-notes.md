@@ -71,3 +71,4 @@ not have to repeat them. Add new ones the same day, with the film and date.
 - **Dialogue must be answered by the next picture.** After "Again, with fire!" the very next shot has to be the fire stunt. Check every line against the shot that follows it. (26.12)
 - One character = one voice in the whole film. If one line is re-recorded, re-record every other line of that character in the same voice before showing the cut (user, 26.12).
 - Give the exact pronunciation of every brand name in the FIRST prompt (syllables, stress, what it must not sound like), and pass the character's earlier line as a voice reference, so the native voice stays the same in every clip (user, 26.12).
+- A reaction after the last line (smile, look) needs at least 1 full second of its own in the clip: Seedance lands lines late and eats the ending. End the last line by total minus 1.2 s.
