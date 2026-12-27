@@ -1,41 +1,44 @@
-# Pentera Apps: "Go for Launch" (entry 2, script v1, 26.12.2026)
-Status: idea chosen by the user 26.12 ("מוכנים לשיגור, תכתוב לי תסריט מלא"). Script v1 waiting for his approval. Nothing generated.
+# Pentera Apps: "Go for Launch" (entry 2, script v2, 27.12.2026)
+Status: idea chosen by the user 26.12 ("מוכנים לשיגור, תכתוב לי תסריט מלא"). 27.12: he asked to replace the blue button with something clearer that connects to app testing. v2 payoff = a payment that works. v2 waiting for his approval. Nothing generated.
 
-**Logline:** A full mission control launches a giant rocket. Nobody moves until June, the AppSec engineer, says "Go." The rocket is an app update: a button that is now slightly bluer. The next launch is in four minutes.
+**Logline:** A full mission control launches a giant rocket. Nobody moves until June, the AppSec engineer, says "Go." The rocket is an app update, and the great moment is a woman in a cafe paying for her coffee: it works. The room weeps with joy. The next update is in four minutes.
 
 **Rules:** exactly 30 s, 25 fps, story 25.56 + official outro 4.44. Bright daylight room, never a dark room. No space agency, no flags, no patches, no real brands. Nothing explodes or fails. Always "Pentera Apps" (pen-TEH-rah). All screen text is added in post. Everyone is an adult, original faces.
 
 ## Cast
 - **June**, AppSec engineer, about 50, short curly grey-black hair, round glasses, mustard cardigan over a white shirt. Calm, dry, never raises her voice.
 - **Hal**, launch director, about 60, white short-sleeved shirt, dark tie, grey moustache, headset. Takes everything very seriously.
-- **Theo**, Permissions operator, about 30, light blue shirt, headset, too confident.
-- **Login operator**, woman about 35, green blouse. **Payment operator**, man about 45, beard, white shirt.
+- **Theo**, Payment operator, about 30, light blue shirt, headset, too confident.
+- **Login operator**, woman about 35, green blouse. **Permissions operator**, man about 45, beard, white shirt. **Cafe customer**, woman about 40, denim jacket, no idea any of this happened.
 
 ## Location
 Launch control room in morning sun: pale wood consoles in three curved rows, huge window wall onto the launch field, big wall screen. June's desk: one laptop, one small orange lamp.
+Cafe: small, sunny, no brand names.
 Rocket: original design, white, one wide #FF6500 band, no text.
 
 ## Shots
 | # | Time | Camera | Picture and acting | Sound and words |
 |---|---|---|---|---|
 | 0 | 0.00-1.00 | Flat | Official logo on #FF6500 | One deep drum hit |
-| 1 | 1.00-2.40 | 24 mm, ground level, slow push in | Engine bells of the rocket fill the frame, white steam rolls toward the lens, sunrise behind | Hiss. HAL on loudspeaker: "Final check." |
-| 2 | 2.40-3.40 | 85 mm CU, locked | Login operator, right hand on headset, eyes on her screen, one firm nod | HAL off: "Login?" SHE: "Go." |
-| 3 | 3.40-4.40 | 85 mm CU, locked, mirrored | Payment operator pushes his glasses up with one finger, then answers | HAL off: "Payment?" HE: "Go." |
-| 4 | 4.40-5.40 | 85 mm CU, locked | Theo leans back, half smile, answers a little too fast | HAL off: "Permissions?" THEO: "Go!" |
-| 5 | 5.40-6.80 | 35 mm wide from June's side, slow dolly back | Hal standing in the centre turns his head to camera left; two rows of operators turn after him. Wall screen: "App update 47" | HAL: "AppSec?" Then total silence, one chair creaks |
-| 6 | 6.80-10.00 | 65 mm medium, slow push in | June alone at her desk, looks only at her laptop. At 8.0 she raises one index finger: wait. Holds it still | NARRATOR: "June's an AppSec engineer. No app update launches without her." |
-| 7 | 10.00-12.00 | 50 mm over her shoulder, locked | Laptop (post): official logo, "Testing update 47". Login: ok. Payment: ok. Permissions: "Fix this" | NARRATOR: "Pentera Apps tests it like a real attacker, safely..." |
-| 8 | 12.00-14.20 | 85 mm CU, locked | Theo's smile drops. His eyes go to June, back to his screen. He sits up and presses one key, gently | NARRATOR: "...and shows her exactly what to fix." One key click |
-| 9 | 14.20-15.40 | 100 mm CU, locked | June lowers the finger, looks up over her glasses at Hal | JUNE: "Go." |
-| 10 | 15.40-16.60 | 35 mm low angle, camera shake | Engines ignite, orange light, steam bursts sideways | Ignition roar, music swell |
-| 11 | 16.60-18.40 | 24 mm extreme wide, crane up with the rocket | The whole rocket clears the tower into a gold morning sky | Roar at full power |
-| 12 | 18.40-19.60 | 35 mm handheld in the room | Operators jump up and hug; Payment operator wipes one tear; papers in the air. June stays seated | Cheers |
-| 13a | 19.60-20.60 | 50 mm wide from behind the crowd, locked | Wall screen (post): one app button turns from blue to very slightly bluer | Music stops dead. One soft "ding" |
-| 13b | 20.60-21.80 | 85 mm CU, locked | Hal, wet eyes, one hand on his heart, proud whisper | HAL: "It's... bluer." |
-| 14 | 21.80-23.40 | 35 mm wide, locked | Everyone freezes in mid-hug, then lets go and sits down, all together | LOUDSPEAKER (woman): "Next launch in four minutes." |
-| 15 | 23.40-25.56 | 28 mm, from behind June, slow crane up to the window | June presses one key on the laptop. Outside: a straight line of identical white and orange rockets to the horizon. www.pentera.io (post) | NARRATOR: "Pentera Apps. Visit pentera dot io." |
+| 1 | 1.00-3.00 | 24 mm, ground level, slow push in | Engine bells fill the frame, white steam rolls toward the lens, sunrise behind | HAL on loudspeaker: "App update forty-seven. Final check." |
+| 2 | 3.00-3.90 | 85 mm CU, locked | Login operator, right hand on headset, one firm nod | HAL off: "Login?" SHE: "Go." |
+| 3 | 3.90-4.80 | 85 mm CU, locked, mirrored | Permissions operator pushes his glasses up with one finger | HAL off: "Permissions?" HE: "Go." |
+| 4 | 4.80-5.70 | 85 mm CU, locked | Theo leans back, half smile, answers a little too fast | HAL off: "Payment?" THEO: "Go!" |
+| 5 | 5.70-6.90 | 35 mm wide from June's side, slow dolly back | Hal turns his head to camera left; two rows of operators turn after him. Wall screen: "App update 47" | HAL: "AppSec?" Then silence, one chair creaks |
+| 6 | 6.90-10.00 | 65 mm medium, slow push in | June looks only at her laptop. At 8.0 she raises one index finger: wait. Holds it still | NARRATOR: "June's an AppSec engineer. No app update launches without her." |
+| 7 | 10.00-12.00 | 50 mm over her shoulder, locked | Laptop (post): official logo, "Testing update 47". Login: ok. Permissions: ok. Payment: "Fix this" | NARRATOR: "Pentera Apps tests it like a real attacker, safely..." |
+| 8 | 12.00-14.20 | 85 mm CU, locked | Theo's smile drops. Eyes to June, back to his screen. He sits up and presses one key, gently | NARRATOR: "...and shows her exactly what to fix." One key click |
+| 9 | 14.20-15.10 | 100 mm CU, locked | June lowers the finger, looks up over her glasses at Hal | JUNE: "Go." |
+| 10 | 15.10-16.10 | 35 mm low angle, camera shake | Engines ignite, steam bursts sideways | Ignition roar, music swell |
+| 11 | 16.10-17.60 | 24 mm extreme wide, crane up with the rocket | The whole rocket clears the tower into a gold morning sky | Roar at full power |
+| 12 | 17.60-19.60 | 50 mm medium, locked | HARD CUT to a quiet cafe. The customer holds her phone over the counter reader. Phone (post): "App updated", then "Paid". She takes her coffee and leaves, thinking nothing of it | Music and roar stop dead. Cafe hum. One soft "ding" |
+| 13 | 19.60-20.60 | 35 mm handheld in the room | Wall screen (post): "First payment: complete". Operators jump up and hug, papers in the air. June stays seated | The room explodes with cheers |
+| 14 | 20.60-22.00 | 85 mm CU, locked | Hal, wet eyes, one hand on his heart, proud whisper | HAL: "The payment... went through." |
+| 15 | 22.00-23.40 | 35 mm wide, locked | Everyone freezes in mid-hug, lets go, sits down together | LOUDSPEAKER (woman): "Next update in four minutes." |
+| 16 | 23.40-25.56 | 28 mm, from behind June, slow crane up to the window | June presses one key. Outside: a straight line of identical rockets to the horizon. www.pentera.io (post) | NARRATOR: "Pentera Apps. Visit pentera dot io." |
 | - | 25.56-30.00 | - | Official outro, unaltered | Its own sound |
+
+The room sees only "First payment: complete", never the customer: nobody is being watched.
 
 Every non-speaking face: lips closed. One action per person per shot; everyone else only breathes and blinks.
 
@@ -48,12 +51,13 @@ Opening logo, June's laptop, narrator twice, orange band on every rocket, end ti
 | A | 1-5 | 6 s |
 | B | 6-9 | 7 s |
 | C | 10-11 | 4 s |
-| D | 12-13 | 5 s |
-| E | 14-15 | 4 s |
-26 s = 1,300 cr. Retakes about 650. Stills about 15 x 5 = 75. Upscale about 700. **Total about 2,700 cr.**
+| D | 12 (cafe) | 4 s |
+| E | 13-14 | 4 s |
+| F | 15-16 | 4 s |
+29 s = 1,450 cr. Retakes about 725. Stills about 17 x 5 = 85. Upscale about 750. **Total about 3,000 cr.**
 
 ## Risks
-Several speaking faces in one clip (A), rocket row must be identical (E: composite from one still if needed), hands in the hugs (D, keep it 1.2 s).
+Several speaking faces in one clip (A), rocket row must be identical (F: composite from one still if needed), hands in the hugs (E, keep it 1 s), hand and phone in the cafe (D).
 
 ## Before any sound is recorded
 Confirm in writing that the narration and music licences cover TV and online advertising.

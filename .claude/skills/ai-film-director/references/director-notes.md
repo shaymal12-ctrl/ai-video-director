@@ -77,3 +77,4 @@ not have to repeat them. Add new ones the same day, with the film and date.
 
 - **Crossed arms on a row of identical people give extra hands.** Use hands clasped behind the back, so no hand is in frame. Zoom into every arm of the still before animating it: the video copies the mistake. (Pentera, 26.12)
 - **A gesture by a background person needs both arms planned.** If it does not add to the story, drop it: a still row plus one line and a smile was the stronger ending. (Pentera, 26.12)
+- **The payoff must be clear in one second and prove the product's own promise.** "A button is slightly bluer" did not read as a joke or as app testing. Pay off something the film set up (Payment is flagged, fixed, then a real payment works). (Pentera Go for Launch, 27.12)
