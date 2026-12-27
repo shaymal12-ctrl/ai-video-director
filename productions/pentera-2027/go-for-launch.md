@@ -174,3 +174,9 @@ Clips: A 4 s 200, B 6 s 300, C 7 s 350, D 4 s 200, E 4 s 200, F 5 s 250, G 4 s 2
 - User: they celebrate BEFORE Hal says the payment went through, not logical; and the hand on the chest does not fit. Both right.
 - New order in one 5 s clip: Hal listens (two fingers on the ear cup, silent worried room) -> "The payment... went through." -> joy -> loudspeaker freeze. Approved: 2 images (10 cr, done). Clip (250 cr, from the reserve) waits for approval of the images.
 - Images: v2/20_HalListens.png (gen 6b313fc44b1ccadf0a015f4c), v2/21_Celebration_v3.png (gen 6b31401f4b1ccadf0a016206, only Hal changed: small fist at the waist, eyes closed). In 20 June sits at the back with clasped hands like everyone: the clip prompt must have her keep typing.
+
+## Clip F v2 and first full cut (27.12)
+- Clip F v2: gen `6b3141df9a188653f294754d`, 5 s, 250 cr. News first, then joy, freeze, loudspeaker. Reserve used 260 of 850.
+- `launch_rough_cut.sh` now builds the exact 30.00 s: logo .80, A 2.64, B 6.48, C 9.08, laptop 11.08, Theo 12.92, OK 13.52, Go 14.68, launch 17.28, cafe 19.28, Hal 21.16, joy 23.56, title 25.56, outro 30.
+- `launch_mix.py`: narration, music, SFX. Version A = Chris + Kolbo library "Dawn of Sovereignty"; version B = Brian + "Pompous Sovereign Arrival". Music hit lands on ignition (14.68); silence in the cafe; joy burst cut by the freeze. SFX from the Kolbo library (rocket__002, impact__021, computer__013, alert__024). No Kolbo credits quoted for any import.
+- STT: every line is heard in both mixes. -16 LUFS, peak -1.9. TV licence of the Kolbo library ("Kolbo AI Music License") still to be confirmed in writing.

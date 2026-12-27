@@ -1,0 +1,57 @@
+"""Sound mix for Go for Launch. usage: launch_mix.py cut.mp4 snd_dir vo_dir voice(chris|brian) music(dawn|pomp) out.mp4"""
+import subprocess, sys, numpy as np
+cut, S, V, voice, music, out = sys.argv[1:]
+R = 48000; N = 30 * R
+def load(f, af=None):
+    c = ['ffmpeg', '-v', 'error', '-i', f] + (['-af', af] if af else []) + ['-ac', '2', '-ar', str(R), '-f', 'f32le', '-']
+    return np.frombuffer(subprocess.run(c, capture_output=True, check=True).stdout, np.float32).reshape(-1, 2).copy()
+g = lambda db: 10 ** (db / 20)
+def fade(x, i=.01, o=.05):
+    x = x.copy(); a, b = int(i * R), int(o * R)
+    x[:a] *= np.linspace(0, 1, a)[:, None]; x[-b:] *= np.linspace(1, 0, b)[:, None]; return x
+def put(bus, x, t, db=0):
+    s = int(t * R); x = x[:max(0, N - s)]; bus[s:s + len(x)] += x * g(db)
+def speech(x, max_gap=.26):                      # trim silence, shorten long pauses
+    e = np.array([np.abs(x[i:i + 480]).max() for i in range(0, len(x), 480)]) > .012
+    keep, run, first = [], 0, False
+    last = np.nonzero(e)[0][-1]
+    for i, on in enumerate(e[:last + 6]):
+        run = 0 if on else run + 1; first |= bool(on)
+        if first and (on or run <= max_gap * 100 or i > last): keep.append(x[i * 480:(i + 1) * 480])
+    return fade(np.concatenate(keep), .004, .03)
+
+nat = load(cut)[:N]; nat = np.pad(nat, ((0, N - len(nat)), (0, 0)))
+story = int(25.56 * R)
+room = nat[int(6.7 * R):int(8.9 * R)]            # room tone under the silent laptop shots
+for a, b in ((9.08, 11.08), (12.92, 13.52)): put(nat, fade(room[:int((b - a) * R)], .05, .05), a)
+
+sfx = np.zeros((N, 2), np.float32)
+drum, chime, warn, rocket = (load(f'{S}/{k}.mp3') for k in ('drum', 'chime', 'warn', 'rocket'))
+put(sfx, drum, 0, 3)
+for t in (9.28, 9.58, 13.0): put(sfx, fade(chime[:int(1.2 * R)], .002, .4), t, -1)
+put(sfx, fade(warn[:int(.45 * R)], .01, .2), 10.08, -14)
+put(sfx, fade(rocket[:int(2.75 * R)], .05, .15), 14.68, -9)
+
+vo = np.zeros((N, 2), np.float32); spans = []
+for i, t, sp in ((0, .9, 1), (1, 6.52, 1), (2, 10.02, 1), (3, 12.12, 1), (4, 23.6, 1.08)):
+    x = speech(load(f'{V}/{voice}_{i}.mp3', f'atempo={sp}')); x *= .11 / np.sqrt((x[np.abs(x).max(1) > .02] ** 2).mean())
+    put(vo, x, t); spans.append((t, t + len(x) / R))
+print('narration', [(round(a, 2), round(b, 2)) for a, b in spans])
+
+mus = np.zeros((N, 2), np.float32); m = load(f'{S}/{music}.mp3')
+m *= .12 / np.sqrt((m ** 2).mean())
+hit, joy, end = {'dawn': (18.28, 35.06, 138.27), 'pomp': (36.4, 43.98, 51.19)}[music]
+seg = lambda a, d, i=.01, o=.1: fade(m[int(a * R):int((a + d) * R)], i, o)
+put(mus, seg(hit - 13.88, 16.5, .3, .12), .8)     # the big hit lands on the ignition, 14.68
+put(mus, seg(joy, .78, .01, .06), 21.16)          # burst of joy, cut dead by the freeze
+put(mus, seg(end, 2.0, .01, .5), 23.56)
+
+# duck music under narration and dialogue
+talk = spans + [(2.8, 6.3), (14.25, 14.5)]
+t = np.arange(N) / R; env = np.zeros(N)
+for a, b in talk: env = np.maximum(env, np.clip(np.minimum((t - a + .12) / .12, (b + .25 - t) / .25), 0, 1))
+mus *= (10 ** ((-3 - 8 * env) / 20))[:, None]
+nat[:story] *= g(3)
+mix = nat + sfx + vo + mus
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', cut, '-f', 'f32le', '-ar', str(R), '-ac', '2', '-i', '-', '-map', '0:v', '-map', '1:a',
+  '-c:v', 'copy', '-af', 'loudnorm=I=-16:TP=-2:LRA=14,aresample=48000', '-c:a', 'aac', '-b:a', '256k', '-t', '30', out], input=mix.astype(np.float32).tobytes(), check=True)
