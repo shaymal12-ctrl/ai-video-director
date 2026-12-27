@@ -1,5 +1,5 @@
-# Pentera Apps: "Go for Launch" (entry 2, script v2, 27.12.2026)
-Status: idea chosen by the user 26.12 ("מוכנים לשיגור, תכתוב לי תסריט מלא"). 27.12: he asked to replace the blue button with something clearer that connects to app testing. v2 payoff = a payment that works. v2 waiting for his approval. Nothing generated.
+# Pentera Apps: "Go for Launch" (entry 2, script v3, 27.12.2026)
+Status: idea chosen by the user 26.12 ("מוכנים לשיגור, תכתוב לי תסריט מלא"). 27.12: he asked to replace the blue button with something clearer that connects to app testing. v2 payoff = a payment that works. He then asked for more narration so viewers see how the story connects to Pentera. v3 adds an opening line and a closing line. v3 waiting for his approval. Nothing generated.
 
 **Logline:** A full mission control launches a giant rocket. Nobody moves until June, the AppSec engineer, says "Go." The rocket is an app update, and the great moment is a woman in a cafe paying for her coffee: it works. The room weeps with joy. The next update is in four minutes.
 
@@ -20,7 +20,7 @@ Rocket: original design, white, one wide #FF6500 band, no text.
 | # | Time | Camera | Picture and acting | Sound and words |
 |---|---|---|---|---|
 | 0 | 0.00-1.00 | Flat | Official logo on #FF6500 | One deep drum hit |
-| 1 | 1.00-3.00 | 24 mm, ground level, slow push in | Engine bells fill the frame, white steam rolls toward the lens, sunrise behind | HAL on loudspeaker: "App update forty-seven. Final check." |
+| 1 | 1.00-3.00 | 24 mm, ground level, slow push in | Engine bells fill the frame, white steam rolls toward the lens, sunrise behind | NARRATOR: "Every app update is a launch." |
 | 2 | 3.00-3.90 | 85 mm CU, locked | Login operator, right hand on headset, one firm nod | HAL off: "Login?" SHE: "Go." |
 | 3 | 3.90-4.80 | 85 mm CU, locked, mirrored | Permissions operator pushes his glasses up with one finger | HAL off: "Permissions?" HE: "Go." |
 | 4 | 4.80-5.70 | 85 mm CU, locked | Theo leans back, half smile, answers a little too fast | HAL off: "Payment?" THEO: "Go!" |
@@ -35,7 +35,7 @@ Rocket: original design, white, one wide #FF6500 band, no text.
 | 13 | 19.60-20.60 | 35 mm handheld in the room | Wall screen (post): "First payment: complete". Operators jump up and hug, papers in the air. June stays seated | The room explodes with cheers |
 | 14 | 20.60-22.00 | 85 mm CU, locked | Hal, wet eyes, one hand on his heart, proud whisper | HAL: "The payment... went through." |
 | 15 | 22.00-23.40 | 35 mm wide, locked | Everyone freezes in mid-hug, lets go, sits down together | LOUDSPEAKER (woman): "Next update in four minutes." |
-| 16 | 23.40-25.56 | 28 mm, from behind June, slow crane up to the window | June presses one key. Outside: a straight line of identical rockets to the horizon. www.pentera.io (post) | NARRATOR: "Pentera Apps. Visit pentera dot io." |
+| 16 | 23.40-25.56 | 28 mm, from behind June, slow crane up to the window | June presses one key. Outside: a straight line of identical rockets to the horizon. "Visit www.pentera.io" (post) | NARRATOR: "Pentera Apps. Every update, tested." |
 | - | 25.56-30.00 | - | Official outro, unaltered | Its own sound |
 
 The room sees only "First payment: complete", never the customer: nobody is being watched.
@@ -43,7 +43,14 @@ The room sees only "First payment: complete", never the customer: nobody is bein
 Every non-speaking face: lips closed. One action per person per shot; everyone else only breathes and blinks.
 
 ## Pentera Apps presence
-Opening logo, June's laptop, narrator twice, orange band on every rocket, end title, outro.
+Opening logo, June's laptop, narrator twice (test line, closing line), orange band on every rocket, end title, outro.
+
+## Narration, complete (one voice, warm and dry, about 11.5 s)
+1. 1.00-3.00 "Every app update is a launch."
+2. 6.90-10.00 "June's an AppSec engineer. No app update launches without her."
+3. 10.00-14.20 "Pentera Apps tests it like a real attacker, safely, and shows her exactly what to fix."
+4. 23.40-25.56 "Pentera Apps. Every update, tested."
+No narration over the cafe: the silence is the joke.
 
 ## Clips and rough cost (Seedance 2.6, 50 cr/s)
 | Clip | Shots | Length |
