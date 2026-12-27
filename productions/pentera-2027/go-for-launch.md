@@ -153,3 +153,10 @@ Clips: A 4 s 200, B 6 s 300, C 7 s 350, D 4 s 200, E 4 s 200, F 5 s 250, G 4 s 2
 - Fixed free (launch_clipB_fix.py): Permissions operator stood on the grey backdrop of the character sheet -> room behind him; Theo mouthed "Payment?" while Hal spoke -> closed-mouth frames; gaps tightened to 5.17 s. Result clips/clipB_v1_fix.mp4.
 - Film slot is 3.7 s (2.8-6.5): the frozen stare can be trimmed.
 - Clip E frame 74 (green fleck on the sleeve) fixed.
+
+## Clip C v1 (27.12.2026): June and Theo, 7 s, 720p, 350 cr, gen 6b312f6df580cb0e3997f02e (took about 8 min). Clips so far 1,250 of 1,700
+- First take good. Cuts at 2.96 and 5.33 s (asked 3.4 and 5.6). Finger up 1.6-2.96, same right hand comes down in shot 3. "Go." at 6.38-6.58, only word in the clip. Small half smile at the end.
+- Behind June is the empty back wall, not the crowd: correct, she sits at the back facing the room (clip B). The table shown to the user said the room is behind her.
+- Theo's key press is below frame (he looks down at 4.4-4.7): add a key click in the edit.
+- June's first shot is 2.96 s, slot is 3.1 s: hold a few frames in the edit.
+- preview_go_june.mp4 = clip B (4.6 s) + clip C, without the laptop inserts.
