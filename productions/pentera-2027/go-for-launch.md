@@ -187,3 +187,11 @@ Clips: A 4 s 200, B 6 s 300, C 7 s 350, D 4 s 200, E 4 s 200, F 5 s 250, G 4 s 2
 - Wall screen: "Update 4.2", Login/Permissions/Payment Go, AppSec Waiting (orange). Last laptop: Update 4.3, all three passed.
 - 0 credits. Next: 1080 upscale (about 750 cr, ask first). Upscale the raw clips first, then rerun the screens script: positions scale with the clip.
 - Upscale test (user approved, 27.12): June "Go." 1.5 s (clip C 5.5-7.0), Bytedance aigc / standard / high / 1080p / 24 fps, gen 6b314ceb4b1ccadf0a01c2c0, **4 cr** (quote 5-15). Sharper hair, eyes, knit; same face. It adds a small green cast (wall +2.6 G), fixed with `up_color_match.py` (colour from the source, detail from the upscale). Whole film at this rate about 70-100 cr. Waiting for the user's choice.
+
+## 1080 upscale and final cut (27.12, user approved "תשדרג את כל הסרט עם Bytedance")
+- Bytedance aigc / standard / high / 1080p / 24 fps, 7 trimmed clips, one by one: A 6, B 9, C 11, D 9, E 9, F 11, G about 5. **Total with the June test: 64 cr** (balance 18,021.2 -> 17,957.2). Session 6b314cea4b1ccadf0a01c2b0.
+- Every clip goes through `up_color_match.py`. Cut-outs, tracking and masks are measured on the 720 originals and painted on the 1080 clips (`UP_DIR` in launch_room_screens.py, extra argument in launch_logo_track.py and launch_clipE_screens.py). Running the screens directly on the upscaled clips made halos.
+- `launch_final_cut.sh` -> clips/FINAL_v1_elevenlabs.mp4 and FINAL_v1_kolbo.mp4: 1920x1080, 25 fps, 750 frames, 30.000 s, -16.2 LUFS, peak -1.9. Cuts match cut_v3; flicker test equal to cut_v3; no black frames.
+- Sound D (user asked for ElevenLabs SFX): `SFX=dir` in launch_mix.py. drum, steam on the pad, soft UI ticks, warning, two rocket layers that stop dead at the cafe cut. Narration and music unchanged. STT: every line heard, no stray speech. TV licence terms for ElevenLabs SFX not read (elevenlabs.io blocked here).
+- Laptop inserts come from a still, not upscaled; the UI is drawn at 1080.
+- Waiting for the user: which sound, final approval. Then the music/SFX TV permission and submission before 30.12 23:59 IST.

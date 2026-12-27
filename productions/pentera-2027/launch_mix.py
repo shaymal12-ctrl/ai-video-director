@@ -1,5 +1,6 @@
-"""Sound mix for Go for Launch. usage: launch_mix.py cut.mp4 snd_dir vo_dir voice(chris|brian) music(dawn|pomp) out.mp4"""
-import subprocess, sys, numpy as np
+"""Sound mix for Go for Launch. usage: launch_mix.py cut.mp4 snd_dir vo_dir voice(chris|brian) music(dawn|pomp) out.mp4
+SFX=dir (env): ElevenLabs effects (drum, steam, ok, warn, rocket1, rocket2, thump) instead of the Kolbo library ones."""
+import os, subprocess, sys, numpy as np
 cut, S, V, voice, music, out = sys.argv[1:]
 R = 48000; N = 30 * R
 def load(f, af=None):
@@ -26,11 +27,22 @@ room = nat[int(6.7 * R):int(8.9 * R)]            # room tone under the silent la
 for a, b in ((9.08, 11.08), (12.92, 13.52)): put(nat, fade(room[:int((b - a) * R)], .05, .05), a)
 
 sfx = np.zeros((N, 2), np.float32)
-drum, chime, warn, rocket = (load(f'{S}/{k}.mp3') for k in ('drum', 'chime', 'warn', 'rocket'))
-put(sfx, drum, 0, 3)
-for t in (9.28, 9.58, 13.0): put(sfx, fade(chime[:int(1.2 * R)], .002, .4), t, -1)
-put(sfx, fade(warn[:int(.45 * R)], .01, .2), 10.08, -14)
-put(sfx, fade(rocket[:int(2.75 * R)], .05, .15), 14.68, -9)
+if os.environ.get('SFX'):
+    E = os.environ['SFX']; x = {k: load(f'{E}/{k}.mp3') for k in ('drum', 'steam', 'ok', 'warn', 'rocket1', 'rocket2', 'thump')}
+    on = lambda y: y[max(0, np.nonzero(np.abs(y).max(1) > .06 * np.abs(y).max())[0][0] - 96):]     # start on the attack
+    pk = lambda y, d: y / np.abs(y).max() * g(d)
+    put(sfx, fade(pk(on(x['drum']), -3), .001, .4), 0)
+    put(sfx, fade(pk(x['steam'], -17)[:int(1.84 * R)], .15, .05), .8)
+    for t in (9.28, 9.58, 13.0): put(sfx, fade(pk(on(x['ok']), -13), .001, .1), t)
+    put(sfx, fade(pk(on(x['warn']), -15), .001, .15), 10.08)
+    put(sfx, fade(pk(on(x['rocket1']), -7)[:int(2.6 * R)], .002, .012), 14.68)                       # ignition
+    put(sfx, fade(pk(x['rocket2'], -15)[:int(2.2 * R)], .5, .012), 15.08)                            # body of the roar; both stop dead at the cafe cut, 17.28
+else:
+    drum, chime, warn, rocket = (load(f'{S}/{k}.mp3') for k in ('drum', 'chime', 'warn', 'rocket'))
+    put(sfx, drum, 0, 3)
+    for t in (9.28, 9.58, 13.0): put(sfx, fade(chime[:int(1.2 * R)], .002, .4), t, -1)
+    put(sfx, fade(warn[:int(.45 * R)], .01, .2), 10.08, -14)
+    put(sfx, fade(rocket[:int(2.75 * R)], .05, .15), 14.68, -9)
 
 vo = np.zeros((N, 2), np.float32); spans = []
 for i, t, sp in ((0, .9, 1), (1, 6.52, 1), (2, 10.02, 1), (3, 12.12, 1), (4, 23.6, 1.08)):

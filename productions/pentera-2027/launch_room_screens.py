@@ -1,6 +1,7 @@
 """Fill the blank room screens. usage: launch_room_screens.py clips_dir panels_dir rvm.onnx shot out.mp4 [test]
-Quads in 1280x720 units (scaled to the clip). Each screen: panel, TL TR BR BL, blur px, edge px."""
-import cv2, numpy as np, subprocess, sys, onnxruntime as ort
+Quads in 1280x720 units (scaled to the clip). Each screen: panel, TL TR BR BL, blur px, edge px.
+UP_DIR=dir (env): cut-outs are still measured on the 720 clip, but painted on the upscaled clip of the same name."""
+import os, cv2, numpy as np, subprocess, sys, onnxruntime as ort
 D, P, RVM, shot, out = sys.argv[1:6]; test = len(sys.argv) > 6
 W0 = 'wall'
 S = {
@@ -30,6 +31,17 @@ while True:
     if not ok: break
     if a-1e-3 <= i/fps < b-1e-3: F.append(f)
     i += 1
+def read(path):
+    c = cv2.VideoCapture(path); G = []; i = 0
+    while True:
+        ok, f = c.read()
+        if not ok: return G
+        if a-1e-3 <= i/fps < b-1e-3: G.append(f)
+        i += 1
+U = read(f"{os.environ['UP_DIR']}/{name}.mp4") if os.environ.get('UP_DIR') else F
+if len(U) < len(F): print('upscaled clip is shorter:', len(U), len(F)); F = F[:len(U)]
+OH, OW = U[0].shape[:2]; Z = OW/F[0].shape[1]
+big = lambda x: x if Z == 1 else cv2.resize(x, None, fx=Z, fy=Z, interpolation=cv2.INTER_CUBIC)
 H, W = F[0].shape[:2]; k = W/1280; print(shot, len(F), W, H, 'first', round(a*fps))
 so = ort.SessionOptions(); so.intra_op_num_threads = 2; net = ort.InferenceSession(RVM, so, providers=['CPUExecutionProvider'])
 def matte(box):
@@ -51,23 +63,29 @@ for si, s in enumerate(scr):
     M = cv2.getPerspectiveTransform(q, np.float32([[0, 0], [w, 0], [w, h], [0, h]]))
     z = M[2, 0]*xx+M[2, 1]*yy+M[2, 2]; u = (M[0, 0]*xx+M[0, 1]*yy+M[0, 2])/z; v = (M[1, 0]*xx+M[1, 1]*yy+M[1, 2])/z
     if bow: sag = bow*k*(1-(2*u/w-1)**2)/(q[3, 1]-q[0, 1]); v = (v/h-sag)/(1-sag)*h
-    u, v = np.float32(u), np.float32(v)
-    C = cv2.remap(im, u, v, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
-    C = cv2.GaussianBlur(C, (0, 0), bl*k)*.92+np.float32([16, 13, 11])
+    u, v = np.float32(u), np.float32(v); u2, v2 = u, v
+    if Z != 1:                                             # the same mapping on the output grid
+        X, Y = (np.mgrid[0:OH, 0:OW][::-1].astype(np.float32)+.5)/Z-.5; z = M[2, 0]*X+M[2, 1]*Y+M[2, 2]
+        u2, v2 = (M[0, 0]*X+M[0, 1]*Y+M[0, 2])/z, (M[1, 0]*X+M[1, 1]*Y+M[1, 2])/z
+        if bow: sag = bow*k*(1-(2*u2/w-1)**2)/(q[3, 1]-q[0, 1]); v2 = (v2/h-sag)/(1-sag)*h
+        im = cv2.imread(f'{P}/{pn}.png'); im = cv2.GaussianBlur(im, (0, 0), max(.3, .42*w/wpx/Z)) if wpx*Z < w else im
+        u2, v2 = np.float32(u2), np.float32(v2)
+    C = cv2.remap(im, u2, v2, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
+    C = cv2.GaussianBlur(C, (0, 0), bl*k*Z)*.92+np.float32([16, 13, 11])
     m = ((u > -2*w/wpx) & (u < w+2*w/wpx) & (v > -2*w/wpx) & (v < h+2*w/wpx)).astype(np.uint8)
     if (shot, si) in HOLD: cv2.fillPoly(m, [np.int32(np.array(HOLD[shot, si])*k)], 0)
     m[taken > 0] = 0; taken |= cv2.dilate(m, np.ones((9, 9)))      # nearer screens are listed first
-    ys, xs = np.where(m); box = (max(0, ys.min()-40), min(H, ys.max()+40), max(0, xs.min()-40), min(W, xs.max()+40))
+    ys, xs = np.where(m); box = (max(0, ys.min()-40)//2*2, min(H, ys.max()+40)//2*2, max(0, xs.min()-40)//2*2, min(W, xs.max()+40)//2*2)
     # screen colour: typical bright pixel of this screen, over the shot
     px = np.concatenate([f[(m > 0) & (e < .05)] for f, e in list(zip(F, PEO))[::max(1, len(F)//6)]]).astype(np.float32)
     lum = px.mean(1); hi = px[lum > np.percentile(lum, 35)]; md = np.median(hi, 0); good = hi[np.abs(hi-md).max(1) < 14]; sc = good.mean(0) if len(good) > 50 else md
     R.append((C, m, box, sc, ed*k)); print(pn, sc.round().tolist())
 N = len(F); pick = [0, N//2, N-1] if test else range(N)
 if not test:
-    pr = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(fps), '-i', '-', '-c:v', 'libx264', '-crf', '12', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
+    pr = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{OW}x{OH}', '-r', str(fps), '-i', '-', '-c:v', 'libx264', '-crf', '12', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
 rng = np.random.default_rng(1)
 for n in pick:
-    f = F[n].astype(np.float32); o = f.copy()
+    f = F[n].astype(np.float32); o = U[n].astype(np.float32)
     for C, m, (y0, y1, x0, x1), sc, ed in R:
         fr = f[y0:y1, x0:x1]; pe = PEO[n][y0:y1, x0:x1]; mm = m[y0:y1, x0:x1]; g = cv2.GaussianBlur(fr, (0, 0), .8); g2 = cv2.GaussianBlur(fr, (0, 0), 1.6)
         # screen colour follows slow shading across the panel
@@ -86,10 +104,11 @@ for n in pick:
         w = np.clip(np.abs(df).max(2)/45, 0, 1)                    # screen-coloured clothes: trust the people matte
         al = w*np.clip(al, 0, 1)+(1-w)*(1-pe); al[bg > 0] = 1; al[(fgsure > 0) & (w > .9)] = 0
         al = np.minimum(al, 1-np.clip((pe-.5)*2, 0, 1)); al = cv2.GaussianBlur(al, (0, 0), .6)*cv2.GaussianBlur(mm.astype(np.float32), (0, 0), .7)
-        al = al[..., None]; dst = o[y0:y1, x0:x1]
+        al, loc, near = big(np.float32(al)).clip(0, 1)[..., None], big(np.float32(loc)), big(np.float32(near))
+        y0, y1, x0, x1 = (round(v*Z) for v in (y0, y1, x0, x1)); dst = o[y0:y1, x0:x1]
         res = np.clip(dst-al*loc, 0, 255); lim = (1-al)*(near+10)+2*(al > .02)      # no pale ring left from the old white screen
         o[y0:y1, x0:x1] = np.where(al > .01, np.minimum(res, np.maximum(lim, 0)), dst)+al*C[y0:y1, x0:x1]
-    o = np.clip(o+rng.normal(0, .9, (H, W, 1)), 0, 255).astype(np.uint8)
+    o = np.clip(o+rng.normal(0, .9, (OH, OW, 1)), 0, 255).astype(np.uint8)
     if test: cv2.imwrite(f'{out}_{n:03d}.png', o)
     else: pr.stdin.write(o.tobytes())
 if not test: pr.stdin.close(); pr.wait()

@@ -1,5 +1,5 @@
 """Lay the original logo along the rocket's orange body, frame by frame (perspective-correct).
-usage: python3 -I launch_logo_track.py in.mp4 logo.png out.mp4
+usage: python3 -I launch_logo_track.py in.mp4 logo.png out.mp4 [upscaled.mp4]   (tracks on in.mp4, paints on the upscaled frames)
 Per frame: orange mask -> axis -> straight-line fit of both edges -> logo quad fixed to the TOP of the orange body."""
 import cv2, numpy as np, subprocess, sys
 src, logo, out = sys.argv[1:4]
@@ -44,8 +44,15 @@ for j in range(5):
 for t in range(0, len(F), 8): print(f"{t/fps:.2f}", S[t].round(2).tolist())
 print("max raw-smooth gap px", abs(par-S)[:, :2].max(0).round(1), "deg", abs(par-S)[:, 2].max().round(2))
 h, w = F[0].shape[:2]
+if len(sys.argv) > 4:
+    c = cv2.VideoCapture(sys.argv[4]); F = []
+    while True:
+        ok, f = c.read()
+        if not ok: break
+        F.append(f)
+    assert len(F) == len(S), (len(F), len(S)); z = F[0].shape[1]/w; h, w = F[0].shape[:2]; S[:, [0, 1, 3]] *= z
 p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{w}x{h}', '-r', str(fps), '-i', '-', '-i', src, '-map', '0:v', '-map', '1:a?', '-c:v', 'libx264', '-crf', '12', '-pix_fmt', 'yuv420p', '-c:a', 'copy', out], stdin=subprocess.PIPE)
-for f, mm, (ox, oy, a, wd, tp) in zip(F, masks, S):
+for f, (ox, oy, a, wd, tp) in zip(F, S):
     r = np.radians(a); u = np.array([np.cos(r), np.sin(r)]); v = np.array([-u[1], u[0]]); o = np.array([ox, oy])
     s1 = -GAP*wd; hh = lambda s: FILL*(wd+tp*s)
     ln = lw/lh*FILL*wd; ln = lw/lh*hh(s1-ln/2); s0 = s1-ln
