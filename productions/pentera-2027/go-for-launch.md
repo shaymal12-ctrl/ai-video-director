@@ -96,3 +96,12 @@ Kolbo session 6b30fc5a9c56bf6eee7d6d0a, gpt-image-2.5-sunburst, 5 cr each, files
 - 09_Rocket (gen 6b30fc5c8237eb4f8b93aa1b): good. 07_ControlRoom (gen 6b30fc8e9ee46a15014bebe5): good, June's desk right foreground, faces the wall screen.
 - preview_rocket_room.jpg: free mock with logo and screen content. Spent 10 of 80. Waiting for his OK before the other 14.
 - User (27.12): logo LARGE along the whole rocket, not a small horizontal one. launch_logo_long.py makes it (free, preview_logo_long.jpg), original logo, reads bottom to top. Risk told to him: guidelines say never angle the logo. Proposed fix for shot 11: camera rolls with the rocket until it flies left to right, so the logo reads straight and huge. Waiting for his choice and his OK for the other 14 images (70 cr). Also fix: June's mug has two handles in 07.
+
+## Image batch complete (27.12.2026): 16 of 16 made, 80 cr spent, budget used up
+- User approved the camera roll in the launch shot (logo reads left to right, huge) and the other 14 images.
+- Kept in v2: 02 Hal, 03 Theo, 04 Login, 05 Permissions, 07 room, 08 June's desk, 09 rocket, 10 pad, 11 engines, 14 room turns, 15 June waits, 16 Theo caught, 17 payment, 18 celebration, 19 final window. June, customer and cafe stay from the first set.
+- 18 made twice: in v1 June lost her mustard cardigan and the whole crowd wore the same blue shirt. The retake used the slot of image 12 (rocket row from the desk). 12 is not made: 19 shows the same surprise, better, with clean sky for the title. Make 12 only if he wants a separate shot.
+- 17: two blurred shelf mugs had two handles, painted out free. Payment screens composited free: launch_payment_screens.py (preview_payment.jpg).
+- Known differences: desks in 18 are straighter than in 07/14; laptop and monitors are blank until post; 19 desk faces the window. 07 still has the two-handled mug, use 08 as the room reference.
+- Sheets: storyboard_v2.jpg, cast_v2.jpg.
+- NEXT: user reviews the storyboard, then the second-by-second plan and quote. No clip before his approval.
