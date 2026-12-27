@@ -1,5 +1,6 @@
 # python3 -I ending.py workdir out.mp4 [first last]: new drive-away shot (workdir/dr) + plate text + dusk + fireworks + title. Output frames 366..491.
-import cv2,numpy as np,subprocess,sys
+import cv2,numpy as np,subprocess,sys,os
+SKY=os.environ.get('POSTER')=='sky'   # POSTER=sky: the poster floats in the night sky, title below it
 W,OUT=sys.argv[1:3];rng=[int(x) for x in sys.argv[3:5]] or [366,492];K=1.5;H,WD=1920,1080
 D=[None]*97
 def F(i):
@@ -22,7 +23,9 @@ def plate(big,b):
     s=cv2.GaussianBlur(T,(0,0),max(.6,sw/w*.4));a=cv2.warpPerspective(s,cv2.getPerspectiveTransform(np.float32([[0,0],[sw,0],[sw,sh],[0,sh]]),q),(WD,H),flags=cv2.INTER_LINEAR);big*=1-a[...,None]*.92
 # title, from a black frame of the user's own video
 b=cv2.imread(f"{W}/f/0426.png").astype(np.float32);b[:200]=0;b[460:]=0;ta=np.clip(b.max(2)/max(1,b.max()),0,1);col=np.array([150,240,255],np.float32) if b.max()<5 else b[ta>.9].mean(0)*255/b[ta>.9].mean(0).max()
-ta=cv2.resize(ta,(WD,H),interpolation=cv2.INTER_CUBIC).clip(0,1);band=(cv2.GaussianBlur(ta,(0,0),26)*3).clip(0,1);sh=cv2.GaussianBlur(ta,(0,0),9);sh2=(cv2.GaussianBlur(ta,(0,0),5)*1.6).clip(0,1)
+ta=cv2.resize(ta,(WD,H),interpolation=cv2.INTER_CUBIC).clip(0,1)
+if SKY:ta=np.roll(ta,262,0)
+band=(cv2.GaussianBlur(ta,(0,0),26)*3).clip(0,1);sh=cv2.GaussianBlur(ta,(0,0),9);sh2=(cv2.GaussianBlur(ta,(0,0),5)*1.6).clip(0,1)
 # real speed for 2.4 s, then eases to half speed
 def srcpos(o):
     d=o-366
@@ -44,6 +47,25 @@ def fw(sec):
     i=int(round(sec*30000/1001))
     if i not in ff:cap.set(1,i);k,x=cap.read();ff[i]=x.astype(np.float32) if k else np.zeros((1080,1920,3),np.float32)
     return ff[i]
+# street poster: lit box on the pavement, follows the tiny camera drift (background features on the right side)
+PO=cv2.imread(f"{W}/poster.jpg")
+if PO is not None:
+    PO=PO.astype(np.float32);S0=1040;BX=np.full((S0,S0,3),38,np.float32);BX[40:1000,40:1000]=PO;cv2.rectangle(BX,(38,38),(1001,1001),(95,95,95),3)
+    gr=lambda i:cv2.cvtColor(F(i),cv2.COLOR_BGR2GRAY);mk=np.zeros((1280,720),np.uint8);mk[330:860,500:712]=255;mk[690:,:610]=0
+    MT=[np.eye(3)];pt=cv2.goodFeaturesToTrack(gr(0),400,.01,6,mask=mk);g0=gr(0)
+    for i in range(1,97):
+        q1,ok,_=cv2.calcOpticalFlowPyrLK(g0,gr(i),pt,None,winSize=(31,31),maxLevel=4);ok=ok[:,0]>0;A,_=cv2.estimateAffinePartial2D(pt[ok],q1[ok],ransacReprojThreshold=1.2);MT.append(np.vstack([A,[0,0,1]]))
+    MT=np.array(MT);kk=np.arange(97);PF=[[np.polyfit(kk,MT[:,a,b],6) for b in range(3)] for a in range(2)];print("drift px at last frame",MT[-1][:2].round(3).tolist())
+    def mt(s):return np.array([[np.polyval(PF[a][b],min(s,96))*(K if b==2 else 1) for b in range(3)] for a in range(2)]+[[0,0,1]])
+    X,Y,Z=779,790,250                                                          # place in the first frame, 1080x1920 pixels
+    def poster(im,s,d):
+        H0=mt(s)
+        def pm(q,tw,th):return H0@cv2.getPerspectiveTransform(np.float32([[0,0],[tw,0],[tw,th],[0,th]]),np.float32(q))
+        for lx,by in((X+62,1204),(X+Z-74,1182)):
+            m=cv2.warpPerspective(np.ones((40,40),np.float32),pm([[lx,Y+Z-4],[lx+12,Y+Z-4],[lx+12,by],[lx,by]],40,40),(WD,H));im=im*(1-m[...,None])+np.array([34,32,32],np.float32)*(1-.6*d)*m[...,None]
+        q=[[X,Y+5],[X+Z,Y],[X+Z,Y+Z],[X,Y+Z-3]];M=pm(q,S0,S0);t=cv2.GaussianBlur(BX,(0,0),1.1);t=cv2.warpPerspective(t,M,(WD,H),flags=cv2.INTER_AREA);m=cv2.GaussianBlur(cv2.warpPerspective(np.ones((S0,S0),np.float32),M,(WD,H)),(0,0),.6)[...,None]
+        im=im*(1-.22*cv2.GaussianBlur(m,(0,0),12)[...,None]*(1-m)*(1-d));lt=t*(.90+.12*d);im=im*(1-m)+lt*m
+        return im+cv2.GaussianBlur(t*m,(0,0),45)*.42*d*(1-m)
 ed=np.ones((1080,1920),np.float32);r=np.linspace(0,1,150,dtype=np.float32);ed[:150]*=r[:,None];ed[-150:]*=r[::-1,None];ed=ed[...,None]
 p=subprocess.Popen(["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","bgr24","-s",f"{WD}x{H}","-r","24","-i","-","-c:v","libx264","-crf","15","-preset","medium","-pix_fmt","yuv420p",OUT],stdin=subprocess.PIPE)
 yy=np.linspace(0,1,H,dtype=np.float32)[:,None,None]
@@ -66,6 +88,11 @@ for o in range(*rng):
         if 0<=e<2.3:
             x=np.clip(fw(q[1]+e*q[2])-14,0,255)*q[7]*ed*(1-sm01((e-1.5)/.8));M=np.float32([[q[5],0,q[4][0]-q[3][0]*q[5]],[0,q[5],q[4][1]-q[3][1]*q[5]]]);x=cv2.warpAffine(x,M,(WD,H)).clip(0,255)*sky*(1-.55*band[...,None])
             im=255-(255-im.clip(0,255))*(255-x)/255
+    if PO is not None and SKY:
+        z=540;x0,y0=196,26;v=sm01((o-378)/18);w=np.ones((z,z),np.float32);r1=np.clip(np.minimum(np.arange(z),np.arange(z)[::-1])/18,0,1).astype(np.float32);w=r1[:,None]*r1[None];w=w*w*(3-2*w)
+        m=np.zeros((H,WD,1),np.float32);m[y0:y0+z,x0:x0+z,0]=w;t=np.zeros((H,WD,3),np.float32);t[y0:y0+z,x0:x0+z]=cv2.resize(cv2.copyMakeBorder(PO,34,34,34,34,cv2.BORDER_REPLICATE),(z,z),interpolation=cv2.INTER_AREA);A=m*sky*v*.97;im=im*(1-A)+t*1.05*A
+        im=im+cv2.GaussianBlur(cv2.resize(t*m,(270,480)),(0,0),18).repeat(4,0).repeat(4,1)*.35*v*(1-A)
+    elif PO is not None:im=poster(im,s,d)
     v=sm01((o-374)/16)
     if v>0:im=im*(1-.75*np.maximum(sh,sh2)[...,None]*v);A=(ta*v)[...,None];im=im*(1-A)+col*A
     im*=1-sm01((o-476)/15);p.stdin.write(np.clip(im,0,255).astype(np.uint8).tobytes())
