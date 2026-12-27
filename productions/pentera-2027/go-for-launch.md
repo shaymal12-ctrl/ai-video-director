@@ -160,3 +160,9 @@ Clips: A 4 s 200, B 6 s 300, C 7 s 350, D 4 s 200, E 4 s 200, F 5 s 250, G 4 s 2
 - Theo's key press is below frame (he looks down at 4.4-4.7): add a key click in the edit.
 - June's first shot is 2.96 s, slot is 3.1 s: hold a few frames in the edit.
 - preview_go_june.mp4 = clip B (4.6 s) + clip C, without the laptop inserts.
+
+## Clip F v1 (27.12.2026): celebration, 5 s, 720p, 250 cr, gen 6b31376cb183ba3749b7ad40. Clips so far 1,500 of 1,700
+- First take good, both lines correct. Hal's voice given as @Audio1 (his four roll-call lines). Cuts at 0.92 and 3.63 s (asked 1.1 and 2.7: Hal's pause is longer). Loudspeaker starts at 3.42, before the cut.
+- They let go of the hug and start back to the desks, but nobody is seated yet at 5.0 s (prompt asked for it). Behind Hal a blurred couple look close to kissing. Small wall camera appears only in shot 3.
+- Laptop inserts (free): launch_laptop_insert.py + launch_screens/laptop.html -> insert_fix.mp4 (2.0 s), insert_ok.mp4 (0.6 s). "Pentera Apps" is plain text, not the logo.
+- rough_cut_v1.mp4 (launch_rough_cut.sh): film order, 23.32 s, temp sound. With logo 0.8 and final window 2.16 = 26.28, must lose 0.72 s to reach 25.56.
