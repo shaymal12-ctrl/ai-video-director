@@ -68,3 +68,8 @@ Several speaking faces in one clip (A), rocket row must be identical (F: composi
 
 ## Before any sound is recorded
 Confirm in writing that the narration and music licences cover TV and online advertising.
+
+## Images (27.12.2026)
+- The user asked for all image prompts in one file; he makes them in ChatGPT and sends them back. 19 prompts: launch_image_prompts.html (copy buttons), same text in launch_image_prompts.txt.
+- Look used in the prompts: retro late-1960s control room in bright daylight; June's silver laptop is the only modern object there; the cafe is today. This look replaces the pale wood consoles in Location above. He has not said yes to retro explicitly: confirm with image 07.
+- Orange only on the rocket bands and June's lamp. Screens stay blank, UI and logo in post.
