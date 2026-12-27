@@ -194,4 +194,4 @@ Clips: A 4 s 200, B 6 s 300, C 7 s 350, D 4 s 200, E 4 s 200, F 5 s 250, G 4 s 2
 - `launch_final_cut.sh` -> clips/FINAL_v1_elevenlabs.mp4 and FINAL_v1_kolbo.mp4: 1920x1080, 25 fps, 750 frames, 30.000 s, -16.2 LUFS, peak -1.9. Cuts match cut_v3; flicker test equal to cut_v3; no black frames.
 - Sound D (user asked for ElevenLabs SFX): `SFX=dir` in launch_mix.py. drum, steam on the pad, soft UI ticks, warning, two rocket layers that stop dead at the cafe cut. Narration and music unchanged. STT: every line heard, no stray speech. TV licence terms for ElevenLabs SFX not read (elevenlabs.io blocked here).
 - Laptop inserts come from a still, not upscaled; the UI is drawn at 1080.
-- Waiting for the user: which sound, final approval. Then the music/SFX TV permission and submission before 30.12 23:59 IST.
+- User chose version 1, ElevenLabs effects (27.12). Form text and rights messages: submission/adarena_form_launch.md. Then the music/SFX TV permission and submission before 30.12 23:59 IST.
