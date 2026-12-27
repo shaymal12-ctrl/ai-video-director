@@ -80,3 +80,10 @@ All 19 images arrived (1672x941), in exports/pentera/launch/img; fixed set in im
 - OPEN 14: only 4 people in an empty room, but 16 and 18 show about 20. Needs operators in the back rows.
 - OPEN 15: wrong direction. The big screen is behind June, but in 14 it is in front of her. Behind her must be the plain wood back wall and the window on the LEFT of the frame, as in 18. Also has the wrong rocket.
 - NOTE 19: June's desk faces the window, in 08/12/14 it faces the big screen. Keep for the last shot (best frame, clean sky for the title) unless he prefers 12.
+
+## Look change (27.12.2026, user request): NOT 1960s any more
+- User: control room of today, super high-tech; rocket redesigned close to a NASA rocket. "More fixes" from him are still to come: collect them before making any new image.
+- Rocket (proposal, after SLS): very tall ORANGE core, two slim white side boosters, white cone top with a thin escape tower, four engines on the core. Orange core = brand colour. No text, flag, worm or meatball: NASA forbids its insignia and identifiers in ads, and nothing may suggest its endorsement (nasa.gov brand center).
+- Room (proposal): bright daylight, curved white desks, 3-4 flat monitors per seat, one giant curved LED wall, glass wall to the pad. Screens blank, UI in post.
+- Images to redo: 07-12, 14, 15, 16, 18, 19. Proposal: 02-05 same faces, modern clothes and slim headsets. Keep: 01, 06, 13, 17.
+- When redone: 14 needs about 20 people; 15 needs the back wall behind June; 19 desk direction.
