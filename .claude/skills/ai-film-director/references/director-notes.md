@@ -85,3 +85,5 @@ not have to repeat them. Add new ones the same day, with the film and date.
 - When a line comes from off camera, the person in frame tends to mouth it. Write "lips pressed closed until the voice has finished" in that shot, and keep a spare closed-mouth beat for the edit.
 - Exact camera roll or end pose: first/last frame with a composited end frame works on the first try.
 - Never slow clouds or smoke with motion interpolation, it tears; repeat clean frames instead.
+- Cause before effect: news first, then the reaction. Before approving a timeline, ask of every reaction "how do they know?" (the room celebrated before Hal announced the payment).
+- Hand on the chest reads as an anthem or ceremony. For someone waiting for news: fingers on the headset, listening; for a serious man's joy: a small fist and a breath out.

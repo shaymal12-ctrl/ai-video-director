@@ -166,3 +166,11 @@ Clips: A 4 s 200, B 6 s 300, C 7 s 350, D 4 s 200, E 4 s 200, F 5 s 250, G 4 s 2
 - They let go of the hug and start back to the desks, but nobody is seated yet at 5.0 s (prompt asked for it). Behind Hal a blurred couple look close to kissing. Small wall camera appears only in shot 3.
 - Laptop inserts (free): launch_laptop_insert.py + launch_screens/laptop.html -> insert_fix.mp4 (2.0 s), insert_ok.mp4 (0.6 s). "Pentera Apps" is plain text, not the logo.
 - rough_cut_v1.mp4 (launch_rough_cut.sh): film order, 23.32 s, temp sound. With logo 0.8 and final window 2.16 = 26.28, must lose 0.72 s to reach 25.56.
+
+## Clip G v1 (27.12.2026): final window, 4 s, 720p, 200 cr, gen 6b313daf9a188653f2945575. All 7 clips done: 1,700 of 1,700
+- Good first take: typing, sip, slow push-in, light vapour at the base of the first two rockets, rocket row steady, sky free for the title. No speech. Slot 2.16 s: use about 0.3-2.5 (reach for the mug and the sip).
+
+## Clip F correction (user, 27.12.2026)
+- User: they celebrate BEFORE Hal says the payment went through, not logical; and the hand on the chest does not fit. Both right.
+- New order in one 5 s clip: Hal listens (two fingers on the ear cup, silent worried room) -> "The payment... went through." -> joy -> loudspeaker freeze. Approved: 2 images (10 cr, done). Clip (250 cr, from the reserve) waits for approval of the images.
+- Images: v2/20_HalListens.png (gen 6b313fc44b1ccadf0a015f4c), v2/21_Celebration_v3.png (gen 6b31401f4b1ccadf0a016206, only Hal changed: small fist at the waist, eyes closed). In 20 June sits at the back with clasped hands like everyone: the clip prompt must have her keep typing.
