@@ -133,3 +133,11 @@ Clips: A 4 s 200, B 6 s 300, C 7 s 350, D 4 s 200, E 4 s 200, F 5 s 250, G 4 s 2
 - Ignition weak: starts at about 2.6 s, blue glow inside all six nozzles, no gold booster fire, no steam burst sideways, no camera shake. Only a "waking up" look.
 - Native sound: STT tags the roar from 2.66 s as "[laughs]", no words. Replace the roar in the edit.
 - Proposal: no retake. Use 3.0-3.4 s as "engines wake", and put the real fire at the start of clip D (4 s, only 2.2 s of it was needed). Waiting for his answer.
+
+## Clip D v1 (27.12.2026): launch, 4 s, 720p, 200 cr, gen 6b31137c85e2d81245b6939d (session 6b3113789c56bf6eee7d92c9)
+- User: keep clip A, run D. Method: first/last frame. The end frame (rocket lying across the frame, launch_clipD_endframe.py, free) made the camera roll work on the first try.
+- Excellent: fire 0.2 s, liftoff about 1.3 s, roll 2.3-3.3 s, straight 3.3-4.0 s. Rocket stable, arms open, orange body blank.
+- Free post: launch_clipD_hold.py slow (straight moment about 1.2 s) -> launch_logo_track.py (original logo, perspective, fixed to the top of the body) -> launch_clipD_hold.py move. Result clips/clipD_v1_logo.mp4, 4.54 s. The logo is on the rocket from the pad on (vertical), then tilts and ends straight.
+- Never use minterpolate over the clouds: it tears them.
+- Edit: slot is 3.0 s for ignition + launch, clip is 4.5 s. Start at about 0.9 s or take 0.5 s from another shot.
+- STT tags any rocket roar as "[laughs]" (clip A too), no words found.
