@@ -147,3 +147,9 @@ Clips: A 4 s 200, B 6 s 300, C 7 s 350, D 4 s 200, E 4 s 200, F 5 s 250, G 4 s 2
 - Screens added free (launch_clipE_screens.py, designs in launch_screens/): "App updated" -> "Paid $4.50", "$4.50 Tap to pay" -> "Approved", hard switch on the ding. Result clips/clipE_v1_screens.mp4.
 - preview_launch_cafe.mp4: launch then hard cut to the cafe, temp sound, 6.7 s (slot in the film: 5.0 s, trim later).
 - Continuity: the shelf cups now have one handle each. No speech in the sound (STT tag "[laughs]" again, a noise tag it gives every clip).
+
+## Clip B v1 (27.12.2026): "Go" roll call, 6 s, 720p, 300 cr, gen 6b3128d94b1ccadf0a00cb12 (session 6b3128d99c56bf6eee7da100). Clips so far 900 of 1,700
+- First take kept. All seven lines correct, Hal has one voice in all four; the wave of heads turning works; faces and clothes match the sheets.
+- Fixed free (launch_clipB_fix.py): Permissions operator stood on the grey backdrop of the character sheet -> room behind him; Theo mouthed "Payment?" while Hal spoke -> closed-mouth frames; gaps tightened to 5.17 s. Result clips/clipB_v1_fix.mp4.
+- Film slot is 3.7 s (2.8-6.5): the frozen stare can be trimmed.
+- Clip E frame 74 (green fleck on the sleeve) fixed.

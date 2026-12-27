@@ -79,3 +79,9 @@ not have to repeat them. Add new ones the same day, with the film and date.
 - **A gesture by a background person needs both arms planned.** If it does not add to the story, drop it: a still row plus one line and a smile was the stronger ending. (Pentera, 26.12)
 - **The payoff must be clear in one second and prove the product's own promise.** "A button is slightly bluer" did not read as a joke or as app testing. Pay off something the film set up (Payment is flagged, fixed, then a real payment works). (Pentera Go for Launch, 27.12)
 - **Never attach a faulty still as a reference for its own fix:** the model copies the mistake (front door open twice). Go back to the clean source, or change the angle so the mistake is impossible. (Birthday video, 27.12)
+
+## Go for Launch, clips D, E, B (27.12.2026)
+- Character sheet on a plain backdrop leaks into close-ups: the model may keep the grey studio wall. Describe the background again inside EVERY close-up shot and add "not a studio backdrop".
+- When a line comes from off camera, the person in frame tends to mouth it. Write "lips pressed closed until the voice has finished" in that shot, and keep a spare closed-mouth beat for the edit.
+- Exact camera roll or end pose: first/last frame with a composited end frame works on the first try.
+- Never slow clouds or smoke with motion interpolation, it tears; repeat clean frames instead.

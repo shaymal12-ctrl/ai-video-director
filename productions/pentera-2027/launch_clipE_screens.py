@@ -76,7 +76,9 @@ for i, f in enumerate(F):
         for j in range(1, n):
             if st[j, 4] < 110: core[l == j] = 0
         ok_ = poly*((d < 17) | (cv2.erode(poly, np.ones((9, 9))) == 0)*(d < 60)).astype(np.uint8); g = core
-        for _ in range(40 if 73 < i < 77 else 6): g = cv2.dilate(g, np.ones((3, 3)))*ok_
+        for _ in range(40 if 74 < i < 77 else 6): g = cv2.dilate(g, np.ones((3, 3)))*ok_
+    if i == 74:                               # one frame by hand: straight sleeve edge
+        g = np.zeros_like(g); cv2.fillPoly(g, [np.int32([[640, 385], [741, 408], [736, 436], [726, 462], [712, 484], [694, 508], [682, 540], [640, 540]])], 1); g = g*poly
     g = cv2.morphologyEx(g, cv2.MORPH_CLOSE, np.ones((5, 5)))
     al = cv2.GaussianBlur(cv2.dilate(g, np.ones((3, 3))).astype(np.float32), (0, 0), .8)[..., None]
     b = put(b, S['rd0']*(1-u)+S['rd']*u, RQ, al, 1.)
