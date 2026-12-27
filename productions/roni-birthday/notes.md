@@ -10,3 +10,6 @@ User: the door opens from the wrong side, and the car must drive along the road,
 - still_door_v1: hinge side is right, but it is the FRONT door (the next shot has him in the back), the side mirror is gone and the chauffeur got dark glasses. Needs a v2 (5 cr, ask first).
 - still_drive_v1: good. Car in the right lane, seen from behind, open sky for the fireworks, blank plate.
 Next, after approval: door video 6 s (about 300 cr), drive video 4 s (about 200 cr), then redo plate text and fireworks on the new drive shot.
+- still_door_v2 (5 cr): failed the same way; v1 was attached as a reference and its mistakes were copied. Lesson: never attach a faulty still as a reference.
+- still_door_v3 (5 cr, id 6b30e514460e3f74d83f7133): new angle from behind the car. Rear door, hinge at the centre pillar, both men correct. Waiting for user approval.
+- drive_v1 (200 cr, id 6b30e3a3cbbf27821a594a2e, 97 frames 24 fps): good. Locked camera, right lane, blank plate shrinking, clear sky.
