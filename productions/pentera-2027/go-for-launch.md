@@ -87,3 +87,6 @@ All 19 images arrived (1672x941), in exports/pentera/launch/img; fixed set in im
 - Room (proposal): bright daylight, curved white desks, 3-4 flat monitors per seat, one giant curved LED wall, glass wall to the pad. Screens blank, UI in post.
 - Images to redo: 07-12, 14, 15, 16, 18, 19. Proposal: 02-05 same faces, modern clothes and slim headsets. Keep: 01, 06, 13, 17.
 - When redone: 14 needs about 20 people; 15 needs the back wall behind June; 19 desk direction.
+- Logo (user, 27.12): original Pentera Apps logo on the ORANGE core of the rocket, horizontal, tracked on in post (guidelines: only orange or dark navy backgrounds, always 0 degrees, no effects). Generate the rocket blank.
+- Redo 17 (user, 27.12: "not natural", screens must show something). New angle: from the customer's side, over her right shoulder, same direction as 13 (old 17 was from the barista's side with the same wall behind her: wrong). Phone lies almost flat, screen up toward her and us, top edge 2-3 cm above the reader. Screens in post: phone wallpaper + "App updated" -> "Paid $4.50" with a tick; reader "$4.50 Tap to pay" -> "Approved" with a tick. Own UI design, no real pay brand, no phone logo.
+- Total to redo: 12 images + 4 characters = 16 (80 cr on Kolbo).
