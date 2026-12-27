@@ -95,3 +95,4 @@ All 19 images arrived (1672x941), in exports/pentera/launch/img; fixed set in im
 Kolbo session 6b30fc5a9c56bf6eee7d6d0a, gpt-image-2.5-sunburst, 5 cr each, files in exports/pentera/launch/v2.
 - 09_Rocket (gen 6b30fc5c8237eb4f8b93aa1b): good. 07_ControlRoom (gen 6b30fc8e9ee46a15014bebe5): good, June's desk right foreground, faces the wall screen.
 - preview_rocket_room.jpg: free mock with logo and screen content. Spent 10 of 80. Waiting for his OK before the other 14.
+- User (27.12): logo LARGE along the whole rocket, not a small horizontal one. launch_logo_long.py makes it (free, preview_logo_long.jpg), original logo, reads bottom to top. Risk told to him: guidelines say never angle the logo. Proposed fix for shot 11: camera rolls with the rocket until it flies left to right, so the logo reads straight and huge. Waiting for his choice and his OK for the other 14 images (70 cr). Also fix: June's mug has two handles in 07.
