@@ -8,3 +8,6 @@ exports/
 
 # python bytecode
 __pycache__/
+
+# third-party skill by @kaye.creatives: private use, never push to this public repo
+.claude/skills/motion-skill/
