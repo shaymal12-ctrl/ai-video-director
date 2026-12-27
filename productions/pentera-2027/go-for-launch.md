@@ -73,3 +73,10 @@ Confirm in writing that the narration and music licences cover TV and online adv
 - The user asked for all image prompts in one file; he makes them in ChatGPT and sends them back. 19 prompts: launch_image_prompts.html (copy buttons), same text in launch_image_prompts.txt.
 - Look used in the prompts: retro late-1960s control room in bright daylight; June's silver laptop is the only modern object there; the cafe is today. This look replaces the pale wood consoles in Location above. He has not said yes to retro explicitly: confirm with image 07.
 - Orange only on the rocket bands and June's lamp. Screens stay blank, UI and logo in post.
+
+## Image check (27.12.2026)
+All 19 images arrived (1672x941), in exports/pentera/launch/img; fixed set in img_fixed. Faces, clothes, hands and rocket design are consistent. No text or logos.
+- FIXED without credits (launch_rocket_fix.py): 07, 08, 14, 16, 18 showed a look-alike of a real 1960s rocket in the window; replaced with our rocket.
+- OPEN 14: only 4 people in an empty room, but 16 and 18 show about 20. Needs operators in the back rows.
+- OPEN 15: wrong direction. The big screen is behind June, but in 14 it is in front of her. Behind her must be the plain wood back wall and the window on the LEFT of the frame, as in 18. Also has the wrong rocket.
+- NOTE 19: June's desk faces the window, in 08/12/14 it faces the big screen. Keep for the last shot (best frame, clean sky for the title) unless he prefers 12.
