@@ -4,3 +4,9 @@ User's own 18 s vertical video. Request: fireworks at the right moment, and "××
 - Ending: dusk falls from 15.5 s, bursts on the music beats 16.32 / 16.82 / 17.32 behind the roof and tree, finale on black from 18.32. Length 18.0 -> 20.5 s.
 - Fireworks: real footage, Pexels 9085317 (David Tedesco). Sounds: Kolbo stock sfx2_fireworks__recreational__016 and __023. No Kolbo credits quoted for the imports.
 - Output: exports/roni/roni_birthday_v2.mp4 (gitignored).
+
+## Fix round (27.12.2026)
+User: the door opens from the wrong side, and the car must drive along the road, not at the shop. Two stills approved and made (10 cr), session door 6b30de9b9c56bf6eee7d4f04, drive 6b30e07d9c56bf6eee7d5005:
+- still_door_v1: hinge side is right, but it is the FRONT door (the next shot has him in the back), the side mirror is gone and the chauffeur got dark glasses. Needs a v2 (5 cr, ask first).
+- still_drive_v1: good. Car in the right lane, seen from behind, open sky for the fireworks, blank plate.
+Next, after approval: door video 6 s (about 300 cr), drive video 4 s (about 200 cr), then redo plate text and fireworks on the new drive shot.
