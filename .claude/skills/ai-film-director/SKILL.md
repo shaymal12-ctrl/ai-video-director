@@ -35,7 +35,7 @@ Read the reference that fits the step you are on:
 | Ideas / concepts / "תן לי רעיונות": full creative process with the idea bank (`productions/IDEAS.md`) | `creative` skill |
 | Captions in Hebrew/English (clean, pop word highlight, box), timed from Kolbo transcription | `captions` skill |
 | Break down a reference video into shots, beats, pacing and a formula | `ref-breakdown` skill |
-| Edit footage of a person talking to camera with motion graphics (titles behind the person, posts, collage) | `motion-skill` skill (by @kaye.creatives; private, not in git. If missing, ask the user for the .skill file) |
+| Edit footage of a person talking to camera with motion graphics (titles behind the person, posts, collage) | `talking-head-motion` skill (ours). Kareema's original `motion-skill` is private, not in git |
 | Credit estimate for a shot plan before asking for approval | `cost-calc` skill |
 | Final files: loudness, 9:16/4:5/1:1/16:9 exports, covers, QC | `deliver` skill |
 | Voices: brief, Hebrew routes, V4 tags, takes, lip-sync | `voice-direction` skill |
