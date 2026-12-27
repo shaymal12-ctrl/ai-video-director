@@ -179,4 +179,10 @@ Clips: A 4 s 200, B 6 s 300, C 7 s 350, D 4 s 200, E 4 s 200, F 5 s 250, G 4 s 2
 - Clip F v2: gen `6b3141df9a188653f294754d`, 5 s, 250 cr. News first, then joy, freeze, loudspeaker. Reserve used 260 of 850.
 - `launch_rough_cut.sh` now builds the exact 30.00 s: logo .80, A 2.64, B 6.48, C 9.08, laptop 11.08, Theo 12.92, OK 13.52, Go 14.68, launch 17.28, cafe 19.28, Hal 21.16, joy 23.56, title 25.56, outro 30.
 - `launch_mix.py`: narration, music, SFX. Version A = Chris + Kolbo library "Dawn of Sovereignty"; version B = Brian + "Pompous Sovereign Arrival". Music hit lands on ignition (14.68); silence in the cafe; joy burst cut by the freeze. SFX from the Kolbo library (rocket__002, impact__021, computer__013, alert__024). No Kolbo credits quoted for any import.
+- APPROVED by the user 27.12: mix C = Chris + "Pompous Sovereign Arrival".
 - STT: every line is heard in both mixes. -16 LUFS, peak -1.9. TV licence of the Kolbo library ("Kolbo AI Music License") still to be confirmed in writing.
+
+## Room screens (27.12)
+- `launch_room_screens.py` fills every blank screen (8 shots); design in `launch_screens/room.html` and `laptop.html` (dark navy, orange, different per monitor). People are cut out with RobustVideoMatting + a colour key. `launch_screens_cut.sh` builds the film with the approved mix C.
+- Wall screen: "Update 4.2", Login/Permissions/Payment Go, AppSec Waiting (orange). Last laptop: Update 4.3, all three passed.
+- 0 credits. Next: 1080 upscale (about 750 cr, ask first). Upscale the raw clips first, then rerun the screens script: positions scale with the clip.
