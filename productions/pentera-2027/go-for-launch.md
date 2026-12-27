@@ -126,3 +126,10 @@ Changes from v3, proposed: launch 2.2 s (was 1.5) so the rolled logo can be read
 | 23.40-25.56 | Final window, NARR 4, www.pentera.io | clip G + title in post |
 | 25.56-30.00 | Official outro | official |
 Clips: A 4 s 200, B 6 s 300, C 7 s 350, D 4 s 200, E 4 s 200, F 5 s 250, G 4 s 200 = 34 s, 1,700 cr. Retake reserve 850, upscale about 750 (estimate). Total about 3,300. Balance 27.12: 19,981.
+
+## Clip A v1 (27.12.2026): 4 s, 720p, 200 cr, gen 6b310c34735eb4f23bf437e9 (session 6b310c2c9c56bf6eee7d8316), clips/clipA_v1.mp4
+- User approved the timeline v4 and this clip.
+- 0.0-2.5 s excellent: rocket rigid, 4 bells + 2 nozzles stable, water drops, steam, slow push in. Usable for the opening (needs 2.0 s).
+- Ignition weak: starts at about 2.6 s, blue glow inside all six nozzles, no gold booster fire, no steam burst sideways, no camera shake. Only a "waking up" look.
+- Native sound: STT tags the roar from 2.66 s as "[laughs]", no words. Replace the roar in the edit.
+- Proposal: no retake. Use 3.0-3.4 s as "engines wake", and put the real fire at the start of clip D (4 s, only 2.2 s of it was needed). Waiting for his answer.
