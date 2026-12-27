@@ -16,3 +16,4 @@ Next, after approval: door video 6 s (about 300 cr), drive video 4 s (about 200 
 - still_door_v4 without the chauffeur (5 cr, id 6b30e5d3cbbf27821a596166): made, then the user decided to keep the chauffeur. Not used.
 - door_v1 (300 cr, id 6b30e609d955067a4b161f3c): good. Door closes around its front hinge, click at 5.55 s. Small flaw: the kerb far ahead bends in the last half second.
 - v3 cut: build.py frames 0-144 and 288-366, door_v1 first 144 frames, ending.py 366-492 (new drive shot, no black tail, fireworks in the open sky). mix.sh + door click at 11.55 s. 20.5 s, -14.8 LUFS, peak -1.5. Total Kolbo: 525 cr.
+- Logo request (NEUHAUS image from the user): sign.py makes a free mock-up of A) a shop sign with the logo in the door and drive shots, B) the full poster (says 2023). Waiting for the user's choice. Before the final: attach the bracket to the wall in the door shot, remove one leftover sparkle dot from the logo.
