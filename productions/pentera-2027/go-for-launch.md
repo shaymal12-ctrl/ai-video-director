@@ -105,3 +105,24 @@ Kolbo session 6b30fc5a9c56bf6eee7d6d0a, gpt-image-2.5-sunburst, 5 cr each, files
 - Known differences: desks in 18 are straighter than in 07/14; laptop and monitors are blank until post; 19 desk faces the window. 07 still has the two-handled mug, use 08 as the room reference.
 - Sheets: storyboard_v2.jpg, cast_v2.jpg.
 - NEXT: user reviews the storyboard, then the second-by-second plan and quote. No clip before his approval.
+
+## Timeline v4 (27.12.2026): storyboard APPROVED, this walk-through sent, waiting for his OK
+Changes from v3, proposed: launch 2.2 s (was 1.5) so the rolled logo can be read; new laptop insert "Payment: passed" before June's "Go."; narration line 3 shortened ("Pentera Apps tests it like a real attacker, and shows her what to fix.").
+| Time | Shot | Source |
+|---|---|---|
+| 0.00-0.80 | Logo on orange (required at the start) | post |
+| 0.80-2.80 | Engines, steam. NARR 1 | clip A |
+| 2.80-3.60 / 3.60-4.40 / 4.40-5.30 | Login / Permissions / Theo: "Go." | clip B |
+| 5.30-6.50 | "AppSec?" room turns | clip B |
+| 6.50-9.60 | June, finger up at 7.6. NARR 2 | clip C |
+| 9.60-11.60 | Laptop: Payment "Fix this". NARR 3 | image 08 + post, free |
+| 11.60-13.60 | Theo caught, one key | clip C |
+| 13.60-14.20 | Laptop: Payment "Passed" | image 08 + post, free |
+| 14.20-15.00 | June "Go." | clip C |
+| 15.00-15.80 | Ignition | clip A |
+| 15.80-18.00 | Launch, camera roll done by 16.6, logo straight until 18.0 | clip D + logo in post |
+| 18.00-20.00 | Cafe, ding at 18.8 | clip E + screens in post |
+| 20.00-20.90 / 20.90-22.20 / 22.20-23.40 | Celebration / Hal / everyone sits | clip F |
+| 23.40-25.56 | Final window, NARR 4, www.pentera.io | clip G + title in post |
+| 25.56-30.00 | Official outro | official |
+Clips: A 4 s 200, B 6 s 300, C 7 s 350, D 4 s 200, E 4 s 200, F 5 s 250, G 4 s 200 = 34 s, 1,700 cr. Retake reserve 850, upscale about 750 (estimate). Total about 3,300. Balance 27.12: 19,981.
