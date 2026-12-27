@@ -141,3 +141,9 @@ Clips: A 4 s 200, B 6 s 300, C 7 s 350, D 4 s 200, E 4 s 200, F 5 s 250, G 4 s 2
 - Never use minterpolate over the clouds: it tears them.
 - Edit: slot is 3.0 s for ignition + launch, clip is 4.5 s. Start at about 0.9 s or take 0.5 s from another shot.
 - STT tags any rocket roar as "[laughs]" (clip A too), no words found.
+
+## Clip E v1 (27.12.2026): cafe, 4 s, 720p, 200 cr, gen 6b3119118d5749d91a847367. Total clips so far 600 of 1,700
+- User chose to continue with the cafe. First take good: phone in the left hand, right hand takes the cup, she leaves; camera locked. Ding at 1.47 s (asked 1.0).
+- Screens added free (launch_clipE_screens.py, designs in launch_screens/): "App updated" -> "Paid $4.50", "$4.50 Tap to pay" -> "Approved", hard switch on the ding. Result clips/clipE_v1_screens.mp4.
+- preview_launch_cafe.mp4: launch then hard cut to the cafe, temp sound, 6.7 s (slot in the film: 5.0 s, trim later).
+- Continuity: the shelf cups now have one handle each. No speech in the sound (STT tag "[laughs]" again, a noise tag it gives every clip).
