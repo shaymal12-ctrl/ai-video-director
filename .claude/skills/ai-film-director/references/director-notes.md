@@ -87,3 +87,4 @@ not have to repeat them. Add new ones the same day, with the film and date.
 - Never slow clouds or smoke with motion interpolation, it tears; repeat clean frames instead.
 - Cause before effect: news first, then the reaction. Before approving a timeline, ask of every reaction "how do they know?" (the room celebrated before Hal announced the payment).
 - Hand on the chest reads as an anthem or ceremony. For someone waiting for news: fingers on the headset, listening; for a serious man's joy: a small fist and a breath out.
+- **A flat poster or logo pasted in the sky looks stuck on (Roni birthday, 27.12.2026).** Brand images go on a real surface in the scene (window, sign, screen) with its light and perspective, or stay out. Keep skies clean for the fireworks and the title.
