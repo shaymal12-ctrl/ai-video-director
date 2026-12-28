@@ -112,3 +112,5 @@ Plan: Happy Wan elements 480p draft about 72 cr, then Seedance 2.6 720p about 45
 - Narration voices, eleven_v4: 1 Tamar, 2 Liron, 3 Zina -> video_18/narration_choices.mp4, waiting for his pick.
 - Terrace plan (7 s, about 161 cr), 3 shots: (1) 0-2 s 35 mm behind the girl, walking to her mother, open sea; (2) 2-4 s 85 mm close three-quarter from the railing side, golden faces, strawberry; (3) 4-7 s 28 mm behind them at sitting height, three backs centred between the columns, mother left, girl middle, dad right, his arm behind the girl to the mother's shoulder, slow pull back into the tower shot.
 - Music: still to choose.
+- 28.12 USER on narration_choices.mp4: BAD, sounds like moaning; "should be a bit commercial and marketing, not emotion to the extreme". REJECTED all three (tags softly/inhale/relieved, long pauses).
+- Redone: tag only "[confident, warm, premium commercial voice-over]", stability 0.75, no breath or whisper tags: 1 Roee (54VrwgCiq9f5XaDtdWNK), 2 Nimrod (ZiofZHcEBTn5sRySe5h8), 3 Shani (nuuc5IxOF8nXjwigOQWK) -> narration_choices_2.mp4. Sentence about 6.5 s, tagline about 4.6 s.
