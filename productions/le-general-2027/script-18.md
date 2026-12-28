@@ -39,3 +39,6 @@ Idea: the official line made literal, "מעבר לים. מעל העיר.": he di
 4. Action shots 3-5, 7-10: Seedance 2.6, 720p, 50 cr/s, about 1,150. Shot 11: Happy Wan (holds architecture).
 5. Voices: ElevenLabs stock voices, no clones; audition the girl's voice before any video.
 Budget: about 2,000-2,300 with a 20 % reserve, clip by clip.
+
+## Log
+- 28.12: dad approved (42, silver hair, not like Amit). Shot 6 test frames, Kolbo project 6b1eedde63d31b18f49ed0d3, session 6b3246039c56bf6eee7e3802: `06a_sea.png` gen 6b324605b3275adc75197730 (nano-banana-3 2K, 11 cr), `06b_pool.jpg` gen 6b3247556035456861f2407c (edit 1K, 8 cr). Total 19 (quoted 17: 2K costs 11). Files in exports/le_general_2027/frames/g18/. Waiting for his OK before the video.
