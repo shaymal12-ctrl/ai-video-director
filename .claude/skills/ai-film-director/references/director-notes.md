@@ -101,3 +101,5 @@ not have to repeat them. Add new ones the same day, with the film and date.
 
 ## Narration for ads: no breaths, no whisper (28.12, "18")
 "Very emotional" from the user does NOT mean soft/breathy tags. `[softly] [gentle inhale] [relieved]` plus long pauses on eleven_v4 sounded like moaning and was rejected. For a brand line use a confident, warm commercial read: one tag `[confident, warm, premium commercial voice-over]`, stability about 0.75, normal pace (about 6.5 s for 12 words), pauses under 0.7 s. The emotion comes from the picture and the music.
+- **Cloth and hands: define the physics and it works first time ("18" towel, 28.12, "יצא מעולה").** What worked: towel size and weight, start position, palms flat on the OUTSIDE, stroke length in cm and count, which edge is pinched and where it goes, what the hands never do, and a cut hidden on full-frame fabric. File: productions/le-general-2027/prompt-18-kitchen.txt.
+- **Check arm reach before writing a hug.** One arm cannot go around two people sitting side by side: the hugger sits in the middle, one arm for each (user, 28.12).
