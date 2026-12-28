@@ -2,8 +2,8 @@
 import json,os,subprocess as sp,sys
 F,FL,TI,CJ,VB,PIC=sys.argv[1:7];songs=sys.argv[7:]
 T=52.4;E0=46.4583;X=.5;caps=json.load(open(CJ))
-c=['ffmpeg','-nostdin','-v','error','-y','-i',F,'-i',FL,'-loop','1','-framerate','24','-t',str(T-E0+X),'-i',TI+'/end.png','-loop','1','-framerate','24','-t','3','-i',TI+'/title.png']
-f=f"[0:v]trim=0:37.9583,setpts=PTS-STARTPTS,scale=1080:1920:flags=lanczos,colorbalance=rm=0.04:bm=-0.05:rh=0.03:bh=-0.05:enable='between(t,28.24,31.24)',setsar=1,fps=24,format=yuv420p[a];[1:v]setsar=1,fps=24,format=yuv420p[b];[a][b]concat=n=2:v=1:a=0,settb=1/24[m];[2:v]format=yuv420p,setsar=1,fps=24,settb=1/24[e];[m][e]xfade=transition=fade:duration={X}:offset={E0-X}[z0];[3:v]format=rgba,fade=t=in:d=0.35:alpha=1,fade=t=out:st=1.75:d=0.35:alpha=1,setpts=PTS+23.15/TB[t];[z0][t]overlay=eof_action=pass:enable='between(t,23.15,25.25)'[k0];"
+c=['ffmpeg','-nostdin','-v','error','-y','-i',F,'-i',FL,'-loop','1','-framerate','24','-t',str(T-E0+X),'-i',TI+'/end.png','-framerate','24','-i',TI+'/floor18/%03d.png']
+f=f"[0:v]trim=0:37.9583,setpts=PTS-STARTPTS,scale=1080:1920:flags=lanczos,colorbalance=rm=0.04:bm=-0.05:rh=0.03:bh=-0.05:enable='between(t,28.24,31.24)',setsar=1,fps=24,format=yuv420p[a];[1:v]setsar=1,fps=24,format=yuv420p[b];[a][b]concat=n=2:v=1:a=0,settb=1/24[m];[2:v]format=yuv420p,setsar=1,fps=24,settb=1/24[e];[m][e]xfade=transition=fade:duration={X}:offset={E0-X}[z0];[3:v]format=rgba,setpts=PTS+23.1667/TB[t];[z0][t]overlay=eof_action=pass:enable='between(t,23.16,25.1)'[k0];"
 for i,(s,e,_) in enumerate(caps):
     c+=['-i',f'{TI}/c{i:02d}.png'];f+=f"[k{i}][{i+4}:v]overlay=enable='between(t,{s},{e})'[k{i+1}];"
 if not os.path.exists(PIC):sp.run(c+['-filter_complex',f.rstrip(';'),'-map',f'[k{len(caps)}]','-t',str(T),'-c:v','libx264','-crf','17','-preset','veryfast','-pix_fmt','yuv420p',PIC],check=True)
@@ -12,7 +12,7 @@ def V(song):
     k=song[-5]
     hole='*(1-clip((t-39.7)/0.3,0,1)*clip((43.9-t)/0.2,0,1))' if k=='1' else ''
     tag='' if k=='4' else '*(1-0.55*clip((t-46.6)/0.35,0,1)*clip((49.6-t)/1.2,0,1))'
-    return f"0.76*(1-0.66*clip((t-38.6)/0.4,0,1)*clip((46.25-t)/0.5,0,1){hole}){tag}*(1+0.5*clip((t-47.5)/1.5,0,1))"
+    return f"1.08*(1-0.70*clip((t-38.6)/0.4,0,1)*clip((46.25-t)/0.5,0,1){hole}){tag}*(1+0.5*clip((t-47.5)/1.5,0,1))"
 ps=[]
 for song,out in zip(songs[::2],songs[1::2]):
     # song = continuous bed rendered by song-bed (see script-18.md); the old in-graph trims lost the song from 32.5 s on
