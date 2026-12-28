@@ -8,7 +8,7 @@ seg(){ n=$((n+1)); o=$(printf "$T/%02d.mov" $n); echo "file '$o'" >> $L
  else ffmpeg -v error -y -ss $2 -t $3 -i $1 -vf "$V" -af "afade=t=in:d=0.01,apad" $E -t $3 $o & fi; }
 seg logo_card.mp4 0 0.8 mute
 [ -n "$GAG" ] && DA=1.44 DL=2.2 DJ=0.72 || DA=1.84 DL=2.6 DJ=2.4     # GAG=clip,start: the cut with the cafe gag after the outro
-seg up_out/cm/A.mp4 0.4 $DA mute
+[ -n "$OPEN" ] && seg "$OPEN" 0 $DA mute || seg up_out/cm/A.mp4 0.4 $DA mute     # OPEN=clip: the whole rocket instead of the engines
 seg hd/scr_b.mp4 0 3.84 mute
 seg up_out/cm/C.mp4 0.32 2.6 mute
 seg insert_fix.mp4 0 2.0 mute
