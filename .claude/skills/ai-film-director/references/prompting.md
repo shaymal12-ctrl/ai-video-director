@@ -46,7 +46,7 @@ Rules:
 |---|---|---|
 | Seedance 2.5 | multi-shot scenes, character consistency with Visual DNA, native English dialogue | no Hebrew script in prompts (transliterate dialogue in Latin letters); can leak the reference sheet's grey background on solo close-ups - include environment in frame; invents props |
 | Kling 2.5 Turbo Pro / 2.6 | single clean image-to-video shots, food, product, people at 1080p, cheap | one action per clip; may start mid-action (check frame 0) |
-| Gemini Omni / Veo 3.1 Lite | native Hebrew speech | short clips |
+| Gemini Omni / Veo 3.1 Lite | native Hebrew speech, including a believable child voice (Le Général "18", 28.12: Omni 1.2 360p-draft, 28 cr for 6 s, word-perfect) | short clips |
 | Nano Banana 2.1 (edit) | start frames, compositing real products into new scenes, removing text/people, background swaps | check flags/symbols and small text after edits |
 | Video watermark remover | burned-in captions/text in real footage | crop UI first |
 | Bytedance upscaler | 480p/phone footage to 1080p (preset aigc / ugc) | billed per started 30 fps |

@@ -11,7 +11,7 @@ Idea: the official line made literal, "מעבר לים. מעל העיר.": he di
 ## Shots
 | # | Time | Picture | Camera | Sound / line |
 |---|---|---|---|---|
-| 1 | 0-3 | Beach, low sun. Girl CU, sand on the cheek, looks up at him, dead serious | 85 mm, her eye level, slow push | "אבא, כמה זמן אתה יכול לעצור את הנשימה?" |
+| 1 | 0-3 | Beach, low sun. Girl CU, sand on the cheek, looks up at him, dead serious | 85 mm, her eye level, slow push | "אבא, כמה זמן אתה יכול לעצור את הנשימה במים?" |
 | 2 | 3-5 | Dad looks at the sea, back at her, one eyebrow | 50 mm, low, her point of view | "תספרי." |
 | 3 | 5-8 | Runs, three strides in the shallow water, dives into a wave | 24 mm low, tracking beside him | Steps, splash. At 8.0 all sound is cut |
 | 4 | 8-11 | Under water: bubbles clear, he glides over sand | 24 mm beside him | Her voice, far and muffled: 1-3 |
@@ -66,3 +66,5 @@ Plan: Happy Wan elements 480p draft about 72 cr, then Seedance 2.6 720p about 45
 - 28.12: user: "נשדרג אחכ": draft 1 kept, upscale/finalize later together with the other approved shots (video_tools draft_quote then draft_enhance).
 - 28.12 draft_quote (free): full 1080p render of the swim draft = 990 cr, must be done before 4.1.2027 12:47 UTC (14:47 IST), then the draft expires. Cheaper route: Bytedance upscale to 1080p about 20 cr (used on the Pentera films). Recommendation: Bytedance first, compare, 990 only if really needed.
 - 28.12 voices: ElevenLabs blocks designing a child voice (403), not worked around. Auditions with young adult Hebrew voices (dubbing style), eleven_v4, pitch x1.2 with formants: exports/le_general_2027/vo_18/girl_ronit.mp3, girl_dalit.mp3, girl_zina.mp3. Dad: dad_eilai.mp3, dad_nimrod.mp3 (Itamar is not used: he was Amit). STT word-perfect on all five. 0 Kolbo credits. Waiting for his choice.
+- 28.12: user changed the opening line to "אבא, כמה זמן אתה יכול לעצור את הנשימה במים?". Girl voices from ElevenLabs rejected as not authentic. Approved: opening shot test in Gemini Omni 1.2, 360p-draft, 6 s, about 28 cr (native Hebrew speech).
+- 28.12 opening draft 1: gen 6b325efca38526123363e005, session 6b325a4d9c56bf6eee7e473c, Gemini Omni 1.2 360p-draft, 6 s, 28 cr (= quote). File exports/le_general_2027/video_18/s01_beach_d1.mp4, 360x640, cut at 4.0. STT word-perfect in Hebrew (question 0.80-3.78, "תספרי." 5.12-5.60). Girl's voice measures 281 Hz (a real child range; the ElevenLabs ones were 187-239). Faces match the sheets. Notes: shot 1 opens wider than asked (knees up) and pushes in; 0.8 s of silence before the line (trim); the sand on the cheek reads as a smear; the palm leaves are missing on the shorts. (The tool call timed out again but the run completed.)
