@@ -98,3 +98,4 @@ Plan: Happy Wan elements 480p draft about 72 cr, then Seedance 2.6 720p about 45
 - Balcony at sunset (render Apartment D balcony, same apartment): dad, girl, mother sit close together on the wooden deck facing the sea, the cream towel over all three. The girl softly counts the setting sun with the approved audio "אחת, שתיים, שלוש". 5 s, about 115 cr. The render has only two separate armchairs, so they sit on the deck in front of them.
 - The camera moves away from the balcony: the whole tower at sunset, pool in the middle. 5 s, about 115 cr. Then the end card.
 - Mother: prompt-18-mother-chatgpt.txt (39, dark auburn bun, freckles, linen).
+- 28.12 USER: no counting on the balcony ("הספירה לא קשורה פה"). Balcony = no speech: real evening sounds and music only. The count ends at "שמונה עשרה." Proposed link kitchen -> balcony: the girl carries the plate of fruit out to her mother.
