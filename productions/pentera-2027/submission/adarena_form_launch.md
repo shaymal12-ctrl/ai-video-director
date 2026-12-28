@@ -19,7 +19,7 @@ Fully AI Generated
 Optional. If posted: tag Pentera, #PenteraBigGameAd #PenteraApps, say it is a contest entry.
 
 ## Before submitting
-- 28.12: final version is v5, with the cafe gag after the official outro (user approved). File: exports/pentera/submission/PenteraApps_GoForLaunch_30s_1080p.mp4.
+- 28.12: final version is v7 (whole rocket on its platform in the opening), with the cafe gag after the official outro (user approved). File: exports/pentera/submission/PenteraApps_GoForLaunch_30s_1080p.mp4.
 - Written TV permission: Kolbo (library music + generated video), ElevenLabs (stock voice + sound effects). Messages below.
 - Known risk, user approved: guidelines say the logo is never angled; on the rocket it stands vertical and turns until it reads straight.
 
