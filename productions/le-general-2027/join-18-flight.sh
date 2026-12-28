@@ -1,0 +1,3 @@
+# args: film_until_terrace flight voice.wav voice_start_ms out  (voice must be loudness-normalised to a file first: loudnorm + adelay in one chain drops it)
+set -e
+ffmpeg -nostdin -v error -y -i $1 -i $2 -i $3 -filter_complex "[0:v]setsar=1,fps=24,format=yuv420p[a];[1:v]scale=720:1280:flags=lanczos,setsar=1,fps=24,format=yuv420p[b];[0:a]aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:37.9583[c];[1:a]aresample=48000,aformat=channel_layouts=stereo[d];[a][c][b][d]concat=n=2:v=1:a=1[v][o];[2:a]adelay=$4|$4,apad[n];[o][n]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.85:level=false[m]" -map "[v]" -map "[m]" -c:v libx264 -crf 18 -preset fast -c:a aac -b:a 192k -movflags +faststart $5

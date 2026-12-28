@@ -1,9 +1,11 @@
 """Repair the tower shot of "18" without a new generation.
-args: tower_frames_dir official_render out_dir
+args: tower_frames_dir official_render out_dir pool_frames_dir
 - starts at frame 28, just outside the terrace; the tiny family is turned to face the sea (back of the heads)
-- from frame 66 the tower is the official render itself (1:1), driven by the tracked drone move, with a long soft stop"""
+- then the drone drops along the facade to the pool on floor 18 (second generation, from its frame 34: before that the roof is wrong)
+- then it pulls back: the official render itself (1:1), driven by the tracked move, with a long soft stop
+- the three parts are joined by short motion blur, so it reads as one flight"""
 import cv2,numpy as np,sys
-T,RD,O=sys.argv[1:4];W,H=1080,1920;S=W/480
+T,RD,O,PF=sys.argv[1:5];W,H=1080,1920;S=W/480
 # head keyframes: crop panel pixels (x/4+120, y/4+410), radii
 K={28:[(358,152,20,27),(425,166,17,28),(323,207,19,28)],31:[(366,137,19,25),(428,148,16,26),(338,187,18,26)],
 34:[(377,122,18,24),(434,133,15,24),(349,168,16,24)],37:[(385,102,17,22),(437,113,14,22),(361,143,15,22)],
@@ -34,7 +36,7 @@ def grade(f,k):
     g=f/255.;yy=np.linspace(0,1,H,dtype=np.float32)[:,None]
     b,gg,r=g[...,0],g[...,1],g[...,2]
     sky=np.clip((b-r)*5-.1,0,1)*np.clip(1.25-yy*1.1,0,1);sky=cv2.GaussianBlur(sky,(0,0),4)
-    o=np.stack([b*.90,gg*.985,r*1.06],-1)
+    o=np.stack([b*.955,gg*.965,r*1.055],-1)
     lo=np.clip(yy*1.7,0,1)
     t=np.stack([np.broadcast_to(.80-.20*lo,b.shape),np.broadcast_to(.68+.02*lo,b.shape),np.broadcast_to(.58+.38*lo,b.shape)],-1)
     s=(sky*.55)[...,None];o=o*(1-s)+t*s
@@ -42,11 +44,26 @@ def grade(f,k):
 out=0
 def save(f):
     global out;out+=1;cv2.imwrite(f"{O}/{out:03d}.jpg",np.clip(f,0,255).astype(np.uint8),[1,95])
-A,B,L=66,72,56.
-for n in range(28,B+1):
-    f=cv2.resize(cv2.imread(f"{T}/{n:03d}.png"),(W,H),interpolation=cv2.INTER_LANCZOS4).astype(np.float32);f=heads(f,n)
-    k=np.clip((n-A)/(B-A),0,1);k=k*k*(3-2*k)
-    if k>0:f=f*(1-k)+tower(n)*k
-    save(grade(f,np.clip((n-44)/18,0,1)))
-for x in range(1,111):save(grade(tower(B+L*(1-np.exp(-x/L))),1))
+def vblur(f,n):
+    n=int(n)|1
+    return f if n<3 else cv2.blur(f,(1,n))
+def zblur(f,a):
+    if a<.004:return f
+    o=np.zeros_like(f);N=12
+    for j in range(N):
+        z=1+a*j/(N-1);M=np.float32([[z,0,(1-z)*W/2],[0,z,(1-z)*H*.45]]);o+=cv2.warpAffine(f,M,(W,H),borderMode=cv2.BORDER_REPLICATE)
+    return o/N
+up=lambda p:cv2.resize(cv2.imread(p),(W,H),interpolation=cv2.INTER_LANCZOS4).astype(np.float32)
+a1=[grade(heads(up(f"{T}/{n:03d}.png"),n),np.clip((n-44)/18,0,1)) for n in range(28,62)]
+a2=[up(f"{PF}/{n:03d}.png")*np.array([.90,.995,1.03],np.float32) for n in range(34,122)]
+L=40.;a3=[grade(tower(80+L*(1-np.exp(-x/(L*.62)))),1) for x in range(0,82)]
+ease=lambda t:t*t*(3-2*t)
+def join(x,y,k,fx,m):
+    for j in range(k):
+        t=(j+1)/k;x[-k+j]=fx(x[-k+j],m*ease(t));y[j]=fx(y[j],m*ease(1-j/k))
+    # two mixed frames in the middle of the blur
+    b=x.pop();c=y.pop(0);return x+[b*.67+c*.33,b*.33+c*.67]+y
+z=join(a1,a2,7,vblur,230)
+z=join(z,a3,7,zblur,.32)
+for f in z:save(f)
 print(out)
