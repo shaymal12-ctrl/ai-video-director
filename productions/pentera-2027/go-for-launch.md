@@ -211,3 +211,5 @@ Clips: A 4 s 200, B 6 s 300, C 7 s 350, D 4 s 200, E 4 s 200, F 5 s 250, G 4 s 2
 - 28.12, user: the rocket looks detached from the ground. NASA pages: the SLS stands on a steel launcher deck (47 ft high), its weight on the two boosters, four support posts each. Fixed still v2/25_PadPlatform.png, gen 6b321ea96bfa06286827bdf3, 8 cr; with logo v2/26_PadPlatformLogo.png. User then asked for a closer framing: launch_open_pad.py starts at 1.05 and pushes to 1.18, nose and deck stay in. clips/open_pad2.mp4 -> clips/FINAL_v7_platform.mp4 (OPEN=open_pad2.mp4). Launch shot checked: smoke hides the base, window shot already has platforms. Waiting for approval; submission folder still holds v5.
 - Lesson: a big object must visibly stand on something. Ask in the prompt what carries the weight and show the contact points.
 - 28.12, user approved v7: submission/PenteraApps_GoForLaunch_30s_1080p.mp4 = clips/FINAL_v7_platform.mp4. FINAL. v5 stays in clips/.
+
+- 28.12.2026: SUBMITTED on AdArena by the user ("פנתרה הגשתי"). Both Pentera films are in. Instagram caption draft: submission/caption_launch.txt (not posted by us).
