@@ -17,15 +17,16 @@ Idea: the official line made literal, "מעבר לים. מעל העיר.": he di
 | 4 | 8-11 | Under water: bubbles clear, he glides over sand | 24 mm beside him | Her voice, far and muffled: 1-3 |
 | 5 | 11-15 | Swims, sun rays, small fish part before him | from below, he crosses the light | 4-7 |
 | 6 | 15-20 | THE MOVE: camera glides over his back to the bottom ahead; ripples in the sand straighten into lines, lines become pale stone tiles, water turns clear turquoise | one move, no cut | 8-12 |
-| 7 | 20-23 | CU: cheeks full, one bubble escapes, he looks up | 50 mm, frontal, drifting back | 13-15, soft heartbeat |
+| 7 | 20-23 | CU: lips pressed closed, cheeks normal (not puffed), a few small bubbles leave his nose, brow tightens, he looks up | 50 mm, frontal, drifting back | 13-15, soft heartbeat |
 | 8 | 23-26 | Kicks off the tiles, rises to the golden surface | from below, following up | 16-17 |
 | 9 | 26-28 | Breaks the surface, one huge breath. Then her voice, clear and close | 35 mm at water level | Gasp, sound opens. "שמונה עשרה." Text: 18 -> קומה 18 |
 | 10 | 28-32 | Camera rises behind him: the long pool, planted edge, loungers, tower wall on the right, skyline, sunset on the left (render 16) | rises 1.5 m | Music opens |
 | 11 | 32-34.5 | From the air: the pool terrace on the tower, two small people (render 15) | slow drift | Music, wind |
-| 12 | 34.5-38 | She sits on the edge, feet in the water. He, out of breath: "נו?" She: "עכשיו אני." Fills her cheeks, slides in | 50 mm, two-shot | Splash on the cut |
+| 12 | 34.5-38 | She sits on the edge, feet in the water. He, out of breath: "נו?" She: "עכשיו אני." One deep breath in through the mouth: chest and shoulders rise, lips close, cheeks stay normal. Slides in | 50 mm, two-shot | Splash on the cut |
 | 13 | 38-42 | End card: logo, "מעבר לים. מעל העיר.", legeneral.co.il, legal line 3.5 s | | Water settles |
 
 ## Truth checks
+- Breath (user, 28.12): real air goes to the lungs. Chest rises, lips close. Never puffed cheeks, in any shot. Before his dive too: one breath in on the last stride.
 - Render 16 looks along the pool: skyline ahead, sunset on the left, planting on the left, loungers and tower on the right. The open sea is NOT seen in this view: do not add it.
 - No tower and no invented building on the beach. No claim that the beach is next to the pool (750 m is a kit fact, not used).
 - "קומה 18" is a fact-sheet fact. No lift, no travel time.
