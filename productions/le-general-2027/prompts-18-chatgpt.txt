@@ -1,0 +1,124 @@
+"18" - ALL IMAGE PROMPTS FOR CHATGPT
+====================================
+
+INSTRUCTIONS FOR CHATGPT
+Create 6 separate images, one per prompt below, in order.
+Make ONE image, show it, then continue to the next one. Never combine two prompts in one image.
+Follow every detail exactly. Do not add, remove or beautify anything.
+Rules for all 6 images:
+- Photorealistic, like a real photograph from a cinema camera. Not an illustration, not 3D, not a painting.
+- No text, no letters, no labels, no numbers, no logos, no watermark, no borders around the image.
+- Natural skin with pores and small imperfections. No beauty retouching, no plastic skin.
+- Correct anatomy: two arms, two legs, five fingers on each hand, five toes on each foot.
+- All people are fictional and must not resemble any real or famous person.
+- Highest resolution available.
+IMAGE 5 needs an attached file: "pool_official_render.jpg".
+IMAGE 6 needs images 4 and 5 from this same chat.
+
+
+====================================
+IMAGE 1 - THE FATHER (character sheet)
+Format: horizontal, 3:2
+====================================
+Photorealistic character reference sheet of ONE fictional man, the same man in every view, on a plain seamless light-grey studio background, soft even daylight from the front, sharp focus everywhere, neutral colours.
+
+THE MAN: Israeli father, 42 years old, 1.80 m tall. Very short silver-grey hair, about 1 cm long, slightly darker grey at the back of the neck, natural straight hairline. Clean-shaven, no beard, no moustache, no stubble. Oval face, strong but soft jaw, straight medium nose, light grey-green eyes, medium-thick dark-grey eyebrows, clear laugh lines beside the eyes and mouth, a few forehead lines. Lightly tanned Mediterranean skin. Broad shoulders, solid ordinary dad body: strong arms, a slightly soft belly, no six-pack, not a fitness model. Light natural grey chest hair. No tattoos, no jewellery, no watch, no glasses.
+
+CLOTHES, identical in every view: only one item, Hawaiian-style swim shorts. Base colour: bright royal blue. Pattern: medium-size white hibiscus flowers with small soft-yellow centres and a few light-blue palm leaves, spread evenly over the whole fabric. Loose cut, ending 5 cm above the knee, elastic waistband with a white drawstring tied in a bow. No brand label. Barefoot.
+
+LAYOUT, 8 views, all separate with clear space between them, nobody cropped or overlapping:
+Top row, head and shoulders:
+1. Front, neutral calm face, lips closed.
+2. Three-quarter view to the left, playful half smile, one eyebrow slightly raised.
+3. Exact left profile, neutral.
+4. Front, wet hair and water drops on the face, big open happy laugh.
+Bottom row, full body from head to toes, the same scale:
+5. Standing, front, arms relaxed at the sides.
+6. Standing, exact left profile.
+7. Standing, back view, showing the back of the head and the back of the shorts.
+8. Underwater breaststroke position on the same grey background, seen from the side: body horizontal, both arms stretched forward together, legs together and straight, face forward, lips closed, cheeks normal and not puffed.
+The face, body, hair and the flower pattern must be identical in all 8 views.
+
+
+====================================
+IMAGE 2 - THE DAUGHTER (character sheet)
+Format: horizontal, 3:2
+====================================
+Photorealistic character reference sheet of ONE fictional girl, the same girl in every view, on a plain seamless light-grey studio background, soft even daylight from the front, sharp focus everywhere, neutral colours. A wholesome family film.
+
+THE GIRL: 7 years old, 1.22 m tall, natural child proportions. Ginger: bright copper-red natural hair, straight, damp, parted in the middle, in two braids that fall to the chest, each tied with a small plain white hair band, a few loose wet strands at the forehead. Fair skin with many light-brown freckles on the nose and cheeks. Large green eyes, light copper eyebrows, small round nose, round cheeks, one slightly crooked lower front tooth. No jewellery, no make-up, no glasses.
+
+CLOTHES, identical in every view: a navy-blue long-sleeve swim shirt with a round neck and ONE thin white horizontal stripe across the chest that continues around the back and both sleeves; matching plain navy-blue swim shorts down to just above the knee. No print, no brand label. Barefoot.
+
+LAYOUT, 8 views, all separate with clear space between them, nobody cropped or overlapping:
+Top row, head and shoulders:
+1. Front, very serious and focused, like a referee, lips closed.
+2. Three-quarter view to the left, looking up at someone taller, asking a serious question, mouth slightly open.
+3. Exact left profile, neutral.
+4. Front, proud small smile, lips closed.
+Bottom row, full body, the same scale:
+5. Standing, front, arms relaxed at the sides.
+6. Standing, exact left profile.
+7. Standing, back view, showing both braids from behind.
+8. Sitting on a plain low pale stone block, hands flat on the stone beside her, legs hanging down, looking to the side with a small smile.
+The face, freckles, braids and clothes must be identical in all 8 views.
+
+
+====================================
+IMAGE 3 - THE BEACH (empty location)
+Format: vertical, 9:16 (if not available: 2:3)
+====================================
+Photorealistic empty location photo, no people. A wide sandy Mediterranean beach in Israel, late afternoon, about one hour before sunset.
+CAMERA: 24 mm lens, 60 cm above the sand, standing on the wet sand and looking straight at the open sea. The horizon is perfectly level, at the middle of the frame.
+FOREGROUND (bottom third): fine pale golden sand, darker and shiny where it is wet, a few small natural footprints, a thin line of white foam.
+MIDDLE: calm shallow water, two rows of low gentle waves about 40 cm high, clear green-blue water near the shore becoming deeper blue.
+FAR: open sea and a clean horizon. Far on the right only, a low breakwater of natural grey rocks.
+SKY: clear, pale blue at the top, warm gold near the horizon, two or three thin soft clouds. The sun is low on the upper left, just outside the frame, making warm sparkles on the water and long soft shadows on the sand.
+Real and natural, not a tropical postcard: no palm trees, no buildings, no towers, no umbrellas, no chairs, no boats, no birds, no people, no rubbish.
+
+
+====================================
+IMAGE 4 - UNDER THE SEA, FULL OF LIFE (empty of people)
+Format: vertical, 9:16 (if not available: 2:3)
+====================================
+Photorealistic underwater photo of the shallow Mediterranean Sea near the coast of Israel, natural daylight, no people. Water about 3 m deep, clear blue-green with fine floating particles.
+CAMERA: underwater housing, 24 mm lens, 1.3 m above the seabed, level, looking along the seabed at a three-quarter angle. A swimmer will later cross the open middle of the frame from right to left, so keep the middle third open water, with nothing large in it.
+SEABED: pale golden sand with soft natural ripples, a few small white and brown shells.
+RIGHT SIDE, foreground: one natural grey-brown rock about 80 cm high, covered with short green algae and brown leafy algae.
+CENTRE, on the seabed behind the open space: a meadow of long narrow green seagrass, 40 to 60 cm high, all bending softly to the left with the current.
+LEFT SIDE, farther away: two smaller rocks with algae and a patch of clean sand.
+FISH, natural Mediterranean species only, real size, facing different natural directions:
+- one school of about 40 small silver fish, 8 to 10 cm long, in the upper middle, catching the light;
+- four striped sea bream, silver with thin dark vertical bars, about 20 cm long, close to the right-hand rock;
+- five or six small dark fish far away in the blue, as soft silhouettes, for depth.
+LIGHT: the bright moving water surface is visible in the top fifth of the frame, strong sun rays come down from the upper left, bright net-shaped light patterns on the sand and rocks.
+COLOURS: blue-green water, warm golden sand, green and brown plants. The far water fades into deep blue.
+No tropical coral, no clownfish or other bright tropical fish, no sharks, no turtles, no jellyfish, no divers, no people, no rubbish, no wrecks.
+
+
+====================================
+IMAGE 5 - UNDER WATER IN THE POOL (empty location)
+Attach: pool_official_render.jpg
+Format: vertical, 9:16 (if not available: 2:3)
+====================================
+The attached image is the official render of a real building's pool. Create a photorealistic underwater photo INSIDE THIS SAME POOL: a long, straight, narrow rectangular outdoor pool with pale cream-beige stone around it. Use the attachment only for the pool's shape, stone colour and warm sunset light. Do not show the building.
+CAMERA: under water, 24 mm lens, 0.9 m above the pool floor, level, looking along the length of the pool at a three-quarter angle, the same viewpoint as in IMAGE 4. A swimmer will later cross the open middle of the frame from right to left, so keep it empty.
+FLOOR: perfectly flat, large rectangular tiles of pale cream-beige limestone, each about 120 x 60 cm, thin straight grout lines in a slightly darker beige, in correct perspective.
+WALLS: one long straight side wall of the same pale stone, starting at the right edge of the frame and running away into the distance; the short end wall far away, soft in the turquoise water. Clean straight corners.
+WATER: crystal-clear turquoise, about 1.5 m deep, perfectly clean, no particles, no bubbles.
+LIGHT: the calm water surface is visible in the top fifth of the frame with warm golden sunset reflections, warm sun rays from the upper left, bright net-shaped light patterns moving over the tiles.
+Completely empty: no people, no fish, no plants, no sand, no ladder, no steps, no lane lines, no drain, no lamps, no toys.
+
+
+====================================
+IMAGE 6 - WHERE THE SEA BECOMES THE POOL
+Use as references: IMAGE 4 and IMAGE 5 from this chat
+Format: vertical, 9:16 (if not available: 2:3)
+====================================
+One single photorealistic underwater photo in which the seabed of IMAGE 4 turns into the pool floor of IMAGE 5, in the same continuous water. Same camera height, lens and three-quarter angle as in both images. No people.
+RIGHT HALF: the living sea of IMAGE 4: rippled golden sand, the rock with algae, seagrass, a few silver fish and striped sea bream.
+MIDDLE: the sand becomes thinner and thinner, like sand blown over a stone terrace; the first pale limestone tiles and their straight grout lines show through it. The border is soft, irregular and natural, never a straight cut line. A few last blades of seagrass stand at the border.
+LEFT HALF: the clean pale limestone tile floor of IMAGE 5, completely free of sand, fish and plants; the straight pale stone pool wall appears out of the blue distance.
+WATER: blue-green on the right, changing gradually to clean turquoise on the left, with no visible line between them.
+LIGHT: the same sun rays from the upper left and the same net-shaped light patterns across the whole floor.
+It must look like one real place photographed in one shot: not a collage, not a split screen, no glow, no magic effect.

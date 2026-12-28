@@ -6,7 +6,7 @@ Idea: the official line made literal, "מעבר לים. מעל העיר.": he di
 
 ## Cast (fictional, new faces)
 - Girl, 7: GINGER (user, 28.12): long straight copper-red hair in two wet braids, freckles, light skin, green eyes, navy long-sleeve swim shirt with a thin white stripe (coral dropped: it fights with red hair). Serious like a referee.
-- Dad, 42 (proposed, not confirmed yet): must NOT look like Amit from entry 1 (user, 28.12). Very short silver-grey hair, clean-shaven, laugh lines, light eyes, broad ordinary dad body, mustard swim shorts.
+- Dad, 42 (approved): must NOT look like Amit from entry 1 (user, 28.12). Very short silver-grey hair, clean-shaven, laugh lines, light eyes, broad ordinary dad body, royal-blue Hawaiian swim shorts with white hibiscus flowers (user, 28.12; replaces mustard).
 
 ## Shots
 | # | Time | Picture | Camera | Sound / line |
@@ -46,3 +46,4 @@ Budget: about 2,000-2,300 with a 20 % reserve, clip by clip.
 - 28.12: take 1 REJECTED by the user: "אני רוצה שיראו אותו שוחה בים ומתקדם בשחייה ורק אז תוך כדי תנועה יש שינוי". New plan (proposed): shots 5+6 become ONE 9 s shot (11-20, count 4-12). Side three-quarter tracking camera. 0-4 s real progress in the sea (he passes a rock, seagrass, small fish; two full strokes), 4-7 s the change happens AHEAD of him and he swims into it (sand thins out and tiles show from under it), 7-9 s he keeps moving in the pool (tile lines and wall pass by). Two new frames about 19 cr, Happy Wan 480p draft 9 s about 72 cr, then the final in Seedance 2.6 about 450 only if the draft is not good enough.
 - 28.12: user's method correction: no start/end frames. First character sheets and clean location images, then give the model character + location as references (generate_elements) and describe the action in the prompt. The two-frame plan above is cancelled. Assets needed: dad sheet, girl sheet, beach, sea under water, pool under water (all new), pool from above = official renders 16 and 15 (free, DNA pool_16 6b23e291eb222b692f8fd489). About 55 cr at 2K. Waiting for his OK on the cost.
 - 28.12: user: the sea must be ALIVE, he must not look alone: fish, seaweed, a real sea around him. Sea location = rocks with green and brown algae, swaying seagrass, small shells, a school of small silver fish, striped sea bream near the rocks, a few fish at different distances. In the video the fish react to him (the school opens and closes behind him). At the change the fish stay behind on the sea side: the pool is clean and empty.
+- 28.12: to save credits the user makes all images in ChatGPT and sends them here. Prompts: prompts-18-chatgpt.txt (6 images: dad, girl, beach, living sea, pool under water, sea-to-pool border). Attachment: official render 16.
