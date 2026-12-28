@@ -1,7 +1,10 @@
-Edit the attached picture. Keep the building, stone columns and beams, glass railing, pool, floor, city, sea and sky exactly as they are: same materials, same colours, same light, photorealistic.
-Make only these changes:
-1. Remove the man and the woman completely. The terrace is empty, no people.
-2. Remove both daybeds and both rolled towels. In their place put ONE daybed of the same design (cream mattress with thin navy piping, dark wooden legs), about 2 metres long, turned so that its long side is parallel to the glass railing. It stands centred in the opening between the two big columns, about 1.5 metres from the railing, so that people sitting on it look straight at the sea and the sunset.
-3. Move the camera slightly so that it stands behind the daybed, in its centre, at 1.4 metres height, looking straight at the sea. The two big stone columns frame the picture left and right, the stone beam is above, a corner of the pool is visible at the bottom right.
-4. The sun is low, just above the sea horizon, in the centre of the opening, with a golden path of light on the water. The sea horizon is straight and clearly visible across the whole opening. No building covers the sun.
-Vertical picture, 9:16. No text, no logo, no people.
+Edit the attached picture. This is an official picture of a real building, so the architecture must stay identical: the same camera position, the same wide diagonal angle, the same stone columns and beams with the same stone pattern, the same glass railing, stone floor, pool with marble edge, dining table and chairs on the left, city, sea, sun and sky. Do not move the camera. Do not zoom in. Do not make it symmetrical. The terrace must look as large and open as in the original, with all its openings visible.
+
+Change only these things:
+1. Remove the man and the woman completely. No people.
+2. Remove both daybeds and both rolled towels.
+3. In the free floor area in front of the big opening with the sun, put ONE large luxurious outdoor sofa for the family, about 2.6 metres long, with a backrest and two armrests. Same style as the furniture in the original: dark brown wooden frame, thick cream cushions with thin navy piping. The backrest is LOW, only 35 cm above the seat, so that from behind you can see the shoulders and heads of people sitting on it.
+4. Direction of the sofa: it stands parallel to the glass railing, about 1.5 metres from it. The seat faces the sea and the sun. The backrest is on our side, towards the camera. We see the sofa from behind, at a diagonal angle. It stands firmly on the floor with correct shadows and does not touch the pool.
+5. Extend the picture to vertical 9:16 by adding a little more sky above and a little more stone floor and pool below. Do not crop the sides.
+
+Photorealistic, same warm sunset light. No text, no logo, no people.
