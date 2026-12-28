@@ -61,3 +61,4 @@ ACTING: determined and playful, eyes open and looking forward, lips closed, chee
 The change comes only from his moving forward into it: no glow, no flash, no dissolve, no morphing of his body.
 SOUND: muffled underwater ambience, water movement with each stroke. No music, no voice. No text, no logo, no goggles, no fins, no other people. Two arms, two legs, five fingers on each hand.
 Plan: Happy Wan elements 480p draft about 72 cr, then Seedance 2.6 720p about 450 if needed.
+- 28.12: refs uploaded to Kolbo (URLs in refs_in/urls.txt). User wants the draft in Seedance 2.5 480p-draft instead of Happy Wan: 9 s = 207 cr (quoted 72 before), waiting for his OK on the price.
