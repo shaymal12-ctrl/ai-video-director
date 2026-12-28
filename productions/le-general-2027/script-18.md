@@ -5,8 +5,8 @@ Vertical 9:16, Hebrew with matching captions, 42 s. One official space: the floo
 Idea: the official line made literal, "מעבר לים. מעל העיר.": he dives into the sea and comes up above the city. The girl's count to 18 = the seconds, the floor and the clock of the film (one number per second, real time).
 
 ## Cast (fictional, new faces)
-- Girl, 7: curly brown hair, wet, freckles, long-sleeve coral swim shirt and navy swim shorts. Serious like a referee.
-- Dad, 36: short dark hair, short beard, normal fit body, mustard swim shorts. Playful, competitive.
+- Girl, 7: GINGER (user, 28.12): long straight copper-red hair in two wet braids, freckles, light skin, green eyes, navy long-sleeve swim shirt with a thin white stripe (coral dropped: it fights with red hair). Serious like a referee.
+- Dad, 42 (proposed, not confirmed yet): must NOT look like Amit from entry 1 (user, 28.12). Very short silver-grey hair, clean-shaven, laugh lines, light eyes, broad ordinary dad body, mustard swim shorts.
 
 ## Shots
 | # | Time | Picture | Camera | Sound / line |
