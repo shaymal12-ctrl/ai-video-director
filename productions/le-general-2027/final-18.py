@@ -9,10 +9,9 @@ for i,(s,e,_) in enumerate(caps):
 sp.run(c+['-filter_complex',f.rstrip(';'),'-map',f'[k{len(caps)}]','-t',str(T),'-c:v','libx264','-crf','17','-preset','veryfast','-pix_fmt','yuv420p',PIC],check=True)
 ps=[]
 for song,out in zip(songs[::2],songs[1::2]):
-    n=float(sp.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',song]));sh=T-n   # second half is shifted so the song ends with the film
+    # song = continuous bed rendered by song-bed (see script-18.md); the old in-graph trims lost the song from 32.5 s on
     g=f"""[0:a]aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{T}[fx];[1:a]adelay=46950|46950,apad,atrim=0:{T}[vb];[fx][vb]amix=inputs=2:normalize=0,asplit=2[d][k];
-[2:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.62,asplit=2[p][q];[p]atrim=0:9.3,afade=t=out:st=8.8:d=0.4,apad,atrim=0:{T}[p1];[q]atrim={19.75-sh}:{n},asetpts=PTS-STARTPTS,afade=t=in:d=0.25,adelay=19750|19750,apad,atrim=0:{T}[q1];[p1][q1]amix=inputs=2:normalize=0,volume='if(between(t,38.0,46.4),1.12,1)':eval=frame[mu];
-[mu][k]sidechaincompress=threshold=0.06:ratio=3.5:attack=30:release=350[md];[d][md]amix=inputs=2:normalize=0,afade=t=out:st={T-.4}:d=0.4[o]"""
+[2:a]volume='0.66*(1-0.66*max(clip((t-38.6)/0.4,0,1)*clip((46.25-t)/0.5,0,1),clip((t-46.75)/0.35,0,1)*clip((52.1-t)/0.35,0,1)))':eval=frame[mu];[mu][k]sidechaincompress=threshold=0.06:ratio=3.5:attack=30:release=350[md];[d][md]amix=inputs=2:normalize=0,afade=t=out:st={T-.4}:d=0.4[o]"""
     ps.append(sp.Popen(['ffmpeg','-nostdin','-v','error','-y','-i',F,'-i',VB,'-i',song,'-filter_complex',g,'-map','[o]','-c:a','pcm_s16le',out+'.wav']))
 for p in ps:assert p.wait()==0
 for out in songs[1::2]:
