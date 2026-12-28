@@ -15,7 +15,7 @@ seg hd/scr_theo.mp4 0.1 1.84 mute
 seg insert_ok.mp4 0 0.6 mute
 seg up_out/june_go_cm.mp4 0.1 1.16 mute
 seg hd/clipD_logo.mp4 1.5 2.6 mute
-seg hd/clipE_screens.mp4 0.75 2.0
+seg ${CAFE:-hd/clipE_screens.mp4} 0.75 2.0
 seg hd/scr_hal.mp4 0.08 1.88 mute
 seg hd/scr_joy.mp4 0.04 2.4 mute
 seg hd/scr_window.mp4 0 2.0 mute

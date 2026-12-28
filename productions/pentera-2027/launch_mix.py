@@ -1,6 +1,7 @@
 """Sound mix for Go for Launch. usage: launch_mix.py cut.mp4 snd_dir vo_dir voice(chris|brian) music(dawn|pomp) out.mp4
 SFX=dir (env): ElevenLabs effects (drum, steam, ok, warn, rocket1, rocket2, thump) instead of the Kolbo library ones.
-PA=dir (env): "June, we have a problem." version, with pa.mp3 (announcer) and fix.mp3 (shorter narrator line) from that folder."""
+PA=dir (env): "June, we have a problem." version, with pa.mp3 (announcer) and fix.mp3 (shorter narrator line) from that folder.
+CLEAR=1 (with PA): open.mp3 "This is your app update." and cafe.mp3 "And this is you... buying coffee." (the ding falls in the pause); music starts on the logo."""
 import os, subprocess, sys, numpy as np
 cut, S, V, voice, music, out = sys.argv[1:]
 R = 48000; N = 30 * R
@@ -52,8 +53,10 @@ if PA:
     lines[2:4] = [(f'{PA}/fix.mp3', 11.5, 1.07)]
     x = speech(load(f'{PA}/pa.mp3', 'highpass=f=350,highpass=f=350,lowpass=f=3600,acompressor=threshold=-20dB:ratio=4:attack=3:release=80,aecho=0.9:0.5:28|61:0.22|0.12'))
     x *= .10 / np.sqrt((x[np.abs(x).max(1) > .02] ** 2).mean()); put(vo, x, 10.16); spans.append((10.16, 10.16 + len(x) / R))
+CLEAR = PA and os.environ.get('CLEAR')
+if CLEAR: lines[0] = (f'{PA}/open.mp3', 1.05, 1); lines.append((f'{PA}/cafe.mp3', 17.5, 1))
 for f, t, sp in lines:
-    x = speech(load(f, f'atempo={sp}')); x *= .11 / np.sqrt((x[np.abs(x).max(1) > .02] ** 2).mean())
+    x = speech(load(f, f'atempo={sp}'), .5 if 'cafe' in f else .26); x *= .11 / np.sqrt((x[np.abs(x).max(1) > .02] ** 2).mean())
     put(vo, x, t); spans.append((t, t + len(x) / R))
 print('narration', [(round(a, 2), round(b, 2)) for a, b in spans])
 
@@ -61,7 +64,7 @@ mus = np.zeros((N, 2), np.float32); m = load(f'{S}/{music}.mp3')
 m *= .12 / np.sqrt((m ** 2).mean())
 hit, joy, end = {'dawn': (18.28, 35.06, 138.27), 'pomp': (36.4, 43.98, 51.19)}[music]
 seg = lambda a, d, i=.01, o=.1: fade(m[int(a * R):int((a + d) * R)], i, o)
-put(mus, seg(hit - 13.88, 16.5, .3, .12), .8)     # the big hit lands on the ignition, 14.68
+put(mus, seg(hit - 14.68, 17.3, .04, .12), 0) if CLEAR else put(mus, seg(hit - 13.88, 16.5, .3, .12), .8)     # the big hit lands on the ignition, 14.68
 put(mus, seg(joy, .78, .01, .06), 21.16)          # burst of joy, cut dead by the freeze
 put(mus, seg(end, 2.0, .01, .5), 23.56)
 
