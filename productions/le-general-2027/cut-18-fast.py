@@ -6,9 +6,9 @@ g=1/24
 # video input, start, end, bed (input,start,vol), muffled numbers [(n,at)]
 S=[(0,.125,3.25,None,[]),(0,4.0,5.333,None,[]),(0,5.75,6.458,None,[]),(0,7.208,9.125,None,[]),
 (0,9.75,11.708,None,[]),
-(0,12.875,14.875,(5,.125),[(3,.15),(4,1.2)]),
+(0,15.708,17.25,(5,2.958),[(3,.08),(4,.9)]),
 (1,4.333,5.083,'v',[]),
-(0,16.208,19.208,(5,3.458),[(9,.15),(10,1.05),(11,1.95)]),
+(0,17.25,20.25,(5,4.5),[(9,.15),(10,1.05),(11,1.95)]),
 (1,6.417,7.5,'v',[]),
 (0,22.6,24.35,(6,.8),[(14,.3)]),
 (1,9.958,10.917,'v',[]),
@@ -20,7 +20,8 @@ P='highpass=f=180,lowpass=f=1300,lowpass=f=1800,aecho=0.9:0.5:45|90:0.25|0.12,vo
 f='';j='';t=0
 for i,(k,a,b,bed,nums) in enumerate(S):
     d=round((b-a)*24)/24
-    f+=f'[{k}:v]trim={a}:{a+d+.03},setpts=PTS-STARTPTS,{V},trim=end_frame={round(d*24)},setpts=PTS-STARTPTS[v{i}];'
+    C='crop=iw*0.72:ih*0.72:0:ih*0.27,' if a==15.708 else ''
+    f+=f'[{k}:v]trim={a}:{a+d+.03},setpts=PTS-STARTPTS,{C}{V},trim=end_frame={round(d*24)},setpts=PTS-STARTPTS[v{i}];'
     if bed=='v': bi,bs,vol=2,a,1
     elif bed: bi,bs,vol=bed[0],bed[1],.8
     else: bi,bs,vol=0,a,1
