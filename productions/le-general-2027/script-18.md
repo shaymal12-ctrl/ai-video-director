@@ -91,3 +91,10 @@ Plan: Happy Wan elements 480p draft about 72 cr, then Seedance 2.6 720p about 45
 - 28.12 surfacing next to her: gen 6b327ce718a0171137057d63, session 6b32799e9c56bf6eee7e62d5, Seedance 2.5 480p-draft, 5 s, quoted 115 cr.
   Result: 115 cr, 5.04 s, no cuts, video_18/s09_together_d1.mp4. Profile, face to face, his hand on the edge beside her, both smile; hands fine. Weak: the pool light line on the wall wobbles, surfacing is calm (little splash). rough_v6.mp4 = v4 + this shot with the "18" close-up inside it.
 - Proposed continuation (waiting for approval): the family in the building, each one short moment with action, from official renders only: kitchen (Father and daughter in the kitchen), Friday table (Family meal in the living room), balcony at sunset with "עכשיו אני.", then the camera leaves the balcony and the whole tower is seen. Pool stays the main space (brief: one space carries the story, no tour). A mother character is needed.
+
+## Story from the pool on (28.12, user: towel transition and kitchen "סבבה", balcony at sunset "סבבה"; nothing runs until the whole story is closed)
+- Rejected: Friday table (dive with the hands, wet braid). Not used: bedroom "מחר תשע עשרה".
+- Towel: at the pool he pulls the towel over her head and dries her hair, the towel fills the frame; it comes down and she sits on the high stool in the kitchen (render Apartment D kitchen), dad in a dry light T-shirt cuts fruit, she steals a strawberry, both laugh. 6 s, about 138 cr.
+- Balcony at sunset (render Apartment D balcony, same apartment): dad, girl, mother sit close together on the wooden deck facing the sea, the cream towel over all three. The girl softly counts the setting sun with the approved audio "אחת, שתיים, שלוש". 5 s, about 115 cr. The render has only two separate armchairs, so they sit on the deck in front of them.
+- The camera moves away from the balcony: the whole tower at sunset, pool in the middle. 5 s, about 115 cr. Then the end card.
+- Mother: prompt-18-mother-chatgpt.txt (39, dark auburn bun, freckles, linen).
