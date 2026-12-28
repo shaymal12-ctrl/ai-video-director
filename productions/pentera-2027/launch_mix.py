@@ -1,5 +1,6 @@
 """Sound mix for Go for Launch. usage: launch_mix.py cut.mp4 snd_dir vo_dir voice(chris|brian) music(dawn|pomp) out.mp4
-SFX=dir (env): ElevenLabs effects (drum, steam, ok, warn, rocket1, rocket2, thump) instead of the Kolbo library ones."""
+SFX=dir (env): ElevenLabs effects (drum, steam, ok, warn, rocket1, rocket2, thump) instead of the Kolbo library ones.
+PA=dir (env): "June, we have a problem." version, with pa.mp3 (announcer) and fix.mp3 (shorter narrator line) from that folder."""
 import os, subprocess, sys, numpy as np
 cut, S, V, voice, music, out = sys.argv[1:]
 R = 48000; N = 30 * R
@@ -45,8 +46,14 @@ else:
     put(sfx, fade(rocket[:int(2.75 * R)], .05, .15), 14.68, -9)
 
 vo = np.zeros((N, 2), np.float32); spans = []
-for i, t, sp in ((0, .9, 1), (1, 6.52, 1), (2, 10.02, 1), (3, 12.12, 1), (4, 23.6, 1.08)):
-    x = speech(load(f'{V}/{voice}_{i}.mp3', f'atempo={sp}')); x *= .11 / np.sqrt((x[np.abs(x).max(1) > .02] ** 2).mean())
+PA = os.environ.get('PA')
+lines = [(f'{V}/{voice}_{i}.mp3', t, sp) for i, t, sp in ((0, .9, 1), (1, 6.52, 1), (2, 10.02, 1), (3, 12.12, 1), (4, 23.6, 1.08))]
+if PA:
+    lines[2:4] = [(f'{PA}/fix.mp3', 11.5, 1.07)]
+    x = speech(load(f'{PA}/pa.mp3', 'highpass=f=350,highpass=f=350,lowpass=f=3600,acompressor=threshold=-20dB:ratio=4:attack=3:release=80,aecho=0.9:0.5:28|61:0.22|0.12'))
+    x *= .10 / np.sqrt((x[np.abs(x).max(1) > .02] ** 2).mean()); put(vo, x, 10.16); spans.append((10.16, 10.16 + len(x) / R))
+for f, t, sp in lines:
+    x = speech(load(f, f'atempo={sp}')); x *= .11 / np.sqrt((x[np.abs(x).max(1) > .02] ** 2).mean())
     put(vo, x, t); spans.append((t, t + len(x) / R))
 print('narration', [(round(a, 2), round(b, 2)) for a, b in spans])
 
