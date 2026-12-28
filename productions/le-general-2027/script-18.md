@@ -1,0 +1,40 @@
+# "18" (Le Général 2027, entry 2): script v1, 28.12.2026
+
+Status: CHOSEN by the user 28.12 ("הולכים על 18"). Script v1 waiting for his notes. 0 credits spent.
+Vertical 9:16, Hebrew with matching captions, 42 s. One official space: the floor-18 pool. One emotion: the first breath.
+Idea: the official line made literal, "מעבר לים. מעל העיר.": he dives into the sea and comes up above the city. The girl's count to 18 = the seconds, the floor and the clock of the film (one number per second, real time).
+
+## Cast (fictional, new faces)
+- Girl, 7: curly brown hair, wet, freckles, long-sleeve coral swim shirt and navy swim shorts. Serious like a referee.
+- Dad, 36: short dark hair, short beard, normal fit body, mustard swim shorts. Playful, competitive.
+
+## Shots
+| # | Time | Picture | Camera | Sound / line |
+|---|---|---|---|---|
+| 1 | 0-3 | Beach, low sun. Girl CU, sand on the cheek, looks up at him, dead serious | 85 mm, her eye level, slow push | "אבא, כמה זמן אתה יכול לעצור את הנשימה?" |
+| 2 | 3-5 | Dad looks at the sea, back at her, one eyebrow | 50 mm, low, her point of view | "תספרי." |
+| 3 | 5-8 | Runs, three strides in the shallow water, dives into a wave | 24 mm low, tracking beside him | Steps, splash. At 8.0 all sound is cut |
+| 4 | 8-11 | Under water: bubbles clear, he glides over sand | 24 mm beside him | Her voice, far and muffled: 1-3 |
+| 5 | 11-15 | Swims, sun rays, small fish part before him | from below, he crosses the light | 4-7 |
+| 6 | 15-20 | THE MOVE: camera glides over his back to the bottom ahead; ripples in the sand straighten into lines, lines become pale stone tiles, water turns clear turquoise | one move, no cut | 8-12 |
+| 7 | 20-23 | CU: cheeks full, one bubble escapes, he looks up | 50 mm, frontal, drifting back | 13-15, soft heartbeat |
+| 8 | 23-26 | Kicks off the tiles, rises to the golden surface | from below, following up | 16-17 |
+| 9 | 26-28 | Breaks the surface, one huge breath. Then her voice, clear and close | 35 mm at water level | Gasp, sound opens. "שמונה עשרה." Text: 18 -> קומה 18 |
+| 10 | 28-32 | Camera rises behind him: the long pool, planted edge, loungers, tower wall on the right, skyline, sunset on the left (render 16) | rises 1.5 m | Music opens |
+| 11 | 32-34.5 | From the air: the pool terrace on the tower, two small people (render 15) | slow drift | Music, wind |
+| 12 | 34.5-38 | She sits on the edge, feet in the water. He, out of breath: "נו?" She: "עכשיו אני." Fills her cheeks, slides in | 50 mm, two-shot | Splash on the cut |
+| 13 | 38-42 | End card: logo, "מעבר לים. מעל העיר.", legeneral.co.il, legal line 3.5 s | | Water settles |
+
+## Truth checks
+- Render 16 looks along the pool: skyline ahead, sunset on the left, planting on the left, loungers and tower on the right. The open sea is NOT seen in this view: do not add it.
+- No tower and no invented building on the beach. No claim that the beach is next to the pool (750 m is a kit fact, not used).
+- "קומה 18" is a fact-sheet fact. No lift, no travel time.
+- Safety: dad is always within reach when she enters the water.
+
+## Making
+1. Test first: shot 6. Two frames (sea bottom, pool bottom) about 17 cr + first/last frame Seedance 5 s about 250 = about 270. If the move fails, stop and rethink before anything else.
+2. Cast sheet, then frames (about 12 x 8.5 = 100).
+3. Speaking shots 1, 2, 12: Happy Wan with the recorded voice attached (worked in film 1), 480p + upscale. Seedance does not speak Hebrew.
+4. Action shots 3-5, 7-10: Seedance 2.6, 720p, 50 cr/s, about 1,150. Shot 11: Happy Wan (holds architecture).
+5. Voices: ElevenLabs stock voices, no clones; audition the girl's voice before any video.
+Budget: about 2,000-2,300 with a 20 % reserve, clip by clip.
