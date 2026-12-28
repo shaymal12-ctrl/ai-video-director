@@ -11,7 +11,7 @@ ps=[]
 for song,out in zip(songs[::2],songs[1::2]):
     # song = continuous bed rendered by song-bed (see script-18.md); the old in-graph trims lost the song from 32.5 s on
     g=f"""[0:a]aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{T}[fx];[1:a]adelay=46950|46950,apad,atrim=0:{T}[vb];[fx][vb]amix=inputs=2:normalize=0,asplit=2[d][k];
-[2:a]volume='0.66*(1-0.66*max(clip((t-38.6)/0.4,0,1)*clip((46.25-t)/0.5,0,1),clip((t-46.75)/0.35,0,1)*clip((52.1-t)/0.35,0,1)))':eval=frame[mu];[mu][k]sidechaincompress=threshold=0.06:ratio=3.5:attack=30:release=350[md];[d][md]amix=inputs=2:normalize=0,afade=t=out:st={T-.4}:d=0.4[o]"""
+[2:a]volume='0.66*(1-0.66*clip((t-38.6)/0.4,0,1)*clip((46.25-t)/0.5,0,1))*(1+0.5*clip((t-47.5)/1.5,0,1))':eval=frame[mu];[mu][k]sidechaincompress=threshold=0.06:ratio=3.5:attack=30:release=350[md];[d][md]amix=inputs=2:normalize=0,afade=t=out:st={T-.4}:d=0.4[o]"""
     ps.append(sp.Popen(['ffmpeg','-nostdin','-v','error','-y','-i',F,'-i',VB,'-i',song,'-filter_complex',g,'-map','[o]','-c:a','pcm_s16le',out+'.wav']))
 for p in ps:assert p.wait()==0
 for out in songs[1::2]:
