@@ -114,3 +114,5 @@ Plan: Happy Wan elements 480p draft about 72 cr, then Seedance 2.6 720p about 45
 - Music: still to choose.
 - 28.12 USER on narration_choices.mp4: BAD, sounds like moaning; "should be a bit commercial and marketing, not emotion to the extreme". REJECTED all three (tags softly/inhale/relieved, long pauses).
 - Redone: tag only "[confident, warm, premium commercial voice-over]", stability 0.75, no breath or whisper tags: 1 Roee (54VrwgCiq9f5XaDtdWNK), 2 Nimrod (ZiofZHcEBTn5sRySe5h8), 3 Shani (nuuc5IxOF8nXjwigOQWK) -> narration_choices_2.mp4. Sentence about 6.5 s, tagline about 4.6 s.
+- 28.12 USER: narration voice 3 (Shani, nuuc5IxOF8nXjwigOQWK) CHOSEN. Files: video_18/vo_end2/3_shani_a.mp3 (main line, 6.8 s) and 3_shani_b.mp3 (tagline, 4.9 s).
+- Next: towel + kitchen 6 s (about 138 cr), waiting for his go; terrace, music direction and fruit still to confirm.
