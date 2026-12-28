@@ -62,3 +62,4 @@ The change comes only from his moving forward into it: no glow, no flash, no dis
 SOUND: muffled underwater ambience, water movement with each stroke. No music, no voice. No text, no logo, no goggles, no fins, no other people. Two arms, two legs, five fingers on each hand.
 Plan: Happy Wan elements 480p draft about 72 cr, then Seedance 2.6 720p about 450 if needed.
 - 28.12: refs uploaded to Kolbo (URLs in refs_in/urls.txt). User wants the draft in Seedance 2.5 480p-draft instead of Happy Wan: 9 s = 207 cr (quoted 72 before), waiting for his OK on the price.
+- 28.12: swim shot draft 1 (user: "תריץ", 207 cr = quote): gen 6b325a50a38526123363c08d, session 6b325a4d9c56bf6eee7e473c, Seedance 2.5 480p-draft elements, 9.04 s, 480x854, 217 frames. File exports/le_general_2027/video_18/s05_swim_d1.mp4. The first call timed out in the tool but DID run: always check list_sessions before a retry.
