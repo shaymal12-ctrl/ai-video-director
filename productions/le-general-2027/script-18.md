@@ -99,3 +99,7 @@ Plan: Happy Wan elements 480p draft about 72 cr, then Seedance 2.6 720p about 45
 - The camera moves away from the balcony: the whole tower at sunset, pool in the middle. 5 s, about 115 cr. Then the end card.
 - Mother: prompt-18-mother-chatgpt.txt (39, dark auburn bun, freckles, linen).
 - 28.12 USER: no counting on the balcony ("הספירה לא קשורה פה"). Balcony = no speech: real evening sounds and music only. The count ends at "שמונה עשרה." Proposed link kitchen -> balcony: the girl carries the plate of fruit out to her mother.
+- 28.12 USER: no towel on the balcony; wants the biggest, most luxurious terrace with the open sea -> Penthouse K (official "Sunset from the penthouse terrace" + "Penthouse K - pool terrace" + "Penthouse K - kitchen": same daybeds, chairs and marble pool edge). The kitchen scene moves to Penthouse K too, so it is one home. Location picture must be approved before any video.
+- 28.12 USER: the start is too long and the cuts too slow -> rough_v7_fast.mp4, 25.7 s instead of 33.25 (script cut-18-fast.py). The count jumps in time: 1-4, 8-11, 13-14, 16-17, 18, cutting between the girl on the beach and dad.
+- 28.12 USER: wants a narration line about family before the logo. Proposed: "יש בתים שעוצרים את הנשימה. ויש בתים שבהם המשפחה סוף סוף נושמת."
+- Mother prompt rewritten (loose hair, cream linen dress).

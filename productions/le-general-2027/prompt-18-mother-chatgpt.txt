@@ -1,31 +1,11 @@
-"18" - THE MOTHER (character sheet)
-Format: horizontal, 3:2. ONE image.
-====================================
+Create ONE image: a photorealistic character reference sheet, horizontal 3:2, of ONE fictional woman, the same woman in every view, on a plain seamless light-grey studio background, soft even daylight, sharp focus everywhere, neutral colours.
 
-RULES
-- Photorealistic, like a real photograph from a cinema camera. Not an illustration, not 3D, not a painting.
-- No text, no letters, no labels, no numbers, no logos, no watermark, no borders.
-- Natural skin with pores and small imperfections. No beauty retouching, no plastic skin.
-- Correct anatomy: two arms, two legs, five fingers on each hand, five toes on each foot.
-- The woman is fictional and must not resemble any real or famous person.
-- Highest resolution available.
+THE WOMAN: Israeli mother, 39 years old, 1.70 m tall, naturally beautiful, warm and calm. Long dark copper-auburn hair, slightly wavy, loose, parted on the side, falling just below the shoulders. Fair, lightly sun-warmed skin with soft light-brown freckles on the nose and cheeks. Green eyes, auburn eyebrows, small straight nose, soft oval face, fine smile lines beside the eyes. Healthy ordinary body, not a fashion model. Very light natural make-up. One thin gold wedding ring on the left hand and small gold stud earrings. No glasses, no tattoos.
 
-PROMPT
-Photorealistic character reference sheet of ONE fictional woman, the same woman in every view, on a plain seamless light-grey studio background, soft even daylight from the front, sharp focus everywhere, neutral colours. A warm family film.
+CLOTHES, identical in every view: a simple elegant long summer dress in cream linen, short sleeves, round neckline, thin belt of the same fabric, skirt down to the ankles. No print, no brand label. Barefoot.
 
-THE WOMAN: Israeli mother, 39 years old, 1.68 m tall. Dark copper-auburn natural hair, clearly darker than bright ginger, slightly wavy, tied in a loose low bun at the back of the neck, a few loose strands beside the face. Fair, lightly sun-warmed skin with soft light-brown freckles on the nose and cheeks. Green eyes, auburn eyebrows, small straight nose, soft oval face, fine smile lines beside the eyes. Kind, calm, natural look. Ordinary healthy body, not a fashion model. Almost no make-up. One thin plain gold wedding ring on the left hand, no other jewellery, no glasses, no tattoos.
+LAYOUT, 8 separate views with clear space between them, nobody cropped or overlapping.
+Top row, head and shoulders: 1. front, calm, lips closed. 2. three-quarter view to the left, soft loving smile, lips closed. 3. exact left profile. 4. front, warm natural laugh.
+Bottom row, full body from head to toes, same scale: 5. standing, front. 6. standing, exact left profile. 7. standing, back view, showing the hair and the back of the dress. 8. sitting on a plain grey bench, seen from behind at a slight angle, both hands resting on the bench.
 
-CLOTHES, identical in every view: a loose off-white linen shirt with the sleeves rolled to the elbows, buttoned up to just below the collar; wide sand-beige linen trousers down to the ankle. No print, no brand label. Barefoot.
-
-LAYOUT, 8 views, all separate with clear space between them, nobody cropped or overlapping:
-Top row, head and shoulders:
-1. Front, calm neutral face, lips closed.
-2. Three-quarter view to the left, soft loving smile, lips closed.
-3. Exact left profile, neutral.
-4. Front, warm natural laugh.
-Bottom row, full body from head to toes, the same scale:
-5. Standing, front, arms relaxed at the sides.
-6. Standing, exact left profile.
-7. Standing, back view, showing the bun and the back of the clothes.
-8. Sitting on the floor, seen from behind at a slight angle, knees bent to one side, one hand on the floor beside her.
-The face, hair, body and clothes must be identical in all 8 views.
+RULES: Looks like a real photograph from a cinema camera, not an illustration or 3D. Natural skin with pores, no beauty retouching. The face, hair, body and dress are identical in all 8 views. Two arms, two legs, five fingers on each hand, five toes on each foot. She must not resemble any real or famous person. No text, no letters, no numbers, no logos, no borders. Highest resolution available.
