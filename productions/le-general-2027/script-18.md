@@ -163,3 +163,4 @@ Plan: Happy Wan elements 480p draft about 72 cr, then Seedance 2.6 720p about 45
 - To finish: upscale s01b_question_clean.mp4 and s02b_dad_pic.mp4, run open-18b.sh again with the results, delete pic18b.mp4, rebuild, new zip.
 - 29.12 USER: "יצא מעולה. תשדרג את הפתיחה." Upscale of the opening (6.04 s, Bytedance 1080p standard/aigc): gen 6b3376df95ea3f2faa692e2c, SSIM to source 0.98, colours match. Master = deliver/LeGeneral_18_v10_1080x1920.mp4 (54.0 s, -14.1 LUFS, -1.5 dBTP, rest identical to the preview, 0.9999). Zip updated (film 1 v39B + film 2 v10). Next: Instagram captions for both, posting only on his go; deadline 8.1.2027 22:00.
 - 29.12: Instagram captions for both films drafted on his request: captions/18.txt, captions/water.txt. Waiting for approval; nothing posted.
+- 29.12: exports/le_general_2027/Le_General.zip = folder "Le General" with both films, covers (film 2: the "קומה 18" frame at 26.5 s), captions and a checklist.
