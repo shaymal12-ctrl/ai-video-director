@@ -56,3 +56,7 @@ A shots 1-3 (6 s) · B 4 (4 s) · C 5 (4 s) · D 6-7 (5 s) · E 8 (4 s) · F 9-1
 - One voice for both Nadias (same woman), only the attitude changes.
 - Measured lines: 1 = 2.3 s, 2 = 4.7-5.1, 3 = 2.2, 4+5 = 5.7-6.1, 6 = 2.4-2.6. New shot times to fit: 4 = 6.0-10.9, 5 = 10.9-13.2, 6 = 13.2-14.2, 7 = 14.2-17.2, 8 = 17.2-19.8, 9 = 19.8-23.1, 10 = 23.1-25.56.
 - Open: TV rights of ElevenLabs output on his plan were still unconfirmed on 26.12 (see stunt-double.md). Same question here.
+
+## Images (29.12)
+User sent Both_Chairs.zip -> exports/pentera/chess/refs_in: 01_Nadia_Green, 02_Nadia_Orange, 03_Mr_Crane, 04_Hall (1672x941), 05_Chessboard, plus older versions. All checked at full size: same face, mole and earrings on both Nadias, hands ok, green left / orange right, correct starting position. Note: the seats behind the board in 05 are padded, in 04 plain oak; 04 is the master for the hall.
+Next: test shot 7 (the wave), chess_wave_prompt.txt, Seedance 2.5 480p-draft 4 s, about 92 cr. Waiting for "תריץ" and for the voice picks.

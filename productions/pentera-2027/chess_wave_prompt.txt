@@ -1,0 +1,21 @@
+MODEL: seedance-2-5, 480p-draft, 4 s, 16:9 (about 92 credits)
+REFS: @Image1 = 04_Hall.png, @Image2 = 05_Chessboard.png
+
+Total: 4 s, 1 continuous shot, no cuts, 16:9.
+
+[GLOBAL LOOK] Live-action commercial, ARRI Alexa 35, 24 mm lens, T4, deep focus. Bright morning sun from the tall windows on the left, long soft light stripes on the floor. Colours: pale stone, light oak, deep green, bright orange #FF6500. Crisp, warm, real wood, no fantasy glow, no sparks, no light trails.
+
+[LOCATION] @Image1 is the hall: use it exactly, with the tall windows on the left, the oak back wall with the double door in the middle and three curved rows of oak seats at the back. The floor between the camera and the seats is now filled with identical oak chess tables in straight rows, 8 tables across and 10 rows deep, with narrow aisles. Every table stands firmly on its four legs on the floor. Every table has one board, green pieces on the left side and orange pieces on the right side, and two empty oak chairs. Nobody is at the tables. About thirty adults in pastel clothes sit in the seats at the back, small in the picture, sitting still and watching, mouths closed.
+
+[OBJECTS] @Image2 is the board and the pieces: use exactly these shapes, sizes and two colours on every table. Pieces are solid turned wood with weight. Pawns SLIDE along the board with the base always touching the wood. Knights lift about three centimetres, turn a little and land once with a firm tap. Nothing flies, nothing falls, nothing multiplies or melts. Green pieces never move.
+
+SHOT 1 (0.0-4.0 s) - crane. The camera starts low, at board height, 40 cm in front of the first table in the middle row, the orange side large on the right of the frame, green on the left.
+- 0.0-0.5 s: everything is completely still. Camera still.
+- 0.5-1.1 s: on the first table only, one orange pawn slides two squares forward by itself and stops. A clear wooden "tock".
+- 1.1-1.5 s: the orange knight beside it lifts, lands two squares ahead. "Tock". The camera begins to rise and pull back slowly.
+- 1.5-3.4 s: the camera cranes up smoothly to three metres and tilts down a little, so all the rows appear. Row after row, from the front to the back, one orange pawn on every board slides forward, all boards of one row at the same moment, each row a fifth of a second after the row before it: a clear orange wave that travels away from us to the back wall.
+- 3.4-4.0 s: the wave reaches the last row. The front rows make a second move. The camera slows down and rests. The whole hall is visible.
+
+[SOUND] Wooden tocks: one, then two, then a rolling wave of many soft wooden taps in one steady rhythm that travels away. Large bright room. No music, no voices.
+
+NO: people at the tables, hands, ghosts, transparent figures, text, logos, dark corners, camera shake.
