@@ -1,0 +1,41 @@
+# Pentera Apps: "The Squirrel" (entry 3, script v2, 29.12.2026)
+Status: USER 29.12: bear with a raccoon gag -> "חכה אולי סנאי" -> "סנאי בראש". Bear moves to the end gag (my reading, told him). Both Chairs is parked (3 films per person, one slot left). Waiting for script approval. No credits spent. Deadline 30.12.2026 23:59 IST.
+
+**Logline:** A tiny squirrel with a very deep, very serious voice tells us about his job: every morning an AppSec engineer brings him a box, he opens it, she fixes it. The box is an app update. The squirrel is Pentera Apps.
+**Why a squirrel:** everybody knows he gets into every bird feeder, by brains and not by force. Tiny body + deep voice = the joke is there from the first second.
+
+**Rules:** exactly 30 s, 25 fps, story 25.56 + official outro 4.44, 16:9. NO narrator: the squirrel tells the story (voice-over, his mouth stays closed). USER 29.12: narrator lines of entries 1-2 repeat; banned here: "X is an AppSec engineer", "like a real attacker", "safely", "shows her what to fix". No doom, no "unbreakable". Real animals, no cartoon faces, no hats; not like any known film squirrel (no acorn chase). Text on boxes, tablet and sign added in post; official logo flat, front-on.
+
+## Cast
+- **The Squirrel (Pentera Apps)**: real red-brown squirrel, white belly, tiny plain orange (#FF6500) work vest. Dignified. Voice: deep, polite, very serious.
+- **Nadia**: chess/refs_in/01_Nadia_Green.png. Calm, used to all of this. No lines.
+- **The Bear**: huge brown bear, orange vest far too small. One line, in a small high voice (voices swapped = second joke).
+
+## Location
+Bright test room, big window onto a pine forest, one heavy steel table, a wide double door on the right. Sign on the front of the table: official logo (post).
+
+## Shots
+| # | Time | Camera | Picture and acting | Words and sound |
+|---|---|---|---|---|
+| 0 | 0.00-1.00 | flat | Official logo on #FF6500 | One tiny "crack" of a nut |
+| 1 | 1.00-3.20 | 35 mm, table height, locked | HOOK. The squirrel sits upright on the huge table, paws together, like a director at his desk. Nadia's hands put down a closed box, three times his height (label, post: "App update") | SQUIRREL: "Every morning, she brings me a box." |
+| 2 | 3.20-4.60 | 85 mm, table height | He looks at the latch, touches it with one paw. The latch drops open, the lid falls off behind | Click. Clang. "I open it." |
+| 3 | 4.60-6.60 | 65 mm on Nadia | She raises one eyebrow, puts one orange sticker on the latch, turns one screw | "She fixes it." |
+| 4 | 6.60-10.60 | three cuts, locked | "Login": he pulls the pin out of the hinge and the lid slides off. "Payment": his head comes up through a small hole in the side. "Permissions": Nadia opens a closed box and he already sits inside, eating a peanut | "She says it's an app. I say it's nuts." |
+| 5 | 10.60-13.00 | 85 mm, slow push in | Beside the table sign (official logo) he straightens his vest with both paws, proud | "I'm Pentera Apps. I break in first." |
+| 6 | 13.00-15.20 | 100 mm CU | He looks up at Nadia, soft eyes. She writes on her tablet and does not notice | "Better me than someone else." |
+| 7 | 15.20-18.60 | 50 mm, locked | The last box. Latch: nothing. Hinge: nothing. He runs once around it and stops. He knocks on it twice with one paw, listens, nods | Two small knocks. "Hm. Good box." |
+| 8 | 18.60-20.60 | 50 mm two-shot | Nadia looks at the box, then at him. A slow real smile. She holds out one peanut, he takes it with both paws. Tablet (post): "Update ready" | "An AppSec engineer. Smiling." |
+| 9 | 20.60-23.00 | 28 mm, low | GAG. The doors open. A huge bear fills the doorway in a vest far too small, holding a completely flat box. Squirrel and Nadia turn their heads together | BEAR, small high voice: "Are you hiring?" Silence |
+| 10 | 23.00-25.56 | 28 mm wide, locked | Behind the table: bear, Nadia, and the squirrel on the table between them, all facing us. Title (post): www.pentera.io | "Pentera Apps. Bring me a box." |
+| - | 25.56-30.00 | - | Official outro, unaltered | Its own sound |
+
+The squirrel's mouth is closed in every line. Only the bear speaks aloud.
+
+## Clips (Seedance 2.6, 50 cr/s, rough)
+A 1-3 (6 s) · B 4 (4 s) · C 5-6 (5 s) · D 7 (4 s) · E 8 (3 s) · F 9-10 (5 s) = 27 s = 1,350. Retakes about 400. Upscale about 60. **About 1,800 cr.**
+
+## Risks
+- Tiny quick paws: close shots, one simple action per shot, slow and clear.
+- Constant size: the squirrel is 20 cm tall sitting, the box 45 x 30 x 30 cm. Repeat it in every prompt.
+- Squirrel and hand touch only through the peanut.
