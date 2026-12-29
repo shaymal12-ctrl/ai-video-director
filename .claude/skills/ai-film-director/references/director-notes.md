@@ -115,3 +115,5 @@ not have to repeat them. Add new ones the same day, with the film and date.
 - 29.12 (user): the shortened stress edit of תספרי sounded "distorted and cut off". Never shorten a syllable to move the stress; raise the pitch and level of the stressed one, lengthen it, and flatten the rest. Send the untouched take next to the edits.
 - 29.12: engines (Omni, eleven_v4) always say תספרי with the stress at the end, whatever the spelling, niqqud or instruction. If the user wants another stress and one try fails, propose a line without that word instead of a third edit.
 - 29.12: run the word check on a preview BEFORE sending it, never in the same step (a silent dad was sent).
+
+- 29.12 lip-sync skill, `takes.mjs quiet`: it removed the final T of "babayit" and the final K of "chibuk" as "clicks". Hebrew words that end in a stop (ת, ק, ט, פ) lose their ending. Do not use `quiet` on them; check every removed time against the word ends first.
