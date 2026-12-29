@@ -1,0 +1,22 @@
+MODEL: seedance-2-6, 720p, 6 s, 16:9 (300 credits; 5 s = 250 without SHOT 0). REFS: @Image1 squirrel, @Image2 Nadia, @Image3 room, @Image4 box (SHOT 0 only); @Audio1 squirrel_voice
+
+Total: 5 s, 2 shots, 16:9.
+
+[GLOBAL LOOK] Live-action TV commercial, ARRI Alexa 35, bright morning daylight from the big window, soft shadows, real fur and skin texture. Colours: white, pale wood, brushed steel, bright orange #FF6500.
+
+[CAST]
+@Image1 is THE SQUIRREL: a real red-brown squirrel, 20 cm tall when he sits, in a tiny plain orange vest. He moves with calm dignity. VOICE: exactly the voice of @Audio1, a very deep, slow, polite, completely serious American man of about 60. @Audio1 gives the voice only; do not repeat its words.
+@Image2 is NADIA: copper-red curls, dark green blazer, white T-shirt, mole on her left cheek. She never speaks; lips closed the whole time.
+The sheets show who they are only; their grey background is not a studio backdrop.
+
+[LOCATION] @Image3 is the room, exactly as shown: heavy steel table with its wide, empty, flat steel front panel, in front of the big window with the pine forest. The table is empty: no boxes on it.
+
+SHOT 1 (0.0-2.7 s) - 50 mm, camera exactly square to the table front, locked, level lines. The squirrel sits upright on the front edge of the table in the centre of the frame, in the upper half; the flat, clean, empty steel front panel fills the lower half. 0.0-0.6: he takes the two front edges of his vest, one in each front paw, and pulls them straight with one short, neat tug. 0.6-2.5: paws together again, chin a little up, he looks into the lens and says with small natural mouth movements: "I'm Pentera Apps. I break in first." Pronounce the name pen-TEH-rah, three syllables, stress on TEH; never "panther".
+
+SHOT 2 (2.7-5.0 s) - 100 mm close-up of the squirrel, head and shoulders, on the left of the frame, locked. Behind him on the right, soft and out of focus, Nadia stands behind the table and writes on a tablet; she does not look at him. 2.7-3.2: he turns his head from the lens and looks up at her, soft, fond eyes. 3.2-4.5: still looking at her, quietly and warmly, still in the same deep voice, he says: "Better me than someone else." 4.5-5.0: one slow blink. Silence.
+
+[SOUND] Quiet bright room, one tiny cloth tug. No music. No subtitles, no text, no logo.
+NO: cartoon face, extra paws, second squirrel, Nadia speaking or looking at the camera, anyone else in the room.
+
+OPTIONAL SHOT 0, 1 s, replaces the hole gag of clip B (goes into the edit after the pin gag). Put it first and move the other shots by 1.0 s:
+85 mm close shot, front of one closed box of the @Image4 design, latch hanging open, no sticker. The lid rises 8 cm at the front by itself, and stops. Under it, on top of the squirrel's head like a flat hat, we see his face from the nose up, between lid and box; both front paws rest on the box edge. He looks into the lens, calm. Nobody speaks.
