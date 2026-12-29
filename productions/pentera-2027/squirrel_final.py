@@ -4,22 +4,22 @@ from concurrent.futures import ThreadPoolExecutor
 os.chdir(sys.argv[1]);MUS,OUT=sys.argv[2:4];T=tempfile.mkdtemp()
 O='../../assets/outro/PenteraApps_Outro.mov'
 S=[ # clip,start,frames,speed,mute
-('../../edit/logo_card_1s.mp4',0,18,1,2),
-('A_txt.mp4',.10,52,1,0),('A_txt.mp4',2.25,26,1.6,0),('A_txt.mp4',3.92,19,1,0),('A_txt.mp4',4.95,26,1,0),
-('G_txt.mp4',.15,23,1,0),('G_txt.mp4',1.30,31,1.25,0),('G_txt.mp4',3.90,23,1,1),
-('B_txt.mp4',.15,32,1,0),('C_fin.mp4',.08,22,1.2,0),('B_txt.mp4',2.46,39,1,0),
-('D1_logo.mp4',.10,68,1,0),('C_fin.mp4',4.44,37,1,0),('D_txt.mp4',3.76,60,1,0),('D_txt.mp4',6.62,59,1,0),
-('BEAR',0,43,1,0),('G_txt.mp4',5.45,61,1,0)]
+('../../edit/logo_card_1s.mp4',0,17,1,2),
+('A_txt.mp4',.10,52,1,0),('A_txt.mp4',2.25,21,1.95,0),('A_txt.mp4',3.92,19,1,0),('A_txt.mp4',4.95,26,1,0),
+('G_txt.mp4',.15,22,1,0),('G_key.mp4',1.21,33,1.2,0),('G_txt.mp4',3.90,23,1,1),
+('B_txt.mp4',.15,31,1,0),('C_fin.mp4',.08,21,1.25,0),('B_txt.mp4',2.74,32,1,0),
+('D1_logo.mp4',.10,68,1,0),('C_fin.mp4',4.44,37,1,0),('D_txt.mp4',3.92,56,1,0),('D_txt.mp4',6.62,59,1,0),
+('BEAR',0,61,1,0),('G_txt.mp4',5.45,61,1,0)]
 assert sum(s[2] for s in S)==639,sum(s[2] for s in S)
 V='scale=1920:1080:flags=lanczos:in_color_matrix=bt601:out_color_matrix=bt709,format=yuv420p,setsar=1'
 E=['-c:v','libx264','-crf','14','-preset','fast','-c:a','pcm_s16le','-ar','48000','-ac','2']
 def run(*a):sp.run(['ffmpeg','-v','error','-y',*map(str,a)],check=True)
 def seg(k):
     f,ss,n,v,m=S[k];d=n/25;o=f'{T}/{k:02d}.mov'
-    if f=='BEAR':  # doors at normal speed, then slowed so his line lands while his mouth is open
-        run('-i','G_txt.mp4','-filter_complex',
-        f"[0:v]trim=2.89:3.46,setpts=PTS-STARTPTS,fps=25[a];[0:v]trim=3.46:3.865,setpts=(PTS-STARTPTS)*3.1,minterpolate=fps=25:mi_mode=mci:mc_mode=aobmc[b];[a][b]concat,{V},tpad=stop_mode=clone:stop_duration=1[v];"
-        f"[0:a]atrim=2.89:3.87,asetpts=PTS-STARTPTS,afade=t=out:st=0.8:d=0.18,apad[x];[0:a]atrim=4.12:4.98,asetpts=PTS-STARTPTS,afade=t=in:d=0.03,afade=t=out:st=0.8:d=0.06,volume=3dB,adelay=680:all=1,apad[y];[x][y]amix=2:normalize=0[a]",
+    if f=='BEAR':  # doors, a quick swing, then his line almost in real time
+        run('-i','H_v1.mp4','-filter_complex',
+        f"[0:v]trim=0.08:0.8,setpts=(PTS-STARTPTS)/1.4,fps=25[a];[0:v]trim=0.8:1.75,setpts=(PTS-STARTPTS)/6,fps=25[b];[0:v]trim=1.75:3.72,setpts=(PTS-STARTPTS)/1.08,fps=25[c];[a][b][c]concat=n=3,{V},tpad=stop_mode=clone:stop_duration=1[v];"
+        f"[0:a]atrim=0.08:0.8,asetpts=PTS-STARTPTS,atempo=1.06,afade=t=out:st=0.5:d=0.17,apad=whole_dur=0.68[x];[0:a]atrim=1.75:3.72,asetpts=PTS-STARTPTS,atempo=1.08,afade=t=in:d=0.05,apad[y];[x][y]concat=n=2:v=0:a=1[a]",
         '-map','[v]','-map','[a]',*E,'-t',d,o);return
     if m==2: run('-i',f,'-f','lavfi','-i','anullsrc=r=48000:cl=stereo','-map','0:v','-map','1:a','-vf',f'fps=25,{V.replace(":in_color_matrix=bt601:out_color_matrix=bt709","")}',*E,'-t',d,o);return
     run('-ss',ss,'-i',f,'-filter_complex',f"[0:v]setpts=(PTS-STARTPTS)/{v},fps=25,{V},tpad=stop_mode=clone:stop_duration=1[v];[0:a]atempo={v},afade=t=in:d=0.015,afade=t=out:st={d-.03}:d=0.03{',volume=0' if m else ''},apad[a]",'-map','[v]','-map','[a]',*E,'-t',d,o)
