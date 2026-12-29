@@ -17,7 +17,7 @@ def run(*a):sp.run(['ffmpeg','-v','error','-y',*map(str,a)],check=True)
 def seg(k):
     f,ss,n,v,m=S[k];d=n/25;o=f'{T}/{k:02d}.mov'
     if f=='BEAR':  # the doors are already open: a short look, then his line almost in real time
-        run('-i','H_door.mp4','-filter_complex',
+        run('-i','H_cv.mp4','-filter_complex',
         f"[0:v]split[p][q];[p]trim=1.6:1.75,setpts=(PTS-STARTPTS)*2.1,fps=25[b];[q]trim=1.75:3.72,setpts=(PTS-STARTPTS)/1.08,fps=25[c];[b][c]concat=n=2,{V},tpad=stop_mode=clone:stop_duration=1[v];"
         f"[0:a]atrim=1.75:3.72,asetpts=PTS-STARTPTS,atempo=1.08,afade=t=in:d=0.05,adelay=320:all=1,apad[a]",
         '-map','[v]','-map','[a]',*E,'-t',d,o);return
@@ -29,10 +29,10 @@ run('-f','concat','-i',T+'/l.txt','-c','copy',T+'/story.mov') if 0 else run('-f'
 cum=[0]
 for s in S:cum.append(cum[-1]+s[2]/25)
 bear,team=cum[15],cum[16];print('bear',bear,'team',team,'cuts',[round(c,2) for c in cum])
-# music: from the first frame, dead stop when the doors open, starts again from its first beat on the team shot; ducked by the voices
+# music: from the first frame, dead stop when the doors open, first beat again on the team shot, then the track's own ending (suno_1): last note on 'box' (24.98), rings out before the outro; ducked by the voices
 fc=(f"[0:a]loudnorm=I=-14:TP=-1.5:LRA=8,aresample=48000,asplit=2[d][k];"
-f"[1:a]loudnorm=I=-19:TP=-3,aresample=48000,asplit=2[m1][m2];[m1]atrim=0:{bear},afade=t=out:st={bear-.05}:d=0.05[p1];[m2]atrim=0:{25.56-team},asetpts=PTS-STARTPTS,afade=t=out:st={25.56-team-.35}:d=0.35,adelay={int(team*1000)}:all=1[p2];"
-"[p1][p2]amix=2:normalize=0:duration=longest[m];[m][k]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=280[mm];"
+f"[1:a]loudnorm=I=-19:TP=-3,aresample=48000,asplit=3[m1][m2][m3];[m1]atrim=0:{bear},afade=t=out:st={bear-.05}:d=0.05[p1];[m2]atrim=0:0.31,asetpts=PTS-STARTPTS,afade=t=out:st=0.26:d=0.05,adelay={int(team*1000)}:all=1[p2];[m3]atrim=30.01:32.17,asetpts=PTS-STARTPTS,afade=t=in:d=0.01,afade=t=out:st=2.02:d=0.13,adelay=23410:all=1[p3];"
+"[p1][p2][p3]amix=3:normalize=0:duration=longest[m];[m][k]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=280[mm];"
 "[d][mm]amix=2:normalize=0:duration=first,atrim=0:25.56,asetpts=PTS-STARTPTS[s];[2:a]aresample=48000,volume=6dB[o];[s][o]concat=v=0:a=1,alimiter=limit=0.8:level=0[a];"
 "[0:v]setpts=PTS-STARTPTS[v0];[2:v]scale=1920:1080,format=yuv420p,setsar=1,setpts=PTS-STARTPTS[v2];[v0][v2]concat=v=1:a=0[v]")
 def mix(q):

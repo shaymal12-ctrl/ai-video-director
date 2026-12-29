@@ -1,6 +1,6 @@
 # print a word on the blank white box labels (official look: Inter SemiBold), behind anything that covers the label
 # usage: squirrel_labels.py in.mp4 out.mp4 'text|f0|f1|x,y,w,h search box|mode' ...   mode = static:<clean frame> or track or quad:x,y,x,y,x,y,x,y (tl tr br bl), add ! to print on a non white surface
-import cv2,numpy as np,sys,subprocess
+import cv2,numpy as np,sys,subprocess,os
 from PIL import Image,ImageDraw,ImageFont
 src,out,jobs=sys.argv[1],sys.argv[2],sys.argv[3:]
 c=cv2.VideoCapture(src);fps=c.get(5);F=[]
@@ -8,8 +8,9 @@ while True:
     ok,i=c.read()
     if not ok:break
     F.append(i)
+WV=int(os.environ.get("WV",190))   # lowest brightness of the white label
 def white(i):
-    h=cv2.cvtColor(i,cv2.COLOR_BGR2HSV);return ((h[...,1]<32)&(h[...,2]>190)).astype('uint8')*255
+    h=cv2.cvtColor(i,cv2.COLOR_BGR2HSV);return ((h[...,1]<32)&(h[...,2]>WV)).astype('uint8')*255
 def quad(i,roi):
     x,y,w,h=roi;m=np.zeros(i.shape[:2],'uint8');m[y:y+h,x:x+w]=white(i)[y:y+h,x:x+w]
     m=cv2.morphologyEx(m,cv2.MORPH_OPEN,np.ones((5,5)));ks=cv2.findContours(m,0,2)[0]
