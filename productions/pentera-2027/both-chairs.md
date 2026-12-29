@@ -7,7 +7,7 @@ Status: USER chose the chess idea ("שחמטאית תבנה לי תסריט"). v
 **Different from entries 1-2:** no boss who shouts for more, no doubles, no countdown. Engine: one actress, two characters. No "47", no "next update in four minutes".
 
 ## Cast
-- **Nadia**, about 45, tall, straight silver-blonde hair cut at the jaw, dark eyebrows, no glasses, deep green blazer, white T-shirt. Precise, polite, tired. NOT red-haired, no 1960s styling.
+- **Nadia** (USER 29.12: use the redhead mother from "Eifo at", exports/le_general_2027/eifo_at/refs_in/01-03): about 38, copper-red shoulder-length curls, green eyes, dark eyebrows, mole on her LEFT cheek, thick gold hoops. Deep green blazer, white T-shirt, dark jeans, white trainers. Precise, polite, tired. Keep it modern and loose: a red-haired woman at a chessboard can recall a known TV series, so no straight bob, no fringe, no 1950s-60s clothes, no vintage hall.
 - **Orange Nadia**: the same woman, same hair, in a bright orange (#FF6500) blazer. Leans back, smug, enjoys herself far too much.
 - **Mr. Crane**, the challenger, about 60, very thin, bald, cream three-piece suit, dark green bow tie. Elegant, sure he will win.
 - Audience: about 30 adults in soft pastel clothes. Two attendants in grey.

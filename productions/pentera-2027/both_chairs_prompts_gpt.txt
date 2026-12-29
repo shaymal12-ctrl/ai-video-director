@@ -1,0 +1,36 @@
+BOTH CHAIRS: 5 IMAGES FOR CHATGPT
+Do them in order. For 1 and 2 attach the picture 01_Woman_Redhead. For 2 also attach the result of 1.
+Ask for landscape 3:2, the largest size.
+
+============================================================
+1. NADIA (GREEN)   attach: 01_Woman_Redhead
+============================================================
+Use the attached woman. Keep exactly the same face, age, copper-red shoulder-length curls, green eyes, dark eyebrows, the small mole on her left cheek and the thick gold hoop earrings. Change only her clothes: a modern deep green single-breasted blazer, a plain white T-shirt, dark blue jeans, clean white trainers.
+Photorealistic character reference sheet on a plain light grey background, soft even daylight. Top row: full body, standing relaxed, front, three-quarter, left profile, back, all the same height. Bottom row: three head-and-shoulders close-ups: (a) calm and concentrated, lips closed; (b) truly offended, eyebrows up, lips pressed together; (c) tired but satisfied, tiny closed-mouth smile.
+Real skin texture, natural proportions, two arms, two hands, five fingers on each hand. Modern everyday style, nothing vintage. No text, no logo, no props.
+
+============================================================
+2. NADIA (ORANGE)   attach: 01_Woman_Redhead + result of 1
+============================================================
+The same woman as in the attached pictures: identical face, copper-red curls, mole on her left cheek, gold hoops, white T-shirt, dark jeans, white trainers. Only the blazer changes: the same cut, in bright orange, colour #FF6500.
+Photorealistic character reference sheet on a plain light grey background, soft even daylight. Top row: full body front, three-quarter, left profile, back. Her posture is different: weight on one leg, chin slightly up, very sure of herself. Bottom row: three head-and-shoulders close-ups: (a) slow, delighted, smug smile, lips closed; (b) one eyebrow raised, amused; (c) leaning back, eyes half closed, enjoying her victory.
+Funny and charming, never evil. Two arms, two hands, five fingers on each hand. No text, no logo, no props.
+
+============================================================
+3. MR. CRANE   no attachment
+============================================================
+Photorealistic character reference sheet of an original, fictional man, about 60: very thin, tall, completely bald, clean-shaven, long narrow face, large ears, pale blue eyes, thin grey eyebrows. He wears a cream three-piece suit, a white shirt, a dark green bow tie and brown leather shoes. Elegant, polite, certain that he will win.
+Plain light grey background, soft even daylight. Top row: full body front, three-quarter, left profile, back, all the same height. Bottom row: three head-and-shoulders close-ups: (a) confident small smile; (b) a moment of doubt, eyes to the side; (c) polite defeat, lips pressed together, eyebrows up.
+He must not look like any actor, chess player or other real person. Two arms, two hands, five fingers on each hand. No text, no logo, no props.
+
+============================================================
+4. THE HALL   no attachment
+============================================================
+Photorealistic wide film still, 16:9 composition, empty of people. A large modern hall in bright morning sun: pale limestone floor, white walls, a row of very tall plain windows on the left, long soft light across the floor, light oak wall panels at the back with a wide double door in the middle. In the centre of the hall one square light-oak table with one chess board on it. Two simple oak chairs face each other: the left chair has a deep green cushion, the right chair has a bright orange cushion (#FF6500). One small blank brass plate on the front edge of the table. Behind the table, in the background, three curved rows of simple oak audience seats, empty.
+Camera: 28 mm lens at table height, table seen exactly from the side, centred, straight lines level. Clean, warm, contemporary, a lot of air. Not a stadium, not an old palace, nothing vintage. No text, no logos, no flags, no screens.
+
+============================================================
+5. THE BOARD AND PIECES   no attachment
+============================================================
+Photorealistic product-style film still, landscape. A square light-oak chess board seen low from the side, about 20 degrees above the table, 85 mm lens, shallow depth of field. The pieces are plain classic turned wood in two colours only: deep green, satin lacquer, on the left, and bright orange (#FF6500), satin lacquer, on the right. Exactly eight pawns and eight larger pieces on each side, standing in their correct starting positions. The board has exactly 8 by 8 squares, pale oak and mid-brown oak. In the foreground, sharp: one orange knight, a horse head with simple clean carving. A small mechanical-looking chess clock in plain oak stands beside the board, with no numbers and no brand.
+Bright morning window light from the left, soft shadows. No hands, no people, no text, no logos.
