@@ -50,3 +50,4 @@ User's ChatGPT set in exports/pentera/bear/refs_in: 01_Squirrel, 02_Bear, 03_Tes
 
 ## Generations
 Clip A v1: Seedance 2.6 720p 6 s, 300 cr, gen 6b33b2c40474d3d8fffdad73, session 6b33b2c49c56bf6eee7f3fb4 (user 29.12: Seedance 2.6 and not Happy Wan, because of the fine paw movements; Happy Wan would cost 96).
+Clip A v1 result (exports/pentera/bear/clips/A_v1.mp4): cuts at 2.21 and 4.71 s, all words right (STT), latch opening clean, sticker appears. Small notes: lid stays on its hinge and leans back (does not fall); the squirrel's head shows at the lower left in shot 3 (good, he watches her); last word ends at 5.9 s, no silence after it. Waiting for his approval of picture and VOICE.
