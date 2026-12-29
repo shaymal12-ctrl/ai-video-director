@@ -117,3 +117,4 @@ not have to repeat them. Add new ones the same day, with the film and date.
 - 29.12: run the word check on a preview BEFORE sending it, never in the same step (a silent dad was sent).
 
 - 29.12 lip-sync skill, `takes.mjs quiet`: it removed the final T of "babayit" and the final K of "chibuk" as "clicks". Hebrew words that end in a stop (ת, ק, ט, פ) lose their ending. Do not use `quiet` on them; check every removed time against the word ends first.
+- 29.12 Happy Wan + recorded voice: correct words and lips, but its own timing. Do not lay the clean voice at the original time: find the shift per phrase (spectral match, both phrases separately), move the voice, then compare again. Hands "low at the bottom of the frame" get cut by the edge: ask for hands fully in or fully out of frame.
