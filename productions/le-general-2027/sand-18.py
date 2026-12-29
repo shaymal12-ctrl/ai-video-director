@@ -39,17 +39,18 @@ rng=np.random.default_rng(18);x0,y0,w,h=380,660,170,200
 lay=np.ones((h*S,w*S,3),np.float32);al=np.zeros((h*S,w*S),np.float32)
 def grain(cx,cy,r,col,a):
     cx=(cx-x0)*S;cy=(cy-y0)*S;r*=S;pts=np.array([[cx+r*rng.uniform(.65,1.2)*np.cos(t),cy+r*rng.uniform(.65,1.2)*np.sin(t)] for t in np.linspace(0,6.28,8)[:-1]]).astype(np.int32)
-    sh=pts+np.array([int(.5*S),int(.6*S)]);cv2.fillPoly(lay,[sh],(.84,.86,.89));cv2.fillPoly(al,[sh],.4*a);cv2.fillPoly(lay,[pts],col);cv2.fillPoly(al,[pts],a)
+    sh=pts+np.array([int(.5*S),int(.6*S)]);cv2.fillPoly(lay,[sh],(.72,.76,.80));cv2.fillPoly(al,[sh],.6*a);cv2.fillPoly(lay,[pts],col);cv2.fillPoly(al,[pts],a)
 # thin dusty base where the sand is dense, then fine warm grains; few and soft dark ones
 D=np.zeros((h*S,w*S),np.float32)
-for (cx,cy,sx,sy,n) in ((438,726,21,12,330),(462,750,13,10,110),(484,808,9,9,60),(415,705,14,8,60)):
+# (centre x, y, spread x, y, grains, biggest radius): clumps that stick to the cheekbone, thinner to the edges
+for (cx,cy,sx,sy,n,rm) in ((436,724,23,12,260,2.0),(424,722,9,6,90,2.4),(452,736,9,7,90,2.4),(468,756,13,10,80,1.8),(486,806,11,9,75,2.0),(410,700,15,9,45,1.5)):
     for _ in range(n):
         x,y=rng.normal(cx,sx),rng.normal(cy,sy);y-=(x-cx)*.35
         if not(x0+6<x<x0+w-6 and y0+6<y<y0+h-6):continue
-        cv2.circle(D,(int((x-x0)*S),int((y-y0)*S)),3*S,1.,-1)
-        k=rng.uniform(1.09,1.36);col=(k*.98,k*1.0,k*.99) if rng.random()<.82 else (.76,.82,.88)
-        grain(x,y,abs(rng.normal(.55,.4))+.4,col,rng.uniform(.45,.85))
-D=cv2.GaussianBlur(D,(0,0),4*S)*.30;base=np.array([1.09,1.13,1.10],np.float32)
+        cv2.circle(D,(int((x-x0)*S),int((y-y0)*S)),4*S,1.,-1)
+        k=rng.uniform(1.16,1.5);col=(k*1.0,k*1.02,k*.90) if rng.random()<.84 else (.66,.74,.80)
+        grain(x,y,.6+(rm-.6)*rng.random()**2.2,col,rng.uniform(.65,.95))
+D=cv2.GaussianBlur(D,(0,0),4*S)*.42;base=np.array([1.14,1.16,1.06],np.float32)
 A2=al+(1-al)*D;lay=(lay*al[...,None]+base*((1-al)*D)[...,None])/np.maximum(A2,1e-4)[...,None];al=A2
 lay=cv2.GaussianBlur(lay,(0,0),S*.5);al=cv2.GaussianBlur(al,(0,0),S*.5)
 T=np.array([[1/S,0,x0],[0,1/S,y0],[0,0,1]],np.float32)

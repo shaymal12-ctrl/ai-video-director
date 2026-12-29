@@ -106,3 +106,6 @@ not have to repeat them. Add new ones the same day, with the film and date.
 
 - **Eating on camera (28.12.2026):** a whole strawberry with its leaves went into the mouth. Write the bite in the prompt: "she bites off the lower half; the green leaves and the rest stay in the girl's fingers". Or cut away at the bite.
 - **Music under narration (28.12.2026):** measure the song second by second in the final file (a filter can drop it silently). It goes down about 9 dB just before the narrator speaks and up again when the line ends.
+
+- 29.12 (Le General 18): a small detail on a face (sand, a scratch, a tear) must be checked at phone size (about 390 px wide), not only zoomed in. If it cannot be seen there, make it bigger. In the prompt ask for "scattered fine beige sand grains", never "a patch of sand": the model paints a white plaster.
+- 29.12: Gemini Omni ignores word stress written in capitals. Record once and move the stress with productions/le-general-2027/stress-18.py (free).
