@@ -4,7 +4,7 @@ Status: USER 29.12: bear with a raccoon gag -> "חכה אולי סנאי" -> "ס
 **Logline:** A tiny squirrel with a very deep, very serious voice tells us about his job: every morning an AppSec engineer brings him a box, he opens it, she fixes it. The box is an app update. The squirrel is Pentera Apps.
 **Why a squirrel:** everybody knows he gets into every bird feeder, by brains and not by force. Tiny body + deep voice = the joke is there from the first second.
 
-**Rules:** exactly 30 s, 25 fps, story 25.56 + official outro 4.44, 16:9. NO narrator: the squirrel tells the story (voice-over, his mouth stays closed). USER 29.12: narrator lines of entries 1-2 repeat; banned here: "X is an AppSec engineer", "like a real attacker", "safely", "shows her what to fix". No doom, no "unbreakable". Real animals, no cartoon faces, no hats; not like any known film squirrel (no acorn chase). Text on boxes, tablet and sign added in post; official logo flat, front-on.
+**Rules:** exactly 30 s, 25 fps, story 25.56 + official outro 4.44, 16:9. NO narrator: the squirrel tells the story. USER 29.12: narrator lines of entries 1-2 repeat; banned here: "X is an AppSec engineer", "like a real attacker", "safely", "shows her what to fix". No doom, no "unbreakable". Real animals, no cartoon faces, no hats; not like any known film squirrel (no acorn chase). Text on boxes, tablet and sign added in post; official logo flat, front-on.
 
 ## Cast
 - **The Squirrel (Pentera Apps)**: real red-brown squirrel, white belly, tiny plain orange (#FF6500) work vest. Dignified. Voice: deep, polite, very serious.
@@ -30,7 +30,9 @@ Bright test room, big window onto a pine forest, one heavy steel table, a wide d
 | 10 | 23.00-25.56 | 28 mm wide, locked | Behind the table: bear, Nadia, and the squirrel on the table between them, all facing us. Title (post): www.pentera.io | "Pentera Apps. Bring me a box." |
 | - | 25.56-30.00 | - | Official outro, unaltered | Its own sound |
 
-The squirrel's mouth is closed in every line. Only the bear speaks aloud.
+USER 29.12: "אני רוצה שהמודל ייתן את הקולות" -> all voices are native from the video model, no ElevenLabs. So the squirrel SPEAKS on camera when he faces us (small natural mouth movements) and is heard off screen on the other shots.
+Voice description, same words in every prompt: "a very deep, slow, polite male voice, about 60, American, completely serious, close to the microphone". Bear: "a small, high, shy male voice". Say Pentera as pen-TEH-rah, never "panther".
+Voice continuity: clip A is made first; once he approves the voice, its clean sound goes into every later clip as @Audio1. Never run the clips before that.
 
 ## Clips (Seedance 2.6, 50 cr/s, rough)
 A 1-3 (6 s) · B 4 (4 s) · C 5-6 (5 s) · D 7 (4 s) · E 8 (3 s) · F 9-10 (5 s) = 27 s = 1,350. Retakes about 400. Upscale about 60. **About 1,800 cr.**
@@ -40,5 +42,5 @@ A 1-3 (6 s) · B 4 (4 s) · C 5-6 (5 s) · D 7 (4 s) · E 8 (3 s) · F 9-10 (5 s
 - Constant size: the squirrel is 20 cm tall sitting, the box 45 x 30 x 30 cm. Repeat it in every prompt.
 - Squirrel and hand touch only through the peanut.
 
-## Voices (29.12, ElevenLabs default voices, eleven_v4)
+## Voices, NOT USED (backup only, 29.12, ElevenLabs default voices, eleven_v4)
 A Brian nPczCjzI2devNBz1zQrb · B Bill pqHfZKP75CvOlQylNhV4 · C George JBFqnCBsd6RMkjVDRZzb. Bear gag: Callum N2lVS1w4EtoT3dr4eOWO, pitched up 1.3. Files exports/pentera/bear/vo (S*, B*_1, B*_4, R). STT often writes "Pantera" after "I'm": his ear must check pen-TEH-rah.
