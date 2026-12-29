@@ -111,3 +111,4 @@ not have to repeat them. Add new ones the same day, with the film and date.
 - 29.12: Gemini Omni ignores word stress written in capitals. Record once and move the stress with productions/le-general-2027/stress-18.py (free).
 - 29.12: "her father stands just outside the frame" made Omni put an elbow and a white shirt on the frame edge. Write "nobody else is visible, not even an arm or cloth at the edge of the frame".
 - 29.12: a still with the detail already in it (sand on the cheek and forehead) as @Image1 kept that detail stable through the whole speaking shot; words alone did not.
+- 29.12: niqqud + a syllable table give the right vowels and words, but Omni still puts the stress where it wants (תספרי came out tis-pe-RI). Always measure, then fix with PSOLA; keep the edit gentle and run STT after it, a strong edit blurs the word.
