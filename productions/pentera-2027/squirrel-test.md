@@ -47,3 +47,6 @@ A Brian nPczCjzI2devNBz1zQrb · B Bill pqHfZKP75CvOlQylNhV4 · C George JBFqnCBs
 
 ## Images (29.12)
 User's ChatGPT set in exports/pentera/bear/refs_in: 01_Squirrel, 02_Bear, 03_Test_Room (1672x941), 04_Box, plus 05_Nadia_Green. All checked at full size: anatomy, paws and vests fine; box states closed / open / flat / repaired. Uploaded to Kolbo. Clip A ready, waiting for "תריץ" (300 cr).
+
+## Generations
+Clip A v1: Seedance 2.6 720p 6 s, 300 cr, gen 6b33b2c40474d3d8fffdad73, session 6b33b2c49c56bf6eee7f3fb4 (user 29.12: Seedance 2.6 and not Happy Wan, because of the fine paw movements; Happy Wan would cost 96).
