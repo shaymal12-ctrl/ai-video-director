@@ -1,0 +1,20 @@
+MODEL: seedance-2-6, 720p, 6 s, 16:9 (300 credits). REFS: @Image1 squirrel, @Image2 Nadia, @Image3 room, @Image4 box; @Audio1 squirrel_voice
+
+Total: 6 s, 2 shots, 16:9.
+
+[GLOBAL LOOK] Live-action TV commercial, ARRI Alexa 35, bright morning daylight from the big window, soft shadows, real fur and skin texture. Colours: white, pale wood, brushed steel, bright orange #FF6500.
+
+[CAST]
+@Image1 is THE SQUIRREL: a real red-brown squirrel, 20 cm tall when he sits, in a tiny plain orange vest. He moves with calm dignity. VOICE: exactly the voice of @Audio1, a very deep, slow, polite, completely serious American man of about 60. @Audio1 gives the voice only; do not repeat its words.
+@Image2 is NADIA: copper-red curls, dark green blazer, white T-shirt, mole on her left cheek. She never speaks; lips closed the whole time.
+The sheets show who they are only; their grey background is not a studio backdrop.
+
+[LOCATION] @Image3 is the room, exactly as shown: heavy steel table in front of the big window with the pine forest.
+[PROP] @Image4 is the box, in its last, repaired state: closed, latch shut, one small round orange sticker on the latch, blank white label facing us. It stands flat on the table with its full weight and stays shut and still the whole time. No holes.
+
+SHOT 1 (0.0-3.6 s) - 50 mm, table height, locked. The box is right of centre; the squirrel stands upright on his back legs to the left of it, side-on to us. 0.0-0.8: he hooks one paw under the latch and pulls up twice, with his whole body. The latch does not move at all. 0.8-1.2: he lets go and looks at his paw. 1.2-1.8: he knocks on the front wall of the box twice with one small fist: knock, knock. 1.8-2.4: he puts one ear against the box and listens, still. 2.4-3.6: he steps back, turns his head to us, gives one small nod and says with small natural mouth movements: "Hm. Good box."
+
+SHOT 2 (3.6-6.0 s) - 50 mm two-shot, a little above table height, locked. Nadia stands behind the table, chest up, right of centre; the squirrel sits upright on the table on the left, below her, the shut box between them at the right edge. 3.6-4.4: she looks at the box, then down at him, and a real smile grows slowly, lips closed. 4.4-5.2: with one hand she holds out one peanut in its shell, at his chest height; he takes it with both front paws. 5.2-6.0: he looks from the peanut to us. During the shot his voice is heard over the picture, his mouth stays closed: "An AppSec engineer. Smiling."
+
+[SOUND] Quiet bright room, two latch rattles, two small knocks. No music. No subtitles, no text, no logo.
+NO: cartoon face, extra paws, second squirrel, the box opening, Nadia speaking, anyone else in the room.
