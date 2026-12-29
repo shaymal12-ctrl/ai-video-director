@@ -46,3 +46,4 @@ Stress: אֵיפֹה (EY-fo, start) · אַתְּ · בַּדֶּרֶךְ (ba-DE
 - 29.12 USER: wants the ginger mother, "not the second character". Read as: the copper-curls woman from his ZIP, not the black bob of script v1. (Told him; to confirm.)
 - Locations (official renders, free): arrival = 18 Street level, sea side, late afternoon (or 17, city side); lobby = 03 Residents lobby (remove the people); home = Apartment D only: living and dining, kitchen, balcony (sea view). "Family meal in the living room" shows the same room at a warm hour. Door shot stays tight: there is no official door or lift interior.
 - Street and office are ours (ChatGPT prompts sent).
+- 29.12 USER chose to STOP ("2"): the contest entries are "18" and "רק להשקות עציצים". This film is parked: script, cast sheets, locations and prompts are saved. No Kolbo credits were spent.
