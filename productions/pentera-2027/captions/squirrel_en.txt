@@ -6,10 +6,10 @@ That is app pentesting in 30 seconds: someone on your side breaks in first, befo
 
 Then a bear walks in with a CV.
 
-An AI video I made for the Pentera Apps challenge on AdArena. Every character and voice is AI-generated.
+My contest entry for the Pentera Apps Big Game Ad challenge on AdArena. An AI video: every character and voice is AI-generated.
 
 Would you hire the bear? Tell me in the comments.
 
 @adarena.app
 
-#AIvideo #pentesting #cybersecurity #AIfilmmaking #commercial
+#PenteraBigGameAd #PenteraApps #AIvideo #pentesting #cybersecurity
