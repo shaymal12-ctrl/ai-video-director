@@ -38,3 +38,7 @@ Stress: אֵיפֹה (EY-fo, start) · אַתְּ · בַּדֶּרֶךְ (ba-DE
 - Girl, 6: big dark brown curls, gap in the front teeth, mustard yellow dress over a white T-shirt.
 - Dog: medium shaggy sand-coloured mixed breed, one ear up, red collar.
 - 29.12: he preferred ChatGPT for the cast: eifo-at/character-prompts.txt (4 sheets). Script and cast approved ("הכל בסדר"). No Kolbo credits spent.
+- 29.12: cast sheets arrived (exports/le_general_2027/eifo_at/refs_in/01..06, not in git). CAST AS MADE: mother = copper-red curls to the shoulder, green eyes, mole on her LEFT cheek, long grey wool coat over a cream blouse (sleeves rolled at home), charcoal trousers, white trainers, thick gold hoops; two extra face close-ups (neutral, smile). Husband, girl, dog as written. All consistent. Dog: the profile views show the wrong ear up; the standing ear is his LEFT, trust the front view.
+- Notes: she is a redhead like the mother in "18" (curlier, different face). Season = autumn because of the coat.
+- Light logic: the film ends at sunset, so the office must not reach night: morning light -> golden late afternoon. Low sun at dinner, sunset on the balcony, a shared blanket on their legs.
+- Location prompts part 1 (street, office): eifo-at/location-prompts-1.txt. Building, lobby, apartment and balcony wait for his decision: Le Général (needs their permission) or our own invented tower.
