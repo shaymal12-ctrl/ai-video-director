@@ -9,7 +9,7 @@ S=[ # clip,start,frames,speed,mute
 ('G_txt.mp4',.15,22,1,0),('G_key.mp4',1.21,33,1.2,0),('G_txt.mp4',3.90,31,1,1),
 ('B_txt.mp4',.15,31,1,0),('C_fin.mp4',.08,21,1.25,0),('B_txt.mp4',2.74,32,1,0),
 ('D1_door.mp4',.10,68,1,0),('C_fin.mp4',4.44,37,1,0),('D_txt.mp4',3.92,56,1,0),('D_txt.mp4',6.62,59,1,0),
-('BEAR',0,53,1,0),('G_door.mp4',5.45,61,1,0)]
+('BEAR',0,53,1,0),('G_push.mp4',0,61,1,0)]
 assert sum(s[2] for s in S)==639,sum(s[2] for s in S)
 V='scale=1920:1080:flags=lanczos:in_color_matrix=bt601:out_color_matrix=bt709,format=yuv420p,setsar=1'
 E=['-c:v','libx264','-crf','14','-preset','fast','-c:a','pcm_s16le','-ar','48000','-ac','2']
