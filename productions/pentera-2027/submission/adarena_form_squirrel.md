@@ -8,7 +8,7 @@ The idea: nobody wants to explain pentesting to a sports crowd. But everybody kn
 
 Process: script and timed shot list first, then character sheets, so the squirrel, Nadia and the bear stay the same in every shot. Each clip was directed second by second: camera, lens, light, acting and dialogue. Labels, web address and logo were added in post.
 
-Tools: GPT Image and Nano Banana 3 (characters, set, props), Seedance 2.6 (video and voices), Bytedance Upscaler and Suno v6.1 (music), through Kolbo AI, Professional plan. ElevenLabs, Starter plan: sound effects. Edit and mix: Python, OpenCV, FFmpeg. Claude helped with writing and editing.
+Tools: GPT Image and Nano Banana 3 (characters, set, props), Seedance 2.6 (video and voices), Bytedance Upscaler (1080p) and Suno v6.1 (music), through Kolbo AI, Professional plan. ElevenLabs, Starter plan: sound effects. Edit and mix: Python, OpenCV, FFmpeg. Claude helped with writing and editing.
 
 All characters and voices are AI-generated. No real people, no voice clones.
 
