@@ -50,3 +50,9 @@ A shots 1-3 (6 s) · B 4 (4 s) · C 5 (4 s) · D 6-7 (5 s) · E 8 (4 s) · F 9-1
 - The blazer change while running: if it fails, cut on the move behind an audience member.
 - Moving pieces (7): test this shot first, it carries the film.
 - Screen text and logo only in post, flat, official file.
+
+## Voices (29.12, ElevenLabs default voices, eleven_v4, user's plan)
+- Narrator: A George JBFqnCBsd6RMkjVDRZzb, B Daniel onwK4e9ZLuTAKqWW03F9, C Eric cjVigY5qzO86Huf0OWal. Entries 1-2 used Chris; a new voice keeps the films apart. Nadia: 1 Matilda XrExE9yKIg1WjnnlVkGX, 2 Bella hpp4J3VqNfWAUOO0d1Us, 3 Sarah EXAVITQu4vr4xnSDxMaL. Files exports/pentera/chess/vo. Waiting for his pick.
+- One voice for both Nadias (same woman), only the attitude changes.
+- Measured lines: 1 = 2.3 s, 2 = 4.7-5.1, 3 = 2.2, 4+5 = 5.7-6.1, 6 = 2.4-2.6. New shot times to fit: 4 = 6.0-10.9, 5 = 10.9-13.2, 6 = 13.2-14.2, 7 = 14.2-17.2, 8 = 17.2-19.8, 9 = 19.8-23.1, 10 = 23.1-25.56.
+- Open: TV rights of ElevenLabs output on his plan were still unconfirmed on 26.12 (see stunt-double.md). Same question here.
