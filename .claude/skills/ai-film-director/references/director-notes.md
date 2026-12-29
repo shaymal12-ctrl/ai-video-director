@@ -121,3 +121,9 @@ not have to repeat them. Add new ones the same day, with the film and date.
 - 29.12 (user, Pentera): "every time the same narrator lines, why?" Before writing narration for another film of the same brand, list the lines of the earlier films and ban them. Prefer a new storyteller (a character in the film) over a narrator who explains.
 - 29.12 (The Squirrel): a change to a prop that is not in its reference sheet (a round hole in the box) came out as a flat black disc over the latch and label. Put the changed state in the prop sheet, or build the gag from parts the prop already has (lid, latch, hinge: these worked first time).
 - 29.12 (The Squirrel): a comparison in one shot ("the lid rests on his head like a flat hat") became a real hat in the NEXT shot. No similes with objects in video prompts; describe only what is there, and in the next shot state "bare head, both ears visible, table empty".
+
+## Lessons from "The Squirrel" (29.12.2026)
+- Double door: only ONE leaf has a handle and a latch. Write it in the location sheet and the prompt ("handle on the left leaf only; the right leaf is plain wood").
+- A door needs someone to open it. If the character's hands are full, start the shot with the door already open.
+- Discovery gag: the object must be completely hidden at the start ("nothing on the table; it is seen only after the lift").
+- A speaking shot gets its own clip: in a mixed clip the model may move the line to another shot.
