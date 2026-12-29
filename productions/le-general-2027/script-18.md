@@ -142,3 +142,4 @@ Plan: Happy Wan elements 480p draft about 72 cr, then Seedance 2.6 720p about 45
 - Lesson: Gemini Omni does not follow stress written in capitals. Record once, then move the stress with stress-18.py (free).
 - 28.12 USER: 18 must have the stress at the START (SHMO-ne-esre), not at the end. Fixed free, film18_v6.mp4. So all three: AR-ba, SHVA, SHMO-ne (everyday counting).
 - 28.12 USER on film18_v6: "מעולה" (18 fixed). Upgrade prices checked, nothing run: draft_enhance 1080p = 110 cr/s (dive 550, swim 990, out of air 660, terrace 770; the 8 main drafts about 5,390). Drafts expire from 4.1.2027 12:47 UTC. Bytedance upscale 1080p aigc/standard/24 fps: about 2.2 cr/s in earlier runs, about 110-130 cr for the used seconds. Balance 15,954.
+- 28.12 USER: does not want to fix the strawberry. It stays as it is.
