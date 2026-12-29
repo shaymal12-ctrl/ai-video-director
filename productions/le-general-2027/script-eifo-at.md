@@ -42,3 +42,7 @@ Stress: אֵיפֹה (EY-fo, start) · אַתְּ · בַּדֶּרֶךְ (ba-DE
 - Notes: she is a redhead like the mother in "18" (curlier, different face). Season = autumn because of the coat.
 - Light logic: the film ends at sunset, so the office must not reach night: morning light -> golden late afternoon. Low sun at dinner, sunset on the balcony, a shared blanket on their legs.
 - Location prompts part 1 (street, office): eifo-at/location-prompts-1.txt. Building, lobby, apartment and balcony wait for his decision: Le Général (needs their permission) or our own invented tower.
+- 29.12 USER: this IS a contest entry ("זאת הגשה לתחרות"). So official logo, Ping font, legal line and end card are back, and official renders only. Max 2 entries per creator: before submitting he must pick which of the three stays out.
+- 29.12 USER: wants the ginger mother, "not the second character". Read as: the copper-curls woman from his ZIP, not the black bob of script v1. (Told him; to confirm.)
+- Locations (official renders, free): arrival = 18 Street level, sea side, late afternoon (or 17, city side); lobby = 03 Residents lobby (remove the people); home = Apartment D only: living and dining, kitchen, balcony (sea view). "Family meal in the living room" shows the same room at a warm hour. Door shot stays tight: there is no official door or lift interior.
+- Street and office are ours (ChatGPT prompts sent).
