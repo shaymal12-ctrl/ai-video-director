@@ -1,6 +1,6 @@
 ---
 name: casting-room
-description: Cast characters, locations, props, wardrobe, vehicles, animals and voices for AI films, series and ads the way a casting director does. Starts from text, a script, a picture or a video, picks the right engine for each step, and ends with truly different candidates, a voting page, a screen test in stills and video, and a character sheet. Use for casting, audition, choose a face or voice for a character, keep a face from a photo, recast a video, choose a location or a prop, "all the faces look the same", ליהוק, אודישן, לבחור שחקן, לוקיישן, אביזרים, תלבושות, "כל הפרצופים אותו דבר".
+description: Cast characters, locations, props, wardrobe, vehicles, animals and voices for AI films, series and ads the way a casting director does. Starts from text, a script, a picture or a video, picks the right engine for each step, and ends with truly different candidates, a voting page, a screen test in stills and video, a character sheet, and a hard-angles test that checks the face in profile and bad light. Use for casting, audition, choose a face or voice for a character, keep a face from a photo, recast a video, choose a location or a prop, "all the faces look the same", "the face changes in profile", ליהוק, אודישן, לבחור שחקן, לוקיישן, אביזרים, תלבושות, "כל הפרצופים אותו דבר".
 ---
 
 # The Casting Room
@@ -129,7 +129,40 @@ You can't hear audio, so don't rank voices. Give the lines and the checklist, an
 
 Hand over a role card: the chosen casting photo and number, the fixed facts, why this one (one sentence), the voice, and who came second. Keep the second: you may need a replacement when a face doesn't hold in video.
 
-From here everything uses the chosen **picture**, not the description. Make the character sheet now, with an editing model and the template in the references: front, three quarters, profile, full body and back, in the film clothes. Compare it with the casting photo before you accept it. When the place and the main object are chosen too, run the assembly test from `references/cast-everything.md`. If the platform saves characters (Visual DNA in Kolbo, Elements or a trained Soul ID in Higgsfield), save the sheet there. Name the clothes in the prompt, because automatic sheet tools may change them.
+From here everything uses the chosen **picture**, not the description. Make the character sheet now, with an editing model and the template in the references: front, three quarters, profile, full body and back, in the film clothes. Compare it with the casting photo before you accept it. For a lead, run the hard-angles test below before you save anything. When the place and the main object are chosen too, run the assembly test from `references/cast-everything.md`. If the platform saves characters (Visual DNA in Kolbo, Elements or a trained Soul ID in Higgsfield), save the sheet there. Name the clothes in the prompt, because automatic sheet tools may change them.
+
+### The hard-angles test
+
+A face can hold from the front and turn into a cousin in profile, in bad light. The sheet doesn't show this, because its light is soft. For a lead, or any face that returns in many shots, test it before the film depends on it.
+
+**Approve the profile first.** If the only source was a front photo, the model invented the profile on the sheet. Show it to the user once, on its own. After a yes, it is the profile of this character, and everything is compared with it.
+
+**Then three stills**, with the editing model that made the sheet, in the film's clothes and place. Templates are in `references/prompts.md`:
+
+1. **Profile, light from behind.** The side we see is mostly in shadow.
+2. **Low angle, light from above.** Dark eye sockets, a hard shadow under the nose.
+3. **Three quarters, looking down, dim coloured light.** The film's own worst light, such as a street lamp or a screen.
+
+Attach the casting photo and the sheet. For the profile, also attach the approved profile cropped out of the sheet, so it is large. Skip an angle or a light that the film will never use, and say you skipped it.
+
+**First check that the test was really hard.** Editing models like to make a face pretty and clear. In our first round the light came out much softer than the prompt: no dark eye sockets, and a low angle that was hardly low. That is not a pass. The prompts in the references are the second, stronger version. With them the shadows and the angles were really there, and our one test character still kept her face. Look at the light before the face: is most of the face really in shadow, is the angle really there? If not, send the still back to the editing model with the "only the light" prompt from the references. If the angle is missing, make that still again.
+
+**Compare shape, not colour.** Put each still next to the closest view on the sheet, at the same size. Brighten a copy if it is too dark to read. Check five things: the line of the forehead and nose, the lips and chin, the jaw, the ear, the hairline. Skin tone and shadows are allowed to change, because the light did. If you can't see a part, write "can't tell", not "pass".
+
+Then ask the user one question without giving your opinion first: the same person, or a relative?
+
+**When it fails**, change one thing at a time:
+
+- Only the profile fails: attach the approved profile crop as the first picture, and the casting photo second.
+- Only the dark ones fail: keep the light hard, and add a weak second light on the face. Real film crews do the same.
+- It fails again: try the other editing model once, or a trained face if the platform has one.
+- Still a cousin: tell the user plainly. Either plan the film without that angle, or go back to the second finalist and run the same three stills.
+
+**In motion, only if the film has a head turn:** about five seconds at the lowest draft resolution, starting from an approved still. The template is in the references. Check the middle of the turn too, not only the start and the end.
+
+Keep the stills that passed. In a shot with a similar angle or light, attach the matching one next to the sheet.
+
+Say the cost first: three stills, up to three more for the light, plus the video if it is needed.
 
 ## Honesty
 

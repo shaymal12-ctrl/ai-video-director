@@ -33,6 +33,10 @@ Or pictures you already made:
 
 > Build a voting page from these pictures that I can send to my client.
 
+Or check a face before the film depends on it:
+
+> Run the hard-angles test on Rona: profile, low angle and bad light. Does she stay the same person?
+
 ## Good to know
 
 - The skill writes the prompts. You make the pictures in an image model, for example in [Kolbo](https://app.kolbo.ai/?via=matchgine), and that costs credits.

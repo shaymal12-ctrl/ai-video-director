@@ -4,7 +4,7 @@ This is the order that gave us the most real-looking people and still kept them 
 
 **1. Create in Soul.** People in Soul V2 or Soul Cinema, places in Soul Location, ordinary objects in Soul V2. Each one alone, from text, several options. Choose with the voting page.
 
-**→ 2. Lock with an editing model.** Nano Banana or GPT Image makes the character sheet from the chosen Soul photo. The Soul photo is the **only** reference. We once attached an older sheet of another actor "only for the clothes", and the face moved towards that actor.
+**→ 2. Lock with an editing model.** Nano Banana or GPT Image makes the character sheet from the chosen Soul photo. The Soul photo is the **only** reference. We once attached an older sheet of another actor "only for the clothes", and the face moved towards that actor. For a lead, run the hard-angles test from step 8 of the main file here, before you build frames.
 
 **→ 3. Build the frame.** Two ways:
 

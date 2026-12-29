@@ -56,3 +56,41 @@ An editing model that keeps faces, with the chosen casting photo attached. Shape
 ```
 Character reference sheet of the exact same [woman] as in the attached photo (or photos, all of the same [woman]): same face, eyes, nose, lips, skin, hair and build. Five separate photos in one row on a plain light grey background, evenly spaced, nothing overlapping: 1. head and shoulders from the front, 2. head and shoulders turned three quarters to the left, 3. head and shoulders in full left profile, 4. full body from the front, standing, 5. full body from the back. [She] wears [exact clothes and shoes] in all five. Neutral expression, mouth closed. The same soft even daylight in all five. Real photographs, natural skin with visible pores. No text, no labels, no props.
 ```
+
+## Hard-angles test (step 8)
+
+An editing model that keeps faces. Attach the casting photo, the character sheet and, for the first still, the approved profile cropped out of the sheet. One picture for each prompt, never three in one. Write "the attached photos" as tags if the tool wants them.
+
+**1. Profile, light from behind**
+
+```
+Film still. The exact same [woman or man] as in the attached photos: same forehead, nose line, lips, chin, jaw, ear, hairline, hair and build. Full left profile, head and shoulders, the face large in the frame. [She or he] wears [clothes from the film] and is in [place], [doing something small, hands out of the frame]. One hard light from behind [her or him], on the far side, draws a thin bright line along the forehead, nose and chin. Everything else on the face is underexposed and almost black: no light on the cheek, the eye or the ear, no fill light. 85mm lens, natural skin, fine film grain. Do not copy the grey background or the soft light from the photos. No text, no logos.
+```
+
+**2. Low angle, light from above**
+
+```
+Film still. The exact same [woman or man] as in the attached photos: same face, eyes, nose, lips, chin, jaw, hair and build. The camera is at chest height and points up at [her or him], so we see the underside of the chin and the nostrils, head and shoulders, the face large in the frame, turned a little to the left. [She or he] wears [clothes from the film] and is in [place]. A single bare [bulb or tube] above [her or his] head is the only light, straight above and out of the frame: both eye sockets are black and the eyes can hardly be seen, a hard black shadow falls from the nose over the mouth, and the neck is dark. No fill light. 50mm lens, natural skin, fine film grain. Do not copy the grey background or the soft light from the photos. No text, no logos.
+```
+
+**3. Three quarters, looking down, dim coloured light**
+
+```
+Film still. The exact same [woman or man] as in the attached photos: same face, eyes, nose, lips, chin, jaw, hair and build. Head and shoulders, turned three quarters to the left, the chin close to the chest, the eyelids lowered, looking at [something in the hands, below the frame]. [She or he] wears [clothes from the film] and is in [place]. The only light is dim and [orange from a street lamp, or blue from a screen], from the left, and it touches only the edge of the forehead, nose and cheek. The rest of the face is underexposed and almost black. No fill light. 50mm lens, natural skin, fine film grain. Do not copy the grey background or the soft light from the photos. No text, no logos.
+```
+
+**When the light comes out too soft: change only the light**
+
+Attach the still that came out too pretty.
+
+```
+Change only the light in the attached photo. Keep the same person, face shape, pose, camera angle, clothes and place. Remove all soft and fill light from the face. The only light left is [one hard light and its direction]. [Two or three places on the face that must go almost black, for example both eye sockets, the cheek near the camera, the neck]. The photo is underexposed, like a night scene in a film. No text, no logos.
+```
+
+**The head turn, in motion** (not tested by us yet)
+
+An approved still from the front or three quarters is the first frame. If the model accepts more references, add the sheet.
+
+```
+[She or he] looks past the camera. At second 1 [she or he] hears something on the left and slowly turns [her or his] head until the face is in full profile at second 3. [She or he] holds the profile for one second, then turns halfway back. Nobody speaks. The camera is locked and does not move. The light stays the same. The face, hair and clothes stay the same all the way through the turn. Quiet room tone, no music.
+```

@@ -4,7 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 os.chdir(sys.argv[1]);PAIRS=list(zip(sys.argv[2::2],sys.argv[3::2]));T=tempfile.mkdtemp()
 O='../../assets/outro/PenteraApps_Outro.mov'
 S=[ # clip,start,frames,speed,mute
-('../../edit/logo_card_1s.mp4',0,17,1,2),
+('../../edit/logo_card_match.mp4',0,17,1,2),
 ('A_txt.mp4',.10,52,1,0),('A_txt.mp4',2.25,21,1.95,0),('A_txt.mp4',3.92,19,1,0),('A_door.mp4',4.95,26,1,0),
 ('G_txt.mp4',.15,22,1,0),('G_key.mp4',1.21,33,1.2,0),('G_txt.mp4',3.90,31,1,1),
 ('B_txt.mp4',.15,31,1,0),('C_fin.mp4',.08,21,1.25,0),('B_txt.mp4',2.74,32,1,0),
