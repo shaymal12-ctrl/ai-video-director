@@ -44,3 +44,6 @@ A 1-3 (6 s) · B 4 (4 s) · C 5-6 (5 s) · D 7 (4 s) · E 8 (3 s) · F 9-10 (5 s
 
 ## Voices, NOT USED (backup only, 29.12, ElevenLabs default voices, eleven_v4)
 A Brian nPczCjzI2devNBz1zQrb · B Bill pqHfZKP75CvOlQylNhV4 · C George JBFqnCBsd6RMkjVDRZzb. Bear gag: Callum N2lVS1w4EtoT3dr4eOWO, pitched up 1.3. Files exports/pentera/bear/vo (S*, B*_1, B*_4, R). STT often writes "Pantera" after "I'm": his ear must check pen-TEH-rah.
+
+## Images (29.12)
+User's ChatGPT set in exports/pentera/bear/refs_in: 01_Squirrel, 02_Bear, 03_Test_Room (1672x941), 04_Box, plus 05_Nadia_Green. All checked at full size: anatomy, paws and vests fine; box states closed / open / flat / repaired. Uploaded to Kolbo. Clip A ready, waiting for "תריץ" (300 cr).
