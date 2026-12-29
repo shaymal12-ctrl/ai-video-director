@@ -1,0 +1,27 @@
+MODEL: seedance-2-6, 720p, 8 s, 16:9 (400 credits). Replaces clip F. REFS: @Image1 squirrel, @Image2 Nadia, @Image3 room, @Image4 bear, @Image5 box sheet, @Image6 test boxes (new still, about 10 credits: same box twice, one with a 4-wheel combination padlock on the latch, one with a thin orange cable coming out of the lid seam); @Audio1 squirrel_voice
+
+Total: 8 s, 5 shots, 16:9.
+
+[GLOBAL LOOK] Live-action TV commercial, ARRI Alexa 35, bright morning daylight from the big window, soft shadows, real fur and skin texture. Colours: white, pale wood, brushed steel, bright orange #FF6500. Shots 1 to 3 are a very fast montage: the action is already running when each shot begins.
+
+[CAST]
+@Image1 is THE SQUIRREL: a real red-brown squirrel, 20 cm tall when he sits, bare head, both tufted ears up, in a tiny plain orange vest. VOICE: exactly the voice of @Audio1, a very deep, slow, polite, completely serious American man of about 60. @Audio1 gives the voice only; do not repeat its words.
+@Image2 is NADIA: copper-red curls, dark green blazer, white T-shirt, mole on her left cheek. She never speaks; lips closed the whole time.
+@Image4 is THE BEAR: a real, huge, friendly brown bear, 2.3 m tall, standing on his back legs, in a plain orange vest that is far too small. Shy and hopeful, never threatening. VOICE: a small, high, shy, polite male voice, the opposite of his size.
+The sheets show who they are only; their grey background is not a studio backdrop.
+
+[LOCATION] @Image3 is the room, exactly as shown: heavy steel table in front of the big window with the pine forest; on the right the wide pale wood double door.
+[PROPS] @Image6 shows the two test boxes: left with the combination padlock, right with the orange cable. @Image5, third view only, is the crushed flat box the bear holds. Every box stands flat on the table with its full weight, blank white label facing the camera.
+
+SHOT 1 (0.0-0.9 s) - 100 mm close shot at table height, front of the box with the padlock, locked. The squirrel stands at the left of the padlock, his ear close to it, and turns one number wheel with a front paw: click, click, click. At 0.7 the shackle springs open.
+
+SHOT 2 (0.9-1.7 s) - 100 mm close shot, side of a plain closed box, locked. The squirrel walks along the seam under the lid, nose almost touching it, sniffing fast. At 1.5 he stops and his ears go up.
+
+SHOT 3 (1.7-2.6 s) - 85 mm, the box with the orange cable, locked. The squirrel holds the end of the cable in both front paws and walks backwards to the left; the cable slides out longer and longer, about 60 cm. At 2.4 it comes free. He looks at the end in his paws.
+
+SHOT 4 (2.6-5.3 s) - 28 mm, camera at floor level in front of the double door, looking slightly up, locked. 2.6-3.2: the double door swings open inwards. The bear stands in the doorway and fills it completely. He holds one crushed, flat grey box against his belly with both front paws. 3.2-3.6: he looks towards the left, where the others are, out of frame. 3.6-4.5: with small natural mouth movements he asks, in his small high voice: "Are you hiring?" 4.5-5.3: he holds the hopeful look, still. Silence.
+
+SHOT 5 (5.3-8.0 s) - 28 mm wide shot, camera exactly square to the table front, locked, level lines. The bear, Nadia and the squirrel are all behind the table, already in place, facing us like a team photo: the bear on the left, huge, both front paws resting on the table edge; Nadia on the right, hands folded on the table; the squirrel sits upright on the table top between them, in the centre, paws together. The rest of the table top is empty. The flat, clean, empty steel front panel of the table fills the lower third. All look into the lens, still and serious. 5.6-7.3: the squirrel says with small natural mouth movements: "Pentera Apps. Bring me a box." Pronounce the name pen-TEH-rah, stress on TEH. 7.3-8.0: all hold still.
+
+[SOUND] Quiet bright room, three lock clicks, quick small sniffs, a cable sliding, one door swing. No music. No subtitles, no text, no logo.
+NO: anything on their heads, holes in the boxes, cartoon faces, roaring, extra paws, second squirrel, Nadia speaking, anyone else in the room.
