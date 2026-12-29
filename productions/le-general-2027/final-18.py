@@ -6,7 +6,7 @@ c=['ffmpeg','-nostdin','-v','error','-y','-i',F,'-i',FL,'-loop','1','-framerate'
 f=f"[0:v]trim=0:37.9583,setpts=PTS-STARTPTS,scale=1080:1920:flags=lanczos,colorbalance=rm=0.04:bm=-0.05:rh=0.03:bh=-0.05:enable='between(t,28.24,31.24)',setsar=1,fps=24,format=yuv420p[a];[1:v]setsar=1,fps=24,format=yuv420p[b];[a][b]concat=n=2:v=1:a=0,settb=1/24[m];[2:v]format=yuv420p,setsar=1,fps=24,settb=1/24[e];[m][e]xfade=transition=fade:duration={X}:offset={E0-X}[z0];[3:v]format=rgba,setpts=PTS+23.1667/TB[t];[z0][t]overlay=eof_action=pass:enable='between(t,23.16,25.1)'[k0];"
 for i,(s,e,_) in enumerate(caps):
     c+=['-i',f'{TI}/c{i:02d}.png'];f+=f"[k{i}][{i+4}:v]overlay=enable='between(t,{s},{e})'[k{i+1}];"
-if not os.path.exists(PIC):sp.run(c+['-filter_complex',f.rstrip(';'),'-map',f'[k{len(caps)}]','-t',str(T),'-c:v','libx264','-crf','17','-preset','veryfast','-pix_fmt','yuv420p',PIC],check=True)
+if not os.path.exists(PIC):sp.run(c+['-filter_complex',f.rstrip(';'),'-map',f'[k{len(caps)}]','-t',str(T),'-c:v','libx264','-crf','15','-preset','medium','-pix_fmt','yuv420p',PIC],check=True)
 # music goes down under each narration line and up again. Song beds are b1..b4.wav; song 1 has its own quiet break at 39.8-43.9 s, song 4 is quiet under the logo by itself
 def V(song):
     k=song[-5]
