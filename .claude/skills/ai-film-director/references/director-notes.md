@@ -109,3 +109,5 @@ not have to repeat them. Add new ones the same day, with the film and date.
 
 - 29.12 (Le General 18): a small detail on a face (sand, a scratch, a tear) must be checked at phone size (about 390 px wide), not only zoomed in. If it cannot be seen there, make it bigger. In the prompt ask for "scattered fine beige sand grains", never "a patch of sand": the model paints a white plaster.
 - 29.12: Gemini Omni ignores word stress written in capitals. Record once and move the stress with productions/le-general-2027/stress-18.py (free).
+- 29.12: "her father stands just outside the frame" made Omni put an elbow and a white shirt on the frame edge. Write "nobody else is visible, not even an arm or cloth at the edge of the frame".
+- 29.12: a still with the detail already in it (sand on the cheek and forehead) as @Image1 kept that detail stable through the whole speaking shot; words alone did not.
