@@ -57,3 +57,4 @@ Clip B v1 result (clips/B_v1.mp4): cuts 1.46 and 2.42 s, words right, his voice 
 USER 29.12: "1 תריץ" (lid gag). Clip C v1: Seedance 2.6 720p 6 s, 300 cr, gen 6b33b8810474d3d8fffdf838. Clips D (6 s, 300) and F (5 s, 250) still to run.
 Clip C v1 result (clips/C_v1.mp4, 300 cr): cuts 1.17 and 4.38 s. Shot 1 lid gag GOOD (0-1.15 s). Shot 3 "Better me than someone else" GOOD (4.4-6.0 s; faint Apple mark on the tablet, bottom edge: paint out in the edit). Shot 2 NOT usable: a grey disc on his head, no ears, open box behind him. Cause: my words "like a flat hat" in shot 1 leaked. Name: vowels measured pen-TEH-ra, right, though STT writes Pantera. Reshoot of shot 2 moved into clip D (9 s, 450 cr instead of 300).
 USER 29.12 (voice call, unverified): clips load slowly. Send previews as light copies (crf 27, faststart, about 0.5 MB).
+USER 29.12: "תיקון יחד עם קטע 4". Clip D v1: Seedance 2.6 720p 9 s, 450 cr, gen 6b33bbaf4d6c07fb6a5de871.
