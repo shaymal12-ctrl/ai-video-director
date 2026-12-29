@@ -1,7 +1,7 @@
-# full 30.00 s film: 639 story frames at 25 fps + the official outro untouched. usage: squirrel_final.py clips_dir music.mp3 out.mp4
+# full 30.00 s film: 639 story frames at 25 fps + the official outro untouched. usage: squirrel_final.py clips_dir music.mp3 out.mp4 [music2 out2 ...]
 import subprocess as sp,sys,os,tempfile
 from concurrent.futures import ThreadPoolExecutor
-os.chdir(sys.argv[1]);MUS,OUT=sys.argv[2:4];T=tempfile.mkdtemp()
+os.chdir(sys.argv[1]);PAIRS=list(zip(sys.argv[2::2],sys.argv[3::2]));T=tempfile.mkdtemp()
 O='../../assets/outro/PenteraApps_Outro.mov'
 S=[ # clip,start,frames,speed,mute
 ('../../edit/logo_card_1s.mp4',0,17,1,2),
@@ -35,4 +35,6 @@ f"[1:a]loudnorm=I=-19:TP=-3,aresample=48000,asplit=2[m1][m2];[m1]atrim=0:{bear},
 "[p1][p2]amix=2:normalize=0:duration=longest[m];[m][k]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=280[mm];"
 "[d][mm]amix=2:normalize=0:duration=first,atrim=0:25.56,asetpts=PTS-STARTPTS[s];[2:a]aresample=48000,volume=6dB[o];[s][o]concat=v=0:a=1,alimiter=limit=0.8:level=0[a];"
 "[0:v]setpts=PTS-STARTPTS[v0];[2:v]scale=1920:1080,format=yuv420p,setsar=1,setpts=PTS-STARTPTS[v2];[v0][v2]concat=v=1:a=0[v]")
-run('-i',T+'/story.mov','-i',MUS,'-i',O,'-filter_complex',fc,'-map','[v]','-map','[a]','-r','25','-c:v','libx264','-crf','15','-preset','fast','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','256k','-ar','48000','-t','30','-movflags','+faststart',OUT)
+def mix(q):
+    MUS,OUT=q;run('-i',T+'/story.mov','-i',MUS,'-i',O,'-filter_complex',fc,'-map','[v]','-map','[a]','-r','25','-c:v','libx264','-crf','15','-preset','fast','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','256k','-ar','48000','-t','30','-movflags','+faststart',OUT)
+with ThreadPoolExecutor(2) as p:list(p.map(mix,PAIRS))
