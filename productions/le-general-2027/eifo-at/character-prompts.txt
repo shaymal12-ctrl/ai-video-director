@@ -1,0 +1,76 @@
+﻿"איפה את?" - פרומפטים לדמויות ב-ChatGPT
+
+איך עובדים:
+1. פותחים צ'אט חדש לכל דמות.
+2. מעתיקים את הפרומפט באנגלית, מ-Create ועד הסוף.
+3. בודקים: אותן פנים בכל התמונות, חמש אצבעות בכל יד, בלי כיתוב בתמונה.
+4. אם הפנים משתנות בין הזוויות, כותבים: Keep exactly the same face in every view.
+5. שולחים לי את התמונה המקורית, לא צילום מסך.
+
+
+==============================
+1. האישה
+==============================
+
+Create a photorealistic character reference sheet of one fictional woman, landscape 3:2, high resolution. She must not resemble any real or famous person.
+
+LAYOUT: one clean image, plain light warm grey background, soft even daylight. Top row, three large head-and-shoulders portraits of the same woman: straight front view, three-quarter view, full side profile. Bottom row, four full-body standing views from head to shoes: front, three-quarter, back, and front again without the blazer. All feet fully visible, nothing cropped, clear space between the views.
+
+THE WOMAN: Israeli, 36 years old, 168 cm, slim and natural build. Olive skin with real texture: visible pores, faint lines near the eyes, light tiredness under the eyes. Straight black hair cut in a blunt bob exactly at chin length, side parting on her left, no fringe. Dark brown almond eyes, natural dark eyebrows, straight nose, small mole on her right cheekbone. Almost no make-up. Short natural nails.
+
+CLOTHES: navy blue single-breasted blazer, cream silk blouse with a simple round neck, dark charcoal straight trousers, clean white leather trainers, thin small gold hoop earrings, thin plain gold wedding ring on the left hand. In the last view the blazer is off and the cream blouse sleeves are rolled to the elbow.
+
+EXPRESSION: calm and neutral, lips closed, in every view except the three-quarter portrait, where she has a small warm smile.
+
+LOOK: real photograph, 85mm lens, everything in focus, natural colours, no beauty filter, no plastic skin. Exactly the same face, hair, mole, clothes and body in every view. Five fingers on each hand. No text, no labels, no logos, no props, no other people.
+
+
+==============================
+2. הבעל
+==============================
+
+Create a photorealistic character reference sheet of one fictional man, landscape 3:2, high resolution. He must not resemble any real or famous person.
+
+LAYOUT: one clean image, plain light warm grey background, soft even daylight. Top row, three large head-and-shoulders portraits of the same man: straight front view, three-quarter view, full side profile. Bottom row, three full-body standing views from head to shoes: front, three-quarter, back. All feet fully visible, nothing cropped, clear space between the views.
+
+THE MAN: Israeli, 39 years old, 180 cm, average build with a little softness at the waist, a real father and not a model. Fully shaved head, tanned skin with real texture and pores. Short full black beard with a few grey hairs on the chin. Hazel eyes, thick dark eyebrows, slightly wide nose, laugh lines.
+
+CLOTHES: round thin black metal glasses, plain olive green cotton T-shirt, dark blue jeans, light grey canvas shoes, plain gold wedding ring on the left hand.
+
+EXPRESSION: relaxed and neutral, lips closed, in every view except the three-quarter portrait, where he has a warm open smile.
+
+LOOK: real photograph, 85mm lens, everything in focus, natural colours, no beauty filter, no plastic skin. Exactly the same face, beard, glasses, clothes and body in every view. Five fingers on each hand. No text, no labels, no logos, no props, no other people.
+
+
+==============================
+3. הילדה
+==============================
+
+Create a photorealistic character reference sheet of one fictional little girl for a family film, landscape 3:2, high resolution. She must not resemble any real person.
+
+LAYOUT: one clean image, plain light warm grey background, soft even daylight. Top row, three head-and-shoulders portraits of the same girl: straight front view, three-quarter view, full side profile. Bottom row, three full-body standing views from head to shoes: front, three-quarter, back. All feet fully visible, nothing cropped, clear space between the views.
+
+THE GIRL: Israeli, 6 years old, 115 cm, normal healthy child build. Big voluminous dark brown curls down to her shoulders, a few loose curls on the forehead. Light olive skin with natural texture, round cheeks, large dark brown eyes, small nose. A gap where one upper front tooth is missing.
+
+CLOTHES: everyday home clothes: a mustard yellow cotton pinafore dress down to the knees over a white short-sleeved T-shirt, dark blue leggings, white socks, red canvas shoes. No jewellery.
+
+EXPRESSION: calm and curious, lips closed, in every view except the three-quarter portrait, where she laughs and the gap in her teeth is visible.
+
+LOOK: real photograph, 85mm lens, everything in focus, natural colours. Exactly the same face, curls, clothes and body in every view. Five fingers on each hand. No text, no labels, no logos, no props, no other people.
+
+
+==============================
+4. הכלב
+==============================
+
+Create a photorealistic reference sheet of one dog, landscape 3:2, high resolution.
+
+LAYOUT: one clean image, plain light warm grey background, soft even daylight. Top row, three large head portraits of the same dog: straight front view, three-quarter view, full side profile. Bottom row, four full-body views: standing from the side, standing from the front, sitting, and standing from behind. All four paws and the whole tail visible, nothing cropped, clear space between the views.
+
+THE DOG: friendly mixed-breed rescue dog, medium size, about 45 cm at the shoulder and 16 kg. Shaggy, slightly messy coat in a light sand colour, with a white patch on the chest and white front paws. The left ear stands up, the right ear folds down. Warm brown eyes, black nose, scruffy eyebrows and beard, bushy tail curved upwards.
+
+ACCESSORY: simple plain red fabric collar, no tag, no text.
+
+EXPRESSION: happy and attentive. Mouth slightly open in the three-quarter portrait, closed in the other views.
+
+LOOK: real photograph, 85mm lens, everything in focus, natural fur detail. Exactly the same dog, coat, markings and ears in every view. Four legs, correct anatomy. No text, no labels, no people, no other animals.

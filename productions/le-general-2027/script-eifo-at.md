@@ -37,3 +37,4 @@ Stress: אֵיפֹה (EY-fo, start) · אַתְּ · בַּדֶּרֶךְ (ba-DE
 - Husband, 39: shaved head, short black beard, round glasses, olive green T-shirt.
 - Girl, 6: big dark brown curls, gap in the front teeth, mustard yellow dress over a white T-shirt.
 - Dog: medium shaggy sand-coloured mixed breed, one ear up, red collar.
+- 29.12: he preferred ChatGPT for the cast: eifo-at/character-prompts.txt (4 sheets). Script and cast approved ("הכל בסדר"). No Kolbo credits spent.
