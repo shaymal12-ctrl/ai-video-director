@@ -59,3 +59,5 @@ Clip C v1 result (clips/C_v1.mp4, 300 cr): cuts 1.17 and 4.38 s. Shot 1 lid gag 
 USER 29.12 (voice call, unverified): clips load slowly. Send previews as light copies (crf 27, faststart, about 0.5 MB).
 USER 29.12: "תיקון יחד עם קטע 4". Clip D v1: Seedance 2.6 720p 9 s, 450 cr, gen 6b33bbaf4d6c07fb6a5de871.
 USER 29.12: "מונטאג מהיר" = fast cutting. squirrel_cut.sh builds it from the good shots (montage_v1.mp4, 11.0 s incl. 0.8 s logo card, 7 shots).
+Clip D v1 result (clips/D_v1.mp4, 450 cr): cuts 3.00 and 6.25 s, all three shots GOOD. In shot 2 the latch flap flips up twice (3.0-3.65 s): use it from 3.72 s. Mouth moves on "An AppSec engineer. Smiling." (fine). Official black logo laid flat on the table front (D1_logo.mp4, crop 1.21x).
+montage_v2.mp4 = 18.6 s with everything up to the bear. Story limit 25.56 s, so clip F is 6 s (300 cr, not 250). Spent so far: 300+200+300+450 = 1,250.
