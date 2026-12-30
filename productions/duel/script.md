@@ -141,3 +141,5 @@ draw_v1.mp4 (gen 6b3510498c3d384e1c8ece92, 200 cr, total ~1,233). Bullets good. 
 30.12: he rejected all three hand-on-gun sounds. New idea set (hand_options2.mp4): 1 revolver hammer cocked, 2 deep low hit, 3 spur jingle, 4 short rising air that stops at the draw. Waiting for a number.
 
 30.12 ("נלך על הרעיון של הקליק"): hand moment = option 1, revolver hammer click. duel_v2.mp4, 8.9 s. Next: approval of draw + bullets, then write the last clip (hit + ending).
+
+30.12 ("תאריך לי טיפה את הקטע שהכדורים עפים... כי זה בונה טיפה יותר את המתח"): the crossing runs at half speed (0.9 s to 1.8 s) with in-between frames, sound stretched with it. duel_v3.mp4, 9.8 s, free (join_draw.py).

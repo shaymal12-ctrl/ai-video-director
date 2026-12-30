@@ -5,7 +5,7 @@ def fr(f):
     return np.frombuffer(r,np.uint8).reshape(-1,H,W,3)
 def rd(f,ss=0,t=99):
     return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-ss',str(ss),'-t',str(t),'-i',f,'-ac','1','-ar','48000','-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).copy()
-d=fr('draw_v1.mp4')
+d=fr('draw_v1.mp4'); b2=fr('bul2x.mp4'); print(len(b2))
 def level(im,cx,cy,ang,w):
     p=600; b=cv2.copyMakeBorder(im,p,p,p,p,cv2.BORDER_REFLECT_101); s=W/w
     M=cv2.getRotationMatrix2D((cx+p,cy+p),ang,s); M[0,2]+=W/2-cx-p; M[1,2]+=H/2-cy-p
@@ -14,7 +14,7 @@ def level(im,cx,cy,ang,w):
     n=np.random.default_rng().normal(0,3,(H,W,1)); return np.clip(o+n,0,255).astype(np.uint8)
 def grey(im):
     h=cv2.cvtColor(im,cv2.COLOR_BGR2HSV).astype(np.float32); m=np.clip(1-abs(h[...,0]-103)/22,0,1); h[...,1]*=1-.72*np.clip(m*2,0,1); return cv2.cvtColor(h.astype(np.uint8),cv2.COLOR_HSV2BGR)
-seq=[d[i] for i in range(3,12)]+[level(d[i],545,265,-32,330) for i in range(20,28)]+[d[i] for i in range(33,42)]+[level(d[i],180,300,22,330) for i in range(42,49)]+[grey(d[i]) for i in range(51,97)]
+seq=[d[i] for i in range(3,12)]+[level(d[i],545,265,-32,330) for i in range(20,28)]+[d[i] for i in range(33,42)]+[level(d[i],180,300,22,330) for i in range(42,49)]+[grey(d[i]) for i in range(51,61)]+[grey(x) for x in b2[20:64]]+[grey(d[i]) for i in range(83,97)]
 op=fr('base15.mp4')
 allf=list(op)+seq
 p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s','720x1280','-r','24','-i','-','-c:v','libx264','-crf','14','-pix_fmt','yuv420p','-an','join_v.mp4'],stdin=subprocess.PIPE)
@@ -33,7 +33,7 @@ g=sfx('sfx/shot.mp3',-1.5,1.4,.3)
 put(rd('draw_v1.mp4',.125,.36),T,8)
 put(g[:int((B-S1)*sr)],S1,0,.25); put(rd('draw_v1.mp4',.875,.6),S1,2,.2)
 put(g[:int((B-S2+.1)*sr)],S2,-2,.15); put(rd('draw_v1.mp4',1.75,.37),S2,0,.1)
-put(rd('draw_v1.mp4',2.125,1.9),B,8)
+put(rd('bul_long.wav'),B,8)
 w=wave.open('join.wav','wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(sr);w.writeframes((np.clip(np.tanh(o*1.0),-1,1)*.8*32767).astype(np.int16).tobytes());w.close()
-subprocess.run(['ffmpeg','-v','error','-y','-i','join_v.mp4','-i','join.wav','-c:v','libx264','-crf','23','-pix_fmt','yuv420p','-c:a','aac','-b:a','128k','-ac','2','-movflags','+faststart','duel_v1.mp4'],check=True)
+subprocess.run(['ffmpeg','-v','error','-y','-i','join_v.mp4','-i','join.wav','-c:v','libx264','-crf','23','-pix_fmt','yuv420p','-c:a','aac','-b:a','128k','-ac','2','-af','volume=3.5dB,alimiter=limit=0.75:level=0','-movflags','+faststart','duel_v3.mp4'],check=True)
 print(len(op),len(allf),T,S1,S2,B)
