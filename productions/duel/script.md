@@ -1,4 +1,4 @@
-# הכדור (Wild West duel, VisionGen) - v3 30.12.2026, waiting for his OK on the story
+# הכדור (Wild West duel, VisionGen) - v3 30.12.2026, STORY APPROVED 30.12, ending A (the star)
 User 30.12: "סרטון אקשן מפוצץ", special effects, bullets fly, the camera follows the bullet, slow motion and back to real speed. Approved before: the coat/gun hook, old man wins, 9:16. He denied the Kolbo calls (project, price, balance): nothing generated, no credits spent. Do not call Kolbo until he says so.
 15 s, realistic, no dialogue. Hit = dust, no blood. Only the lead bullet flies, never the brass case.
 | s | speed | shot |
@@ -12,7 +12,9 @@ User 30.12: "סרטון אקשן מפוצץ", special effects, bullets fly, the 
 | 8.5-10 | real | tracking from the side: both move and fire, wood splinters, dust |
 | 10-12 | slow | camera behind the last bullet, through hanging drops and glass, toward the young man; his eyes open wide |
 | 12-13 | snap to real | hit in the chest: dust, hat flies, he falls back through a wooden rail |
-| 13-15 | real, calm | low push-in: old man in falling dust, smoke from the barrel, hole in the hat brim, gun back in the holster |
+| 13-14.3 | real, calm | low push-in: old man in falling dust, smoke from the barrel, hole in the hat brim, gun back in the holster |
+| 14.3-15.6 | real, calm | from above, slow push-in on the fallen young man: dust settles, wind opens his vest, a sheriff star shines on his shirt |
+| 15.6-17 | real, calm | the old man walks past a post with a poster: WANTED, his own face. He tears it off and walks on into the dust |
 Make the bullet part (5-7.5, 10-12) first as a test. Estimate 750 cr for 15 s + sheets; more action = more retakes.
 
 ## Faces (user 30.12: "really realistic, with wrinkles, not plastic, not AI")
@@ -29,3 +31,6 @@ No chaps in the duel (riding gear). Photo archives (Commons, Library of Congress
 A (recommended) The star: dust settles on the fallen young man, his vest falls open: a sheriff star. The old man passes a wanted poster with his own face, pulls it down and walks on. The winner is the outlaw. About 17 s.
 B The next one: the old man holsters; behind him a coat is pulled back from another revolver, same shot as the opening: an old woman. Loop.
 C The bell: the bullet that missed hits the church bell, comes back and takes his hat off.
+
+Plants: the poster hangs on a post from the first shot, out of focus, unreadable. The star stays fully covered by the vest until 14.3. The bullet hits the other side of the chest. WANTED text and face: poster made from the old man's sheet, text in post. 17 s, about 850 cr.
+Next: casting (about 13 cr), waiting for his go.
