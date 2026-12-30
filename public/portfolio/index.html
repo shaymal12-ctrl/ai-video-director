@@ -286,6 +286,8 @@ dialog[open]::backdrop{animation:fade .3s ease}
 @keyframes nudge{0%,100%{transform:translateY(6px)}50%{transform:translateY(-6px)}}
 .toast{position:absolute;left:50%;top:76px;z-index:3;transform:translate(-50%,-8px);padding:10px 18px;border-radius:999px;background:#fff;color:#0b0b0b;font:700 15px Heebo,sans-serif;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
 .toast.on{opacity:1;transform:translate(-50%,0)}
+.mag{translate:var(--mx,0px) var(--my,0px);transition-property:translate,transform,box-shadow,opacity,background,color;transition-duration:.45s,.18s,.25s,.3s,.2s,.2s;transition-timing-function:cubic-bezier(.2,.8,.2,1.15),ease,ease,ease,ease,ease}
+.mag.pull{transition-duration:.15s,.18s,.25s,.3s,.2s,.2s}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
@@ -554,6 +556,20 @@ const dv=document.getElementById('dv'),dt=document.getElementById('dt'),dd=docum
 dv.addEventListener('loadstart',()=>{if(!dv.getAttribute('src'))return;if(dv.animate)dv.animate([{opacity:0,transform:({up:'translateY(70px)',down:'translateY(-70px)'})[document.getElementById('dlg').dataset.dir]||'scale(1.05)'},{opacity:1,transform:'none'}],{duration:450,easing:'cubic-bezier(.2,.7,.2,1)'});[dt,dd].forEach((el,i)=>el.animate&&el.animate([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:380,delay:i*60,easing:'ease-out',fill:'backwards'}))});
 }
 }
+</script>
+<script>
+/* magnetic buttons: pointer pulls CTAs toward it (desktop mouse only) */
+(()=>{if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+const els=[...document.querySelectorAll('.btn,nav a.ig,.fab')];els.forEach(e=>e.classList.add('mag'));
+let x=-1e4,y=-1e4,raf=0;
+const tick=()=>{raf=0;for(const e of els){const r=e.getBoundingClientRect();if(!r.width){continue}
+ const cx=r.left+r.width/2,cy=r.top+r.height/2,dx=x-cx,dy=y-cy,R=Math.max(r.width,r.height)/2+70,d=Math.hypot(dx,dy);
+ if(d<R&&!e.disabled){const k=.32*(1-d/R*.35),m=14;e.style.setProperty('--mx',Math.max(-m,Math.min(m,dx*k))+'px');e.style.setProperty('--my',Math.max(-m,Math.min(m,dy*k))+'px');e.classList.add('pull')}
+ else if(e.classList.contains('pull')){e.classList.remove('pull');e.style.setProperty('--mx','0px');e.style.setProperty('--my','0px')}}};
+addEventListener('pointermove',ev=>{if(ev.pointerType!=='mouse')return;x=ev.clientX;y=ev.clientY;raf||(raf=requestAnimationFrame(tick))},{passive:true});
+document.addEventListener('pointerleave',()=>{x=y=-1e4;raf||(raf=requestAnimationFrame(tick))});
+addEventListener('scroll',()=>{raf||(raf=requestAnimationFrame(tick))},{passive:true});
+})();
 </script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
 <script defer src="/_vercel/insights/script.js"></script>
