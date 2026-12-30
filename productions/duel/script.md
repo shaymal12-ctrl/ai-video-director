@@ -19,3 +19,13 @@ Make the bullet part (5-7.5, 10-12) first as a test. Estimate 750 cr for 15 s + 
 - Ask for: slightly asymmetrical face, deep sun wrinkles, pores, sun spots, broken veins on the nose, chapped lips, uneven stubble, dust in the wrinkles, sweat, dirty nails, worn cloth with sweat marks. The young one too: sunburnt nose, small scar, patchy stubble; not a model.
 - One hard noon sun, shadow of the hat brim on the face. Fine film grain. No beauty light, no smooth skin.
 - Route: casting photos with Higgsfield Soul V2 (about 2 cr each, 3 options per man), he picks; then the sheet with an editing model from the chosen photo; hard-angles test before the video. Check skin at full zoom and at phone size; check it again after the upscale.
+
+## Wardrobe (user 30.12: hat, gun belt, all the accessories of a cowboy)
+Both: wide felt hat, neckerchief, vest, heavy trousers, boots with a high heel, spurs, wide leather belt with cartridge loops, holster worn HIGH on the hip (the low tied-down holster is mostly later Hollywood), single-action revolver.
+Old: sweat-stained tan hat, faded brown duster, grey vest with a watch chain, faded red neckerchief. Young: black hat, black vest, once-white shirt, dark blue neckerchief, leather cuffs.
+No chaps in the duel (riding gear). Photo archives (Commons, Library of Congress) are blocked here and he stopped the environment call: do not repeat it.
+
+## New ending twist asked for 30.12 (options sent, waiting for his choice)
+A (recommended) The star: dust settles on the fallen young man, his vest falls open: a sheriff star. The old man passes a wanted poster with his own face, pulls it down and walks on. The winner is the outlaw. About 17 s.
+B The next one: the old man holsters; behind him a coat is pulled back from another revolver, same shot as the opening: an old woman. Loop.
+C The bell: the bullet that missed hits the church bell, comes back and takes his hat off.
