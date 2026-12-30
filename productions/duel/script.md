@@ -88,3 +88,10 @@ Proposed order: f2 wide, f1 hip, f3 face, young man's eyes, bell, draw.
 
 He approved the composition 30.12 ("מתחבר תכתוב"). Opening written: prompt_opening.txt, 5 s, 250 cr, waiting for "תריץ".
 Honest video budget: opening 250 + bullet v2 200 + barrel v1 200 (spent) + second half about 8 s 400 = about 1,050 cr, not 850.
+
+## v4 (30.12): he cut the barrel burst ("does not look related"). Clip bullet_v1 is not used.
+Proposed simpler fight, one shot each (waiting for his OK):
+- 0-5 opening (prompt_opening.txt), 250 cr
+- 5-9 fire + bullets pass in slow motion, 200 cr. Last second: the young man's bullet goes through the OLD MAN'S HAT BRIM (that is the hole), he does not blink; cut to our bullet flying at the young man, his eyes open.
+- 9-15 real speed: hit in the chest, dust, hat flies, falls back through the hitching rail; old man in smoke; star; poster, 300 cr
+Removed: barrel, window, second exchange of fire. About 15 s, 750 cr still to pay + 200 already spent.
