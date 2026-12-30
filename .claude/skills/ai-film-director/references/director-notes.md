@@ -141,3 +141,4 @@ not have to repeat them. Add new ones the same day, with the film and date.
 - ElevenLabs music allows only 2 requests at once (speech and SFX allow 3): run them in pairs.
 - 30.12 (duel): an orbit around flying bullets works in one Seedance clip when the arc is about 130 degrees on ONE side of the line, with a different landmark at each end (old man, young man) and a side-view still as the exact middle of the shot.
 - 30.12 (user): when he picks a song, it runs under the WHOLE film from the first second to the last, with the volume riding up and down; not only on one part. Choose the start point so the sung lines land on their pictures.
+- 30.12 (user): the film ends exactly with the picture: no black seconds under the last note. Slow motion is made in ONE interpolation pass with an eased speed curve (end speed = 1/8 so every step is equal); joining two speeds shows as a jump. Measure frame-to-frame difference before sending.
