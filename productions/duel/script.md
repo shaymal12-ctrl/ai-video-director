@@ -143,3 +143,5 @@ draw_v1.mp4 (gen 6b3510498c3d384e1c8ece92, 200 cr, total ~1,233). Bullets good. 
 30.12 ("נלך על הרעיון של הקליק"): hand moment = option 1, revolver hammer click. duel_v2.mp4, 8.9 s. Next: approval of draw + bullets, then write the last clip (hit + ending).
 
 30.12 ("תאריך לי טיפה את הקטע שהכדורים עפים... כי זה בונה טיפה יותר את המתח"): the crossing runs at half speed (0.9 s to 1.8 s) with in-between frames, sound stretched with it. duel_v3.mp4, 9.8 s, free (join_draw.py).
+
+30.12 ("סבבה. תמשיך לקטע הבא."): duel_v3 accepted. Last part written as two clips of 4 s, 3 shots each: prompt_hit.txt (hat, hit, fall) and prompt_ending.txt (holster, star, poster). 200 + 200 = 400 cr, 100 over the earlier ~300 estimate (six shots do not fit in one 6 s clip). NOT run, waiting for "תריץ".
