@@ -55,3 +55,6 @@ Old gun: worn 1870s single-action, walnut grip, scratched steel. Young gun: same
 ## Extra sheets done (30.12, his "כן, תריץ"): 52 cr exactly; duel images total about 99 cr
 exports/duel/sheets: gun_old (gen 6b34f0445822fac5afeca922), gun_young (6b34f0458ae4c75a1dd3346f), props (6b34f075098298cf2f46b520), poster (6b34f0735822fac5afecab4f), loc_1 (6b34f0aa098298cf2f46b7e7), loc_2 (6b34f0aa1613175145b16bd0). Text SHERIFF, WANTED, REWARD $1000 correct.
 Location notes: loc_1 church + hill, has a modern steel drum; loc_2 mesas + bell frame, stronger, the barrel looks like metal, porch steps in front. My pick loc_2, then one clean-up edit (wooden rain barrel, no steps, poster post on the left, rail beside the young man) about 11 cr. In the poster picture only the poster counts, not that street.
+
+Location FINAL candidate (his "2 תתקן"): gen 6b34f130098298cf2f46bd22, 11.5 cr, exports/duel/sheets/loc_final.img. Oak barrel full of water, rail, poster post, bell in the middle. Images total about 110.7 cr. In the first shot the poster must stay out of focus or it gives the ending away.
+Next, waiting for his go: TEST clip, script 5-8.5 as one 4 s Seedance 2.6 720p clip, about 200 cr (part of the 850, used in the film if good).
