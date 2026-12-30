@@ -169,3 +169,5 @@ He asked for the camera moving around the bullets: gen 6b351f043a8879d69a14c8dd,
 
 30.12: he likes the orbit; asked that after it the bullets keep flying straight, parallel, for about 0.5 s. orbit_fly.py: camera eases to a stop, then 14 frames where the silver bullet flies away to the young man and the dark one flies past the camera (street behind rebuilt from the clip's own frames), short second whoosh. duel_v7.mp4, 17.6 s (19.2 s with music). Free.
 He asked for one more music option from Suno, classic American western, with a singer: song.md, 15 credits, asked.
+
+30.12: Suno song approved and made (suno-v6.1, gen 6b3522d68c3d384e1c8fa903, 15 cr, two takes: suno1, suno2). song_mix.py -> duel_v8_song1/2.mp4, 20.6 s: song enters on the hole in the hat (11.04), "One shot rang out, and the dust came down" over the fall, "There's a price on my head" on the WANTED poster (16.55), then the song's own last chord. Last walk slowed x2. Total ~1,972 cr. Waiting: song 1 / song 2 / instrumental 1-3.
