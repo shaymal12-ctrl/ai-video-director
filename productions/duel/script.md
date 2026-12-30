@@ -40,3 +40,6 @@ Kolbo project 6b34de398ae4c75a1dd27485, image session 6b34e4b49c56bf6eee8004aa, 
 
 Round 1 REJECTED by him 30.12 ("not good"). He wants the old man in the manner of the classic silent western gunslinger (he named a famous actor, "not exactly him, the style").
 Round 2 plan: the archetype only, an original face: tall, lean, upright, narrow squint, dry stillness, few expressions. Never the actor's name in a prompt, no lookalike, no poncho + cigarillo costume. Own marks: grey moustache and stubble, dark eyes, scar on the cheekbone, crooked nose. Cast in FULL cowboy clothes in the street at noon, not in a T-shirt on a wall. 6 images about 12.6 cr, waiting for his go.
+
+Round 2 (30.12, he said "none of the young ones", so both roles were redone): 6 images, about 12.6 cr (6 x 2.1, not confirmed by a receipt: the call was interrupted but finished in Kolbo). Files exports/duel/casting2/old_4..6.png, young_4..6.png, same session. He then asked that the young one be like a character from the westerns too: archetype only (the cocky black-hat fast gun).
+My pick: old 4 (lean, still, moustache, stained hat), young 6 (dark stare, thin moustache). To fix in the sheets: revolvers and holsters are wrong in all, old_4 chain runs into the gun, telephone poles, a tyre in young_5, modern poster. Waiting for his choice.
