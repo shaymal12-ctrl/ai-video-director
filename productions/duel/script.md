@@ -150,3 +150,5 @@ draw_v1.mp4 (gen 6b3510498c3d384e1c8ece92, 200 cr, total ~1,233). Bullets good. 
 
 30.12: cuts he allowed: coat 0.9 to 0.7, wide street 0.7 to 0.5, young face only a touch (1.17 to 1.08). Opening 5.2 s.
 hit_v1.mp4 (gen 6b3516bb0c4ad70eda5d1ef1, 200 cr, total ~1,433). Fall through the rail and hit: good. Hat shot was weak: the bullet rolled slowly on the brim like a ball and the old man closed his eyes. Fixed for free (hat_fast.py): bullet passes in 0.3 s with motion blur, his open eyes kept through the pass, then the hole and the sun dot. duel_v4.mp4, 12.1 s. The hat shot is no longer slow motion: told him, a slow-motion retake would cost 200. Next: approval, then the ending clip (200).
+
+30.12: he rejected the hat shot (bullet rolls on the hat). His direction: the bullet must fly straight INTO the hat, a little above the decorative band, high enough not to hit the head. New plan: exact profile view, in at the front of the crown and out at the back (prompt_hat_ending.txt, hat + ending, 6 s, 300 cr). First one still image of that moment to approve (about 12.5 cr). NOT run.
