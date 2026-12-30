@@ -70,3 +70,14 @@ Bullet clip v2 plan (sent in chat, waiting for "תריץ", 200 cr), 4 s:
 - S2 1-3, macro side tracking, extreme slow: A tears out of the smoke left to right, spinning, smoke rings; 1.6 clear shock cone bends the houses, dust parts; 2.2 B comes from the right, they pass a finger apart, cones shake each other.
 - S3 3-4, 35 mm, camera swings in front of A: nose grows, old man far behind in smoke; it passes the lens and darkens the frame. Cut to the kept barrel burst (v1 from 2.35).
 No poster in this clip: use a street reference without the post (loc_2 original) or crop.
+
+## Composition rethink (30.12): "the composition and the background do not connect for me", he asked for inspiration from a famous duel
+Taken as craft only, no copied shot, music, costume or place:
+- Leone: jump between a very wide frame with tiny men and huge faces, nothing in between; long silence; cuts get faster and closer until the shot.
+- Raimi (The Quick and the Dead): clock strike as the signal, tilted angles, fast cutaways to the eyes.
+Our faults: every shot from the same place, the two men never read together, no depth layers, empty middle.
+New key frames to test as STILLS before any more video (3 x about 11.5 = 35 cr), waiting for his go:
+1 low behind the old man's hip: hand and gun huge in front, young man small between coat and arm, bell between them.
+2 very wide, high: two small men, long empty street, desert.
+3 tilted close-up: old man's eyes under the brim, the street and the young man soft behind the edge of the hat.
+Bullet clip v2 is on hold until the frames are approved.
