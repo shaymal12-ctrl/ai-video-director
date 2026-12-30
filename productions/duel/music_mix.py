@@ -9,6 +9,7 @@ def rms(x): return np.sqrt(np.mean(x**2))
 def env(n,p): return np.interp(np.arange(n)/sr,[q[0] for q in p],[q[1] for q in p])[:,None]
 V={'A':('tA2',.6,'eA',0),'B':('tB2',5.5,'eB',0),'C':('tC2',1.4,'eC',0)}
 for k,(t,ts,e,es) in V.items():
+    if len(sys.argv)>4 and k not in sys.argv[4]: continue
     o=np.zeros((int((D+TAIL)*sr),2)); o[:min(len(a),len(o))]+=a[:len(o)]
     m0=1.75; L=S1-m0
     x=rd(f'mus/{t}.mp3',ts)[:int(L*sr)]; x*=.055/rms(x); x*=env(len(x),[(0,0),(.9,.7),(L-.05,1.25),(L,0)]); n=int(m0*sr); o[n:n+len(x)]+=x

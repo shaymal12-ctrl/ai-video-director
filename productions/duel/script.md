@@ -166,3 +166,6 @@ He asked for the camera moving around the bullets: gen 6b351f043a8879d69a14c8dd,
 30.12: he approved the hat and ending clip ("יצא מעולה"). Western music, 3 original versions (ElevenLabs music, max 2 concurrent requests there): A whistle + twangy guitar, B trumpet + strings, C harmonica + Spanish guitar. Quiet stand-off part from 1.75 s to the first shot, no music while the bullets fly, full theme from the hit to the end with a 1.6 s fade. music_mix.py.
 
 30.12: orbit_v1.mp4 (gen 6b351f043a8879d69a14c8dd, 200 cr): excellent. Retimed to 3.0 s (faster at the ends, slow at the crossing; orbit_retime.py), blue bullet turned grey, sound 4 re-timed to the crossing (orbit_sound.py), joined in join_v6.py -> duel_v6.mp4 16.9 s; with music 18.5 s: duel_v6_music1/2/3.mp4. Total ~1,957 cr. Waiting for the music choice.
+
+30.12: he likes the orbit; asked that after it the bullets keep flying straight, parallel, for about 0.5 s. orbit_fly.py: camera eases to a stop, then 14 frames where the silver bullet flies away to the young man and the dark one flies past the camera (street behind rebuilt from the clip's own frames), short second whoosh. duel_v7.mp4, 17.6 s (19.2 s with music). Free.
+He asked for one more music option from Suno, classic American western, with a singer: song.md, 15 credits, asked.
