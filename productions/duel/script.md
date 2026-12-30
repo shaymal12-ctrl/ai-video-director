@@ -137,3 +137,5 @@ Next clip running on his "ובמקביל אתה יכול גם להתחיל לי�
 
 30.12: shutter sound = option 1 (deep wooden thud). Bell: two strikes, the second over the coat shot; heartbeat starts after them (2.15 s). Hand-on-gun sound: options sent (1 leather squeeze, 2 soft pat, 3 none), number 2 in the edit for now.
 draw_v1.mp4 (gen 6b3510498c3d384e1c8ece92, 200 cr, total ~1,233). Bullets good. Flaw: both men raise the gun and fire into the sky. Fixed for free in join_draw.py: cut from the draw to a levelled close-up of the gun firing. Second bullet was bright blue, turned to grey-blue lead. duel_v1.mp4 = opening + draw + bullets, 8.9 s. Waiting for approval.
+
+30.12: he rejected all three hand-on-gun sounds. New idea set (hand_options2.mp4): 1 revolver hammer cocked, 2 deep low hit, 3 spur jingle, 4 short rising air that stops at the draw. Waiting for a number.
