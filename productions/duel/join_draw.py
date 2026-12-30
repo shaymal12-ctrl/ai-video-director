@@ -27,7 +27,7 @@ def sfx(f,db,dur,th):
     x=rd(f);i=np.argmax(abs(x)>abs(x).max()*th);x=x[max(0,i-190):][:int(dur*sr)];return x/abs(x).max()*10**(db/20)
 put(sfx('sfx/bell_opt1.wav',-5,1.2,.2),.80,0,.6)
 put(sfx('sfx/shutA.mp3',-4,.45,.25),2.917)
-put(sfx('sfx/gripB.mp3',-13,.3,.06),5.30)
+put(sfx('sfx/hg1.mp3',-1.5,.45,.2),5.31)
 S1=T+10/24; S2=T+26/24; B=T+33/24
 g=sfx('sfx/shot.mp3',-1.5,1.4,.3)
 put(rd('draw_v1.mp4',.125,.36),T,8)
