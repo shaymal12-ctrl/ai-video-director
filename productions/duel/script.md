@@ -98,3 +98,5 @@ Removed: barrel, window, second exchange of fire. About 15 s, 750 cr still to pa
 
 Opening v1 (30.12, his "תריץ"): 250 cr, gen 6b350201c2f6239ed2d430b5, exports/duel/clips/opening_v1.mp4. Faces, skin, belt under the coat, hands (5 fingers), light, bell: very good. Missing: shot 2 (the wide) was not made, the model gave its time to shot 1. Coat starts slowly: opening_v1_tight.mp4 cuts the first 0.5 s (free). Young man blinks once. Draw shot is only about 0.4 s: the next clip must start with the gun coming out. First 2.5 s are very quiet: lift the wind/cloth in the mix.
 The wide can go in at the start of the next Seedance clip. Total about 610 cr. Waiting for his opinion.
+
+30.12 feedback on opening v1: the young man's face is too relaxed and he blinks. He likes the LOOK of the face. Wants him standing tense, eyes narrowing slowly, and one drop of sweat running from the temple down the cheek in the close-up. Written: prompt_young.txt, 4 s (tense medium, close-up with the drop, the missing wide), 200 cr. Waiting for "תריץ". It replaces the blinking shot; bullet clip goes back to 4 s, 200 cr.
