@@ -158,3 +158,7 @@ hit_v1.mp4 (gen 6b3516bb0c4ad70eda5d1ef1, 200 cr, total ~1,433). Fall through th
 30.12: his direction: image where the bullet almost hits and the hat is whole; in the video it hits, goes in, and only then the hole opens; then make the video. hat_before.png (gen 6b351bac8c3d384e1c8f4f35, 11.5 cr): exactly right. Hat + ending clip running: gen 6b351c82c2f6239ed2d56bd8, 6 s, 300 cr, total ~1,757. Refs order in the run: hat_before, street, old, young, props (star only), poster, gun_old.
 
 30.12: three free sound options for the bullets crossing (bullets_sound_options.mp4): 1 near silence, whistle, one heartbeat when they meet; 2 low slow echo of the opening bell, swelling backwards then one strike at the crossing (recommended); 3 one low cello note rising to the crossing. Waiting for a number.
+
+30.12 results: end_v1.mp4 (gen 6b351c82c2f6239ed2d56bd8, 300 cr): all four shots good; hat whole, bullet goes in, then the hole. Bullet does not come out of the back (accepted for now, told him). join_v5.py -> duel_v5.mp4 16.75 s, -16.3 LUFS: new hat shot (42 frames) + hit + fall + holster + star + poster.
+Bullets crossing sound: 1-3 rejected ("did not like any"), 4 chosen (deep cinematic pass-by whoosh, b1.mp3, peak on the crossing).
+He asked for the camera moving around the bullets: gen 6b351f043a8879d69a14c8dd, 4 s, 200 cr, running. Middle of the arc = side view cross_7.9; old man blurred at the start, young man at the end. Total with it ~1,957.

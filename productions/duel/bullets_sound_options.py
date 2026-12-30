@@ -17,9 +17,13 @@ low=rd(bell,'asetrate=44100*0.42,aresample=48000,lowpass=f=1500')
 rev=low[:int(1.25*sr)][::-1].copy()
 c=rd('sfx/cello.mp3','atempo=0.5'); c=c*np.interp(np.arange(len(c)),[0,.4*sr,2.8*sr],[.4,.7,1])
 air=rd('sfx/wind.mp3','lowpass=f=300',1.5,2.9)
-o1=clean.copy(); put(o1,air,0,-22); put(o1,w,0,-15); put(o1,h,1.15,-4)
-o2=clean.copy(); put(o2,rev,0,-9); put(o2,low,1.22,-4); put(o2,w,0,-20)
-o3=clean.copy(); put(o3,air,0,-24); put(o3,c,0,-6); put(o3,w,0,-20)
+b=rd('sfx/b1.mp3','asetrate=44100*0.8,aresample=48000,atempo=0.92'); q=rd('sfx/b3.mp3','atempo=0.85'); q=q/abs(q).max(); q=np.tanh(q*3)
+gt=rd('sfx/b2.mp3'); g2=rd('sfx/b2.mp3','asetrate=44100*0.749,aresample=48000')
+pk=lambda x:np.argmax(np.convolve(abs(x),np.ones(4800),'same'))/sr
+X=1.3
+o1=clean.copy(); put(o1,b,X-pk(b),-2); put(o1,q,X-pk(q),-20); put(o1,air,0,-20)
+o2=clean.copy(); put(o2,gt,.02,-7); put(o2,g2,X-.05,-3); put(o2,b,X-pk(b),-14); put(o2,air,0,-22)
+o3=clean.copy(); put(o3,q,X-pk(q),-5); put(o3,b,X-pk(b),-9); put(o3,air,0,-22)
 for i,o in enumerate((o1,o2,o3),1):
     cut(o); o=np.clip(o,-.85,.85)
     f=wave.open(f'slo{i}.wav','wb');f.setnchannels(1);f.setsampwidth(2);f.setframerate(sr);f.writeframes((o*32767).astype(np.int16).tobytes());f.close()
