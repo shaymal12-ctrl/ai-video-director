@@ -127,3 +127,5 @@ not have to repeat them. Add new ones the same day, with the film and date.
 - A door needs someone to open it. If the character's hands are full, start the shot with the door already open.
 - Discovery gag: the object must be completely hidden at the start ("nothing on the table; it is seen only after the lift").
 - A speaking shot gets its own clip: in a mixed clip the model may move the line to another shot.
+
+- 30.12 (duel): a bullet filmed from straight behind is a round disc, so the model drew a cannonball. Film a bullet from the side or three-quarter front so the nose shape is seen, give it its own reference sheet, and state its size against the frame. Also: a location picture with a poster in the foreground puts the poster in every shot; make a clean version of the street for shots where it must be hidden.

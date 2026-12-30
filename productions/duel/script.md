@@ -58,3 +58,8 @@ Location notes: loc_1 church + hill, has a modern steel drum; loc_2 mesas + bell
 
 Location FINAL candidate (his "2 תתקן"): gen 6b34f130098298cf2f46bd22, 11.5 cr, exports/duel/sheets/loc_final.img. Oak barrel full of water, rail, poster post, bell in the middle. Images total about 110.7 cr. In the first shot the poster must stay out of focus or it gives the ending away.
 Next, waiting for his go: TEST clip, script 5-8.5 as one 4 s Seedance 2.6 720p clip, about 200 cr (part of the 850, used in the film if good).
+
+## Bullet test v1 (30.12, his "תקפיד על פרומפט מפורט... ואז תריץ"): 200 cr
+gen 6b34f2868ae4c75a1dd352d9, exports/duel/clips/bullet_v1.mp4, prompt_bullet_test.txt. Sent with an honest report.
+KEEP 2.35-4.0: barrel burst, water, duck, look back: very good. REJECT 0-2.3: the bullet is a big grey ball, no air ripple, the second bullet never comes, the revolver sits wrongly on the fist, the poster is sharp (gives the ending away).
+Proposed fix: a bullet sheet (11 cr) + new 4 s clip of the bullet only, seen from the SIDE (200 cr). Waiting for his answer. Total so far about 311 cr.
