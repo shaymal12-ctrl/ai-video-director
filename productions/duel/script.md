@@ -1,18 +1,18 @@
-# היד הרועדת (Wild West duel, VisionGen) - draft 30.12.2026, waiting for his OK
-User: realistic duel, quick draws and gunshots, realistic characters, two cowboys.
-Idea: an old gunslinger's hand shakes over the holster; a young one smirks. Bell. The hand stops shaking. Two shots. Drops fall on the sand: water, not blood (his canteen). The young man's revolver is in the sand. The old one walks away, and the hand shakes again (closes the hook, loops).
-15 s, no dialogue, no blood. Original faces and town; no famous western, no known actor or music.
+# הכדור (Wild West duel, VisionGen) - v2 30.12.2026, waiting for his OK
+User: a real gunfight; see the bullets fly, a close-up of one bullet flying at a character in slow motion; one is hit and falls, one wins. (v1 "היד הרועדת", nobody hit, rejected: "לא כל כך מתאים".)
+15 s, realistic, no dialogue, hit = dust from the vest, hat flies, he falls; no blood. Original faces and town; no famous western, no known actor or music.
 | s | shot |
 |---|---|
-| 0.0-1.5 | ECU: his hand shakes over the holster |
-| 1.5-3.0 | low, from behind his leg: the young man far down the street, shutters close |
-| 3.0-4.5 | young man sees the hand, half a smile |
-| 4.5-6.0 | old man's eyes, sweat, no blink |
-| 6.0-7.0 | the church bell strikes |
-| 7.0-7.8 | ECU: the hand stops shaking |
-| 7.8-9.0 | side wide: both draw, two shots, two puffs of smoke |
-| 9.0-10.5 | silence; dark drops fall on the sand by his boots |
-| 10.5-12.0 | tilt up: a hole in his canteen, water. He is fine |
-| 12.0-13.2 | the young man looks at his empty hand; the revolver lies in the sand |
-| 13.2-15.0 | the old man walks away; the hand shakes again |
-Estimate: 750 cr for one 15 s take (Seedance 2.6, 720p) + about 40 for sheets. AI risks: the draw itself, gun hand, both guns consistent.
+| 0.0-1.2 | hook: a bullet spins toward the camera in slow motion |
+| 1.2-2.7 | cut to silence: long street, two men face to face, shutters close |
+| 2.7-4.0 | ECU old man's eyes |
+| 4.0-5.2 | ECU young man's eyes, sweat |
+| 5.2-6.2 | hands over the holsters; the bell strikes once |
+| 6.2-7.2 | side: both draw and fire |
+| 7.2-9.0 | slow motion: the bullet leaves the barrel through fire and smoke |
+| 9.0-10.4 | the two bullets pass each other, almost touching |
+| 10.4-11.6 | camera behind the bullet, flying at the young man; his eyes open wide |
+| 11.6-12.8 | real speed: hit in the chest, hat flies, he falls on his back |
+| 12.8-15.0 | the old man stands, smoke from the barrel, a hole in his hat brim; he holsters the gun |
+Bullet note: only the lead bullet flies, never the brass case. Clip A 0-7.2 without the hook (standoff), clip B bullets + hit + winner. Make clip B first (the hard part).
+Estimate: 750 cr (15 s Seedance 2.6 720p) + about 40 for sheets.
