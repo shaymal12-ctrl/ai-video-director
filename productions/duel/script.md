@@ -85,3 +85,6 @@ Bullet clip v2 is on hold until the frames are approved.
 Composition frames (30.12, his "תכין"): 37.5 cr (12.5 each, 2.5 over the quote), session 6b3500099c56bf6eee8021fd, exports/duel/frames/f1..f3.png (gens 6b35000abbe86de26be07c18, 6b35000ac2f6239ed2d41511, 6b35000a0c4ad70eda5c171a). Total about 360 cr.
 f1 strong, but the belt sits over the coat (must be under it, coat pulled back) and the light is softer than f2. f2 best colours and light: use it as the look for all. f3 wrinkles excellent; not tilted, needs a harder hat shadow and a narrower eye. Waiting for his opinion.
 Proposed order: f2 wide, f1 hip, f3 face, young man's eyes, bell, draw.
+
+He approved the composition 30.12 ("מתחבר תכתוב"). Opening written: prompt_opening.txt, 5 s, 250 cr, waiting for "תריץ".
+Honest video budget: opening 250 + bullet v2 200 + barrel v1 200 (spent) + second half about 8 s 400 = about 1,050 cr, not 850.
