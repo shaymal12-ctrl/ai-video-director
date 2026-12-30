@@ -175,3 +175,5 @@ He asked for one more music option from Suno, classic American western, with a s
 30.12: he wants the song from the first second to the last, volume riding with the action. song_full.py -> duel_v9_song1/2.mp4 (23.4 s, about -13.7 LUFS): "One shot rang out" over the bullets, "price on my head" on hat/hit, "So ride on, stranger, ride on alone" on the walk away; the walk is in slow motion (pic_v9). Free. Waiting: song 1 or 2, then 1080p.
 
 30.12: he saw a small jump in the ending and 1-2 s of black at the end; he likes BOTH songs and wants both. Cause: two slow-motion pieces skipped at 17.4 s. ending_smooth.py: one continuous slow-down (pic_v10). Song now ends on "So ride on, stranger" + last chord, 0.75 s fade, no black. duel_v10_song1/2.mp4, 20.4 s. Free.
+
+30.12: 1080p approved ("רק אחד מהם"): upscale gen 6b35271c8c3d384e1c8fdbeb, 42 cr, colours match, SSIM 0.98. Master: exports/duel/final/TheBullet_song1_1080p.mp4 (20.4 s, -13.8 LUFS, song 1). The same picture (clips/up_v10.mp4) can take song 2 for free. Total ~2,014 cr. Not published yet.
