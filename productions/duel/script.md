@@ -106,3 +106,5 @@ Correction 30.12: the close-up stays on the face and eyes; the drop is only a de
 Young retake running: gen 6b350827bbe86de26be0e01e, 200 cr (his "כן, תריץ").
 30.12, his request: the townspeople look down from the roofs/upper windows and then shut the windows (shutters closing were in the first story versions, I dropped them by mistake).
 Proposed: own clip, 4 s, 200 cr, use about 2.7 s: (a) from behind two men lying on a roof, the duel tiny below, they duck; (b) a woman at an upper window pulls both shutters shut; (c) from the street: shutters slam one after another down the street. Placed after the wide shot and before the old man's eyes. Film about 18 s. Waiting for his OK, prompt not written yet.
+
+Townspeople prompt written (prompt_town.txt), 4 s, 200 cr, waiting for "תריץ".
