@@ -43,3 +43,11 @@ Round 2 plan: the archetype only, an original face: tall, lean, upright, narrow 
 
 Round 2 (30.12, he said "none of the young ones", so both roles were redone): 6 images, about 12.6 cr (6 x 2.1, not confirmed by a receipt: the call was interrupted but finished in Kolbo). Files exports/duel/casting2/old_4..6.png, young_4..6.png, same session. He then asked that the young one be like a character from the westerns too: archetype only (the cocky black-hat fast gun).
 My pick: old 4 (lean, still, moustache, stained hat), young 6 (dark stare, thin moustache). To fix in the sheets: revolvers and holsters are wrong in all, old_4 chain runs into the gun, telephone poles, a tyre in young_5, modern poster. Waiting for his choice.
+
+## Sheets (30.12): his choice is OLD 4 and YOUNG 4
+nano-banana-3 edit 2K, 11 cr each, session 6b34eec49c56bf6eee800fe6. Files exports/duel/sheets/old_sheet.png (gen 6b34eec55822fac5afec9962), young_sheet.png (gen 6b34ef3c8ae4c75a1dd32945). Checked: faces kept, hands right, one belt, one gun on the right hip, period clothes, vest closed (hides the star). The young one reads about 38-40, told him. Waiting for his OK on both.
+Duel images so far: about 47 cr (12.6 + 12.6 + 22), over the first 40 estimate.
+
+## Extra sheets he asked for (30.12: guns separately, location, "add everything"), price sent, waiting for his go
+gun old 11, gun young 11, props in one sheet (sheriff star, hat with the hole, bell) 11, WANTED poster 11, location 2 options with Soul Location 8. Total about 52 cr.
+Old gun: worn 1870s single-action, walnut grip, scratched steel. Young gun: same period, blued dark steel, black grip, cleaner. Poster text: WANTED + face only, checked letter by letter.
