@@ -100,3 +100,5 @@ Opening v1 (30.12, his "תריץ"): 250 cr, gen 6b350201c2f6239ed2d430b5, export
 The wide can go in at the start of the next Seedance clip. Total about 610 cr. Waiting for his opinion.
 
 30.12 feedback on opening v1: the young man's face is too relaxed and he blinks. He likes the LOOK of the face. Wants him standing tense, eyes narrowing slowly, and one drop of sweat running from the temple down the cheek in the close-up. Written: prompt_young.txt, 4 s (tense medium, close-up with the drop, the missing wide), 200 cr. Waiting for "תריץ". It replaces the blinking shot; bullet clip goes back to 4 s, 200 cr.
+
+Correction 30.12: the close-up stays on the face and eyes; the drop is only a detail seen at the side, not the subject. prompt_young.txt updated, waiting for "תריץ".
