@@ -177,3 +177,5 @@ He asked for one more music option from Suno, classic American western, with a s
 30.12: he saw a small jump in the ending and 1-2 s of black at the end; he likes BOTH songs and wants both. Cause: two slow-motion pieces skipped at 17.4 s. ending_smooth.py: one continuous slow-down (pic_v10). Song now ends on "So ride on, stranger" + last chord, 0.75 s fade, no black. duel_v10_song1/2.mp4, 20.4 s. Free.
 
 30.12: 1080p approved ("רק אחד מהם"): upscale gen 6b35271c8c3d384e1c8fdbeb, 42 cr, colours match, SSIM 0.98. Master: exports/duel/final/TheBullet_song1_1080p.mp4 (20.4 s, -13.8 LUFS, song 1). The same picture (clips/up_v10.mp4) can take song 2 for free. Total ~2,014 cr. Not published yet.
+
+30.12 USER: "תזמין את זה להיום בערב". Scheduled on Instagram visiongen.ai: reel, 30.12.2026 20:00 IST, post 6b3529330c4ad70eda5df576, song 1, cover = bullet in front of the hat (frame 259), share_to_feed, is_ai_generated. Video media 6b3529279c56bf6eee804600, cover 6b35292a9c56bf6eee804601.
