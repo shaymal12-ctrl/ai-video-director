@@ -83,3 +83,4 @@ USER 29.12: approved the upscale. Done, 59 cr (total 1,949.5). FINAL = exports/p
 Lesson: an upscaler garbles letters under ~12 px: print small labels after the upscale.
 Instagram: media 6b33d8749c56bf6eee7f61ae, cover 1798559675905-cover_squirrel.jpg uploaded. Contest rule: #PenteraBigGameAd #PenteraApps + tag Pentera + say it is a contest entry. NOT posted yet, waiting for his OK on caption and time.
 POSTED 29.12 18:02 IST with his OK (English, now, no Pentera tag): https://www.instagram.com/reel/DhidWulhqce/ (post 6b33d9505a83cd8137135946). AdArena submission by the user still open.
+SUBMITTED on AdArena by the user (told us 30.12.2026): all 3 Pentera films are in.
