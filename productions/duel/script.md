@@ -132,3 +132,5 @@ opening_v4_fast.mp4, 6.2 s, no bell: coat 1.3, wide 0.7, roof 0.9, woman 0.8, ol
 
 30.12: bell sound = option 1. Bell shot 0.6 s; a heartbeat starts after the bell ends (0.9) and runs under the whole opening, faster and louder, until the hand hits the grip. opening_v11.mp4, 5.6 s, free (edit_opening_fast.sh, heartbeat.py, add_bell.sh).
 Next clip running on his "ובמקביל אתה יכול גם להתחיל לייצר את הוידאו הבא": gen 6b3510498c3d384e1c8ece92, 4 s, 200 cr. Three shots: old man draws and fires (0-0.8), young man draws half a moment later and fires (0.8-1.5), extreme slow motion side macro of the two spinning bullets passing a finger apart, end on the nose of the old man's bullet (1.5-4). Old man fires to the right, young man to the left. The prompt text is in Kolbo. The bullet through the hat brim moves to the last clip.
+
+30.12: shutter sound must be one short sharp hit (was a creak, a slam and two distant slams): now one clack exactly when the shutters snap fully shut. Heartbeat slower and softer: one beat every 1.15 s, steady, no acceleration, none next to the slam. opening_v13.mp4, 5.6 s, free.
