@@ -140,3 +140,4 @@ not have to repeat them. Add new ones the same day, with the film and date.
 - 30.12 (duel, user): the reference image of an impact must show the moment BEFORE it, with the object still whole; the damage is written in the video prompt in order: whole, touch, goes in, only then the hole.
 - ElevenLabs music allows only 2 requests at once (speech and SFX allow 3): run them in pairs.
 - 30.12 (duel): an orbit around flying bullets works in one Seedance clip when the arc is about 130 degrees on ONE side of the line, with a different landmark at each end (old man, young man) and a side-view still as the exact middle of the shot.
+- 30.12 (user): when he picks a song, it runs under the WHOLE film from the first second to the last, with the volume riding up and down; not only on one part. Choose the start point so the sung lines land on their pictures.
