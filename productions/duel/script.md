@@ -129,3 +129,6 @@ opening_v4_fast.mp4, 6.2 s, no bell: coat 1.3, wide 0.7, roof 0.9, woman 0.8, ol
 30.12: the bell sound does not fit the bell. Three options sent (bell_options.mp4; sfx/bell_opt1..3.wav): 1 single heavy rough strike, 2 two rusty clangs, 3 the video model's own sound, lower and softer. Waiting for his number.
 
 30.12 ("כן, תקצר את כל מה שאמרת"): coat 1.3 to 0.9, woman 1.2 to 0.8; faces kept. opening_v10.mp4, 5.9 s, free, bell option 1 for now. Waiting for the bell number and approval of the opening.
+
+30.12: bell sound = option 1. Bell shot 0.6 s; a heartbeat starts after the bell ends (0.9) and runs under the whole opening, faster and louder, until the hand hits the grip. opening_v11.mp4, 5.6 s, free (edit_opening_fast.sh, heartbeat.py, add_bell.sh).
+Next clip running on his "ובמקביל אתה יכול גם להתחיל לייצר את הוידאו הבא": gen 6b3510498c3d384e1c8ece92, 4 s, 200 cr. Three shots: old man draws and fires (0-0.8), young man draws half a moment later and fires (0.8-1.5), extreme slow motion side macro of the two spinning bullets passing a finger apart, end on the nose of the old man's bullet (1.5-4). Old man fires to the right, young man to the left. The prompt text is in Kolbo. The bullet through the hat brim moves to the last clip.

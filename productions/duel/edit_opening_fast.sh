@@ -6,9 +6,7 @@ F="$(V 0 22 50 1.27 22 v1)$(V 1 72 88 1 16 v2)$(V 2 47 80 1.65 20 v4)$(V 8 0 26 
 [4:a]aresample=48000,volume=-4dB,adelay=210:all=1[c];
 [5:a]aresample=48000,asplit=3[s1][s2][s3];
 [s1]volume=-1dB,adelay=2398:all=1[sa];[s2]volume=-7dB,lowpass=f=5000,adelay=2628:all=1[sb];[s3]volume=-12dB,lowpass=f=3000,adelay=2930:all=1[sc];
-[6:a]atrim=0.04:0.7,asetpts=PTS-STARTPTS,aresample=48000,asplit=3[h1][h2][h3];
-[h1]volume=-3dB,adelay=3538:all=1[ha];[h2]volume=-1dB,adelay=3960:all=1[hb];[h3]volume=0dB,atrim=0:0.33,adelay=4240:all=1[hc];
 [7:a]atrim=0.17:0.7,asetpts=PTS-STARTPTS,aresample=48000,volume=16dB,alimiter=limit=0.84:level=0,adelay=4691:all=1[g];
 [2:a]atrim=1.958:3.33,asetpts=PTS-STARTPTS,atempo=1.65,aresample=48000,volume=8dB,alimiter=limit=0.5:level=0,afade=t=in:d=0.03,afade=t=out:st=0.75:d=0.08,adelay=1583:all=1[r];
-[w][c][sa][sb][sc][ha][hb][hc][g][r]amix=inputs=10:normalize=0:duration=longest,alimiter=limit=0.62:level=0,apad,atrim=0:5.0[a]"
-ffmpeg -v error -y -i opening_v1.mp4 -i young_v1.mp4 -i town_v1.mp4 -i $S/wind.mp3 -i $S/cloth.mp3 -i $S/slam.mp3 -i $S/heart.mp3 -i $S/grab.mp3 -i old_eyes_long.mp4 -filter_complex "$F" -map "[v]" -map "[a]" -c:v libx264 -crf 21 -pix_fmt yuv420p -c:a aac -b:a 128k -ac 2 -ar 48000 -movflags +faststart opening_v10a.mp4
+[w][c][sa][sb][sc][g][r]amix=inputs=7:normalize=0:duration=longest,alimiter=limit=0.62:level=0,apad,atrim=0:5.0[a]"
+ffmpeg -v error -y -i opening_v1.mp4 -i young_v1.mp4 -i town_v1.mp4 -i $S/wind.mp3 -i $S/cloth.mp3 -i $S/slam.mp3 -i $S/heart.mp3 -i $S/grab.mp3 -i old_eyes_long.mp4 -filter_complex "$F" -map "[v]" -map "[a]" -c:v libx264 -crf 21 -pix_fmt yuv420p -c:a aac -b:a 128k -ac 2 -ar 48000 -movflags +faststart opening_v11a.mp4
