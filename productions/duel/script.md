@@ -95,3 +95,6 @@ Proposed simpler fight, one shot each (waiting for his OK):
 - 5-9 fire + bullets pass in slow motion, 200 cr. Last second: the young man's bullet goes through the OLD MAN'S HAT BRIM (that is the hole), he does not blink; cut to our bullet flying at the young man, his eyes open.
 - 9-15 real speed: hit in the chest, dust, hat flies, falls back through the hitching rail; old man in smoke; star; poster, 300 cr
 Removed: barrel, window, second exchange of fire. About 15 s, 750 cr still to pay + 200 already spent.
+
+Opening v1 (30.12, his "תריץ"): 250 cr, gen 6b350201c2f6239ed2d430b5, exports/duel/clips/opening_v1.mp4. Faces, skin, belt under the coat, hands (5 fingers), light, bell: very good. Missing: shot 2 (the wide) was not made, the model gave its time to shot 1. Coat starts slowly: opening_v1_tight.mp4 cuts the first 0.5 s (free). Young man blinks once. Draw shot is only about 0.4 s: the next clip must start with the gun coming out. First 2.5 s are very quiet: lift the wind/cloth in the mix.
+The wide can go in at the start of the next Seedance clip. Total about 610 cr. Waiting for his opinion.
