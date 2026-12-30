@@ -1,19 +1,16 @@
-# הכדור (Wild West duel, VisionGen) - v2 30.12.2026, APPROVED 30.12: new hook, old man wins, 9:16
-User: a real gunfight; see the bullets fly, a close-up of one bullet flying at a character in slow motion; one is hit and falls, one wins. (v1 "היד הרועדת", nobody hit, rejected: "לא כל כך מתאים".)
-15 s, realistic, no dialogue, hit = dust from the vest, hat flies, he falls; no blood. Original faces and town; no famous western, no known actor or music.
-| s | shot |
-|---|---|
-| 0.0-2.7 | hook, one shot: very low beside the old man's hip; his hand slowly pulls the coat back and uncovers the revolver, fingers open above it; focus moves to the young man far down the street, doing the same; a shutter slams |
-| 2.7-4.0 | ECU old man's eyes |
-| 4.0-5.2 | ECU young man's eyes, sweat |
-| 5.2-6.2 | hands over the holsters; the bell strikes once |
-| 6.2-7.2 | side: both draw and fire |
-| 7.2-9.0 | slow motion: the bullet leaves the barrel through fire and smoke |
-| 9.0-10.4 | the two bullets pass each other, almost touching |
-| 10.4-11.6 | camera behind the bullet, flying at the young man; his eyes open wide |
-| 11.6-12.8 | real speed: hit in the chest, hat flies, he falls on his back |
-| 12.8-15.0 | the old man stands, smoke from the barrel, a hole in his hat brim; he holsters the gun |
-Bullet note: only the lead bullet flies, never the brass case. Clip A 0-7.2 without the hook (standoff), clip B bullets + hit + winner. Make clip B first (the hard part).
-Estimate: 750 cr (15 s Seedance 2.6 720p) + about 40 for sheets.
-
-30.12: he rejected the flying-bullet opening (does not connect to the next scene). The bullet is now seen only at the climax. New hook proposed, waiting for his OK.
+# הכדור (Wild West duel, VisionGen) - v3 30.12.2026, waiting for his OK on the story
+User 30.12: "סרטון אקשן מפוצץ", special effects, bullets fly, the camera follows the bullet, slow motion and back to real speed. Approved before: the coat/gun hook, old man wins, 9:16. He denied the Kolbo calls (project, price, balance): nothing generated, no credits spent. Do not call Kolbo until he says so.
+15 s, realistic, no dialogue. Hit = dust, no blood. Only the lead bullet flies, never the brass case.
+| s | speed | shot |
+|---|---|---|
+| 0-2 | real | low at the old man's hip, 35 mm: coat back, revolver, fingers open; focus to the young man far away |
+| 2-3 | real | two ECUs, 100 mm: old eyes, young eyes |
+| 3-3.8 | real | bell strikes; hand hits the grip |
+| 3.8-5 | real | side, camera sweeps fast around them: both draw and fire, muzzle fire lights the faces |
+| 5-7.5 | slow | camera follows the bullet out of the barrel through fire and smoke; air ripples; the two bullets pass, almost touching |
+| 7.5-8.5 | snap to real | both miss: a window bursts beside the old man, a water barrel bursts beside the young one |
+| 8.5-10 | real | tracking from the side: both move and fire, wood splinters, dust |
+| 10-12 | slow | camera behind the last bullet, through hanging drops and glass, toward the young man; his eyes open wide |
+| 12-13 | snap to real | hit in the chest: dust, hat flies, he falls back through a wooden rail |
+| 13-15 | real, calm | low push-in: old man in falling dust, smoke from the barrel, hole in the hat brim, gun back in the holster |
+Make the bullet part (5-7.5, 10-12) first as a test. Estimate 750 cr for 15 s + sheets; more action = more retakes.
