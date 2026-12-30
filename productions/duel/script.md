@@ -125,3 +125,5 @@ opening_v4_fast.mp4, 6.2 s, no bell: coat 1.3, wide 0.7, roof 0.9, woman 0.8, ol
 30.12: hold the old man's face half a second longer (now 1.08 s, slowed by motion interpolation); hook = the bell, seen ringing for a second (0.9 s, slowed; ElevenLabs strike rings on over the coat). opening_v8.mp4, 7.1 s, free. The bell now has a reason: it strikes noon and the duel starts. Scripts: edit_opening_fast.sh then add_bell.sh. Waiting for his OK, then write the draw and bullets.
 
 30.12: full-body shot of the young man removed; old man's face cuts straight to the young man's face. opening_v9.mp4, 6.7 s, free. He also wants some cuts a little faster (which ones: open; I suggested the coat, the woman, the young man's eyes).
+
+30.12: the bell sound does not fit the bell. Three options sent (bell_options.mp4; sfx/bell_opt1..3.wav): 1 single heavy rough strike, 2 two rusty clangs, 3 the video model's own sound, lower and softer. Waiting for his number.
