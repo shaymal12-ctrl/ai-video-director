@@ -112,3 +112,4 @@ Townspeople prompt written (prompt_town.txt), 4 s, 200 cr, waiting for "תריץ
 Young retake done (gen 6b350827bbe86de26be0e01e, 200 cr): exports/duel/clips/young_v1.mp4. No blink in any checked frame, eyes narrow slowly, drop from temple to cheek, wide shot present. Cuts at frames 34 and 69.
 Assembled opening_v2.mp4 (7.4 s): opening 12-61, young 69-97 (wide), opening 61-76 (old eyes), young 8-34, young 34-69, opening 97-121 (bell, draw). Townspeople go after the wide.
 He asked for images of the townspeople first ("כן, תכין"): session 6b3500099c56bf6eee8021fd, gens 6b3509d58c3d384e1c8e8e5c (roof men), 6b3509d656ce525538cb5cdc (woman at the window), about 23 cr. Video only after he approves them.
+Townspeople stills done, 23 cr: exports/duel/frames/town_roof.png, town_window.png. Both very good (faces, hands, geography). prompt_town.txt now uses them as references. Total about 833 cr. Waiting for his approval of the pictures and "תריץ" for the video, 200 cr.

@@ -1,15 +1,15 @@
 MODEL seedance-2-6, 720p, 4 s, 9:16, sound on, about 200 credits. WAITING FOR "תריץ".
-REFS: @Image1 frame f2 (high view, light, colours), @Image2 final street, @Image3 old sheet, @Image4 young sheet.
+REFS: @Image1 town_roof still, @Image2 town_window still, @Image3 frame f2 (street, light, colours).
 Place in the film: after the wide shot, before the old man's eyes. Use about 2.7-3 s.
 
 Total: 4 s, 3 shots, 9:16 vertical.
 
-[GLOBAL LOOK] Live-action western, ARRI Alexa 35, anamorphic lenses, fine film grain. Light and colours exactly as in @Image1: hard white noon sun from high on the left, deep black shadows, golden ochre earth, dark burnt wood, pale blue-green sky, red mesas. Dust hangs in the light. Real rough skin, pores, sweat, wrinkles. 1880s work clothes, faded and dusty.
+[GLOBAL LOOK] Live-action western, ARRI Alexa 35, anamorphic lenses, fine film grain. Light and colours exactly as in @Image3: hard white noon sun from high on the left, deep black shadows, golden ochre earth, dark burnt wood, pale blue-green sky, red mesas. Dust hangs in the light. Real rough skin, pores, sweat, wrinkles. 1880s work clothes, faded and dusty.
 
 [REFERENCES]
-@Image1 is the street seen from a roof, with the two duellists standing in it. @Image2 is the same street from the ground: same weathered wooden buildings. The upper windows have plain wooden shutters that open outwards.
-@Image3 is the old duellist and @Image4 the young duellist: tiny in shot 1, not visible in shots 2 and 3.
-The grey pages of the sheets are references only.
+@Image1 is shot 1: the roof, the heavy bald man in the grey shirt with braces, the thin man in the brown waistcoat and straw hat, and the two duellists far below. Same faces, same clothes, same place.
+@Image2 is shot 2: the woman, her blue dress, her window and its two plank shutters. The shutters in shot 3 are the same kind.
+@Image3 is the street, its light and colours, and the buildings of shot 3.
 
 SHOT 1 (0.0-1.5 s), 28 mm, camera on a flat wooden roof, 50 cm above the boards, behind two townsmen, slow push forward over their shoulders. The two men lie on their stomachs at the edge, side by side, filling the bottom third of the frame, seen from behind: left, a heavy man in a grey work shirt and braces, bareheaded and bald; right, a thin man in a brown waistcoat with a straw hat. Beyond the roof edge, far below, the street with the two duellists, small and completely still, facing each other. 0.0-0.6: both men look down without moving, the thin man's fingers grip the edge board. 0.6-1.0: the heavy man turns his head to the thin man, his face in profile, eyes wide, and pushes the thin man's shoulder down. 1.0-1.5: the thin man presses his hat to his head with one hand and both slide back and down flat, out of the view of the street; dust rolls off the boards.
 
