@@ -1,4 +1,4 @@
-# הכדור (Wild West duel, VisionGen) - v2 30.12.2026, waiting for his OK
+# הכדור (Wild West duel, VisionGen) - v2 30.12.2026, APPROVED 30.12: new hook, old man wins, 9:16
 User: a real gunfight; see the bullets fly, a close-up of one bullet flying at a character in slow motion; one is hit and falls, one wins. (v1 "היד הרועדת", nobody hit, rejected: "לא כל כך מתאים".)
 15 s, realistic, no dialogue, hit = dust from the vest, hat flies, he falls; no blood. Original faces and town; no famous western, no known actor or music.
 | s | shot |
