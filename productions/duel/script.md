@@ -183,3 +183,5 @@ He asked for one more music option from Suno, classic American western, with a s
 30.12 USER: "את שלושתם". Live portfolio (main, https://ai-video-director.vercel.app/portfolio/): added The Bullet (first in "סדרות ודרמות") + Pentera Go for Launch + Stunt Coordinator, commit ab74819 (PR #17 closed as merged).
 
 30.12 USER: "אני רוצה להעלות את זה גם לסטורי שלי". Story on visiongen.ai, same video, 30.12.2026 20:00 IST, post 6b352db39db69acb2f078da6.
+
+30.12 USER: "תעלה אותו עכשיו". The 20:00 story was cancelled and published at once instead: post 6b352dfd8c3d384e1c902918. The reel stays at 20:00.
