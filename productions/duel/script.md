@@ -127,3 +127,5 @@ opening_v4_fast.mp4, 6.2 s, no bell: coat 1.3, wide 0.7, roof 0.9, woman 0.8, ol
 30.12: full-body shot of the young man removed; old man's face cuts straight to the young man's face. opening_v9.mp4, 6.7 s, free. He also wants some cuts a little faster (which ones: open; I suggested the coat, the woman, the young man's eyes).
 
 30.12: the bell sound does not fit the bell. Three options sent (bell_options.mp4; sfx/bell_opt1..3.wav): 1 single heavy rough strike, 2 two rusty clangs, 3 the video model's own sound, lower and softer. Waiting for his number.
+
+30.12 ("כן, תקצר את כל מה שאמרת"): coat 1.3 to 0.9, woman 1.2 to 0.8; faces kept. opening_v10.mp4, 5.9 s, free, bell option 1 for now. Waiting for the bell number and approval of the opening.
