@@ -81,3 +81,7 @@ New key frames to test as STILLS before any more video (3 x about 11.5 = 35 cr),
 2 very wide, high: two small men, long empty street, desert.
 3 tilted close-up: old man's eyes under the brim, the street and the young man soft behind the edge of the hat.
 Bullet clip v2 is on hold until the frames are approved.
+
+Composition frames (30.12, his "תכין"): 37.5 cr (12.5 each, 2.5 over the quote), session 6b3500099c56bf6eee8021fd, exports/duel/frames/f1..f3.png (gens 6b35000abbe86de26be07c18, 6b35000ac2f6239ed2d41511, 6b35000a0c4ad70eda5c171a). Total about 360 cr.
+f1 strong, but the belt sits over the coat (must be under it, coat pulled back) and the light is softer than f2. f2 best colours and light: use it as the look for all. f3 wrinkles excellent; not tilted, needs a harder hat shadow and a narrower eye. Waiting for his opinion.
+Proposed order: f2 wide, f1 hip, f3 face, young man's eyes, bell, draw.
