@@ -51,3 +51,7 @@ Duel images so far: about 47 cr (12.6 + 12.6 + 22), over the first 40 estimate.
 ## Extra sheets he asked for (30.12: guns separately, location, "add everything"), price sent, waiting for his go
 gun old 11, gun young 11, props in one sheet (sheriff star, hat with the hole, bell) 11, WANTED poster 11, location 2 options with Soul Location 8. Total about 52 cr.
 Old gun: worn 1870s single-action, walnut grip, scratched steel. Young gun: same period, blued dark steel, black grip, cleaner. Poster text: WANTED + face only, checked letter by letter.
+
+## Extra sheets done (30.12, his "כן, תריץ"): 52 cr exactly; duel images total about 99 cr
+exports/duel/sheets: gun_old (gen 6b34f0445822fac5afeca922), gun_young (6b34f0458ae4c75a1dd3346f), props (6b34f075098298cf2f46b520), poster (6b34f0735822fac5afecab4f), loc_1 (6b34f0aa098298cf2f46b7e7), loc_2 (6b34f0aa1613175145b16bd0). Text SHERIFF, WANTED, REWARD $1000 correct.
+Location notes: loc_1 church + hill, has a modern steel drum; loc_2 mesas + bell frame, stronger, the barrel looks like metal, porch steps in front. My pick loc_2, then one clean-up edit (wooden rain barrel, no steps, poster post on the left, rail beside the young man) about 11 cr. In the poster picture only the poster counts, not that street.
