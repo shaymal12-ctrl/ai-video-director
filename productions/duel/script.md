@@ -37,3 +37,6 @@ Next: casting (about 13 cr), waiting for his go.
 
 ## Casting round 1 (30.12, his "תתחיל"): done, 12.6 cr
 Kolbo project 6b34de398ae4c75a1dd27485, image session 6b34e4b49c56bf6eee8004aa, Higgsfield Soul V2, files exports/duel/casting/old_1..3.png, young_1..3.png. Skin is very real. old_1 has a mark like a nose ring: remove it in the sheet. My pick: old 1 (deep wrinkles, pale eyes), young 2. Waiting for his choice.
+
+Round 1 REJECTED by him 30.12 ("not good"). He wants the old man in the manner of the classic silent western gunslinger (he named a famous actor, "not exactly him, the style").
+Round 2 plan: the archetype only, an original face: tall, lean, upright, narrow squint, dry stillness, few expressions. Never the actor's name in a prompt, no lookalike, no poncho + cigarillo costume. Own marks: grey moustache and stubble, dark eyes, scar on the cheekbone, crooked nose. Cast in FULL cowboy clothes in the street at noon, not in a T-shirt on a wall. 6 images about 12.6 cr, waiting for his go.
