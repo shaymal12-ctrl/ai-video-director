@@ -147,3 +147,6 @@ draw_v1.mp4 (gen 6b3510498c3d384e1c8ece92, 200 cr, total ~1,233). Bullets good. 
 30.12 ("סבבה. תמשיך לקטע הבא."): duel_v3 accepted. Last part written as two clips of 4 s, 3 shots each: prompt_hit.txt (hat, hit, fall) and prompt_ending.txt (holster, star, poster). 200 + 200 = 400 cr, 100 over the earlier ~300 estimate (six shots do not fit in one 6 s clip). NOT run, waiting for "תריץ".
 
 30.12: clip 1 "hit" approved ("כן.") and running: gen 6b3516bb0c4ad70eda5d1ef1, 4 s, 200 cr. Classic western background music comes at the end (original tune, ElevenLabs, 2-3 versions on the final cut): near silence in the opening, stops at the draw, one tense note in the slow motion, full theme when the star is revealed and the old man leaves.
+
+30.12: cuts he allowed: coat 0.9 to 0.7, wide street 0.7 to 0.5, young face only a touch (1.17 to 1.08). Opening 5.2 s.
+hit_v1.mp4 (gen 6b3516bb0c4ad70eda5d1ef1, 200 cr, total ~1,433). Fall through the rail and hit: good. Hat shot was weak: the bullet rolled slowly on the brim like a ball and the old man closed his eyes. Fixed for free (hat_fast.py): bullet passes in 0.3 s with motion blur, his open eyes kept through the pass, then the hole and the sun dot. duel_v4.mp4, 12.1 s. The hat shot is no longer slow motion: told him, a slow-motion retake would cost 200. Next: approval, then the ending clip (200).
