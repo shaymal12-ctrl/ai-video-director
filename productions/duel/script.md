@@ -162,3 +162,5 @@ hit_v1.mp4 (gen 6b3516bb0c4ad70eda5d1ef1, 200 cr, total ~1,433). Fall through th
 30.12 results: end_v1.mp4 (gen 6b351c82c2f6239ed2d56bd8, 300 cr): all four shots good; hat whole, bullet goes in, then the hole. Bullet does not come out of the back (accepted for now, told him). join_v5.py -> duel_v5.mp4 16.75 s, -16.3 LUFS: new hat shot (42 frames) + hit + fall + holster + star + poster.
 Bullets crossing sound: 1-3 rejected ("did not like any"), 4 chosen (deep cinematic pass-by whoosh, b1.mp3, peak on the crossing).
 He asked for the camera moving around the bullets: gen 6b351f043a8879d69a14c8dd, 4 s, 200 cr, running. Middle of the arc = side view cross_7.9; old man blurred at the start, young man at the end. Total with it ~1,957.
+
+30.12: he approved the hat and ending clip ("יצא מעולה"). Western music, 3 original versions (ElevenLabs music, max 2 concurrent requests there): A whistle + twangy guitar, B trumpet + strings, C harmonica + Spanish guitar. Quiet stand-off part from 1.75 s to the first shot, no music while the bullets fly, full theme from the hit to the end with a 1.6 s fade. music_mix.py.
