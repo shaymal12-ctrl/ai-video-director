@@ -34,3 +34,6 @@ C The bell: the bullet that missed hits the church bell, comes back and takes hi
 
 Plants: the poster hangs on a post from the first shot, out of focus, unreadable. The star stays fully covered by the vest until 14.3. The bullet hits the other side of the chest. WANTED text and face: poster made from the old man's sheet, text in post. 17 s, about 850 cr.
 Next: casting (about 13 cr), waiting for his go.
+
+## Casting round 1 (30.12, his "תתחיל"): done, 12.6 cr
+Kolbo project 6b34de398ae4c75a1dd27485, image session 6b34e4b49c56bf6eee8004aa, Higgsfield Soul V2, files exports/duel/casting/old_1..3.png, young_1..3.png. Skin is very real. old_1 has a mark like a nose ring: remove it in the sheet. My pick: old 1 (deep wrinkles, pale eyes), young 2. Waiting for his choice.
