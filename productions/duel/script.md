@@ -121,3 +121,5 @@ Townspeople clip done: 200 cr, gen 6b350ac30c4ad70eda5c9a72, exports/duel/clips/
 opening_v4_fast.mp4, 6.2 s, no bell: coat 1.3, wide 0.7, roof 0.9, woman 0.8, old eyes 0.6, young standing 0.4, young eyes 1.2, hand on grip 0.3. The missing shutters are heard as two more slams, further away, over the old man's eyes. Sounds from ElevenLabs. Edit script: edit_opening_fast.sh. Total about 1,033 cr.
 
 30.12 corrections: remove the drop under the old man's eye (looks like a tear), remove the two roof men (pulled backwards, unnatural), keep only the old woman closing the shutters. Done free: opening_v6.mp4, 5.7 s. remove_drop.py paints the drop out, edit_opening_fast.sh builds the edit. Waiting for his OK, then write the draw and bullets clip.
+
+30.12: hold the old man's face half a second longer (now 1.08 s, slowed by motion interpolation); hook = the bell, seen ringing for a second (0.9 s, slowed; ElevenLabs strike rings on over the coat). opening_v8.mp4, 7.1 s, free. The bell now has a reason: it strikes noon and the duel starts. Scripts: edit_opening_fast.sh then add_bell.sh. Waiting for his OK, then write the draw and bullets.
