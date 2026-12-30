@@ -288,6 +288,16 @@ dialog[open]::backdrop{animation:fade .3s ease}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 .mag{translate:var(--mx,0px) var(--my,0px);transition-property:translate,transform,box-shadow,opacity,background,color;transition-duration:.45s,.18s,.25s,.3s,.2s,.2s;transition-timing-function:cubic-bezier(.2,.8,.2,1.15),ease,ease,ease,ease,ease}
 .mag.pull{transition-duration:.15s,.18s,.25s,.3s,.2s,.2s}
+.shot .hp{position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--y);transform:scaleX(0);transform-origin:right;z-index:2;pointer-events:none;opacity:0;transition:opacity .2s}
+.shot video.on~.hp{opacity:1}
+@media(hover:none){.card .shot video.on{opacity:1}.card.mv .shot{box-shadow:0 0 0 2px var(--y)}}
+.plx{position:absolute;z-index:-1;pointer-events:none;top:50%;right:3%;width:min(52vw,640px);aspect-ratio:1;margin-top:calc(min(52vw,640px)/-2);opacity:.16;will-change:transform}
+.plx .ring{position:absolute;inset:0;border-radius:50%;border:2px solid var(--y);box-shadow:0 0 80px rgba(37,99,255,.35) inset;animation:none}
+.plx .ring2{position:absolute;inset:14%;border-radius:50%;border:1px dashed rgba(255,255,255,.7);animation:spin 60s linear infinite}
+.plx svg{position:absolute;inset:30%;width:40%;height:40%}
+.plx b{position:absolute;left:0;right:0;bottom:-2%;text-align:center;font:800 clamp(28px,5.4vw,70px)/1 Montserrat,sans-serif;letter-spacing:.22em;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.9);direction:ltr}
+.bgv,.lock .disc,.lock b{will-change:translate}
+@media(max-width:860px){.plx{right:auto;left:50%;width:120vw;margin-left:-60vw;margin-top:-60vw;top:42%;opacity:.1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
@@ -301,6 +311,7 @@ dialog[open]::backdrop{animation:fade .3s ease}
 <section class="hero band" id="top">
   <video class="bgv" id="bgv" poster="/portfolio/p/hero_bg.jpg" autoplay muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
   <div class="shade" aria-hidden="true"></div>
+  <div class="plx" id="plx" aria-hidden="true"><span class="ring"></span><span class="ring2"></span><svg viewBox="0 0 32 32"><use href="#cam"/></svg><b>VISIONGEN</b></div>
   <div class="wrap">
     <div>
       <div class="lock" role="img" aria-label="VisionGen.AI"><span class="disc"><svg viewBox="0 0 32 32"><use href="#cam"/></svg></span><b>VISIONGEN<i>.AI</i></b></div>
@@ -453,7 +464,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const mm=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
 const tot=W.reduce((a,w)=>a+w.s,0);
 document.getElementById('figs').innerHTML=[[W.length,'עבודות בתיק'],[Math.round(tot/60)+' דק\'','של וידאו מוגמר'],['9:16','מוכן לרשתות']].map(([a,b])=>`<li><strong>${esc(a)}</strong><span>${esc(b)}</span></li>`).join('');
-const card=w=>`<button class="card" type="button" data-f="${esc(w.f)}" aria-label="צפייה: ${esc(w.t)}"><div class="shot"><img src="/portfolio/p/${esc(w.f)}.jpg" alt="${esc(w.t)}" loading="lazy"><video muted loop playsinline preload="none" data-src="/portfolio/v/${esc(w.f)}.mp4"></video><span class="k">${esc(w.k)}</span><span class="dur">${mm(w.s)}</span><span class="pl"><svg viewBox="0 0 16 16"><path d="M3 1l12 7-12 7z" fill="#111"/></svg></span></div><h3>${esc(w.t)}</h3><p>${esc(w.d)}</p></button>`;
+const card=w=>`<button class="card" type="button" data-f="${esc(w.f)}" aria-label="צפייה: ${esc(w.t)}"><div class="shot"><img src="/portfolio/p/${esc(w.f)}.jpg" alt="${esc(w.t)}" loading="lazy"><video muted loop playsinline preload="none" data-src="/portfolio/v/${esc(w.f)}.mp4"></video><i class="hp"></i><span class="k">${esc(w.k)}</span><span class="dur">${mm(w.s)}</span><span class="pl"><svg viewBox="0 0 16 16"><path d="M3 1l12 7-12 7z" fill="#111"/></svg></span></div><h3>${esc(w.t)}</h3><p>${esc(w.d)}</p></button>`;
 const G={Landwer_Raanana_v24:'food',R5_Cafe_Sketch_30s:'food',Shviro_RealEstate:'re',R4_Villa_RealEstate:'re',The_Voice_final_ig:'cy','Stranger_Danger_2.0_SHORT_v5_1080p':'cy',Scammers_Anonymous_final_ig:'cy',Gone_Phishing:'cy',NYC_Personal_Brand:'pb',Sea_Dragon_Fjord:'ser',FREEFALL_S1E1_iPhone:'ser',RANSOM_LIVE_S1E1_iPhone:'ser',Nana_Banana_Ep1:'an',HH_final_1080:'an',Trilogy_Promo:'an',Jonah_FINAL_with_card:'an',Noah_FINAL:'an',David_and_Goliath_FINAL:'an'};
 const GN=[['','הכול'],['food','מסעדות ואוכל'],['re','נדל"ן'],['cy','הייטק וסייבר'],['pb','מיתוג אישי'],['ser','סדרות וקולנוע'],['an','אנימציה']];
 let flt='';
@@ -569,6 +580,35 @@ const tick=()=>{raf=0;for(const e of els){const r=e.getBoundingClientRect();if(!
 addEventListener('pointermove',ev=>{if(ev.pointerType!=='mouse')return;x=ev.clientX;y=ev.clientY;raf||(raf=requestAnimationFrame(tick))},{passive:true});
 document.addEventListener('pointerleave',()=>{x=y=-1e4;raf||(raf=requestAnimationFrame(tick))});
 addEventListener('scroll',()=>{raf||(raf=requestAnimationFrame(tick))},{passive:true});
+})();
+</script>
+<script>
+/* hover/in-view previews with progress, and parallax around the VisionGen logo */
+(()=>{const still=matchMedia('(prefers-reduced-motion:reduce)').matches,fine=matchMedia('(hover:hover)').matches;
+// progress bar on playing card previews
+let pr=0;const prog=()=>{pr=0;let any=0;document.querySelectorAll('#rows .shot video.on').forEach(v=>{any=1;const b=v.parentNode.querySelector('.hp');if(b&&v.duration)b.style.transform='scaleX('+(v.currentTime/v.duration)+')'});if(any)pr=requestAnimationFrame(prog)};
+document.addEventListener('play',e=>{if(e.target.closest&&e.target.closest('#rows'))pr||(pr=requestAnimationFrame(prog))},true);
+// phones: play the card that is centred in view (one at a time)
+if(!fine&&!still&&'IntersectionObserver'in window){let cur=null,tm=0;const vis=new Map();
+ const pick=()=>{let best=null,bs=0;vis.forEach((r,c)=>{if(r>bs&&!c.hidden){bs=r;best=c}});if(bs<.85)best=null;if(best===cur)return;
+  if(cur){const v=cur.querySelector('video');v.pause();v.classList.remove('on');cur.classList.remove('mv')}cur=best;
+  if(cur){const v=cur.querySelector('video');if(!v.src)v.src=v.dataset.src;v.classList.add('on');cur.classList.add('mv');v.play().catch(()=>{})}};
+ const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.set(e.target,e.intersectionRatio):vis.delete(e.target));clearTimeout(tm);tm=setTimeout(pick,350)},{threshold:[0,.5,.85,1]});
+ document.querySelectorAll('#rows .card').forEach(c=>io.observe(c));
+ addEventListener('scroll',()=>{clearTimeout(tm);tm=setTimeout(pick,350)},{passive:true});
+ document.getElementById('rows').addEventListener('scroll',()=>{clearTimeout(tm);tm=setTimeout(pick,350)},{passive:true,capture:true});
+ const dlg=document.querySelector('dialog');if(dlg)new MutationObserver(()=>{if(dlg.open&&cur){cur.querySelector('video').pause()}}).observe(dlg,{attributes:true,attributeFilter:['open']});}
+// parallax
+if(still)return;const hero=document.getElementById('top'),bg=document.getElementById('bgv'),wm=document.getElementById('plx'),disc=document.querySelector('.lock .disc'),word=document.querySelector('.lock b');
+let mx=0,my=0,tx=0,ty=0,sy=0,raf=0;
+const frame=()=>{raf=0;tx+=(mx-tx)*.08;ty+=(my-ty)*.08;const h=hero.offsetHeight;
+ if(sy<h){bg.style.translate='0 '+(sy*.35).toFixed(1)+'px';wm.style.transform='translate3d('+(tx*-26).toFixed(1)+'px,'+(sy*.55+ty*-26).toFixed(1)+'px,0) rotate('+(sy*.03).toFixed(2)+'deg)';
+  disc.style.translate=(tx*14).toFixed(1)+'px '+(ty*14-sy*.12).toFixed(1)+'px';word.style.translate=(tx*6).toFixed(1)+'px '+(ty*6-sy*.05).toFixed(1)+'px'}
+ if(Math.abs(mx-tx)>.002||Math.abs(my-ty)>.002)raf=requestAnimationFrame(frame)};
+const kick=()=>{raf||(raf=requestAnimationFrame(frame))};
+addEventListener('scroll',()=>{sy=scrollY;kick()},{passive:true});
+if(fine)hero.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const r=hero.getBoundingClientRect();mx=(e.clientX-r.left)/r.width*2-1;my=(e.clientY-r.top)/r.height*2-1;kick()},{passive:true});
+hero.addEventListener('pointerleave',()=>{mx=my=0;kick()});sy=scrollY;kick();
 })();
 </script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
