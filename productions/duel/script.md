@@ -63,3 +63,10 @@ Next, waiting for his go: TEST clip, script 5-8.5 as one 4 s Seedance 2.6 720p c
 gen 6b34f2868ae4c75a1dd352d9, exports/duel/clips/bullet_v1.mp4, prompt_bullet_test.txt. Sent with an honest report.
 KEEP 2.35-4.0: barrel burst, water, duck, look back: very good. REJECT 0-2.3: the bullet is a big grey ball, no air ripple, the second bullet never comes, the revolver sits wrongly on the fist, the poster is sharp (gives the ending away).
 Proposed fix: a bullet sheet (11 cr) + new 4 s clip of the bullet only, seen from the SIDE (200 cr). Waiting for his answer. Total so far about 311 cr.
+
+Bullet sheet done (30.12): gen 6b34fc50bbe86de26be0556d, 11 cr, exports/duel/sheets/bullets.png. A = old man, light grey, flies left to right; B = young man, blue-grey, right to left. Total about 322 cr.
+Bullet clip v2 plan (sent in chat, waiting for "תריץ", 200 cr), 4 s:
+- S1 0-1, 85 mm side at gun height: revolver profile fills the frame, barrel to the right, old man's face soft behind (one narrowed eye, jaw set), hammer falls at 0.4, fire from muzzle and cylinder gap lights his face, kick, he does not blink.
+- S2 1-3, macro side tracking, extreme slow: A tears out of the smoke left to right, spinning, smoke rings; 1.6 clear shock cone bends the houses, dust parts; 2.2 B comes from the right, they pass a finger apart, cones shake each other.
+- S3 3-4, 35 mm, camera swings in front of A: nose grows, old man far behind in smoke; it passes the lens and darkens the frame. Cut to the kept barrel burst (v1 from 2.35).
+No poster in this clip: use a street reference without the post (loc_2 original) or crop.
