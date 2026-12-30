@@ -164,3 +164,5 @@ Bullets crossing sound: 1-3 rejected ("did not like any"), 4 chosen (deep cinema
 He asked for the camera moving around the bullets: gen 6b351f043a8879d69a14c8dd, 4 s, 200 cr, running. Middle of the arc = side view cross_7.9; old man blurred at the start, young man at the end. Total with it ~1,957.
 
 30.12: he approved the hat and ending clip ("יצא מעולה"). Western music, 3 original versions (ElevenLabs music, max 2 concurrent requests there): A whistle + twangy guitar, B trumpet + strings, C harmonica + Spanish guitar. Quiet stand-off part from 1.75 s to the first shot, no music while the bullets fly, full theme from the hit to the end with a 1.6 s fade. music_mix.py.
+
+30.12: orbit_v1.mp4 (gen 6b351f043a8879d69a14c8dd, 200 cr): excellent. Retimed to 3.0 s (faster at the ends, slow at the crossing; orbit_retime.py), blue bullet turned grey, sound 4 re-timed to the crossing (orbit_sound.py), joined in join_v6.py -> duel_v6.mp4 16.9 s; with music 18.5 s: duel_v6_music1/2/3.mp4. Total ~1,957 cr. Waiting for the music choice.

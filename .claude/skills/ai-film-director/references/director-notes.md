@@ -139,3 +139,4 @@ not have to repeat them. Add new ones the same day, with the film and date.
 - 30.12 (duel, user): a bullet through an object needs the exact entry point, exit point and line of flight ("into the front of the crown, two fingers above the band, out at the back, hidden inside in between") and a pure side view. A frontal view makes it slide across the surface.
 - 30.12 (duel, user): the reference image of an impact must show the moment BEFORE it, with the object still whole; the damage is written in the video prompt in order: whole, touch, goes in, only then the hole.
 - ElevenLabs music allows only 2 requests at once (speech and SFX allow 3): run them in pairs.
+- 30.12 (duel): an orbit around flying bullets works in one Seedance clip when the arc is about 130 degrees on ONE side of the line, with a different landmark at each end (old man, young man) and a side-view still as the exact middle of the shot.
