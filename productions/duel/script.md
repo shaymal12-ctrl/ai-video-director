@@ -115,3 +115,7 @@ He asked for images of the townspeople first ("כן, תכין"): session 6b35000
 Townspeople stills done, 23 cr: exports/duel/frames/town_roof.png, town_window.png. Both very good (faces, hands, geography). prompt_town.txt now uses them as references. Total about 833 cr. Waiting for his approval of the pictures and "תריץ" for the video, 200 cr.
 
 30.12: he likes opening v2 but the bell looks unrelated: remove it or move it. Free test without it: opening_v3_nobell.mp4 (6.7 s), young man's eyes narrow, heartbeat stops, hand hits the grip (ElevenLabs sound). Signal for the draw is now the young man's eyes. Recommended: no bell close-up at all; the small bell frame in the distance stays as background. Waiting for his choice.
+
+Townspeople clip done: 200 cr, gen 6b350ac30c4ad70eda5c9a72, exports/duel/clips/town_v1.mp4. Roof and woman very good; the third shot (shutters down the street) was not made and the woman's shutters close slowly.
+30.12, his notes: fast cuts so viewers do not leave, tension all the time; the draw must be very fast.
+opening_v4_fast.mp4, 6.2 s, no bell: coat 1.3, wide 0.7, roof 0.9, woman 0.8, old eyes 0.6, young standing 0.4, young eyes 1.2, hand on grip 0.3. The missing shutters are heard as two more slams, further away, over the old man's eyes. Sounds from ElevenLabs. Edit script: edit_opening_fast.sh. Total about 1,033 cr.
