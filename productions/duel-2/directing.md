@@ -102,3 +102,9 @@ Paper and WANTED become one shot, 5.5-8.0. Her face and the photograph 4.0-5.5. 
 - 12.5-15 sight shot from behind: bare grey head, hat beside the left thigh, right elbow slightly bent, hand by the holster.
 - Timing: her eye 8.0-9.3, wide 9.3-11.3, finger 11.3-12.5, sight 12.5-15.
 - Extra image: old man bareheaded sheet (front, side, back; hat in the left hand beside the thigh; right hand by the gun), about 12 cr. Stage A is now 4 images, about 48 cr.
+
+## DECIDED 31.12 (user: "חזה"): hat held to the CHEST, filmed from the FRONT. Replaces the high wide shot and the hat by the thigh.
+- 9.3-11.3, one shot, 50 mm, chest-height camera, frame from mid-thigh to above the hat so that both hands are inside; very slow push-in. Behind him, soft: the upstairs window with the two barrels pointing at his back.
+- LEFT hand only: 0.0-0.5 rises to the front of the brim; 0.5-0.9 thumb under, fingers on top; 0.9-1.3 hat up and slightly forward off the head, head bows a little; 1.3-1.8 hat comes down to the middle-left of the chest, inside of the hat against the vest, bullet hole in the crown facing us; 1.8-2.0 still. Right hand 2 cm from the grip the whole time, feet still. Eyes look down to the ground, lips closed.
+- 12.5-15 sight shot from behind: bare grey head, right elbow slightly bent, hand by the holster. The hat is hidden by his body; the left elbow is bent.
+- Bareheaded sheet: front with the hat on the chest, side, back. Stage A: woman, sheriff's poster, shotgun, bareheaded old man, about 48 cr.
