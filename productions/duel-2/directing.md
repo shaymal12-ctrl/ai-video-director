@@ -139,3 +139,4 @@ Two frames proposed, about 12 cr each, waiting for "תריץ": A over the barrel
 - over_barrels 6b361cfc4eee9d14645488c8 (12 cr): REJECTED by my check. Two guns (one out of the window sideways, one floating in the air).
 - street_front 6b361d3bf1edff111e0068fa (12.5 cr): the right idea. The barrels were as big as a cannon; fixed free (smaller barrels, wall rebuilt, bullet hole in the hat): exports/duel2/frames/street_front_fix.png. Use this file. Images total 116 cr.
 - PROPOSED new opening, needs no more pictures: 0-1.2 this street frame: the old man walks towards us, behind him the shutters open and the barrels come out at his back; then the sight view and the click. We see it, he does not.
+- 31.12: he rejected the drawn bullet hole ("pasted, not authentic"). Replaced free with the real torn hole of old_bare2, blended through the felt texture (street_front_fix.png). If he still dislikes it: image model redraw, about 12 cr.
