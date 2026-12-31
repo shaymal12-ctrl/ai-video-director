@@ -7,7 +7,7 @@ STEP 2, VIDEO, 4 s, 2 shots, 9:16. @Image1 = shot 1 exactly. @Image2 = the open 
 SHOT 1 (0.0-1.7), 50 mm, straight from above, locked camera, framing of @Image1.
 0.0-0.4: nothing moves except the free edge of the open flap, which trembles. The man is dead: no breathing, no movement at all.
 0.4-0.9: one gust: the SAME open flap on the right lifts about 5 cm and stays open. The buttoned left side does not move and stays closed. The star does not move.
-0.9-1.4: the folded paper slides out of the inner pocket to the right, in one piece, still folded, blank side up.
+0.9-1.4: the folded paper slides up out of the pocket opening (towards the head), then over the dark cloth to the right, in one piece, still folded, blank side up.
 1.4-1.7: it leaves the frame on the right edge, low, close to the body. The flap settles, still open.
 One paper only. It does not fly up, does not open, does not multiply, shows no writing.
 
