@@ -36,3 +36,8 @@ Images: the woman's sheet from part 1's window picture, the sheriff's poster, tw
 
 ## Caption idea
 SHOOT or DON'T? One word in the comments. Part 3 follows the majority.
+
+## Images plan (31.12, user: "a reference of the woman's gun is missing": right)
+Existing: gun_young (exports/duel/sheets), hammer down, no hand. Missing: the hammer cocked and her hand on it. Order, about 12 cr each, waiting for his "תריץ":
+1 woman sheet; 2 sheriff's poster; 3 her hand with the gun (hammer down / thumb pulling / cocked, finger outside the guard / finger on the trigger), made from gun_young + image 1; then after approval 4 opening frame, 5 woman and sheriff.
+Proposed text changes, not approved yet: "Should she shoot?" in the first second; "SHOOT or DON'T? You decide part 3." at the end.
