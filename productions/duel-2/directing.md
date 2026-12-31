@@ -115,3 +115,5 @@ Session 6b34eec49c56bf6eee800fe6, files exports/duel2/sheets.
 - poster2 6b3614e5f1edff111effd618 (11.5): good, WANTED / REWARD $5000 correct, face of the sheriff.
 - shotgun 6b361599f1edff111effde76 (11): one trigger, one hammer (it sits on the right side, not in the centre). The sight picture shows no hammer: say in the video prompt that it is at the lower right.
 - old_bare 6b361529ea8177bf5e236141 (11): face and hair good, but the hat is in his RIGHT hand and the left arm hangs: the gun hand is busy. Needs a retake with hands swapped, about 11.5 cr, waiting for his "תריץ".
+- old_bare2 6b3616a1f1edff111effefc7 (11 cr): FIXED, hat in the left hand, right hand beside the holster in all views. Use this one, not old_bare. The hand is a little below the grip: the video prompt puts it at grip height. Stage A total 55.5 cr.
+- Stage B next, about 24 cr, waiting for "תריץ": (4) sight view from the window with the old man in the street, (5) the woman behind the shotgun in the dark room with the framed photograph of the sheriff.
