@@ -128,3 +128,11 @@ Next: write the prompt of clip A (0-4 s: shutters, sight, his face and hand), 20
 - "תריסים" for him means louvred slats; ours are board shutters.
 - 31.12 barrels_out REJECTED by him: the barrels point sideways along the wall (even slightly up), not where the old man walks. Correct: the window looks straight down the street as in the sight frame, so the barrels point straight out from the wall and down.
   Proposed new frame (about 12 cr, waiting for "תריץ"): camera outside, beside the window and a little above the sill, looking down the street: half-open shutter and barrels large in the near foreground, the barrels run away from us and down, and on their line, small, the old man walks away. One picture shows who is aimed at.
+
+## STREET MAP (31.12, user: the barrels must aim at the old man from every angle, also far away). Wins over older notes.
+One straight line, never broken: WINDOW (upstairs, in the building that closes the near end of the street, facing down the street) -> OLD MAN, about 20 m away, back to the window, in the middle of the street -> BELL FRAME -> mesas. The barrels always lie on this line and point slightly down at his back.
+- From the window (sight, over the barrels): his back, bell and mesas behind him.
+- From in front of him: his face, and behind him, centred above his shoulder, the building with the half-open window and the two barrels pointing at his back and at us.
+- From the side, wide: window high on one side, he on the other side below; barrels point down at him.
+- The sheriff lies at the side of the street near the hitching rail, off this line.
+Two frames proposed, about 12 cr each, waiting for "תריץ": A over the barrels from beside the window; B wide from in front of him with the window behind.
