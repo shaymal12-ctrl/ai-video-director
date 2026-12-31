@@ -15,24 +15,24 @@ Written on the user's "כן תכתוב ל 1". Nothing generated, no credits spen
 | 1.0-2.2 | Old man from the front, chest up, 85 mm; behind him the kneeling woman, soft | one more step, stops at 1.4; eyes go to the left corner, head does not turn; lips closed | boots stop, silence |
 | 2.2-4.0 | The woman from the side, full kneeling figure, 35 mm, slow push-in | right arm straight with the gun; left palm on his cheek, thumb moves once over the cheekbone; eyes wet, no tear falls | cloth, wind |
 | 4.0-5.0 | Sheriff's chest from above, 50 mm | wind lifts the vest, folded paper slides out onto the dust | paper |
-| 5.0-6.5 | The paper, straight from above, then still | wind opens the fold; WANTED, his face, REWARD $5000; held 1 s | song: "There's a price on my head" |
-| 6.5-8.3 | Her face, ECU 100 mm | eyes down to the paper (6.7), mouth opens a little (7.2), eyes up to the old man (7.8), jaw closes | song goes down, slow heartbeat |
-| 8.3-10.0 | Old man from behind, waist up, 50 mm, over the soft barrel | both hands move slowly away from the belt, open, to the height of his shoulders; he does not turn | spurs, heartbeat |
-| 10.0-11.4 | Trigger and finger, macro 100 mm | the finger takes up the slack, the knuckle turns white | metal creak, heartbeat stops |
-| 11.4-13.0 | Same frame as shot 1 | hand steady now; text SHOOT or DON'T?; finger moves; cut before anything happens | wind only; loop into the click |
+| 5.0-7.0 | The paper, straight from above, then still | wind opens the fold; WANTED, his face, REWARD $5000; held 1.5 s | song: "There's a price on my head" |
+| 7.0-9.3 | Her face, ECU 100 mm | eyes down to the paper (7.2), mouth opens a little (7.9), eyes up to the old man (8.6), jaw closes | song goes down, slow heartbeat |
+| 9.3-11.2 | Old man from behind, waist up, 50 mm, over the soft barrel | both hands move slowly away from the belt, open, to the height of his shoulders; he does not turn | spurs, heartbeat |
+| 11.2-13.0 | Trigger and finger, macro 100 mm | the finger takes up the slack, the knuckle turns white | metal creak, heartbeat stops |
+| 13.0-15.0 | Same frame as shot 1 | hand steady now; text SHOOT or DON'T?; finger moves; cut before anything happens | wind only; loop into the click |
 
-Clips: A 0-4 (3 shots, 4 s), B 4-8.3 (3 shots, 5 s), C 8.3-13 (3 shots, 4-5 s).
+Clips: A 0-4 (3 shots, 4 s), B 4-9.3 (3 shots, 5-6 s), C 9.3-15 (3 shots, 6 s).
 Music: the Suno song of part 1, already paid, under the whole film, volume riding.
 Text: small, clean, 1.4 s, inside the safe zone. The paper text is fixed in post, letter by letter.
 
 ## Rules for the prompts
-- Gun horizontal, level with his back. Finger outside the trigger guard until 10.0.
+- Gun horizontal, level with his back. Finger outside the trigger guard until 11.2.
 - The old man never turns and never touches his gun. Hole in the hat, nothing else changed.
 - The fallen man: eyes closed, no blood. The woman: only her two hands in frame.
 - The sheriff's poster stays completely hidden until 4.0.
 
 ## Rough price (Kolbo, to be checked before running)
-Images: the woman's sheet from part 1's window picture, the sheriff's poster, two key frames: 4 x about 12 = 48. Video 13-14 s x 50 = 650-700. Upscale about 28. Total about 750; about 200 more if one clip has to be repeated.
+Images: the woman's sheet from part 1's window picture, the sheriff's poster, two key frames: 4 x about 12 = 48. Video 15-16 s x 50 = 750-800. Upscale about 32. Total about 850; 200-300 more if one clip has to be repeated.
 
 ## Caption idea
 SHOOT or DON'T? One word in the comments. Part 3 follows the majority.
