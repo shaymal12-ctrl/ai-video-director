@@ -51,3 +51,10 @@ Proposed text changes, not approved yet: "Should she shoot?" in the first second
 - 13-15: same frame as 0-1, so the loop into the clicks stays.
 - The sheriff's revolver lies in the dust, out of the way, nobody touches it.
 Images: A) woman sheet, sheriff's poster, shotgun sheet (sides, top, hammers down / cocked, two triggers), about 36 cr; B) opening frame, woman with the sheriff, about 24 cr. Waiting for "תריץ".
+
+## CHANGE 31.12 (user): ONE trigger, and we see him through the old sight of the shotgun. Wins over the lines above.
+- Shotgun: side-by-side, two barrels, two outside hammers, ONE trigger. Old iron sight: a small brass bead at the muzzle and a worn V notch at the back of the rib. No telescope, no crosshair, no black circle mask.
+- 0-1.0 and 13-15: her eye's view along the rib. The V notch large and soft at the bottom, the barrels run away from us, the bead sharp, the old man small above it. The two hammers at the lower edge, her thumb cocks them.
+- Opening: the bead wanders over his back (she shakes). End: the bead stands still in the middle of his back, his hands are up. Same frame, so the loop stays; the difference tells the story.
+- 11.2-13.0: macro, the finger moves onto the single trigger.
+- Shotgun sheet: both sides, from above, hammers down and cocked, the single trigger, and the view along the sight.
