@@ -64,3 +64,20 @@ Images: A) woman sheet, sheriff's poster, shotgun sheet (sides, top, hammers dow
 - From up there she cannot read the paper: only the viewer sees WANTED. The comment becomes a warning to her. End text idea: "She doesn't know. SHOOT or DON'T?"
 - Mother: a small framed photograph of the sheriff stands on the sill beside her, seen once, plainly.
 - Order: 0-1 closed shutters open a crack, two barrels slide out; 1-2.5 sight view, two clicks; 2.5-3.5 he stops; 3.5-5 her face behind the barrels + photograph; 5-6 paper slides out of the vest; 6-8 WANTED; 8-9.5 her eye along the rib, she has seen nothing; 9.5-11 his open hands; 11-12.5 finger on the trigger; 12.5-15 sight view, bead still, cut.
+
+## Camera plan for the window version (31.12, he asked how the tension is filmed). Waiting for his OK.
+Fix: he hears her. Click 1 he walks on, click 2 he freezes in mid-step, inside the sight shot. Then his eyes climb sideways and up toward the window; the head stays. Open hands = his answer.
+One rule: every shot is closer and slower than the one before, until nothing moves but one finger. She: dark room, cold, seen from high. He: hard sun, warm, alone in empty space.
+| s | lens, angle | move |
+|---|---|---|
+| 0-1 | 35 mm, low from the street up to the window | slow push-in, barrels come toward us |
+| 1-2.5 | 50 mm, high, her eye's view along the rib, focus bead then man | handheld breathing sway; stops with click 2 |
+| 2.5-3.5 | 85 mm, chest up, slightly low; window far behind him, soft | locked; rack focus from his eyes to the window |
+| 3.5-5 | 50 mm, inside the dark room, side; light through the shutter gap cuts her face | slow slide from the photograph to her eye |
+| 5-6 | 50 mm, close to the ground | locked, only cloth and paper move |
+| 6-8 | straight from above, 50 mm | slow descent to the printed face |
+| 8-9.5 | 100 mm macro, her eye and the hammers | very slow push-in, eye does not blink |
+| 9.5-11 | 24 mm, high and wide from above the roof; he is small, long shadow | locked, long; hands rise |
+| 11-12.5 | 100 mm macro, finger and trigger | locked |
+| 12.5-15 | same as 1-2.5 | dead still, slight push-in to the bead; cut on the finger |
+Clips of 4 s: A shots 1-3, B shots 4-6, C shots 7-8, D shots 9-10. 16 s x 50 = 800.
