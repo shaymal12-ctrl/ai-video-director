@@ -94,3 +94,11 @@ Paper and WANTED become one shot, 5.5-8.0. Her face and the photograph 4.0-5.5. 
 ## CHANGE 31.12 (user): ONE hammer, ONE trigger, ONE click. Wins over every "two hammers / two clicks" above.
 - Shotgun: two barrels side by side, one outside hammer in the middle behind them, one trigger. The sheet must show exactly one hammer in every view.
 - 1.0-2.5 sight shot: 1.0-1.7 he walks, the bead wanders on his back, wind and his steps only; 1.7 her thumb pulls the hammer, one loud click; 1.8 he freezes in mid-step, the steps stop. No other click in the film, no gunshot.
+
+## DECIDED 31.12 (user: "תעשה שילוב"): right hand near the gun + left hand takes off the hat. No raised or open hands. Wins over every "open hands" above.
+- 2.5-4.0: camera drops from his face to the RIGHT hand; coat edge is already behind the holster; hand comes down and stops about 2 cm from the grip, does not touch; fingers move slightly.
+- Hat, LEFT hand only, one continuous movement, 9.3-11.3 (2 s): 0.0-0.5 left hand rises along the chest to the front of the brim; 0.5-0.9 thumb under the brim, fingers on top, grip; 0.9-1.3 lifts the hat up and slightly forward off the head, head bows a little; 1.3-1.8 arm comes down to the left side; 1.8-2.0 hat hangs beside the left thigh, crown outward, still. Right hand and feet do not move.
+- NOT held to the chest: she sees him from behind, so a hat on his chest would be invisible in the wide and in the sight shot.
+- 12.5-15 sight shot from behind: bare grey head, hat beside the left thigh, right elbow slightly bent, hand by the holster.
+- Timing: her eye 8.0-9.3, wide 9.3-11.3, finger 11.3-12.5, sight 12.5-15.
+- Extra image: old man bareheaded sheet (front, side, back; hat in the left hand beside the thigh; right hand by the gun), about 12 cr. Stage A is now 4 images, about 48 cr.
