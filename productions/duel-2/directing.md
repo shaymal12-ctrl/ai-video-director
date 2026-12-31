@@ -188,3 +188,4 @@ Two frames proposed, about 12 cr each, waiting for "תריץ": A over the barrel
 - 31.12 USER: the returning song a little lower too. cut7_v3.mp4: song on WANTED about 5 dB down, heartbeat under it a bit stronger.
 - 31.12 USER: silence and then a sudden loud song is too big a contrast; lower it. cut7_v4.mp4: song swells in over about 2 s from the lying shot and lands on WANTED, 7-8 dB lower than v2, leaves slowly too.
 - 31.12 USER likes the mix ("ok, great") and wants the film to end like an old TV switching off. 4 styles sent on the real last shot (clips/tv_options.mp4, work/tvoff.py, sounds from ElevenLabs): 1 line then dot, 2 shrinks into one dot, 3 snow then line, 4 power cut with a green ghost. Recommended 1. Waiting for a number.
+- 31.12 USER chose TV ending 3 (snow). cut8_v1.mp4, 20.6 s (work/end_snow.py): question stays the same reading time, then signal breaks, snow, line, dot, end. No black tail.
