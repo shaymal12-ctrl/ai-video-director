@@ -108,3 +108,10 @@ Paper and WANTED become one shot, 5.5-8.0. Her face and the photograph 4.0-5.5. 
 - LEFT hand only: 0.0-0.5 rises to the front of the brim; 0.5-0.9 thumb under, fingers on top; 0.9-1.3 hat up and slightly forward off the head, head bows a little; 1.3-1.8 hat comes down to the middle-left of the chest, inside of the hat against the vest, bullet hole in the crown facing us; 1.8-2.0 still. Right hand 2 cm from the grip the whole time, feet still. Eyes look down to the ground, lips closed.
 - 12.5-15 sight shot from behind: bare grey head, right elbow slightly bent, hand by the holster. The hat is hidden by his body; the left elbow is bent.
 - Bareheaded sheet: front with the hat on the chest, side, back. Stage A: woman, sheriff's poster, shotgun, bareheaded old man, about 48 cr.
+
+## Stage A images done (31.12, his "תריץ"): 44.5 cr
+Session 6b34eec49c56bf6eee800fe6, files exports/duel2/sheets.
+- woman 6b3614b6ea8177bf5e235cfd (11): good, same face as the window picture.
+- poster2 6b3614e5f1edff111effd618 (11.5): good, WANTED / REWARD $5000 correct, face of the sheriff.
+- shotgun 6b361599f1edff111effde76 (11): one trigger, one hammer (it sits on the right side, not in the centre). The sight picture shows no hammer: say in the video prompt that it is at the lower right.
+- old_bare 6b361529ea8177bf5e236141 (11): face and hair good, but the hat is in his RIGHT hand and the left arm hangs: the gun hand is busy. Needs a retake with hands swapped, about 11.5 cr, waiting for his "תריץ".
