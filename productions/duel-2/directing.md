@@ -159,3 +159,4 @@ Two frames proposed, about 12 cr each, waiting for "תריץ": A over the barrel
   PART 1 joined = exports/duel2/clips/part1_v1.mp4, 4.17 s (sight view 0-1.08, click 1.52, freeze to 2.4, gun out about 2.9). Scripts in exports/duel2/work. Waiting for his approval.
 - room.png (woman) stays AS IS (his words). Next clip: her, 4 s, 200 cr, walk him through it first.
 - 31.12 USER on part1_v1: "all in all OK", two sound fixes: (1) ONE click only, at the start when she cocks the gun, not again over him; (2) the click must be the SAME as in The Bullet part 1 (sfx/hg1.mp3 = work/click_part1.mp3, he loves it). Done in part1_v2.mp4: click at 0.84 s on her thumb; his steps softened so they do not sound like clicks. Use this click for every cocking in the series.
+- 31.12 USER: the coat sweep a little slower. part1_v3.mp4, 4.42 s: sweep 0.88 to 1.25 s, cloth sound stretched with it. Free.
