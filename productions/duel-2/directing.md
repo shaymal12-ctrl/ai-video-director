@@ -160,3 +160,5 @@ Two frames proposed, about 12 cr each, waiting for "תריץ": A over the barrel
 - room.png (woman) stays AS IS (his words). Next clip: her, 4 s, 200 cr, walk him through it first.
 - 31.12 USER on part1_v1: "all in all OK", two sound fixes: (1) ONE click only, at the start when she cocks the gun, not again over him; (2) the click must be the SAME as in The Bullet part 1 (sfx/hg1.mp3 = work/click_part1.mp3, he loves it). Done in part1_v2.mp4: click at 0.84 s on her thumb; his steps softened so they do not sound like clicks. Use this click for every cocking in the series.
 - 31.12 USER: the coat sweep a little slower. part1_v3.mp4, 4.42 s: sweep 0.88 to 1.25 s, cloth sound stretched with it. Free.
+- 31.12 USER approved the coat pace; then: make the first part longer with a close-up of his face, eyes getting smaller, he prepares himself; take it from part 1 and join it here. Done free: part1_v4.mp4, 5.92 s. Close-up 4.42-5.92 from duel/clips/old_eyes_long.mp4 (open 0.35, narrowing 0.8, hold 0.4, slow push in 5%, eyes lifted a little out of the hat shadow).
+  Length note: the whole plan was 15 s with this part at 5.5; now 5.9.
