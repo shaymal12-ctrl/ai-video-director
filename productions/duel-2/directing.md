@@ -136,3 +136,6 @@ One straight line, never broken: WINDOW (upstairs, in the building that closes t
 - From the side, wide: window high on one side, he on the other side below; barrels point down at him.
 - The sheriff lies at the side of the street near the hitching rail, off this line.
 Two frames proposed, about 12 cr each, waiting for "תריץ": A over the barrels from beside the window; B wide from in front of him with the window behind.
+- over_barrels 6b361cfc4eee9d14645488c8 (12 cr): REJECTED by my check. Two guns (one out of the window sideways, one floating in the air).
+- street_front 6b361d3bf1edff111e0068fa (12.5 cr): the right idea. The barrels were as big as a cannon; fixed free (smaller barrels, wall rebuilt, bullet hole in the hat): exports/duel2/frames/street_front_fix.png. Use this file. Images total 116 cr.
+- PROPOSED new opening, needs no more pictures: 0-1.2 this street frame: the old man walks towards us, behind him the shutters open and the barrels come out at his back; then the sight view and the click. We see it, he does not.
