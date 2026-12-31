@@ -143,3 +143,5 @@ Two frames proposed, about 12 cr each, waiting for "תריץ": A over the barrel
 - Clip A running (31.12, his "תריץ"): gen 6b361eba4eee9d146454a1ec, session 6b361eba9c56bf6eee80d3d0, seedance-2-6, 4 s 720p, 200 cr, prompt_clipA.txt.
 - Clip A v1 done, 200 cr real. Free repair = exports/duel2/clips/clipA_v2.mp4: bead now climbs to his back (background moved down behind a gun mask, gun static), 4 closed-eye frames removed, first of two clicks removed (one click at 1.78).
   Left: shutters swing fully open with the barrels already out from frame 0; in the face shot the window with the barrels is not behind him (street facades instead); STT tags "[laughs]" 0.3-1.8, no words: check by ear, replace the sound in the final mix.
+- 31.12 USER on clip A: the barrels in the window look pasted, not natural: SHOT 1 IS OUT. Keep the rest = clipA_keep.mp4 (sight view with the click, face, hand; 2.96 s).
+  NEW OPENING (his idea): she stands at the window, both shutters already open, already aiming at his back; we see him walking; then her POV along the barrels. Woman, gun and window made together in ONE picture, no compositing. Pictures not made yet; he may add more notes.
