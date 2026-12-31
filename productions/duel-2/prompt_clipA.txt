@@ -1,0 +1,29 @@
+Total: 4 s, 3 shots, 9:16 vertical.
+
+[GLOBAL LOOK] Live-action western, ARRI Alexa 35, anamorphic lenses, fine film grain, real rough skin. Hard noon sun, deep black shadows, golden ochre, burnt brown. Light and colours exactly as in @Image2.
+
+[REFERENCES]
+@Image1 is THE STREET SEEN FROM IN FRONT OF THE OLD MAN: his place in the frame, the house at the end of the street behind him, the upstairs window with two board shutters, and the exact small size, place and direction of the two gun barrels.
+@Image2 is THE VIEW ALONG THE SHOTGUN from that window: the same street in the opposite direction.
+@Image3 is THE OLD MAN: face, clothes, holster on his right hip.
+@Image4 is THE SHOTGUN: two barrels, one hammer, one trigger.
+The grey pages are references only, not a studio backdrop.
+
+[GEOGRAPHY, never changes] One straight line: the upstairs window, then the old man in the middle of the street with his back to the window, then the wooden bell frame. The barrels always point at the old man's back. There is only one gun in the window. The woman is never seen.
+
+SHOT 1 (0.0-1.3 s), 35 mm, chest height, deep focus, camera moves slowly backwards in front of him at his walking speed. Composition as @Image1: the old man in the left half, from the thighs up, the house and the window clearly visible above his shoulder on the right.
+Old man: walks calmly towards the camera, one step at 0.2, one step at 0.8, coat moving, hat with one small bullet hole in the crown, eyes open looking ahead, tired, lips closed. He notices nothing.
+Window behind him: 0.0-0.3 both shutters are closed. 0.3-0.7 they open outwards by a hand's width, black inside. 0.7-1.2 the two barrels slide out of the gap over the sill and come to rest, pointing forwards and down at his back, small and true to size as in @Image1.
+
+SHOT 2 (1.3-2.6 s), hard cut, exactly the view of @Image2, 50 mm, from the window along the top of the shotgun: V notch, two barrels, brass bead, the hammer at the lower right. The old man from behind, small, full body with boots visible, tan hat on, walking away down the middle of the street.
+1.3-1.8: he walks, one clear step away from us, dust at his boots; the bead trembles slightly on the ground just under his boots, a tiny hand-held sway like breathing. The hammer lies forward, not cocked.
+1.8-1.9: an old woman's thumb with the end of a faded blue sleeve comes in from the lower right corner and pulls the hammer back until it locks.
+1.9-2.0: at the sound he freezes in mid-step, front boot flat on the ground, back heel lifted; from here he does not move at all, only the coat edge moves in the wind.
+2.0-2.6: the barrels rise slowly and the bead climbs from his boots to the small of his back and stops there. He does not turn.
+
+SHOT 3 (2.6-4.0 s), hard cut, 85 mm, in front of him, the house and the window with the two barrels soft but recognisable behind him over his shoulder on the right.
+2.6-3.2: close-up of his face under the hat brim, standing completely still, head straight, he does not turn and does not look back. His eyes stay open in every frame and look straight ahead; the lower lids tighten and the eyes narrow slowly, stopping before they close; the jaw muscle moves once; lips closed.
+3.2-3.6: the camera tilts down smoothly along the red neckerchief, the vest and the coat to his right hip, on the left side of the picture.
+3.6-4.0: his right hand comes down beside the walnut grip of the holstered revolver and stops at the height of the grip, a finger's width away. It does not touch the gun and does not draw. The five fingers are slightly spread, one of them twitches once. Hold.
+
+[SOUND] slow boots with spurs on dry ground, light wind; 0.3 one short dry wooden creak; 0.8 metal sliding on wood; 1.85 ONE loud clear metal click of the hammer; at 1.9 the steps stop, then near silence, only wind; 3.7 one tiny spur ring. No gunshot, no second click, no music, no voice, no breathing, no heartbeat. No subtitles, no text, no logo. Nobody else in the street.
