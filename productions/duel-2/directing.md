@@ -41,3 +41,13 @@ SHOOT or DON'T? One word in the comments. Part 3 follows the majority.
 Existing: gun_young (exports/duel/sheets), hammer down, no hand. Missing: the hammer cocked and her hand on it. Order, about 12 cr each, waiting for his "תריץ":
 1 woman sheet; 2 sheriff's poster; 3 her hand with the gun (hammer down / thumb pulling / cocked, finger outside the guard / finger on the trigger), made from gun_young + image 1; then after approval 4 opening frame, 5 woman and sheriff.
 Proposed text changes, not approved yet: "Should she shoot?" in the first second; "SHOOT or DON'T? You decide part 3." at the end.
+
+## CHANGE 31.12 (user): her own shotgun, not the sheriff's revolver. This section wins over the table above.
+- No scene of picking up a gun. She came out of the house with it. Old side-by-side double-barrelled shotgun of the 1870s: two outside hammers, two triggers, brown worn barrels, scratched walnut stock, no modern parts.
+- 0-1.0: over the barrels; thumb pulls the right hammer (0.3 click), then the left (0.7 click). Old man small between the two barrels, about 12 steps away.
+- 2.2-4.0: a shotgun needs both hands, so no hand on his cheek. She kneels, the sheriff's head lies in her lap, stock in her shoulder. That tells us she is his mother.
+- 6.5-9.3: barrels drop a hand's width while she reads, then rise.
+- 11.2-13.0: macro, finger outside the guard moves onto the front of the two triggers.
+- 13-15: same frame as 0-1, so the loop into the clicks stays.
+- The sheriff's revolver lies in the dust, out of the way, nobody touches it.
+Images: A) woman sheet, sheriff's poster, shotgun sheet (sides, top, hammers down / cocked, two triggers), about 36 cr; B) opening frame, woman with the sheriff, about 24 cr. Waiting for "תריץ".

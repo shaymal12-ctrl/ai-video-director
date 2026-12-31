@@ -10,11 +10,11 @@ action: Write SHOOT or DON'T in the comments
 
 ## Street, noon, seconds after The Bullet
 
-An old woman's thumb pulls back the hammer of a black revolver. Click. Far beyond the barrel, small, the old man walks away.
+An old woman's thumb pulls back the two hammers of an old double-barrelled shotgun. Click. Click. Far beyond the barrels, small, the old man walks away.
 
 He stops. He doesn't turn.
 
-She is on her knees in the dust. Her right hand holds the gun. Her left hand lies on the fallen sheriff's cheek.
+She is on her knees in the dust, both hands on the shotgun. The fallen sheriff's head lies in her lap.
 
 The wind opens his vest. A folded paper slides out and opens in the dust.
 
@@ -22,7 +22,7 @@ The wind opens his vest. A folded paper slides out and opens in the dust.
 
 **On paper:** WANTED. The sheriff's own face. REWARD $5000
 
-She reads it. The barrel drops a little. Then it comes back up.
+She reads it. The barrels drop a little. Then they come back up.
 
 The old man lifts his hands away from his gun, open. He still doesn't turn.
 
@@ -30,4 +30,4 @@ Her finger starts to press the trigger.
 
 **On screen:** SHOOT or DON'T?
 
-<!-- join: the last frame is the first frame, and the click comes again -->
+<!-- join: the last frame is the first frame, and the two clicks come again -->
