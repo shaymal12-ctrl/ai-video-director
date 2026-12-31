@@ -58,3 +58,9 @@ Images: A) woman sheet, sheriff's poster, shotgun sheet (sides, top, hammers dow
 - Opening: the bead wanders over his back (she shakes). End: the bead stands still in the middle of his back, his hands are up. Same frame, so the loop stays; the difference tells the story.
 - 11.2-13.0: macro, the finger moves onto the single trigger.
 - Shotgun sheet: both sides, from above, hammers down and cocked, the single trigger, and the view along the sight.
+
+## PROPOSED 31.12 (user: "maybe we leave her at the window"): she shoots from the window of part 1. Waiting for his OK.
+- She never leaves the house. Barrels rest on the window sill, so the grip is natural. The sight view is from above.
+- From up there she cannot read the paper: only the viewer sees WANTED. The comment becomes a warning to her. End text idea: "She doesn't know. SHOOT or DON'T?"
+- Mother: a small framed photograph of the sheriff stands on the sill beside her, seen once, plainly.
+- Order: 0-1 closed shutters open a crack, two barrels slide out; 1-2.5 sight view, two clicks; 2.5-3.5 he stops; 3.5-5 her face behind the barrels + photograph; 5-6 paper slides out of the vest; 6-8 WANTED; 8-9.5 her eye along the rib, she has seen nothing; 9.5-11 his open hands; 11-12.5 finger on the trigger; 12.5-15 sight view, bead still, cut.
