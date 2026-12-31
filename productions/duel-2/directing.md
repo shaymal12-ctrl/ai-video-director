@@ -81,3 +81,12 @@ One rule: every shot is closer and slower than the one before, until nothing mov
 | 11-12.5 | 100 mm macro, finger and trigger | locked |
 | 12.5-15 | same as 1-2.5 | dead still, slight push-in to the bead; cut on the finger |
 Clips of 4 s: A shots 1-3, B shots 4-6, C shots 7-8, D shots 9-10. 16 s x 50 = 800.
+
+## Research 31.12 (user asked to look up similar scenes) and what changes. Waiting for his OK.
+Source quality: search summaries only; nofilmschool, davidbordwell, cined and tvtropes are blocked here, so no article was read in full. No source covered "gun cocked behind his back": that part is our own directing.
+- Suspense = the audience knows more than the character (Hitchcock). We know about WANTED, she does not. Keep it on screen long enough, then return to her eye.
+- Leone: huge close-ups against very wide shots; near silence before the event.
+- POV: look, what she sees, her reaction. So the sight shot is always next to her eye or her finger.
+- Generic questions get shallow comments; ask for a side.
+CHANGE: his reaction moves from the eyes to the HAND. 2.5-4.0, one shot, 85 mm: front, face at eye level, eyes straight ahead, they only narrow; camera drops along the coat to the right hand beside the revolver; fingers start toward the grip, stop, open wide. Window with the barrels soft behind him. Head never turns. This also explains the raised hands at 9.5.
+Paper and WANTED become one shot, 5.5-8.0. Her face and the photograph 4.0-5.5. Nine shots instead of ten.
