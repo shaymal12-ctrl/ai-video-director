@@ -90,3 +90,7 @@ Source quality: search summaries only; nofilmschool, davidbordwell, cined and tv
 - Generic questions get shallow comments; ask for a side.
 CHANGE: his reaction moves from the eyes to the HAND. 2.5-4.0, one shot, 85 mm: front, face at eye level, eyes straight ahead, they only narrow; camera drops along the coat to the right hand beside the revolver; fingers start toward the grip, stop, open wide. Window with the barrels soft behind him. Head never turns. This also explains the raised hands at 9.5.
 Paper and WANTED become one shot, 5.5-8.0. Her face and the photograph 4.0-5.5. Nine shots instead of ten.
+
+## CHANGE 31.12 (user): ONE hammer, ONE trigger, ONE click. Wins over every "two hammers / two clicks" above.
+- Shotgun: two barrels side by side, one outside hammer in the middle behind them, one trigger. The sheet must show exactly one hammer in every view.
+- 1.0-2.5 sight shot: 1.0-1.7 he walks, the bead wanders on his back, wind and his steps only; 1.7 her thumb pulls the hammer, one loud click; 1.8 he freezes in mid-step, the steps stop. No other click in the film, no gunshot.
