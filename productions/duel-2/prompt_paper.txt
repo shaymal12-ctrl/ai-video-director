@@ -1,20 +1,25 @@
-STEP 1, PICTURE (edit of @Image1 = last vest frame of part 1; @Image2 = poster, for the paper colour only)
-Change one thing only: in the dark lining of the open vest flap on the RIGHT side of the picture there is now a flat inner pocket, and a small folded square of old yellowed paper sticks halfway out of it. The visible side of the paper is blank. Everything else stays identical: flap open and folded to the right, buttoned side on the left closed and flat, SHERIFF star in the same place, shirt, blue neckerchief, light, sand, camera. No hands, no blood.
+Total: 4 s, 2 shots, 9:16 vertical.
 
-STEP 2, VIDEO, 4 s, 2 shots, 9:16. @Image1 = shot 1 exactly. @Image2 = the open poster: same letters, same face, same tears and fold lines.
-[LOOK] ARRI Alexa 35, anamorphic lenses, hard noon sun from the upper left, golden sand, black vest, off-white shirt, fine grain. The wind blows in ONE direction for the whole clip: from left to right in the picture.
+[GLOBAL LOOK] Live-action western, ARRI Alexa 35, anamorphic prime lenses, hard noon sun from high on the left, golden-ochre sand, black wool vest, cream shirt, yellowed paper, fine film grain. Both shots: camera straight above, looking straight down, completely locked, no zoom.
 
-SHOT 1 (0.0-1.7), 50 mm, straight from above, locked camera, framing of @Image1.
-0.0-0.4: nothing moves except the free edge of the open flap, which trembles. The man is dead: no breathing, no movement at all.
-0.4-0.9: one gust: the SAME open flap on the right lifts about 5 cm and stays open. The buttoned left side does not move and stays closed. The star does not move.
-0.9-1.4: the folded paper slides up out of the pocket opening (towards the head), then over the dark cloth to the right, in one piece, still folded, blank side up.
-1.4-1.7: it leaves the frame on the right edge, low, close to the body. The flap settles, still open.
-One paper only. It does not fly up, does not open, does not multiply, shows no writing.
+[REFERENCES]
+@Image1 is the FIRST moment of SHOT 1: vest closed.
+@Image2 is SHOT 1 after the gust: the LEFT panel of the vest folded open, inner pocket, folded paper in it.
+@Image3 is the FIRST moment of SHOT 2: the sheet folded once in half on the sand, blank side up.
+@Image4 is the LAST moment of SHOT 2: the same sheet open. Same letters, same face, same creases, same stones.
 
-SHOT 2 (1.7-4.0), hard cut, 65 mm, straight from above, locked camera: only sand, the sheriff's white shirt sleeve soft at the left edge, no hand.
-1.7-2.0: the paper, folded once in half, slides in from the left and stops in the middle of the frame against a small stone.
-2.0-2.6: the wind gets under the upper half and turns it over once, like opening a book cover upwards. The paper is now flat and complete: exactly @Image2.
-2.6-4.0: the paper lies still and fills 80% of the frame width, readable from top to bottom; only one corner trembles and a few grains of sand roll over it. WANTED / the sheriff's face / REWARD $5000 do not change, move or morph.
+SHOT 1 (0.0-1.8 s), 50 mm, framing of @Image1. A dead man lies on his back: he does not breathe, his mouth, chin and chest never move.
+0.0-0.3: as @Image1, everything still, a little dust runs over the cloth from RIGHT to LEFT.
+0.3-0.8: one gust from RIGHT to LEFT gets under the loose lower edge of the LEFT panel (the side with the brown buttons) and turns it over to the left, once, like a heavy page, until it looks as in @Image2. The two top buttons stay closed. The RIGHT panel stays flat and closed on the chest the whole time.
+0.8-1.1: the open panel lies still; we see the pocket and the folded paper sticking out of it.
+1.1-1.5: the wind pulls the folded paper up out of the pocket opening, in one piece, still folded, blank.
+1.5-1.8: it slides over the cloth to the left and leaves the frame at the left edge, low, close to the body.
+There is no sheriff star in the picture. One paper only; it does not fly up, does not open and does not multiply.
 
-[SOUND] dry wind; 0.4 cloth flap; 0.9 paper sliding on cloth; 1.75 paper on sand; 2.3 one crisp unfolding; then only wind. No voice, no music, no gunshot. No other text, no logo, nobody else.
-CHECK AFTER: letters one by one, one paper only, left side closed, star unchanged, no breathing.
+SHOT 2 (1.8-4.0 s), hard cut, 65 mm, framing of @Image3. Only sand, stones and the paper.
+1.8-2.1: as @Image3: the sheet lies folded in half, the loose lower edge of the upper leaf trembles.
+2.1-2.7: wind from the bottom of the picture gets under that loose edge and turns the upper leaf over once, upwards, around the straight fold in the middle, like opening a stiff book cover. The lower leaf stays flat on the rough sand and does not slide. As the leaf rises the printed inside appears.
+2.7-2.9: the leaf lands flat on the sand with a small puff of dust. Now the picture is exactly @Image4.
+2.9-4.0: the sheet lies flat and still. Only its top left corner trembles and a few grains of sand roll over it. WANTED, the engraved face and REWARD $5000 stay sharp and unchanged; the printed face never moves.
+
+[SOUND] dry wind; 0.4 one heavy flap of cloth; 1.2 thin paper sliding on cloth; 2.2 one crisp stiff paper turning over; 2.75 a soft pat on the sand; then only wind. No voice, no music, no gunshot, no click. No subtitles, no other text, no logo, no hands, nobody else.
