@@ -162,3 +162,4 @@ Two frames proposed, about 12 cr each, waiting for "תריץ": A over the barrel
 - 31.12 USER: the coat sweep a little slower. part1_v3.mp4, 4.42 s: sweep 0.88 to 1.25 s, cloth sound stretched with it. Free.
 - 31.12 USER approved the coat pace; then: make the first part longer with a close-up of his face, eyes getting smaller, he prepares himself; take it from part 1 and join it here. Done free: part1_v4.mp4, 5.92 s. Close-up 4.42-5.92 from duel/clips/old_eyes_long.mp4 (open 0.35, narrowing 0.8, hold 0.4, slow push in 5%, eyes lifted a little out of the hat shadow).
   Length note: the whole plan was 15 s with this part at 5.5; now 5.9.
+- 31.12 USER approved part1_v4. Woman clip described (shot 1 her + photo 0-2.4, shot 2 her eye 2.4-4, used after the paper). Prompt written: prompt_woman.txt, refs room, woman, shotgun, 4 s 200 cr. NOT approved to run yet. The WANTED paper comes out of the dead SHERIFF's vest in the street (wind opens the vest), not from the old man.
