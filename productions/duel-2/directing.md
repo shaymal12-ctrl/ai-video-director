@@ -124,3 +124,5 @@ Session 6b3500099c56bf6eee8021fd, files exports/duel2/frames.
 - room 6b3619caf1edff111e0025c0 (12.5): very good, finger outside the guard, hammer cocked, photograph with the star readable.
 Next: write the prompt of clip A (0-4 s: shutters, sight, his face and hand), 200 cr, only after he approves the pictures and says "תריץ".
 - Shutters reference (31.12, user asked): free, taken from The Bullet itself: exports/duel2/frames/shutters_closed.png (2.55 s, fully closed) and win_open.png (1.95 s). Same window, so the opening of part 2 continues part 1. The barrels coming out of the gap have no still yet; optional image about 12 cr.
+- barrels_out 6b361b994eee9d1464546f53 (11.5 cr): his choice 1, the two board shutters of part 1 open a hand's width, barrels resting on the sill. Window identical. Barrels small at phone size: the shot starts closer (free crop exports/duel2/frames/barrels_close.png) and pushes in. Images total 91.5 cr.
+- "תריסים" for him means louvred slats; ours are board shutters.
