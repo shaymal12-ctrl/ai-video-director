@@ -117,3 +117,9 @@ Session 6b34eec49c56bf6eee800fe6, files exports/duel2/sheets.
 - old_bare 6b361529ea8177bf5e236141 (11): face and hair good, but the hat is in his RIGHT hand and the left arm hangs: the gun hand is busy. Needs a retake with hands swapped, about 11.5 cr, waiting for his "תריץ".
 - old_bare2 6b3616a1f1edff111effefc7 (11 cr): FIXED, hat in the left hand, right hand beside the holster in all views. Use this one, not old_bare. The hand is a little below the grip: the video prompt puts it at grip height. Stage A total 55.5 cr.
 - Stage B next, about 24 cr, waiting for "תריץ": (4) sight view from the window with the old man in the street, (5) the woman behind the shotgun in the dark room with the framed photograph of the sheriff.
+
+## Stage B images done (31.12, his "תריץ"): 24.5 cr, all images 80 cr
+Session 6b3500099c56bf6eee8021fd, files exports/duel2/frames.
+- sight 6b361975ea8177bf5e239ef2 (12): very good. The bead is on the ground just under his boots, not on his back. Keep it so for the opening: the boots stay visible, so the freeze in mid-step is seen. In the shot the bead climbs from his boots to the small of his back after the click; at the end it stands there (not higher, or the barrels hide the hand by the holster).
+- room 6b3619caf1edff111e0025c0 (12.5): very good, finger outside the guard, hammer cocked, photograph with the star readable.
+Next: write the prompt of clip A (0-4 s: shutters, sight, his face and hand), 200 cr, only after he approves the pictures and says "תריץ".
