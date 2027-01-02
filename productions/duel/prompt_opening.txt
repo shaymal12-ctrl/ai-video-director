@@ -1,0 +1,27 @@
+MODEL seedance-2-6, 720p, 5 s, 9:16, sound on, about 250 credits. WAITING FOR HIS OK.
+REFS: @Image1 frame f2 (street, light, colours), @Image2 frame f3 (old man's face), @Image3 old sheet, @Image4 young sheet, @Image5 old gun, @Image6 young gun. Not f1: its belt is over the coat.
+
+Total: 5 s, 6 shots, 9:16 vertical.
+
+[GLOBAL LOOK] Live-action western, ARRI Alexa 35, anamorphic lenses, fine film grain. Light and colours exactly as in @Image1: hard white noon sun from high on the left, deep black shadows, golden ochre earth, dark burnt wood, pale blue-green sky, red mesas. Dust hangs in the light. Real rough skin, pores, sweat, wrinkles.
+
+[REFERENCES]
+@Image1 is THE STREET and the positions of the two men: 20 metres apart on one straight line, the bell in its wooden frame far behind the young man.
+@Image2 and @Image3 are THE OLD MAN. The gun belt is worn UNDER the open duster coat, over the trousers.
+@Image4 is THE YOUNG MAN, black vest with every button closed.
+@Image5 is the old man's revolver, walnut grip. @Image6 is the young man's revolver, black grip. Each gun rests in its holster on the right hip in every shot.
+The grey pages of the sheets are references only; the scene is always the street.
+
+SHOT 1 (0.0-1.6 s), 28 mm, camera at knee height right behind the old man's right hip, slow push of 20 cm forward. His coat and hand fill the left half of the frame from the ribs to the knee; the right half is the street. 0.0-0.5: his right hand comes in from above, already moving, hooks the edge of the hanging coat with the thumb side and sweeps it back behind the hip; the heavy cloth swings and dust jumps off it. 0.5-0.9: the walnut grip is uncovered in the sun; the hand stops ten centimetres away from it, palm in, five fingers open. Only the forefinger moves once. 0.9-1.6: the hand stays still; focus travels from the fingers to the young man standing small in the right half of the frame, facing us, who opens his own right hand beside his black holster in the same way.
+
+SHOT 2 (1.6-2.4 s), 24 mm, high wide view exactly like @Image1, the camera sinks slowly 30 cm. Both men stand completely still, small in the empty street, short hard shadows. A low curtain of dust crosses the street between them from left to right. Only the old man's coat tail moves in the wind.
+
+SHOT 3 (2.4-3.2 s), 100 mm, extreme close-up of the old man's eyes, from the nose to the hat brim, camera tilted 12 degrees left, slow push. The brim throws a hard black shadow over the forehead down to the eyelids; the sun hits the cheekbone. The eyes narrow slowly to two slits, the wrinkles close around them, one drop of sweat runs along a wrinkle. He does not blink.
+
+SHOT 4 (3.2-3.9 s), 100 mm, extreme close-up of the young man's eyes, same size, camera tilted 12 degrees right. Light grey eyes open under the black brim, sweat on the nose. The eyes jump once down to the old man's hand and back up. He swallows; the proud look slips for an instant.
+
+SHOT 5 (3.9-4.4 s), 85 mm, low angle, the bronze bell against the pale sky. It swings once towards us and strikes; dust jumps off the metal.
+
+SHOT 6 (4.4-5.0 s), 50 mm, side close-up at hip height: the old man's right hand drops the last ten centimetres and closes on the walnut grip in one fast clean movement, the thumb reaches the hammer, the gun starts to rise out of the leather. Cut before it is out.
+
+[SOUND] Dry wind and a creaking wooden sign far away. 0.2 heavy cloth sweep. 0.8 leather creak, one spur clink. 1.6-3.9 almost silence, wind, a slow heartbeat very low. 3.9 one deep bell strike that keeps ringing. 4.4 hand slaps on wood and leather, hammer click. No music, no dialogue, lips closed. No subtitles, no text, no logo. Nobody else in the street.

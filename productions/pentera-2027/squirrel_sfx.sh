@@ -1,0 +1,3 @@
+#!/bin/bash
+# subtle ElevenLabs effects over a finished cut (video untouched). usage: squirrel_sfx.sh in.mp4 sfx_dir out.mp4
+X=$2; ffmpeg -v error -y -i "$1" -i $X/dial.mp3 -i $X/lift.mp3 -i $X/key.mp3 -i $X/wig.mp3 -i $X/pin.mp3 -i $X/doors.mp3 -filter_complex "[1:a]volume=${G1:--3}dB,atrim=0:0.85,adelay=5420:all=1[a];[2:a]volume=${G2:--8}dB,adelay=6420:all=1[b];[3:a]volume=${G3:--4}dB,adelay=6760:all=1[c];[4:a]volume=${G4:--14}dB,adelay=7580:all=1[d];[5:a]volume=${G5:--6}dB,adelay=8880:all=1[e];[6:a]volume=${G6:--9}dB,afade=t=out:st=0.7:d=0.4,atrim=0:1.1,adelay=20900:all=1[g];[0:a][a][b][c][d][e][g]amix=7:normalize=0:duration=first,alimiter=limit=0.8:level=0[o]" -map 0:v -map "[o]" -c:v copy -c:a aac -b:a 256k -t 30 "$3"

@@ -1,0 +1,36 @@
+﻿"איפה את?" - פרומפטים למקומות, חלק 1: הרחוב והמשרד
+
+איך עובדים:
+1. צ'אט חדש לכל מקום. מעתיקים מ-Create ועד הסוף.
+2. חשוב: המקומות ריקים מאנשים. את האנשים מוסיפים בסרטון.
+3. שולחים לי את התמונה המקורית, לא צילום מסך.
+
+
+==============================
+1. הרחוב
+==============================
+
+Create a photorealistic empty location photo, vertical 9:16, high resolution: a main street in the centre of Tel Aviv on a weekday morning, with no people in it.
+
+VIEW: camera at eye level, 1.6 metres high, standing on the pavement and looking straight along it, 35mm lens. The pavement runs away from the camera and fills the lower middle of the picture, wide and clear, so a person can walk down it.
+
+PLACE: on the right, shop fronts under four- and five-storey pale plaster Tel Aviv buildings with balconies and shutters. On the left, the road with a dense line of cars, a white taxi and a city bus standing in traffic, all facing the same way as the camera. Ficus trees along the kerb, a pedestrian crossing with traffic lights further ahead, a glass office tower at the far end of the street.
+
+LIGHT: clear autumn morning, low sun from the left between the buildings, long shadows across the pavement, slightly cool colours, fine dust in the air.
+
+LOOK: real photograph, everything in focus, natural worn details on the pavement and walls. Straight vertical lines. No people, no animals, no readable signs, no brand names, no logos, no text, no number plates that can be read.
+
+
+==============================
+2. המשרד הגדול
+==============================
+
+Create a photorealistic empty location photo, vertical 9:16, high resolution: a very large open-plan office, with no people in it.
+
+VIEW: camera at eye level, 1.6 metres high, in the central aisle and looking straight down the room, 28mm lens. The aisle is clear and wide enough for two people. The nearest desk on the right is large in the foreground and seen clearly, with its empty chair turned slightly towards the aisle.
+
+PLACE: at least forty identical workstations in long rows on both sides, each with a white desk, one dark monitor that is switched off, a keyboard, a grey office chair, and paper files. The desks look used: stacks of paper, sticky notes with no writing, coffee cups, cables. Along the left side, a wall of glass meeting rooms. Along the right side, tall windows with a view of city buildings. Exposed ceiling with long straight lamps, grey carpet.
+
+LIGHT: cool white ceiling light mixed with bright daylight from the windows on the right. The mood is busy and a little cold.
+
+LOOK: real photograph, everything in focus, realistic materials. Straight vertical lines. No people, no readable text, no logos, no brand names, nothing on the screens.

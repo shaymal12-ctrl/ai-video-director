@@ -1,0 +1,23 @@
+MODEL: seedance-2-6, 720p, 6 s, 16:9 (about 300 credits)
+REFS: @Image1 squirrel sheet, @Image2 Nadia green sheet, @Image3 test room, @Image4 box sheet
+
+Total: 6 s, 3 shots, 16:9.
+
+[GLOBAL LOOK] Live-action TV commercial, ARRI Alexa 35, bright morning daylight from the big window, soft shadows, real fur and skin texture. Colours: white, pale wood, brushed steel, bright orange #FF6500.
+
+[CAST]
+@Image1 is THE SQUIRREL: a real red-brown squirrel, 20 cm tall when he sits, in a tiny plain orange vest. He moves little and slowly, with great dignity. VOICE: a very deep, slow, polite male voice, about 60, American, completely serious, close to the microphone. His mouth makes small natural movements when he speaks on camera.
+@Image2 is NADIA: copper-red curls, green blazer, white T-shirt, mole on her left cheek. She never speaks; lips closed the whole time.
+The sheets show who they are only; their grey background is not a studio backdrop.
+
+[LOCATION] @Image3 is the room, exactly as shown: heavy steel table in front of the big window with the pine forest. Same room in every shot.
+[PROP] @Image4 is the box: light-grey hard plastic, 45 cm wide and 30 cm high, one steel latch in front, blank white label. It stands flat on the table with its full weight, latch and label facing the camera.
+
+SHOT 1 (0.0-2.4 s) - 35 mm, camera at table height, locked. The squirrel sits upright on the table, left of centre, facing us, both front paws together, tail up behind him, still like a director at his desk. 0.0-0.9: Nadia, behind the table, seen only from the shoulders down, steps in from the right and puts the closed box down on the table beside him, on the right half of the frame, with both hands; the box is clearly taller than he is. 0.9-2.4: she lets go and steps back out to the right. He does not look at the box. He looks into the lens and says: "Every morning, she brings me a box."
+
+SHOT 2 (2.4-3.9 s) - 85 mm close shot at table height, locked. The squirrel stands upright on his back legs in front of the box, side-on to us, beside the steel latch, his head at the height of the latch. He hooks one front paw under the lower edge of the latch and flips it up once, slowly and easily. The latch opens with a click; the lid slides off backwards and lands behind the box with one clang. He does not flinch. He turns only his head to us and says: "I open it."
+
+SHOT 3 (3.9-6.0 s) - 65 mm medium shot of Nadia, chest up, standing behind the table, the window and forest behind her. The same box is in front of her on the table, closed again with its lid on, as in the last view of @Image4. She raises one eyebrow and presses one small round orange sticker on the latch with her right thumb, then lifts the thumb away. Lips closed. The squirrel is not visible; his voice is heard off screen: "She fixes it." Then she looks down to the right, at where he sits, calm, for one second.
+
+[SOUND] Quiet bright room, one box thud, one click, one clang, one soft sticker press. No music. No subtitles, no text, no logo.
+NO: cartoon face, extra paws, second squirrel, squirrel standing on the box, Nadia speaking, anyone else in the room.

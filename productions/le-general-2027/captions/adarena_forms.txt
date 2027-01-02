@@ -1,0 +1,43 @@
+﻿טקסטים לטופס ההגשה ב-AdArena, תחרות Le Général
+מועד אחרון: 8 בינואר 2027, 22:00. מגישים כל סרט בנפרד.
+
+==============================
+סרט 1: 18
+==============================
+קובץ: 2 - Koma 18 / Video.mp4
+קישור לרילס: (מגיע אחרי הפרסום, 3 בינואר ב-20:00)
+
+שם:
+18
+
+תיאור:
+ילדה על החוף בבת ים שואלת את אבא כמה זמן הוא יכול לעצור את הנשימה. הוא צולל לים והיא סופרת. מתחת למים קרקעית הים הופכת לרצפת בריכה, וב"שמונה עשרה" הוא עולה לנשום בבריכה של Le Général, בקומה 18. מעבר לים. מעל העיר.
+
+Description (English):
+On the beach in Bat Yam, a girl asks her father how long he can hold his breath. He dives into the sea and she counts. Under water the seabed turns into a pool floor, and on "eighteen" he comes up for air in the Le Général pool, on floor 18. Beyond the Sea. Above the City.
+
+כלים:
+Kolbo (Seedance, Gemini Omni, Nano Banana, Bytedance Upscaler), ChatGPT (images), ElevenLabs (voices and sound), Google TTS (voice), Suno (music).
+
+==============================
+סרט 2: רק להשקות עציצים
+==============================
+קובץ: 1 - Rak Lehashkot Atsitsim / Video.mp4
+קישור לרילס: (מגיע אחרי הפרסום, 5 בינואר ב-20:00)
+
+שם:
+רק להשקות עציצים
+
+תיאור:
+נועה ביקשה מעמית טובה של חמש דקות: להשקות לה את העציצים. ואז הוא מצא את הפתק שלה. ספא, בריכה, משרד שהים הוא שומר המסך שלו, והוא כבר לא ממהר ללכת. קומדיה קטנה על מקום שלא רוצים לצאת ממנו.
+
+Description (English):
+Noa asked Amit for a five-minute favour: water her plants. Then he found her note. The spa, the pool, an office where the sea is the screensaver, and he is in no hurry to leave. A small comedy about a place nobody wants to walk out of.
+
+כלים:
+Kolbo (Nano Banana, Seedance, Wan, Bytedance Upscaler), ElevenLabs (voices, music and sound).
+
+==============================
+אם שואלים
+==============================
+All characters and voices are fictional and AI-generated. No real people, no voice clones.

@@ -2,3 +2,15 @@ node_modules
 .next
 .env
 .DS_Store
+
+# rendered video exports (large binaries)
+exports/
+
+# python bytecode
+__pycache__/
+
+# third-party skill by @kaye.creatives: private use, never push to this public repo
+.claude/skills/motion-skill/
+.claude/skills/scroll-film-site/
+.claude/skills/hebrew-lipsync-studio/
+.claude/skills/script-room/
